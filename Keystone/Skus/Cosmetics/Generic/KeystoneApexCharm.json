@@ -1,0 +1,17 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Weapon/Cosmetics/KeystoneApexCharmUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/KeystoneCharm",
+    "MarketDescription": "/Keystone/Language/Market/KeystoneCharm",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Charms/GenericCharmB.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Charms/GenericCharmBSmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 790,
+    "StoreRestriction": [
+        "/Keystone/Weapon/Cosmetics/KeystoneApexCharmUpgrade",
+        "KeystoneApexCharm"
+    ]
+}

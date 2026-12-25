@@ -1,0 +1,109 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Fluid",
+    "CanLight": 0,
+    "Shader0": "/EE/Shaders/Water.hlsl",
+    "Shader11": "/EE/Shaders/PostFX/LocalReflectionWater.hlsl",
+    "CUBEMAP": "ZONE_MAP",
+    "RED_VERT_TO_ALPHA": "NONE",
+    "EXTRA": "NONE",
+    "DX11_TESSELLATION_TYPE": "SMOOTH_TESSELLATION_EXPENSIVE",
+    "WAVES": 0,
+    "WAVES_TEXTURE_DETILE": 0,
+    "PROJECTED_COORDS": 0,
+    "EXTRUDE_BLUE_VERTEX": 0,
+    "USE_V_POSITION_FOR_BLUE_EXTRUDE": 0,
+    "SURFACE_TEXTURE": 0,
+    "SOFT_CLIP": 1,
+    "REFRACTION": 1,
+    "CAUSTICS": 1,
+    "HEIGHT_FIELD_WATER": 1,
+    "FOG": 0,
+    "GLOW": 0,
+    "MULTIPLY_SURFACE": 0,
+    "DX11_TESSELLATION_DISPLACEMENT": 0,
+    "LOCAL_REFLECTION": 1,
+    "VS:PanUV0": [
+        -0.02,
+        0,
+        1,
+        1
+    ],
+    "VS:PanUV1": [
+        0.02,
+        0,
+        1.5,
+        1.5
+    ],
+    "VS:SurfacePanUV0": [
+        0,
+        0,
+        1,
+        1
+    ],
+    "VS:UVOffsets": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "VS:TintColor": [
+        0,
+        0,
+        0,
+        1
+    ],
+    "VS:TessellationSmoothingFactor": 1,
+    "PS:EnviroAtten": 1,
+    "PS:EnviroPower": 1,
+    "PS:NormalStrength": 0.2,
+    "PS:Hardness": 4,
+    "PS:RefractionStrength": 0.1,
+    "PS:RefractionTintColor": [
+        0.14,
+        0.20999999,
+        0.25999999,
+        0
+    ],
+    "PS:ReflectionParams": [
+        0,
+        1,
+        1,
+        0
+    ],
+    "PS:CausticsStrength": 1,
+    "PS:CausticsNormalAtten": 0.25,
+    "PS:CausticScale": 0.25,
+    "PS:InScatter": 0.2,
+    "PS:Extinction": 0.30000001,
+    "PS:InScatterFogColor": [
+        0.15000001,
+        0.14,
+        0.077,
+        0
+    ],
+    "PS:ExtinctionFogColor": [
+        0.83999997,
+        0.88,
+        0.98000002,
+        0
+    ],
+    "PS:HeightFieldNormalStrength": 4,
+    "PS:LocalReflectionParams": [
+        0.111,
+        0.88999999,
+        5,
+        1
+    ],
+    "PS:LocalReflectionNoiseFrequency": 5,
+    "PS:LocalReflectionNoiseSpread": 0.0049999999,
+    "PS:LocalReflectionBlendControl": [
+        0.050000001,
+        0.029999999
+    ],
+    "TX:NormalMap0": "",
+    "TX:NormalMap1": "",
+    "TX:Caustics": "",
+    "TX:HeightField": "/EE/Types/GraphicsRes/FluidHeightFieldPingPong",
+    "Emissive": 1
+}

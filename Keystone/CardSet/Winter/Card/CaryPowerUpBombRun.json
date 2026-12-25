@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/POWERUP_BOMBING_RUN",
+    "Description": "/Keystone/Language/CardsCarythia/POWERUP_BOMBING_RUN_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/POWERUP_BOMBING_RUN_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "Rarity": "LegendaryRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterPowerUpsCardArt",
+    "DrawCostA": 20,
+    "Buff": "/Keystone/CardSet/Winter/Buff/BombingRun/BuffBombingRun"
+}

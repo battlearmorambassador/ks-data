@@ -1,0 +1,251 @@
+{
+    "AvatarTypes": {
+        "STANDARD": "/Keystone/CardSet/Winter/Avatar/WinterHealthSerum"
+    },
+    "NewAdditionalInventory": [],
+    "BehaviorDatabase": [
+        "/EE/Types/Npc/WaitForSpawnAnimationBehavior",
+        "/Keystone/Behaviors/KeystoneShootingDecorator",
+        "/EE/Types/Npc/GuardTactic"
+    ],
+    "KeystoneShootingDecorator": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "ChildAction:Type": "/EE/Types/Npc/BlackboardBehaviorSelector",
+        "ChildAction:BlackboardBehaviorSelector": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "BlackboardType": "BBT_AGENT",
+            "Actions": [
+                {
+                    "VarName": "",
+                    "Exists": 1,
+                    "Action:Type": "/Keystone/Behaviors/DeployPlacementBehavior",
+                    "Action:DeployPlacementBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0
+                    }
+                },
+                {
+                    "VarName": "",
+                    "Exists": 1,
+                    "Action:Type": "/Keystone/Behaviors/KeystoneMeleeBehavior",
+                    "Action:KeystoneMeleeBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 2,
+                        "UseMeleeFov": 0,
+                        "MeleeFov": 45,
+                        "AllowMeleeingFromBehind": 1,
+                        "TimeSinceRendered": 0,
+                        "MeleeFromBehindFOV": 90,
+                        "RequiresClearNavTrace": 0,
+                        "TapInputCode": "MELEE_SWING",
+                        "HoldInputCode": "MELEE",
+                        "InTimer": 0.25,
+                        "Timer": 5,
+                        "TimeBetweenAttacksRange": [
+                            0.2,
+                            0.80000001
+                        ],
+                        "ShouldModifyPosture": 1,
+                        "UsePredictedPosition": 0,
+                        "MeleeAttackTime": 0.5,
+                        "AttackEvenIfTargetLeavesRange": 1,
+                        "TurnToFaceTarget": 1
+                    }
+                },
+                {
+                    "VarName": "",
+                    "Exists": 1,
+                    "Action:Type": "/Keystone/Behaviors/PlayCardBehavior",
+                    "Action:PlayCardBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0
+                    }
+                },
+                {
+                    "VarName": "",
+                    "Exists": 1,
+                    "Action:Type": "/Keystone/Npc/GoToDestroyObjectiveBehavior",
+                    "Action:GoToDestroyObjectiveBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0,
+                        "MovementPosture": "JOG",
+                        "SpeedMultiplier": 1,
+                        "StopRadius": 3,
+                        "NearDistance": 5,
+                        "SucceedWhenNearPosition": 1,
+                        "AllowPartialPath": 1,
+                        "OffNavRadius": 3,
+                        "OffNavHeight": 4,
+                        "facing": "MFC_FACE_MOVEDIR",
+                        "ObjectiveTeam": "AnyTeam",
+                        "DefendDist": 10,
+                        "FarDist": 3.4028235e+38,
+                        "MidDist": 20,
+                        "CloseDist": 5,
+                        "FarScore": 0.001,
+                        "MidScore": 0.0099999998,
+                        "CloseScore": 0.1,
+                        "DamagedMult": 10,
+                        "TeamScore": 0.5
+                    }
+                },
+                {
+                    "VarName": "",
+                    "Exists": 1,
+                    "Action:Type": "/EE/Types/Npc/AttackFromTheOpenBehavior",
+                    "Action:AttackFromTheOpenBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0,
+                        "MovementRange": [
+                            1.25,
+                            3
+                        ],
+                        "MaxStrafeDistance": 15,
+                        "MovementSpeedModifier": [
+                            0.80000001,
+                            1.2
+                        ],
+                        "LookAtTarget": 1,
+                        "LookHorizRate": 40,
+                        "LookVertRate": 20,
+                        "LookTargetOffset": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "MinAngleToTurn": 40,
+                        "MinAimMask": 0.89999998,
+                        "TargetNotVisibleTimeoutRange": [
+                            6,
+                            8
+                        ],
+                        "ShootTime": [
+                            1.5,
+                            3
+                        ],
+                        "WaitTime": [
+                            1.5,
+                            3
+                        ],
+                        "KeepRunningDuringWaitPeriod": 1,
+                        "MoveDuringShoot": 1,
+                        "CrouchDuringShootChance": 0.25,
+                        "MoveDuringWait": 1,
+                        "DecorativeReloads": 1,
+                        "DesiredTimeBetweenReloads": [
+                            3,
+                            6
+                        ],
+                        "AllowSuppressingFire": 1,
+                        "SuppressionTargetDistDiff": 2.5,
+                        "MoveFacingControl": "MFC_FACE_TARGET",
+                        "MovePosture": "JOG",
+                        "PointBlankRange": 5,
+                        "ChangeWeapons": 1,
+                        "WeaponSlot": "SLOT_1",
+                        "WeaponHand": "MAIN_HAND",
+                        "EquipStyle": "ES_PLAY_EQUIP_ANIM",
+                        "FiringPreferencesOverride": [],
+                        "RequireRangedWeapon": 0,
+                        "RequireNotForcedMelee": 0
+                    }
+                },
+                {
+                    "VarName": "",
+                    "Exists": 1,
+                    "Action:Type": "/EE/Types/Npc/InvestigateBehavior",
+                    "Action:InvestigateBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0,
+                        "ShouldAim": 0,
+                        "ForceAimCalculation": 0,
+                        "MaxInvestigateDistance": 55,
+                        "NearDestinationRadius": 6,
+                        "SpeedMultiplier": 1,
+                        "FastSpeedMultiplier": 1,
+                        "VisInterval": 0.5,
+                        "LookAroundTime": 0.5,
+                        "NumLookAroundDirections": 1,
+                        "TeamCoordination": 0,
+                        "UseFlare": 0,
+                        "CheckThreatFaction": 1,
+                        "AllowRun": 1,
+                        "RunTowardsNewTargets": 1,
+                        "MinAwareness": "AW_COMBAT"
+                    }
+                }
+            ],
+            "FailOnChildFailure": 0
+        },
+        "StopWhenChildStops": 1
+    },
+    "GuardTactic": {
+        "LookAtNearbyPlayer": 1,
+        "PatrolBehavior:AutoAssignClosestPatrol": 1,
+        "RandomWalkBehavior:PauseTime": [
+            0.1,
+            0.5
+        ],
+        "RandomWalkBehavior:TimeBetweenPauses": [
+            20,
+            30
+        ],
+        "RandomWalkBehavior:MovementPosture": "JOG"
+    },
+    "LocomotionController:LimitToNav": 1,
+    "AwarenessDecayTime": 3,
+    "TargetLostTime": 4,
+    "AlertDecayTime": 10,
+    "AlertUpdateInterval": 3,
+    "PerceiverType": "/Keystone/Npc/KeystoneBaseNpcPerceiver"
+}

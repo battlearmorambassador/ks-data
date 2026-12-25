@@ -1,0 +1,45 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.69999999,
+        1.2
+    ],
+    "Size": [
+        0.34999999,
+        0.60000002
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "GrowthRate": [
+        0.1,
+        0.30000001
+    ],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Material": "/Keystone/Fx/Decks/Desolation/FlamesFlipADesolation",
+    "AnimateTiles": 1,
+    "AnimatePower": [
+        1,
+        1.8
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.80000001
+    ],
+    "NozzleDev": 0.5,
+    "Speed": [
+        1,
+        2
+    ],
+    "Drag": 3
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Show Dialog Tool",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

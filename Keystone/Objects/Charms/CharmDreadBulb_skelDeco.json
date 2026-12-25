@@ -1,0 +1,63 @@
+{
+    "Mesh": "CharmDreadBulb_skel.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0.0099999998,
+                -0.029999999,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Charms/DreadBulbLightning",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.0049999999,
+                -0.029999999,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Charms/DreadBulbLightDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ]
+}

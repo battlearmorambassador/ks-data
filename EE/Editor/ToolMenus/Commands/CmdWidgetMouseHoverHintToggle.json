@@ -1,0 +1,6 @@
+{
+    "Label": "Show Widget Clickable Hint on MouseHover",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

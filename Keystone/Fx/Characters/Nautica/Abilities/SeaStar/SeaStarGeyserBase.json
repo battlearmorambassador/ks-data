@@ -1,0 +1,78 @@
+{
+    "DepthSortBias": -30,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.5,
+        0.80000001
+    ],
+    "Size": [
+        2,
+        3
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "GrowthRate": [
+        0,
+        1
+    ],
+    "SpewCount": [
+        30,
+        30
+    ],
+    "Material": "/Keystone/Fx/Characters/Nautica/Weapons/TridentTargetHitSplashPMat",
+    "RandomStartFrame": 1,
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            255,
+            255,
+            255,
+            255
+        ]
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0049999999,
+        0.0049999999
+    ],
+    "FadeInOut": [
+        0.1,
+        0.60000002
+    ],
+    "Nozzle": "SHELL",
+    "NozzleMeshScale": [
+        0,
+        0,
+        0
+    ],
+    "NozzleDev": 0.2,
+    "NozzleSize": 0.30000001,
+    "Speed": [
+        1,
+        2
+    ],
+    "Drag": 1,
+    "Mass": [
+        0.2,
+        0.60000002
+    ],
+    "PushMass": [
+        1,
+        1
+    ]
+}

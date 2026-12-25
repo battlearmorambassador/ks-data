@@ -1,0 +1,15 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/AssistSupport.lua",
+        "Function": "MatchAttackEvent",
+        "_isCooldownEvent": 0
+    },
+    "Injury": "ANY",
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "ASSIST_SUPPORT",
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/AssistSupport.png"
+}

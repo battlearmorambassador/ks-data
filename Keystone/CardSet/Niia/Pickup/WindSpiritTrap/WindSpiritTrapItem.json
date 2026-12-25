@@ -1,0 +1,35 @@
+{
+    "PickUpText": "/Keystone/Language/Weapons/DefaultWeaponPickUp",
+    "IsDroppable": 0,
+    "PlacementType": "WindSpiritTrapPlacement",
+    "PlacedTypeRes": "WindSpiritTrapPlaced",
+    "First Person Placement Style": "PLACE_CAMERA_AIM_ENDPOINT",
+    "Third Person Placement Style": "PLACE_WEAPON_AIM_ENDPOINT",
+    "ForwardOffset": 2.5999999,
+    "MaxDistance": 5,
+    "CollisionSweepStartOffset": [
+        0,
+        0.30000001,
+        0
+    ],
+    "ValidEntityTypes": [
+        "/Keystone/Game/KeystonePlacement",
+        "/Keystone/Game/KeystoneAvatar",
+        "/Keystone/Game/KeystoneFullBody",
+        "/EE/Types/Physics/FullBodyCollision"
+    ],
+    "PlacementScript": {
+        "Script": "/Keystone/Scripts/TurretScripts/GenericSpawn.lua",
+        "Function": "Initialize",
+        "_destroyActionType": "/Keystone/Game/CreatorPlacementDestroyAction",
+        "_keystoneDamageTriggerType": "/Keystone/Game/KeystoneDamageTrigger",
+        "_keystoneTriggerVolumeType": "/Keystone/Game/KeystoneTriggerVolume",
+        "_keystoneSpawnerType": "/Keystone/Game/KeystoneSpawnerBeacon",
+        "_isTeamSpawner": 1,
+        "_isSetTeam": 1,
+        "_destroyOnCharacterSwitch": 1,
+        "_destroyOnCharacterDeath": 0,
+        "_placementItemSound": ""
+    },
+    "IgnoreCollisionToAvatarOwner": 1
+}

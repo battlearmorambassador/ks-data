@@ -1,0 +1,58 @@
+{
+    "Mesh": "/Keystone/Fx/Characters/Nautica/PuddleDecalBox.fbx",
+    "MeshScale": 6,
+    "OverrideMaterial": [
+        "WhalePuddleWMat"
+    ],
+    "DepthSortBias": 30,
+    "RefractiveWater": 1,
+    "UseParentVisibility": 0,
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/SetRandomRotation.lua",
+        "Function": "RandomRot",
+        "_RandomRotationLow": [
+            0,
+            0,
+            -180
+        ],
+        "_RandomRotationHigh": [
+            0,
+            0,
+            180
+        ]
+    },
+    "MaterialFade": [
+        {
+            "Parameter": "ClipThreshold",
+            "TimeLength": 1,
+            "Multiplier": 0.98000002,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0.02,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "ClipThreshold",
+            "TimeLength": 1,
+            "Multiplier": 0.98000002,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0.02,
+            "Delay": 2,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

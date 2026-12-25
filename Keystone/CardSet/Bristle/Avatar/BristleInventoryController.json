@@ -1,0 +1,40 @@
+{
+    "DefaultInv": [
+        "/Keystone/CardSet/Bristle/Weapon/FistsOfTheForest/FistsOfTheForestPrimaryWeapon",
+        "/Keystone/CardSet/Bristle/Weapon/SiegeModeMortar/MossMortar"
+    ],
+    "HasAlternateMode": 1,
+    "AlternateModeLinks": [
+        {
+            "SlotA": "SLOT_2",
+            "SlotB": "SLOT_5"
+        }
+    ],
+    "SupportedAmmoTypes": [
+        {
+            "type": "/Keystone/Weapons/KeystoneAmmoPrimary",
+            "initial": 0,
+            "maximum": 99
+        },
+        {
+            "type": "/Keystone/Weapons/KeystoneAmmoPrimaryAlt",
+            "initial": 0,
+            "maximum": 99
+        },
+        {
+            "type": "/Keystone/Weapons/KeystoneAmmoPowerWeapon",
+            "initial": 0,
+            "maximum": 99
+        },
+        {
+            "type": "/Keystone/Weapons/KeystoneAmmoSuperWeapon",
+            "initial": 0,
+            "maximum": 200
+        },
+        {
+            "type": "/Keystone/Weapons/KeystoneAmmoMeleePowerWeapon",
+            "initial": 0,
+            "maximum": 10
+        }
+    ]
+}

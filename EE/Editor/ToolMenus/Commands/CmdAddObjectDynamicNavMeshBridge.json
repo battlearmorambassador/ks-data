@@ -1,0 +1,4 @@
+{
+    "Label": "Nav Mesh Bridge (Dynamic)",
+    "BaseType": "/EE/Types/Game/DynamicNavmeshBridge"
+}

@@ -1,0 +1,115 @@
+{
+    "UseParentVisibility": 0,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SeaStarSpawnDropsA",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.60000002,
+        0.80000001
+    ],
+    "Size": [
+        2,
+        3
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "Aspect": [
+        0.80000001,
+        1.2
+    ],
+    "DistanceScale": 0.60000002,
+    "SpawnDelay": [
+        0,
+        0.1
+    ],
+    "InitialCount": [
+        30,
+        30
+    ],
+    "Material": "SeaStarSplashPMat",
+    "RandomStartFrame": 1,
+    "ColorKeys": [
+        [
+            90,
+            105,
+            101,
+            255
+        ],
+        [
+            217,
+            255,
+            246,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.003,
+        0.003
+    ],
+    "FadeInOut": [
+        0.1,
+        0.30000001
+    ],
+    "Nozzle": "RING",
+    "NozzleMesh": "SeaStarEmitter.fbx",
+    "NozzleMeshScale": [
+        2,
+        2,
+        2
+    ],
+    "NozzleDev": 0.30000001,
+    "NozzleSize": 2,
+    "Speed": [
+        3,
+        12
+    ],
+    "Drag": 2,
+    "Mass": [
+        1,
+        1
+    ],
+    "PushMass": [
+        1,
+        1
+    ]
+}

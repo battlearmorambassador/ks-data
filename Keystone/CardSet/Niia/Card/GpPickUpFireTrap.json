@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/PICKUP_FIRE_SPIRIT_TRAP",
+    "Description": "/Keystone/Language/CardsGreatPlains/PICKUP_FIRE_SPIRIT_TRAP_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/PICKUP_FIRE_SPIRIT_TRAP_BLURB",
+    "FlavorText": "Thrown Trap (Proximity Grenade)",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Placeable",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/FireTrapCardArt",
+    "DrawCostA": 0,
+    "Buff": "/Keystone/CardSet/Niia/Buff/Items/GpGiveItemBuffFireTrap",
+    "CooldownEventsRequired": 0
+}

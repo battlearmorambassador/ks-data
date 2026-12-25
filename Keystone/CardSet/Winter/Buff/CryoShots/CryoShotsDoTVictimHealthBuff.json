@@ -1,0 +1,17 @@
+{
+    "Description": "CHILLED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/Chill.png",
+    "DamageDesc": "/Keystone/DamageDesc/ChillDamageDesc",
+    "Duration": 2,
+    "HostileBuff": 1,
+    "DurationMax": 3,
+    "ExtendsBuffTypes": [
+        "CryoShotsDoTVictimHealthBuff"
+    ],
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "FirstPersonBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Chilled1P",
+    "Card": "/Keystone/CardSet/Winter/Card/CaryBuffCryoShots",
+    "HealthPerSecond": -10,
+    "TimerTickRate": 0.5
+}

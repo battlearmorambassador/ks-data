@@ -1,0 +1,12 @@
+{
+    "DisplayInUI": 0,
+    "PendingSpawnBuffs": [
+        "ConchOfFallenHeroesRespawnHealth"
+    ],
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Nautica/NauticaDropInTheOceanActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "Resurrect": 1,
+    "FixedRespawnTime": 0.30000001
+}

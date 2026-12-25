@@ -1,0 +1,136 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_TREMOR_STEPS",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_TREMOR_STEPS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "Duration": 15,
+    "BuffRange": 6,
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleTremorStepsDeactivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleTremorStepsActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "OnAnimEventParticleEffects": [
+        {
+            "EventName": "FPStepL",
+            "ParticleSys": "/Keystone/Fx/Characters/Bristle/PowerUps/TremorAttachBurst",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "",
+            "LocalPosition": [
+                -0.40000001,
+                -0.80000001,
+                -0.2
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_LOCAL_ONLY"
+        },
+        {
+            "EventName": "FPStepR",
+            "ParticleSys": "/Keystone/Fx/Characters/Bristle/PowerUps/TremorAttachBurst",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "",
+            "LocalPosition": [
+                0.40000001,
+                -0.80000001,
+                -0.2
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_LOCAL_ONLY"
+        },
+        {
+            "EventName": "StepL",
+            "ParticleSys": "/Keystone/Fx/Characters/Bristle/PowerUps/TremorAttachBurst",
+            "Attached": 0,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_L1_LEG4",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_REMOTE_ONLY"
+        },
+        {
+            "EventName": "StepR",
+            "ParticleSys": "/Keystone/Fx/Characters/Bristle/PowerUps/TremorAttachBurst",
+            "Attached": 0,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_R1_LEG4",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_REMOTE_ONLY"
+        }
+    ],
+    "OnAnimEventSoundEffects": [
+        {
+            "EventName": "FPStepL",
+            "Sound": "/Keystone/Sounds/Mods/Bristle/BristleTremorStepLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "FPStepR",
+            "Sound": "/Keystone/Sounds/Mods/Bristle/BristleTremorStepLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "StepL",
+            "Sound": "/Keystone/Sounds/Mods/Bristle/BristleTremorStep",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_REMOTE_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "StepR",
+            "Sound": "/Keystone/Sounds/Mods/Bristle/BristleTremorStep",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_REMOTE_ONLY",
+            "CancelEventName": ""
+        }
+    ],
+    "PersistsAfterDeath": 0,
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/TremorAttach1P",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/TremorAttachTP",
+    "Radius": 6,
+    "TriggerType": "TremorStepsTriggerVolume"
+}

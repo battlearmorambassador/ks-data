@@ -1,0 +1,12 @@
+{
+    "DepthSortBias": 200,
+    "LifeSpan": 2,
+    "FadeParameter": "UnlitAtten",
+    "RequiresTarget": 0,
+    "Material": "/Keystone/Fx/Decks/Desolation/Powerups/LightningStrikeBurstDecalMat",
+    "Width": 10,
+    "Height": 10,
+    "Length": 2,
+    "PolygonOffset": 0.050000001,
+    "UseDiscardAngle": 1
+}

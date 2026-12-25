@@ -1,0 +1,10 @@
+{
+    "Label": "Frame All (All Views)",
+    "KeyBinding": "SHIFT+KEY_G",
+    "KeyBindingLabel": "Shift+G",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ],
+    "AllObjects": 1,
+    "AllViews": 1
+}

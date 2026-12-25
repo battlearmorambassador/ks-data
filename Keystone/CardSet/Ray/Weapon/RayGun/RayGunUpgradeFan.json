@@ -1,0 +1,44 @@
+{
+    "PhysicsSleep": 0,
+    "UseLightMap": 0,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "Mesh": "/Keystone/CardSet/Ray/Weapon/DisruptorPistol/DisruptorSpinner.fbx",
+    "PhysicsBehavior": "",
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/WeaponAttachments/RayGun.lua",
+        "Function": "RayGunFanSpin",
+        "_spinMinVelocity": 32,
+        "_spinMaxVelocity": 480,
+        "_spinAcceleration": 360,
+        "_spinDecceleration": 300,
+        "_fanDecoType": "RayGunUpgradeFan",
+        "_defaultRotation": [
+            0,
+            0,
+            0
+        ],
+        "_fanSmokeType": "",
+        "_fanSparksType": "",
+        "_jetDecoType": "",
+        "_muzzleEffectAType": "",
+        "_muzzleEffectBType": "",
+        "_muzzleLightType": "",
+        "_muzzleFlareType": "",
+        "_unChargedColor": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "_chargedColor": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "_isProto": 0
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_NEVER"
+}

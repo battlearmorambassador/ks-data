@@ -1,0 +1,86 @@
+{
+    "DeadParentInheritanceRule": "NONE",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SmallBeamSparkBurstFlare",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.25,
+        0.55000001
+    ],
+    "Size": [
+        0.012,
+        0.02
+    ],
+    "Aspect": [
+        0.5,
+        1
+    ],
+    "SpawnDelay": [
+        0,
+        0.25
+    ],
+    "InitialCount": [
+        40,
+        40
+    ],
+    "Shape": "SH_LINE",
+    "Material": "/Keystone/Fx/HitEffects/HitSparksMat",
+    "ColorMin": [
+        255,
+        191,
+        91,
+        255
+    ],
+    "ColorMax": [
+        250,
+        239,
+        205,
+        255
+    ],
+    "FadeInOut": [
+        0.1,
+        0.22
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleDev": 0.1,
+    "SoundProbability": 0.75,
+    "Speed": [
+        3,
+        8
+    ],
+    "Drag": 3,
+    "Mass": [
+        0.30000001,
+        0.5
+    ]
+}

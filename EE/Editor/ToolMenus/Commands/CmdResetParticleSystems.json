@@ -1,0 +1,8 @@
+{
+    "Label": "Reset Particle Systems",
+    "Icon": "/EE/Editor/Darkitect/Icons/RestartParticlesIcon.ico",
+    "IconHot": "/EE/Editor/Darkitect/Icons/RestartParticlesIconHot.ico",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

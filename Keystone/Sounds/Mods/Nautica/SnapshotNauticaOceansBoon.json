@@ -1,0 +1,63 @@
+{
+    "AttackTime": 0.2,
+    "DecayTime": 0.2,
+    "EarlyDecayTime": 2.4000001,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersAmbient3D",
+            "gainAdjust": -42
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersAmbient2D",
+            "gainAdjust": -42
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DSubMaster",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/WeaponsFoley3D",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/HEMeleeSurface",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/HEBulletSurface",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/WeaponsProjectile3D",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Gameplay",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayer",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayerLocal",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepEnemy",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FoleyCharacter",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FoleyCharacterLocal",
+            "gainAdjust": -48
+        }
+    ]
+}

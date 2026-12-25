@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_TRAMPLE",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_TRAMPLE_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/POWERUP_TRAMPLE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristlePowerUpsCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Trample/TramplePushTriggerBuff",
+    "CooldownEventsRequired": 0
+}

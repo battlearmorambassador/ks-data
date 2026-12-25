@@ -1,0 +1,21 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/DimensionShift",
+    "AbilityType": "UltimateAbility",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/PowersChampion/SpiritStrike.png",
+    "Inputs": [
+        "ACTIVATE_ABILITY_3"
+    ],
+    "ShouldReplicate": 1,
+    "BuffType": [
+        "/Keystone/CardSet/Ray/Buff/DimensionShift/DimensionShiftBuff"
+    ],
+    "Script": {
+        "Script": "/Keystone/Scripts/Abilities/ActivateUltimate.lua",
+        "Function": "ActivateAbility",
+        "_animations": [],
+        "_buff": "",
+        "_minionType": "",
+        "_minionsCount": 0
+    },
+    "ScriptDuration": 0
+}

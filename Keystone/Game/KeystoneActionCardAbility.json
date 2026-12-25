@@ -1,0 +1,7 @@
+{
+    "ShouldReplicate": 1,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Gameplay/Pickups/Buffs/GenericBuffActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    }
+}

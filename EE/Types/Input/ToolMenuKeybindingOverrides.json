@@ -1,0 +1,107 @@
+{
+    "/EE/Editor/ToolMenus/Menus/BrowserTabs": {
+        "command": "/EE/Editor/ToolMenus/Menus/BrowserTabs"
+    },
+    "/EE/Editor/ToolMenus/Menus/BrowserToolbarResources": {
+        "command": "/EE/Editor/ToolMenus/Menus/BrowserToolbarResources"
+    },
+    "/EE/Editor/ToolMenus/Menus/BrowserToolbarStatic": {
+        "command": "/EE/Editor/ToolMenus/Menus/BrowserToolbarStatic"
+    },
+    "/EE/Editor/ToolMenus/Menus/BuildProfileContext": {
+        "command": "/EE/Editor/ToolMenus/Menus/BuildProfileContext"
+    },
+    "/EE/Editor/ToolMenus/Menus/CinematicInputCommands": {
+        "command": "/EE/Editor/ToolMenus/Menus/CinematicInputCommands"
+    },
+    "/EE/Editor/ToolMenus/Menus/CommonPropertyToolBar": {
+        "command": "/EE/Editor/ToolMenus/Menus/CommonPropertyToolBar"
+    },
+    "/EE/Editor/ToolMenus/Menus/CommonToolsToolBar": {
+        "command": "/EE/Editor/ToolMenus/Menus/CommonToolsToolBar"
+    },
+    "/EE/Editor/ToolMenus/Menus/DarkitectInputCommands": {
+        "command": "/EE/Editor/ToolMenus/Menus/DarkitectInputCommands"
+    },
+    "/EE/Editor/ToolMenus/Menus/DependencyGraphViewToolBar": {
+        "command": "/EE/Editor/ToolMenus/Menus/DependencyGraphViewToolBar"
+    },
+    "/EE/Editor/ToolMenus/Menus/EmptyMenu": {
+        "command": "/EE/Editor/ToolMenus/Menus/EmptyMenu"
+    },
+    "/EE/Editor/ToolMenus/Menus/LoadingInputCommands": {
+        "command": "/EE/Editor/ToolMenus/Menus/LoadingInputCommands"
+    },
+    "/EE/Editor/ToolMenus/Menus/MainConsoleMenu": {
+        "command": "/EE/Editor/ToolMenus/Menus/MainConsoleMenu"
+    },
+    "/EE/Editor/ToolMenus/Menus/PhysicsBoneEditorAddToolbar": {
+        "command": "/EE/Editor/ToolMenus/Menus/PhysicsBoneEditorAddToolbar"
+    },
+    "/EE/Editor/ToolMenus/Menus/PhysicsBoneEditorRemoveToolbar": {
+        "command": "/EE/Editor/ToolMenus/Menus/PhysicsBoneEditorRemoveToolbar"
+    },
+    "/EE/Editor/ToolMenus/Menus/PhysicsSceneProxyFilter": {
+        "command": "/EE/Editor/ToolMenus/Menus/PhysicsSceneProxyFilter"
+    },
+    "/EE/Editor/ToolMenus/Menus/PhysicsSceneTabs": {
+        "command": "/EE/Editor/ToolMenus/Menus/PhysicsSceneTabs"
+    },
+    "/EE/Editor/ToolMenus/Menus/PhysicsSceneToolbar": {
+        "command": "/EE/Editor/ToolMenus/Menus/PhysicsSceneToolbar"
+    },
+    "/EE/Editor/ToolMenus/Menus/PortEditorViewToolBar": {
+        "command": "/EE/Editor/ToolMenus/Menus/PortEditorViewToolBar"
+    },
+    "/EE/Editor/ToolMenus/Menus/PreviewWindowAnimTreeToolbar": {
+        "command": "/EE/Editor/ToolMenus/Menus/PreviewWindowAnimTreeToolbar"
+    },
+    "/EE/Editor/ToolMenus/Menus/PreviewWindowDefaultToolbar": {
+        "command": "/EE/Editor/ToolMenus/Menus/PreviewWindowDefaultToolbar"
+    },
+    "/EE/Editor/ToolMenus/Menus/PreviewWindowMaterialToolbar": {
+        "command": "/EE/Editor/ToolMenus/Menus/PreviewWindowMaterialToolbar"
+    },
+    "/EE/Editor/ToolMenus/Menus/PreviewWindowMeshToolbar": {
+        "command": "/EE/Editor/ToolMenus/Menus/PreviewWindowMeshToolbar"
+    },
+    "/EE/Editor/ToolMenus/Menus/PreviewWindowPackageToolbar": {
+        "command": "/EE/Editor/ToolMenus/Menus/PreviewWindowPackageToolbar"
+    },
+    "/EE/Editor/ToolMenus/Menus/PreviewWindowTextureToolbar": {
+        "command": "/EE/Editor/ToolMenus/Menus/PreviewWindowTextureToolbar"
+    },
+    "/EE/Editor/ToolMenus/Menus/RagdollProxyLayer": {
+        "command": "/EE/Editor/ToolMenus/Menus/RagdollProxyLayer"
+    },
+    "/EE/Editor/ToolMenus/Menus/RecentlyTouchedContextInstance": {
+        "command": "/EE/Editor/ToolMenus/Menus/RecentlyTouchedContextInstance"
+    },
+    "/EE/Editor/ToolMenus/Menus/RecentlyTouchedContextResource": {
+        "command": "/EE/Editor/ToolMenus/Menus/RecentlyTouchedContextResource"
+    },
+    "/EE/Editor/ToolMenus/Menus/RecentlyTouchedWindowDefaultToolbar": {
+        "command": "/EE/Editor/ToolMenus/Menus/RecentlyTouchedWindowDefaultToolbar"
+    },
+    "/EE/Editor/ToolMenus/Menus/ViewportContext": {
+        "command": "/EE/Editor/ToolMenus/Menus/ViewportContext"
+    },
+    "/EE/Editor/ToolMenus/Menus/BrowserContextInstance": {
+        "command": "/EE/Editor/ToolMenus/Menus/BrowserContextInstance"
+    },
+    "/EE/Editor/ToolMenus/Menus/BrowserContextLayer": {
+        "command": "/EE/Editor/ToolMenus/Menus/BrowserContextLayer"
+    },
+    "/EE/Editor/ToolMenus/Menus/BrowserContextResource": {
+        "command": "/EE/Editor/ToolMenus/Menus/BrowserContextResource"
+    },
+    "/EE/Editor/ToolMenus/Menus/Secrets/QAFav": {
+        "command": "/EE/Editor/ToolMenus/Menus/Secrets/QAFav"
+    },
+    "/EE/Editor/ToolMenus/Menus/Secrets/VisModes": {
+        "command": "/EE/Editor/ToolMenus/Menus/Secrets/VisModes"
+    },
+    "/EE/Editor/ToolMenus/Menus/Secrets/Stats": {
+        "command": "/EE/Editor/ToolMenus/Menus/Secrets/Stats"
+    }
+}

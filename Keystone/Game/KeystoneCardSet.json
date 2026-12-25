@@ -1,0 +1,15 @@
+{
+    "Color": [
+        246,
+        211,
+        57,
+        0
+    ],
+    "Graphic": "/Keystone/Menus/Graphics/Icons/Factions/AllFactionsIcon.png",
+    "CardFrame": "/Keystone/Objects/Generic/ModCard/InGameModCard.fbx",
+    "RarityMaterial[KeystoneCardRarity::CommonRarity]": "/Keystone/Objects/Generic/ModCard/ModCardFrameCommon",
+    "RarityMaterial[KeystoneCardRarity::UncommonRarity]": "/Keystone/Objects/Generic/ModCard/ModCardFrameUncommon",
+    "RarityMaterial[KeystoneCardRarity::RareRarity]": "/Keystone/Objects/Generic/ModCard/ModCardFrameRare",
+    "RarityMaterial[KeystoneCardRarity::LegendaryRarity]": "/Keystone/Objects/Generic/ModCard/ModCardFrameLegendary",
+    "RarityFoilMaterial": "/Keystone/Objects/Generic/ModCard/ModCardFoilGold"
+}

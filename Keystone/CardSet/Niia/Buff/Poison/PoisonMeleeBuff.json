@@ -1,0 +1,25 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/POWERUP_POISON_MELEE",
+    "Description": "/Keystone/Language/CardsGreatPlains/POWERUP_POISON_MELEE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaPowerUps.png",
+    "Duration": 30,
+    "WeaponBuff": 1,
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/Venomous/VenomousProj",
+    "Card": "/Keystone/CardSet/Niia/Card/GpPowerUpPoisonMelee",
+    "HitTypes": {
+        "DHT_NONE": 0,
+        "DHT_TRACE": 0,
+        "DHT_PROJECTILE": 0,
+        "DHT_RADIAL": 0,
+        "DHT_SCRIPT": 0,
+        "DHT_LINK": 0,
+        "DHT_DOT": 0
+    },
+    "BaseAmountAdjustment": 10,
+    "ApplyToRanged": 0,
+    "BuffsAppliedOnDamage": [
+        "MeleePoisonBuff"
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "NORMALS": "NONE",
+    "DETAILING": "DIFFUSE_TINT",
+    "SPECULAR_MASK": "PACKED_SPEC_GLOSS",
+    "PS:Gloss": 128,
+    "PS:Shine": 0.25,
+    "PS:DiffuseTintColor": [
+        0.43000001,
+        0.43000001,
+        0.43000001,
+        0
+    ],
+    "TX:DiffuseMap": "White_d.png"
+}

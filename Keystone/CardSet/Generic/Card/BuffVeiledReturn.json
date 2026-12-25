@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_VEILED_RETURN",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_VEILED_RETURN_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_VEILED_RETURN_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "RareRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaBuffCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Niia/Buff/WarriorSpirits/VeiledReturnBuff",
+    "BuffToDisplayInUI": "/Keystone/CardSet/Niia/Buff/WarriorSpirits/VeiledReturnUIBuff",
+    "CooldownEventsRequired": 0
+}

@@ -1,0 +1,26 @@
+{
+    "Blend": "BLEND_PREMULT_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Vegetation",
+    "NORMALS": "NONE",
+    "OPACITY": 1,
+    "SHEER_FROM_WIND": 1,
+    "VS:RandomTextureCount": 2,
+    "VS:DissolveDistances": [
+        3,
+        13,
+        25,
+        0.5
+    ],
+    "VS:DistanceFeathering": [
+        3,
+        3,
+        3,
+        2.5
+    ],
+    "TX:DiffuseMap": "GrPlGrassCardMultiPreMul_d.png",
+    "TX:GrassMask": "GrPlGrassCardMultiGrassMask_d.png",
+    "AlphaTest": 1,
+    "AlphaTestValue": 130,
+    "DoubleSided": 1,
+    "UseDepthEqualsOnLightPass": 1
+}

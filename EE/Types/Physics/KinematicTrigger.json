@@ -1,0 +1,4 @@
+{
+    "CollisionAttributes": "/EE/Types/Collision/KinematicTriggerVolume",
+    "PhysicsType": "PT_KINEMATIC"
+}

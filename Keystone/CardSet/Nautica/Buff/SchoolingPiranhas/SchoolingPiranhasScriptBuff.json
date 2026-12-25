@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_SCHOOLING_PIRANHAS",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_SCHOOLING_PIRANHAS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaPowerUps.png",
+    "Duration": 60,
+    "PersistsAfterDeath": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/SchoolingPiranhas.lua",
+        "Function": "Initialize",
+        "_piranhasDamageTrigger": "SchoolingPiranhasDamageTrigger"
+    }
+}

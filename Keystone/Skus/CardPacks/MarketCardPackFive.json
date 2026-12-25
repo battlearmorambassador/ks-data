@@ -1,0 +1,13 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/AlphaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/AlphaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/AlphaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/AlphaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/AlphaCardsUnCommonOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Market/MarketCardPack5CPlus",
+    "MarketDescription": "/Keystone/Language/Market/MarketCardPack5CPlus_Desc",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/CardPacks/PackOneSmall.png"
+}

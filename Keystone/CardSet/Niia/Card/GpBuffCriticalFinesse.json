@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_CRITICAL_FINESSE",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_CRITICAL_FINESSE_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_CRITICAL_FINESSE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "UncommonRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaPowerUpCardArt",
+    "Buff": "/Keystone/CardSet/Niia/Buff/CriticalFinesse/CriticalFinesseBuff",
+    "CooldownEventsRequired": 0
+}

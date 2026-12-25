@@ -1,0 +1,6 @@
+{
+    "NoFlyZoneType": "NpcHeliNoFlyZone",
+    "PushUpZoneType": "NpcHeliPushUpZone",
+    "UsePushUpLerp": 0,
+    "PushUpSpeed": 8
+}

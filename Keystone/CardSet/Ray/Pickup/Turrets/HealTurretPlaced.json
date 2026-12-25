@@ -1,0 +1,279 @@
+{
+    "Mesh": "/Keystone/Objects/Colony/Props/Placeables/ColoStationBase_skel.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Objects/Colony/Props/Placeables/ColoRayGunTurretRed"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0.1,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Objects/Colony/Props/Placeables/ColoHealthAttachment",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Mods/Colony/ColnyHealStationDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.85000002,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayTurret/HealthStationLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.85000002,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayTurret/HealthStationSpots",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayTurret/HealthStationRadiusIndicator",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ServerChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/CreatorPlacementDestroyAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystoneRepairContextAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/TeamEffects.lua",
+        "Function": "ColorAvatar",
+        "_applyToAttachedEffects": 1,
+        "_friendlyEntitiesToHide": [],
+        "_enemyEntitiesToHide": [
+            "/Keystone/Fx/Weapons/Colony/RayTurret/HealthStationRadiusIndicator"
+        ],
+        "_newColor": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "_isAttachedToAvatar": 1
+    },
+    "LocTag": "/Keystone/Language/Weapons/GoldenEagleTurret",
+    "MaxHealth": 150,
+    "AnimControllerType": "/Keystone/AnimTree/Turrets/HealStationAnimTreeController",
+    "DamageControllerType": "/Keystone/CardSet/Ray/Avatar/SummonedStationDamageController",
+    "InventoryControllerType": "/Keystone/Game/KeystoneTurretInventoryController",
+    "MaxArmor": 150,
+    "BuffWhitelist": [
+        "/Keystone/Game/KeystoneFrozenBuff",
+        "/Keystone/CardSet/Ray/Buff/BallisticUpgrade/BallisticUpgradeDamageBuff",
+        "/Keystone/CardSet/Generic/Buff/Reinforce/ReinforcePlaceableArmourBuff",
+        "/Keystone/CardSet/Ray/Buff/HealChain/HealChainTurretBuff",
+        "/Keystone/CardSet/Ray/Buff/MaintenanceMicroBots/MaintenanceMicroBostPlaceableShieldBuff",
+        "/Keystone/CardSet/Generic/Buff/Placeables/PlacementDisruptionScriptBuff",
+        "/Keystone/CardSet/Generic/Buff/Placeables/PermanentPlacementDisruptionScriptBuff",
+        "/Keystone/CardSet/Nautica/Buff/Swordfish/SwordfishVictimBuff"
+    ],
+    "ThirdPersonRepairEffects": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Weapons/Colony/UFOTurret/ColnyUFOTurretDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "RepairEffectDuration": 1,
+    "InWorldInfoType": "/Keystone/Game/Avatars/Other/TurretInWorldInfo",
+    "AvatarName": "/Keystone/Language/CardsColony/PLACEMENT_HEAL_TURRET"
+}

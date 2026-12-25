@@ -1,0 +1,23 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/POWERUP_REINFORCE",
+    "Description": "/Keystone/Language/CardsGeneric/POWERUP_REINFORCE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Ray/RayBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Generic/Card/PowerUpReinforce",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/BuffTurrets.lua",
+        "Function": "OnActivate",
+        "_turretTypes": [
+            "/Keystone/CardSet/Ray/Pickup/Turrets/HealStationPlaced",
+            "/Keystone/CardSet/Ray/Pickup/Turrets/HealTurretPlaced",
+            "/Keystone/CardSet/Ray/Pickup/Turrets/AmmoStationPlaced",
+            "/Keystone/CardSet/Ray/Avatar/UFOTurretAvatar",
+            "/Keystone/CardSet/Ray/Avatar/ColonyTurretAvatar",
+            "/Keystone/CardSet/Ray/Avatar/PulseTurretAvatar",
+            "/Keystone/Weapon/Turrets/SiphonTurret",
+            "/Keystone/Weapon/Turrets/OverloadedSiphonTurret"
+        ],
+        "_placementBuff": "ReinforcePlaceableArmourBuff",
+        "_removeTurretBuffsOnRemove": 0
+    }
+}

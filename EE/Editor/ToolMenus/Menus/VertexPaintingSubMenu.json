@@ -1,0 +1,42 @@
+{
+    "Label": "VerticesPainting submenu",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectPaintingVertices"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterBrushModeCombo",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "/EE/Editor/ToolMenus/Commands/CmdTerrainRadiusLabel",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterRadiusMinWidget",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterRadiusMaxWidget",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "/EE/Editor/ToolMenus/Commands/CmdTerrainStrengthLabel",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterStrength",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "/EE/Editor/ToolMenus/Commands/CmdTerrainSoftnessLabel",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterSoftness",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterPaintThough",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterFacePainting",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterBrushPainting",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterZonePainting",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterMeshPainting",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterClearBtn",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdSpacerLabel2",
+        "/EE/Editor/ToolMenus/Commands/CmdVertexPainterShowVerticesBtn"
+    ],
+    "Expand": 1
+}

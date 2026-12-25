@@ -1,0 +1,10 @@
+{
+    "LifeSpan": 10,
+    "Material": "ScorchedDecalMat",
+    "Width": 2,
+    "Height": 2,
+    "ScaleDeviation": [
+        0.60000002,
+        1.2
+    ]
+}

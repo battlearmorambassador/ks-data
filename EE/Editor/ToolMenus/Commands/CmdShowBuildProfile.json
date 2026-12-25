@@ -1,0 +1,6 @@
+{
+    "Label": "Build Profile",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

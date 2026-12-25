@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/OPEN_SLOT",
+    "Description": "/Keystone/Language/CardsGeneric/PLACE_CARD",
+    "Blurb": "/Keystone/Language/CardsGeneric/OPEN_SLOT_DESCRIPTION",
+    "KeystoneCardSet": "/Keystone/CardSet/Generic/Generic",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Special/EmptySlotEdit",
+    "IsResurrectionCard": 1,
+    "DrawCostA": 10
+}

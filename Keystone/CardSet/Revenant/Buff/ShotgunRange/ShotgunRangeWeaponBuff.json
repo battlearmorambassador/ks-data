@@ -1,0 +1,16 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_SHOTGUN_RANGE",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_SHOTGUN_RANGE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Revenant/Card/DesoBuffShotgunRange",
+    "Weapons": [
+        "/Keystone/CardSet/Revenant/Weapon/Defiler/DefilerBase",
+        "/Keystone/CardSet/Revenant/Weapon/Defiler/DefilerAlt",
+        "/Keystone/CardSet/Revenant/Weapon/Defiler/DefilerMadMod",
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Splitter",
+        "/Keystone/CardSet/Revenant/Weapon/HighNoon/HighNoon",
+        "/Keystone/CardSet/Revenant/Weapon/LightningGun/LightningGun"
+    ],
+    "AddedWeaponRange": 4
+}

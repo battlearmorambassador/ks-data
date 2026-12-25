@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsColony/OVERHEAT_COOLDOWN",
+    "Description": "/Keystone/Language/CardsColony/OVERHEAT_COOLDOWN",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Ray/RayBuffs.png",
+    "WeaponBuff": 1,
+    "StackMax": 100,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "RemoveWithWeapon": 1,
+    "Hostile": 0,
+    "HeatGenerationModifier": 0.89999998
+}

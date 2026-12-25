@@ -1,0 +1,22 @@
+{
+    "IrradianceVolumeGain": 1.5,
+    "LightMapAmbient": [
+        136,
+        136,
+        136,
+        255
+    ],
+    "LifeSpan": 60,
+    "InvisibleLifeSpan": 0,
+    "Material": "/Keystone/Fx/HitEffects/BulletHolePBR",
+    "MaterialLowSpec": "/Keystone/Fx/HitEffects/BulletHolePBR",
+    "Width": 0.40000001,
+    "Height": 0.40000001,
+    "Length": 0.2,
+    "ScaleDeviation": [
+        0.5,
+        1
+    ],
+    "PolygonOffset": 0.02,
+    "UseHash": 1
+}

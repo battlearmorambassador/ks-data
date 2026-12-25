@@ -1,0 +1,160 @@
+{
+    "Mesh": "/Keystone/CardSet/Bristle/Buff/SapShield/SapShieldPillar.fbx",
+    "UseOcclusionQuery": 0,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Bristle/Abilities/SapShieldProjector",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                2.7,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Bristle/Abilities/SapShieldBubbles",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ServerChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SapShieldPillarTrigger",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Bristle/Abilities/SapShieldSpawnEffect",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicAvatarsWalkThrough",
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/Buffs/Bristle/PillarGrow.lua",
+        "Function": "Initialize",
+        "_baseWallDecoType": "SapShieldBaseDeco",
+        "_initialPillarScale": [
+            1,
+            0.0099999998,
+            1
+        ],
+        "_finalPillarScale": [
+            1,
+            0.75,
+            1
+        ],
+        "_timeToGrow": 0.40000001,
+        "_shouldDisableTurrets": 0,
+        "_pushAvatarPower": 0,
+        "_pushAvatarSearchRadiusMultiplier": 2
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "Health": 300,
+    "AlwaysShowHealth": 1,
+    "AcceptedDamageTypes": [],
+    "DestructionDelay": 0.25,
+    "RemoveOnDestroy": 1,
+    "CreateOnDestroy": {
+        "Type": "/Keystone/Fx/Characters/Bristle/Abilities/SapShieldDestroy",
+        "Attach": 1
+    },
+    "PlayOnDestroy": "/Keystone/Sounds/Powers/Bristle/BristleSapShieldExplosion",
+    "LifeSpan": 6,
+    "NavMeshInfluence": "NMI_NONE",
+    "MaxHealth": 300,
+    "DisplayHighlight": 1
+}

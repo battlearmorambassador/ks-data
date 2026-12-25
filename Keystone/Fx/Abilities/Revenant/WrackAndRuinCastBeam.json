@@ -1,0 +1,21 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "WrackAndRuinBeamMat",
+    "Tint": [
+        228,
+        204,
+        110,
+        255
+    ],
+    "TexturePanRateV": 0.2,
+    "TextureScaleV": 0.029999999,
+    "NumPlanes": 1,
+    "Radius": 0.079999998,
+    "SectionLength": 0.1,
+    "SectionRotationMax": 90,
+    "MaxSections": 128,
+    "WaveTaperDistance": 0.80000001,
+    "WaveTaperExponent": 2,
+    "MaxLength": 40,
+    "GrowthRate": 200
+}

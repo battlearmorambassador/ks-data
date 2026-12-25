@@ -1,0 +1,38 @@
+{
+    "AvatarTypes": {
+        "STANDARD": "/Keystone/CardSet/Ray/Avatar/PulseTurretAvatar",
+        "EXIMUS": "",
+        "RARE": ""
+    },
+    "NewAdditionalInventory": [
+        {
+            "item": "/Keystone/CardSet/Ray/Weapon/RayTurret/RayTurretWeapon",
+            "forceEquip": 1,
+            "hand": "MAIN_HAND"
+        }
+    ],
+    "KeystoneTurretShootBehavior": {
+        "DelayForAim": 0,
+        "NeedToAim": 1,
+        "SuppressionTargetDistDiff": 40,
+        "LookHorizRate": 0,
+        "LookVertRate": 0
+    },
+    "ShootingController:DefaultFiringPrefs": {
+        "controlAim": 1,
+        "continuousAim": 1
+    },
+    "VerticalFov": 90,
+    "ViewDistance": 40,
+    "IdleVerticalFov": 90,
+    "ViewIdleDistance": 40,
+    "TargetLostTime": 0.5,
+    "AlertRadiusBounds": [
+        10,
+        10
+    ],
+    "BaseHitChance": [
+        1,
+        1
+    ]
+}

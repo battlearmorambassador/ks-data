@@ -1,0 +1,6 @@
+{
+    "Icon": "/EE/Editor/Darkitect/Icons/SideToolbarBackground.ico",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdScriptDebugGlobals"
+    ]
+}

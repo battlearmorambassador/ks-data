@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsColony/OVERHEAT_COOLDOWN",
+    "Description": "/Keystone/Language/CardsColony/OVERHEAT_COOLDOWN_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/OVERHEAT_COOLDOWN_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "Rarity": "UncommonRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayBuffsCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Ray/Buff/OverheatCooldown/OverheatCooldownBuff",
+    "CooldownReductionAmount": 100,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdAssist"
+}

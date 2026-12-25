@@ -1,0 +1,20 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterGoldenUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/SplitterGoldenSkin",
+    "MarketDescription": "/Keystone/Language/Market/SplitterGoldenSkin",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/DentistB.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/DentistBSmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 290,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Revenant/Character/RevenantHavocBag"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterGoldenUpgrade",
+        "SplitterGolden"
+    ]
+}

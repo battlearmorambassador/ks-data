@@ -1,0 +1,53 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.55000001
+    ],
+    "Size": [
+        0.31999999,
+        0.47999999
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.15000001
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "DistanceScale": 1,
+    "InitialCount": [
+        4,
+        5
+    ],
+    "Material": "/Keystone/Fx/Water/WaterSplashes",
+    "ColorMin": [
+        130,
+        130,
+        129,
+        255
+    ],
+    "ColorMax": [
+        149,
+        172,
+        165,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.039999999,
+        0.40000001
+    ],
+    "NozzleDev": 1,
+    "Speed": [
+        0.5,
+        1.5
+    ],
+    "Drag": 1,
+    "Mass": [
+        0.5,
+        0.80000001
+    ]
+}

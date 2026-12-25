@@ -1,0 +1,57 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 8,
+    "Life": [
+        0.60000002,
+        1
+    ],
+    "Size": [
+        1.2,
+        1.6
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "InitialCount": [
+        20,
+        20
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeFlipA",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        185,
+        198,
+        199,
+        64
+    ],
+    "ColorMax": [
+        206,
+        228,
+        232,
+        92
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.60000002
+    ],
+    "Nozzle": "DISC",
+    "NozzleDev": 0.1,
+    "NozzleSize": 0.2,
+    "Speed": [
+        6,
+        10
+    ],
+    "Drag": 3,
+    "Mass": [
+        -0.2,
+        0
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "Link": "Sfx",
+    "Gain": -12,
+    "MaxInstancesPlaying": 3,
+    "Evict": 1,
+    "UseOverrideAttenuationRadii": 1,
+    "OverrideAttenuationRadii": [
+        2,
+        40
+    ],
+    "AllowHeadOcclusion": 0
+}

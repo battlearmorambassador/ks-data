@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_SWIFT_DASH",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_SWIFT_DASH_DESC",
+    "ChampionAbilityBuff": 1,
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffSwiftDash",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/CoolDownModifier.lua",
+        "Function": "Initialize",
+        "_timeToRemove": 1,
+        "_modifiesDefaultDuration": 1,
+        "_ability": "/Keystone/Game/Abilities/SpiritDashAbility"
+    }
+}

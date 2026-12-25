@@ -1,0 +1,5 @@
+{
+    "Mesh": "KeystonePlatform.fbx",
+    "TeamOverrideMaterial": "KeystonePlatformBlue",
+    "OpposingTeamOverrideMaterial": "KeystonePlatformRed"
+}

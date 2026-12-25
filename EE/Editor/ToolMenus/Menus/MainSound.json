@@ -1,0 +1,6 @@
+{
+    "Label": "&Sound",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdToggleGlobalSound"
+    ]
+}

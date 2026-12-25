@@ -1,0 +1,6 @@
+{
+    "Weapon": "/Keystone/CardSet/Ray/Weapon/RayGun/RayGunPrimary",
+    "UpgradeSkinOverride": "RayGunAlphaSkin",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/AlphaTester.png",
+    "MarketName": "/Keystone/Language/Market/RayGunAlphaSkin"
+}

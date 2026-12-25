@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_BROADHEAD_ARROWS",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_BROADHEAD_ARROWS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffBroadheadArrows",
+    "BaseAmountAdjustment": 5,
+    "ApplyToMelee": 0,
+    "ApplyWithSource": [
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/DemonBowWeapon",
+        "/Keystone/CardSet/Niia/Weapon/Crossbow/Crossbow"
+    ]
+}

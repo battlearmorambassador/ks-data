@@ -1,0 +1,11 @@
+{
+    "VaultUpHeightRange": [
+        1.2,
+        1.5
+    ],
+    "EnableWallRun": 0,
+    "UnclimbableEntityTypes": [
+        "/EE/Types/Game/Avatar",
+        "/EE/Types/Engine/HitProxy"
+    ]
+}

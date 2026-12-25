@@ -1,0 +1,6 @@
+{
+    "Label": "Check InstanceRes",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

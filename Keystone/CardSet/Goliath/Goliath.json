@@ -1,0 +1,7 @@
+{
+    "CardSetName": "/Keystone/Language/Factions/Kaiju",
+    "Description": "/Keystone/Language/Factions/KaijuDesc",
+    "UIIcon": "<KAIJU>",
+    "IsChampionCardSet": 1,
+    "ShouldDisplayInProfile": 0
+}

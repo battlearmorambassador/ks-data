@@ -1,0 +1,8 @@
+{
+    "Label": "PBR Material View",
+    "KeyBinding": "CTRL+ALT+KEY_P",
+    "KeyBindingLabel": "Ctrl+Alt+P",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

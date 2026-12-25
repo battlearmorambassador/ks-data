@@ -1,0 +1,36 @@
+{
+    "MainHandBone": "GAME_R1_WEAPON1",
+    "OffHandBone": "GAME_L1_WEAPON1",
+    "MainHandBoneFP": "GAME_R1_WEAPON1",
+    "OffHandBoneFP": "GAME_L1_WEAPON1",
+    "DropPickUpType": "KeystonePickUp",
+    "ForceDroppedPickupsToBeOrphans": 1,
+    "UseTimer": 0,
+    "ItemDropForce": 0,
+    "DropWeaponsOnDeath": 1,
+    "EquipAfterDropItem": 1,
+    "SetReadyOnReloadEvent": 0,
+    "SupportedAmmoTypes": [
+        {
+            "type": "/Keystone/Weapons/KeystoneAmmoPrimary",
+            "initial": 0,
+            "maximum": 99
+        },
+        {
+            "type": "/Keystone/Weapons/KeystoneAmmoPrimaryAlt",
+            "initial": 0,
+            "maximum": 99
+        },
+        {
+            "type": "/Keystone/Weapons/KeystoneAmmoPowerWeapon",
+            "initial": 0,
+            "maximum": 99
+        },
+        {
+            "type": "/Keystone/Weapons/KeystoneAmmoSuperWeapon",
+            "initial": 0,
+            "maximum": 200
+        }
+    ],
+    "ScoreBoardMenuMovie": "/Keystone/Menus/ScoreboardRedux.swf"
+}

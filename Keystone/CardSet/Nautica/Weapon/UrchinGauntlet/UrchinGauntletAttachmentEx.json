@@ -1,0 +1,1019 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0.059999999,
+                0.30000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/MuzzleFlashes/MuzzleFlashBasic",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.059999999,
+                0.30000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/MuzzleFlashes/BallisticTracer",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.059999999,
+                0.30000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/MuzzleFlashes/MuzzleFlashBasicMesh",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/WeaponAttachments/EmissiveClipEffects.lua",
+        "Function": "UpdateEmissiveOnClipWithAmmo",
+        "_sharpenAmount": 32,
+        "_fullAmmoReturnOnExceedingDelta": 0.44999999,
+        "_param": "",
+        "_clipEmptyVal": 0,
+        "_clipFullVal": 1
+    },
+    "ReplicaRunScriptInstance": 1,
+    "OnEnter": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Nautica/SeaUrchin/NauticaSeaUrchinMech",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Nautica/SeaUrchin/NauticaSeaUrchinPower",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Nautica/SeaUrchin/NauticaSeaUrchinShot",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/DesoDentistDryFireLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_EMPTY",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "/Keystone/Animations/FirstPerson/Pistol/Dentist/IdleWEP_anim.fbx",
+            "state": "WS_READY",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Nautica/SeaUrchin/NauticaSeaUrchinPunch",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        }
+    ],
+    "OnAnimEvent": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/DesoTheDentistReloadClipEject",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [
+                "StopReload"
+            ],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "",
+            "name": "SFXDesoTheDentistReloadClipEject",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/DesoTheDentistReloadClipIn",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [
+                "StopReload"
+            ],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "",
+            "name": "SFXDesoTheDentistReloadClipIn",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/DesoTheDentistReloadCock",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [
+                "StopReload"
+            ],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "",
+            "name": "SFXDesoTheDentistReloadCock",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "/Keystone/Animations/FirstPerson/Pistol/Dentist/FireWEP_anim.fbx",
+            "name": "Fire",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/DesoDentistClipInLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXDesoDentistClipIn",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/DesoDentistClipOutLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXDesoDentistClipOut",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/DesoDentistEquipLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXWeaponEquip",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/DesoDentistUnequipLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "",
+            "name": "SFXWeaponUnequip",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "/Keystone/Animations/FirstPerson/Pistol/Dentist/SprintWEP_anim.fbx",
+            "name": "SprintWEP",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/Foley/DesoDentistFoleyRunLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXWeaponFoleyRun",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        }
+    ],
+    "OnEnterAimResponses": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/DesoDentistZoomInFoley",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        }
+    ],
+    "OnExitAim": {
+        "sound": "/Keystone/Sounds/Weapons/Desolation/DesoTheDentist/DesoDentistZoomOutFoley",
+        "condition": "RF_OWNER"
+    }
+}

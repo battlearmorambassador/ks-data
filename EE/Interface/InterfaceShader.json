@@ -1,0 +1,22 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/EE/Shaders/NotLit.hlsl",
+    "VS:Pan": [
+        0,
+        0,
+        0
+    ],
+    "PS:TintColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:Fade": 1,
+    "PS:Brightness": 1,
+    "PS:Contrast": 1,
+    "TX:DiffuseMap": "",
+    "CastShadow": 0,
+    "Emissive": 1
+}

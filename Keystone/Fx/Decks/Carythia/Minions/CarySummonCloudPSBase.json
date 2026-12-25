@@ -1,0 +1,75 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1.4,
+        2
+    ],
+    "Size": [
+        1,
+        2
+    ],
+    "GrowthRate": [
+        1,
+        2
+    ],
+    "SpawnDelay": [
+        0,
+        0.1
+    ],
+    "InitialCount": [
+        30,
+        30
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "ColorKeys": [
+        [
+            163,
+            35,
+            35,
+            255
+        ],
+        [
+            23,
+            35,
+            167,
+            64
+        ],
+        [
+            3,
+            2,
+            38,
+            32
+        ],
+        [
+            1,
+            1,
+            22,
+            2
+        ],
+        [
+            7,
+            7,
+            15,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Nozzle": "DISC",
+    "NozzleSize": 0.1,
+    "Speed": [
+        3,
+        8
+    ],
+    "Drag": 3
+}

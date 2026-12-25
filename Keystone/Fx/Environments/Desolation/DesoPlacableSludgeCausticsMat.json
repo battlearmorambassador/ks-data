@@ -1,0 +1,51 @@
+{
+    "Blend": "BLEND_MODULATE",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "CanLight": 0,
+    "Shader0": "/EE/Shaders/SSCaustics.hlsl",
+    "POSITIONAL_FALLOFF": 1,
+    "CONE_FALLOFF": 0,
+    "USE_LEVEL_FOG_VALUES": 0,
+    "ADDITIVE_MATERIAL": 0,
+    "VS:MeshRadius": 5,
+    "PS:TintColor": [
+        0.16,
+        0.15000001,
+        0.017000001,
+        1
+    ],
+    "PS:multiplier": 1,
+    "PS:depthOfFog": 24,
+    "PS:SourceDirection": [
+        2,
+        -1,
+        2
+    ],
+    "PS:DistortPan": [
+        0.0099999998,
+        0.0099999998,
+        0.5,
+        0.5
+    ],
+    "PS:DistortScale": [
+        0.2,
+        0.2
+    ],
+    "PS:Atten": 2,
+    "PS:DiffusePan": [
+        0.0099999998,
+        -0.0099999998,
+        0.1,
+        0.30000001
+    ],
+    "PS:WorldFadeParams": [
+        5,
+        2.5
+    ],
+    "PS:UnlitAtten": 1,
+    "TX:CausticMap": "/Keystone/Fx/Common/Caustics.png",
+    "TX:NormalMap": "/Keystone/Fx/Common/SmoothWrap_n.png",
+    "DepthTest": 0,
+    "DepthBias": -0.000099999997,
+    "AlphaWrite": 0
+}

@@ -1,0 +1,29 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "IgnoreParentRotation": 1,
+    "Enabled": 0,
+    "Dimensions": [
+        2,
+        2,
+        2
+    ],
+    "Spherical": 1,
+    "Radius": 0.1,
+    "DebugColor": [
+        64,
+        185,
+        14,
+        255
+    ],
+    "AttackData": {
+        "Amount": 150,
+        "HitType": "DHT_SCRIPT"
+    },
+    "DamageOnEnter": 1,
+    "IgnoreThrowerUntilExit": 1,
+    "RaycastRequired": 1,
+    "OnHitSound": "/Keystone/Sounds/Mods/Bristle/BristleDebrisPileTriggerActivate",
+    "DamageSource": "PLAYER_AVATAR",
+    "DamageDesc": "/Keystone/DamageDesc/Bristle/BoulderDamageDesc",
+    "DamageAttachedParent": 0
+}

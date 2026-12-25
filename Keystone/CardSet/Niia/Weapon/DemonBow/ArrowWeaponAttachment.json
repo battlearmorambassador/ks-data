@@ -1,0 +1,100 @@
+{
+    "OnAnimEvent": [
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "",
+            "name": "ShowArrow",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": "/Keystone/Scripts/WeaponAttachments/CloakedArrow.lua",
+                "Function": "ShowProjector"
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "",
+            "name": "HideArrow",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": "/Keystone/Scripts/WeaponAttachments/CloakedArrow.lua",
+                "Function": "HideProjector"
+            },
+            "overrideTag": ""
+        }
+    ]
+}

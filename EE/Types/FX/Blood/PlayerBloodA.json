@@ -1,0 +1,121 @@
+{
+    "LocalRotation": [
+        0,
+        0.70710677,
+        0,
+        0.70710677
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                -0.15000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "PlayerBloodB",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "PlayerBloodC",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 10,
+    "Life": [
+        0.30000001,
+        0.60000002
+    ],
+    "Size": [
+        0.0020000001,
+        0.0040000002
+    ],
+    "Aspect": [
+        0.80000001,
+        1.2
+    ],
+    "GrowthRate": [
+        1,
+        1.5
+    ],
+    "InitialCount": [
+        3,
+        4
+    ],
+    "Material": "/EE/Materials/FX/PlayerBlood",
+    "AnimateTiles": 1,
+    "ColorMax": [
+        128,
+        128,
+        128,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0099999998,
+        0.0099999998
+    ],
+    "FadeInOut": [
+        0.054726001,
+        0.53482997
+    ],
+    "CollisionEffect": "BloodHitEffect",
+    "NozzleDev": 0.25,
+    "SpreadRate": 0.0099999998,
+    "Speed": [
+        1,
+        3
+    ],
+    "Drag": 4,
+    "Mass": [
+        0.2,
+        0.40000001
+    ],
+    "VelocityStretch": 4
+}

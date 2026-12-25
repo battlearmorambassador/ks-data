@@ -1,0 +1,11 @@
+{
+    "Description": "/Keystone/Language/Characters/NauticaSeaStarCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/SupportClass_Tag",
+    "Rarity": "CommonRarity",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaSeaStarCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/NauticaSeaStar.png",
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Nautica/Weapon/Trident/Cosmetics/TridentDevilUpgrade",
+        "/Keystone/CardSet/Nautica/Weapon/Trident/Cosmetics/TridentRiptideUpgrade"
+    ]
+}

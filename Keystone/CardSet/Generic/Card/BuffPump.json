@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_PUMP",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_PUMP_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/BUFF_PUMP_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Generic/Generic",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Generic/GenericPowerUps",
+    "IsResurrectionCard": 1,
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Generic/Buff/Pump/PumpBuff"
+}

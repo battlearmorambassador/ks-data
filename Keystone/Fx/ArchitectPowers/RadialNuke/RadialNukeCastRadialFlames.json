@@ -1,0 +1,39 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1.2,
+        1.6
+    ],
+    "Size": [
+        1.2,
+        2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 2.4000001
+        }
+    ],
+    "InitialCount": [
+        1,
+        2
+    ],
+    "Material": "/Keystone/Fx/Explosions/ExplosionAFlowMapped",
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.15000001,
+        0.15000001
+    ],
+    "EyeFadeDist": 3,
+    "Nozzle": "PLANE",
+    "NozzleDev": 0.2,
+    "NozzleSize": 0.5,
+    "Speed": [
+        2,
+        4
+    ],
+    "Drag": 2
+}

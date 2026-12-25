@@ -1,0 +1,66 @@
+{
+    "LocalRotation": [
+        0,
+        0.70710677,
+        0,
+        0.70710677
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 10,
+    "Life": [
+        0.2,
+        0.30000001
+    ],
+    "Size": [
+        0.050000001,
+        0.15000001
+    ],
+    "Aspect": [
+        0.1,
+        2
+    ],
+    "GrowthRate": [
+        0.5,
+        0.75
+    ],
+    "InitialCount": [
+        2,
+        3
+    ],
+    "Material": "/EE/Materials/FX/PlayerBloodSpray",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        255,
+        255,
+        255,
+        128
+    ],
+    "ColorMax": [
+        128,
+        128,
+        128,
+        128
+    ],
+    "RandOrient": [
+        0,
+        0
+    ],
+    "OrbitOffset": 0,
+    "FadeInOut": [
+        0,
+        0.80000001
+    ],
+    "NozzleDev": 0.1,
+    "SpreadRate": 0.5,
+    "Speed": [
+        0.25,
+        0.30000001
+    ],
+    "Drag": 1,
+    "Mass": [
+        0.0099999998,
+        0.02
+    ],
+    "VelocityStretch": 15
+}

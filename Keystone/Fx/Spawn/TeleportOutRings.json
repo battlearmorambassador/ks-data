@@ -1,0 +1,61 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 8,
+    "Life": [
+        0.60000002,
+        1.4
+    ],
+    "Size": [
+        0.5,
+        1
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "InitialCount": [
+        20,
+        20
+    ],
+    "Shape": "SH_PLANE",
+    "Material": "TeleportRings",
+    "ColorMin": [
+        103,
+        103,
+        103,
+        255
+    ],
+    "ColorMax": [
+        178,
+        174,
+        174,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        0.1,
+        0.2
+    ],
+    "FadeInOut": [
+        0.1,
+        0.80000001
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 1,
+    "NozzleBox": [
+        0.5,
+        2,
+        0.5
+    ],
+    "NozzleSize": 1.5,
+    "Mass": [
+        -0.059999999,
+        0.029999999
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "CapsuleHeight": 1.5,
+    "SkinWidth": 0.02,
+    "MaxSpeed": 10,
+    "WalkSpeed": 2,
+    "JogSpeed": 5,
+    "CoverWalkSpeed": 4.5,
+    "CrouchCoverWalkSpeed": 3.5,
+    "Acceleration": 12,
+    "AccelDrag": 10,
+    "DecelDrag": 10,
+    "JumpHeight": 0.80000001
+}

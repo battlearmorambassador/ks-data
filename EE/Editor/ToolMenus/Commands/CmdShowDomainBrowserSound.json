@@ -1,0 +1,8 @@
+{
+    "Label": "Sound Browser",
+    "BaseTypes": [
+        "/EE/Types/Sound/Sound",
+        "/EE/Types/Engine/Sequencer"
+    ],
+    "ToolBar": "/EE/Editor/ToolMenus/Menus/DomainBrowserDefaultToolbar"
+}

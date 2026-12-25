@@ -1,0 +1,131 @@
+{
+    "ShadowLightmaps": 1,
+    "Mesh": "/Keystone/Characters/Female/Niaa/Niia_skel.fbx",
+    "MeshScale": 1.08,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Characters/Female/Niaa/NiiaFur_skelDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HEAD1",
+            "Type": "/Keystone/Characters/Female/Niaa/Cloth/NiiaPonyTailSkeletalCloth",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "Icon": "/Keystone/Menus/Graphics/ChampionPortraits/Niia/NiiaSpirit.png",
+    "MaxHealth": 175,
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Niia/Niia",
+    "AnimControllerType": "/Keystone/AnimTree/WraithBaseAnimTreeController",
+    "DamageControllerType": "NiiaDamage",
+    "InventoryControllerType": "NiiaInventoryController",
+    "ParticleEvents": [
+        {
+            "EventName": "SpiritLanceFXFP",
+            "ParticleSys": "/Keystone/Fx/Weapons/GreatPlains/SpiritLance/SpiritLanceMeleeSpawnFP",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_C1_ROOT",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_ALL"
+        },
+        {
+            "EventName": "SpiritLanceFXTP",
+            "ParticleSys": "/Keystone/Fx/Weapons/GreatPlains/SpiritLance/SpiritLanceMeleeSpawnTP",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_C1_ROOT",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_ALL"
+        }
+    ],
+    "UseLegacyCameraCorrection": 1,
+    "MaxShield": 100,
+    "MaxArmor": 200,
+    "MaxParry": 100,
+    "BurnCardHeal": 0.44499999,
+    "Abilities": [
+        "/Keystone/Game/Abilities/SwordRainAbility",
+        "/Keystone/Game/Abilities/SpiritDashAbility",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard01Ability",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard02Ability",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard03Ability"
+    ],
+    "CharacterSelectSpawnAnimation": "/Keystone/Animations/Diorama/Niia/SelectionScreenSpawn_anim.fbx",
+    "CharacterSelectIdleAnimation": "/Keystone/Animations/Diorama/Niia/SelectionScreenSpawnIdle_anim.fbx",
+    "CharacterSelectedAnimation": "/Keystone/Animations/Diorama/Niia/SelectionScreen_anim.fbx",
+    "CharacterSelectedIdleAnimation": "/Keystone/Animations/Diorama/Niia/SelectionScreenIdle_anim.fbx",
+    "AvatarName": "NiiaBase Bot",
+    "PrimaryPlacementType": "TRAP"
+}

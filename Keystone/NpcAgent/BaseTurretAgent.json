@@ -1,0 +1,97 @@
+{
+    "AggroController:UseDynamicDifficulty": 0,
+    "BehaviorDatabase": [
+        "/Keystone/Behaviors/KeystoneTurretShootBehavior",
+        "/EE/Types/Npc/GuardBehavior"
+    ],
+    "KeystoneTurretShootBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "MinShots": 0,
+        "ShootTime": [
+            2.5,
+            6
+        ],
+        "WaitTime": [
+            0,
+            0
+        ],
+        "DelayForAim": 1,
+        "NeedToAim": 0,
+        "CanAlternateAim": 0,
+        "NeedToDecloak": 0,
+        "UseSuppressiveFire": 1,
+        "SuppressionTargetDistDiff": 120,
+        "LookAtTarget": 1,
+        "LookHorizRate": 360,
+        "LookVertRate": 360,
+        "LookTargetOffset": [
+            0,
+            0,
+            0
+        ]
+    },
+    "GuardBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "WaitAction:Type": "/EE/Types/Npc/WaitAction",
+        "WaitAction:Enabled": 1,
+        "WaitAction:OnStartScript": {
+            "Script": ""
+        },
+        "WaitAction:OnDamagedScript": {
+            "Script": ""
+        },
+        "RandomFacingChange": [
+            0,
+            0
+        ]
+    },
+    "CustomRunToCoverBehavior": "",
+    "ShootingController:DefaultFiringPrefs": {
+        "ignoreNonVisible": 1
+    },
+    "ViewFov": 360,
+    "VerticalFov": 50,
+    "ViewDistance": 80,
+    "ViewIdleFov": 360,
+    "IdleVerticalFov": 50,
+    "ViewIdleDistance": 70,
+    "ViewCenteredOnAvatar": 1,
+    "AwarenessDecayTime": 0.69999999,
+    "ReportTargetRadius": 30,
+    "AlertRadiusBounds": [
+        0,
+        0
+    ],
+    "AlertDecayTime": 1,
+    "SuperAlertRadius": 0,
+    "SuperAlertDecayTime": 1,
+    "PerceiverType": "/Keystone/Npc/KeystoneBaseNpcPerceiver",
+    "AttackRange:AS_SHORT_RANGE": [
+        0,
+        10
+    ],
+    "AttackRange:AS_LONG_RANGE": [
+        5,
+        25
+    ],
+    "AttackRange:AS_MELEE": [
+        0,
+        0
+    ],
+    "MaxAimDeviance": 10,
+    "IsCoverUseEnabled": 0
+}

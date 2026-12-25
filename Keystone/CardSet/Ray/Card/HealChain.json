@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsColony/BUFF_HEAL_CHAIN",
+    "Description": "/Keystone/Language/CardsColony/BUFF_HEAL_CHAIN_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/BUFF_HEAL_CHAIN_BLURB",
+    "FlavorText": "Adds chain heal effect to healing turrets",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayBuffsCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Ray/Buff/HealChain/HealChainScriptBuff",
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdHealing"
+}

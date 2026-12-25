@@ -1,0 +1,17 @@
+{
+    "Icon": "/EE/Editor/Darkitect/Icons/SideToolbarBackground.ico",
+    "Commands": [
+        "PreviewWindowDefaultMenu",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdGoBack",
+        "/EE/Editor/ToolMenus/Commands/CmdGoForward",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdDeleteRecentlyTouchedItem",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdPinItemRecentlyTouched",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdClearRecentlyTouched",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdSortRecentlyTouched"
+    ]
+}

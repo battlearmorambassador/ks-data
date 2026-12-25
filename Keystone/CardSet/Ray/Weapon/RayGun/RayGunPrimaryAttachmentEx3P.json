@@ -1,0 +1,1284 @@
+{
+    "Mesh": "RayGun_skel.fbx",
+    "MaterialParams": [
+        {
+            "name": "OverheatColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                1,
+                0.017999999,
+                0.0063,
+                0
+            ]
+        }
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0.050000001,
+                0.30000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunMuzzleFlash3P",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.050000001,
+                0.30000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunMuzzleFlashB",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.050000001,
+                0.5
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunMuzzleFlashLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.050000001,
+                0.34999999
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunMuzzleFlare",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_FAN",
+            "Type": "RayGunFan",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_FAN",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunOverHeatFanSmoke",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunEffectsController",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "OnEnter": [
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_EMPTY",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [
+                {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "PositionDeviation": [
+                        0,
+                        0
+                    ],
+                    "RotationDeviation": [
+                        0,
+                        0
+                    ],
+                    "BoneName": "",
+                    "Type": "",
+                    "Chance": 1,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0
+                }
+            ],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_RELOAD",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [
+                {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "PositionDeviation": [
+                        0,
+                        0
+                    ],
+                    "RotationDeviation": [
+                        0,
+                        0
+                    ],
+                    "BoneName": "",
+                    "Type": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunOverHeat",
+                    "Chance": 1,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0
+                }
+            ],
+            "effectsToDestroy": [],
+            "ammoStatus": "EMPTY",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_EQUIP",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "NOT_EMPTY",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/3D/ColnyRayGunMech3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Colony/RayGun/3D/Enemy/ColnyRayGunMech3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 1,
+            "randomPitchSeed": [
+                0.97000003,
+                1.03
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/3D/ColnyRayGunPunch3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Colony/RayGun/3D/Enemy/ColnyRayGunPunch3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 1,
+            "randomPitchSeed": [
+                0.97000003,
+                1.03
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/3D/ColnyRayGunShot3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Colony/RayGun/3D/Enemy/ColnyRayGunShot3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 1,
+            "randomPitchSeed": [
+                0.97000003,
+                1.03
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/3D/ColnyRayGunTail3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Colony/RayGun/3D/Enemy/ColnyRayGunTail3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 1,
+            "randomPitchSeed": [
+                0.97000003,
+                1.03
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/ColnyRayGunFire3DFar",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Colony/RayGun/Enemy/ColnyRayGunFireEnemy3DFar",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 1,
+            "randomPitchSeed": [
+                0.94999999,
+                1.0700001
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [
+                1
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Colony/RayGun/Enemy/ColnyRayGunOverheatBreakEnemy3D",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_RELOAD",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_WIELD_ONLY",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [
+                {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "PositionDeviation": [
+                        0,
+                        0
+                    ],
+                    "RotationDeviation": [
+                        0,
+                        0
+                    ],
+                    "BoneName": "",
+                    "Type": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunOverHeat",
+                    "Chance": 1,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0
+                }
+            ],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/ColnyRayGunOverheatMech3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Colony/RayGun/Enemy/ColnyRayGunOverheatMechEnemy3D",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 1,
+            "ammoInClipRangeLimit": [
+                0,
+                0.5
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Generic/Distant/GenericDistantShotPistol",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 1,
+            "randomPitchSeed": [
+                0.89999998,
+                1.1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        }
+    ],
+    "OnExit": [
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_CHARGE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 1,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [
+                "WS_CHARGE"
+            ],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        }
+    ],
+    "OnAnimEvent": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/ColnyRayGunAltToggleOn3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXRayGunAltToggleOn",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/ColnyRayGunAltToggleOff3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXRayGunAltToggleOff",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/ColnyRayGunOverheatCapComplete3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "RayGunOverheatCapComplete",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/ColnyRayGunEquip",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXWeaponEquip",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/ColnyRayGunUnequip",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXWeaponUnequip",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Colony/RayGun/ColnyRayGunOverheat3DClose",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXColnyRaygunPrimaryOverheat",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        }
+    ],
+    "PART_CHARMS": {
+        "LocalPosition": [
+            -0.041999999,
+            0.039999999,
+            0.068000004
+        ],
+        "LocalRotation": [
+            0.061048999,
+            0.99813497,
+            0,
+            0
+        ],
+        "Type": "/Keystone/Weapon/KeystoneDummyAttachment"
+    },
+    "FirePosition": {
+        "LocalPosition": [
+            0,
+            0.050000001,
+            0.5
+        ]
+    }
+}

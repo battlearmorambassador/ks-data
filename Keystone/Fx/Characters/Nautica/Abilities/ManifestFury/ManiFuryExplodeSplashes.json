@@ -1,0 +1,109 @@
+{
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        0.80000001,
+        1.6
+    ],
+    "Size": [
+        3,
+        5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1.03
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.89999998
+        }
+    ],
+    "GrowthRate": [
+        0.5,
+        2
+    ],
+    "InitialCount": [
+        12,
+        12
+    ],
+    "Material": "/Keystone/Fx/Characters/Nautica/NauticaSplashPMatLarge",
+    "ColorMin": [
+        176,
+        234,
+        233,
+        64
+    ],
+    "ColorMax": [
+        172,
+        241,
+        255,
+        230
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0040000002,
+        0.0040000002
+    ],
+    "FadeInOut": [
+        0.1,
+        0.2
+    ],
+    "EyeFadeDist": 0.5,
+    "ParticleMeshes": [
+        "/Keystone/Fx/Water/SplashOmni.fbx"
+    ],
+    "MeshUsesColor": 1,
+    "MeshUsesDissolve": 1,
+    "Nozzle": "MESH",
+    "NozzleMesh": "/Keystone/Fx/Common/Icosphere10Half.fbx",
+    "NozzleMeshScale": [
+        0.1,
+        0.1,
+        0.1
+    ],
+    "NozzleBox": [
+        0.30000001,
+        0.30000001,
+        0.30000001
+    ],
+    "NozzleSize": 1,
+    "Speed": [
+        5,
+        8
+    ],
+    "Drag": 3,
+    "Mass": [
+        0.80000001,
+        1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/AirFlowVolumeY",
+    "FlowVelocity": [
+        1,
+        24,
+        1
+    ],
+    "FlowVelocityEndLife": [
+        0,
+        -40,
+        0
+    ]
+}

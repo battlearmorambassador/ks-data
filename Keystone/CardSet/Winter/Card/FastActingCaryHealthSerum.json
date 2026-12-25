@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/FAST_ACTING_HEALTH_SERUM",
+    "Description": "/Keystone/Language/CardsCarythia/FAST_ACTING_HEALTH_SERUM_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/FAST_ACTING_HEALTH_SERUM_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "RestrictedVariants": [
+        "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+        "/Keystone/CardSet/Winter/Character/WinterWhiteNoise"
+    ],
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterBuffsCardArt",
+    "DrawCostA": 20,
+    "Buff": "/Keystone/CardSet/Winter/Buff/FastActingHealthSerum/FastActingModifierAbilityBuff"
+}

@@ -1,0 +1,25 @@
+{
+    "WanderWait:Type": "WaitAction",
+    "Wander:Type": "WanderBehavior",
+    "Wander:DefaultReevaluationDelay": 0,
+    "Wander:MoveAction:Type": "Action",
+    "Wander:MoveAction:Enabled": 1,
+    "Wander:MoveAction:OnStartScript": {
+        "Script": ""
+    },
+    "Wander:MoveAction:OnDamagedScript": {
+        "Script": ""
+    },
+    "Wander:WanderAnim": "/EE/Types/Engine/AnimVariation",
+    "Wander:WanderReactionChance": 0.1,
+    "Wander:WanderReactionTime": 10,
+    "Wander:AlwaysRun": 0,
+    "Wander:RelativeToTarget": 0,
+    "Wander:AllowRetreat": 0,
+    "Wander:IdealDistanceFromTarget": [
+        10,
+        20
+    ],
+    "Wander:SpinAround": 0,
+    "Wander:SpinClockwise": 1
+}

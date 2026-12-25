@@ -1,0 +1,23 @@
+{
+    "ReverbCategory": "SMALL",
+    "PositionalSpill": 0.1,
+    "PosInputGainNear": 0.5,
+    "PosInputGainMid": 1.5,
+    "PosInputGainFar": 2.5,
+    "NonPosInputGain": 3,
+    "HpfFrequency": 200,
+    "HpfQ": 0.1,
+    "Room": -200,
+    "RoomHF": -600,
+    "HFReference": 8000,
+    "RoomRolloffFactor": 1,
+    "DecayTime": 1.5,
+    "DecayHFRatio": 1,
+    "Reflections": -300,
+    "ReflectionsDelay": 0.051115599,
+    "Reverb": -300,
+    "ReverbDelay": 0.0136986,
+    "EnvironmentDiffusion": 0.48550701,
+    "EnvironmentSize": 1.9,
+    "RoomLF": -10000
+}

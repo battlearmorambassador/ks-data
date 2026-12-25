@@ -1,0 +1,19 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "ReplicationOverride": "RO_NEVER",
+    "Spherical": 1,
+    "Radius": 1.5,
+    "Script": {
+        "Script": "/Keystone/Scripts/Triggers/KnockbackTrigger.lua",
+        "Function": "Initialize",
+        "_knockBackImpulseScale": 1,
+        "_knockBackUpwardsImpulseScale": 0.30000001,
+        "_knockBackSoundPlayOnce": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideImpact",
+        "_knockBackBuff": "IceSlideKnockBackBuff",
+        "_knockBackFromCenter": 0,
+        "_knockBackFromCenterImpulseScale": 3
+    },
+    "ScriptRequiresUpdate": 1,
+    "HostileBuff": "/Keystone/CardSet/Winter/Buff/SlideDamage/SlideHealthDebuff",
+    "UniqueStatOnEnemyEnter": "SlideKicks"
+}

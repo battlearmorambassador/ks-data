@@ -1,0 +1,6 @@
+{
+    "Label": "&Import Layer...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

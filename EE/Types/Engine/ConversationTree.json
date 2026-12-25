@@ -1,0 +1,10 @@
+{
+    "PromptProx": 3,
+    "ConversationTriggerDimensions": [
+        8,
+        8,
+        8
+    ],
+    "MainBranchStopRadius": 8.9281998,
+    "PlayerAvatarType": "/EE/Types/Game/Avatar"
+}

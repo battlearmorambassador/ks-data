@@ -1,0 +1,91 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 3
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1,
+        1.6
+    ],
+    "Size": [
+        0.1,
+        0.30000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1.1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 0.30000001
+        }
+    ],
+    "Aspect": [
+        1,
+        1.6
+    ],
+    "DistanceScale": 0.5,
+    "SpewCount": [
+        6,
+        6
+    ],
+    "Material": "/Keystone/Fx/Gameplay/BuffUpArrowMatAlpha",
+    "ColorMin": [
+        87,
+        0,
+        0,
+        127
+    ],
+    "ColorMax": [
+        140,
+        0,
+        0,
+        200
+    ],
+    "FadeInOut": [
+        0.1,
+        0.44999999
+    ],
+    "Nozzle": "SHELL",
+    "NozzleBox": [
+        0.60000002,
+        1,
+        0.60000002
+    ],
+    "NozzleSize": 0.40000001,
+    "Drag": 1,
+    "PushVector": [
+        0,
+        1,
+        0
+    ],
+    "PushMass": [
+        1,
+        1
+    ],
+    "FlowVelocity": [
+        0,
+        0,
+        0
+    ]
+}

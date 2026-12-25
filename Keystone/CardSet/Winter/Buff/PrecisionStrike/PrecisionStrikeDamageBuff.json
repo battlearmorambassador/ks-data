@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/POWERUP_PRECISIONSTRIKE",
+    "Description": "/Keystone/Language/CardsCarythia/POWERUP_PRECISIONSTRIKE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterBuffs.png",
+    "Duration": 20,
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffBroadheadArrows",
+    "DamageMultiplier": 2,
+    "ApplyToNextSuccessfulHit": 1,
+    "ApplyToRanged": 0
+}

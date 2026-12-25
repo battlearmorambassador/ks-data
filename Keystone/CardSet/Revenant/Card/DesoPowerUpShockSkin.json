@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_SHOCK_SKIN",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_SHOCK_SKIN_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/POWERUP_SHOCK_SKIN_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantPowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Revenant/Buff/ShockSkin/ShockSkinBuff",
+    "CooldownEventsRequired": 0
+}

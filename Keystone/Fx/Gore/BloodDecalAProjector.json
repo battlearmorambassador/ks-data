@@ -1,0 +1,23 @@
+{
+    "LightMapAmbient": [
+        136,
+        136,
+        136,
+        255
+    ],
+    "LifeSpan": 20,
+    "InvisibleLifeSpan": 0,
+    "Material": "BloodDecalMatA",
+    "MaterialLowSpec": "BloodDecalMatA",
+    "TileX": 2,
+    "TileY": 2,
+    "Width": 0.5,
+    "Height": 0.5,
+    "Length": 0.2,
+    "ScaleDeviation": [
+        0.80000001,
+        1.6
+    ],
+    "PolygonOffset": 0.015,
+    "UseHash": 1
+}

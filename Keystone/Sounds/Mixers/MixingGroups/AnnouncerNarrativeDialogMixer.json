@@ -1,0 +1,7 @@
+{
+    "Link": "MenuVolume/AnnouncerVolume",
+    "Gain": -5,
+    "OutputTargets": [
+        "OT_PAD"
+    ]
+}

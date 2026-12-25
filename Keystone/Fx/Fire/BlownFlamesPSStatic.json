@@ -1,0 +1,150 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0.050000001,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "BlownFlamesPS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "BlownFlamesEmberPS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Ambience/Desolation/DesoProps/DesoFireSconceLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "IgnoreParentScale": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.60000002,
+        1
+    ],
+    "Size": [
+        0.30000001,
+        0.5
+    ],
+    "GrowthRate": [
+        0.1,
+        0.2
+    ],
+    "SpewCount": [
+        2,
+        2
+    ],
+    "Material": "BlownFlamesPMat",
+    "AnimateTiles": 1,
+    "ColorKeys": [
+        [
+            183,
+            139,
+            53,
+            255
+        ],
+        [
+            255,
+            213,
+            138,
+            255
+        ],
+        [
+            118,
+            68,
+            20,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.80000001
+    ],
+    "Nozzle": "PLANE",
+    "Drag": 1,
+    "FlowVelocity": [
+        0,
+        0,
+        0
+    ]
+}

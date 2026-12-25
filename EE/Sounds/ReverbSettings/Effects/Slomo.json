@@ -1,0 +1,12 @@
+{
+    "Room": -625,
+    "RoomHF": -1000,
+    "DecayTime": 20,
+    "DecayHFRatio": 0.219,
+    "Reflections": -602,
+    "ReflectionsDelay": 0.02,
+    "Reverb": -188,
+    "ReverbDelay": 0.1,
+    "EnvironmentSize": 100,
+    "AirAbsorptionHF": 0
+}

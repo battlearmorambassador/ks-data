@@ -1,0 +1,6 @@
+{
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/DeckBuilding_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/DeckBuilding.png",
+    "MarketName": "/Keystone/Language/Progression/ProgressionDeckCreation",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionDeckCreation_Desc"
+}

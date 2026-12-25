@@ -1,0 +1,13 @@
+{
+    "Color": [
+        38,
+        82,
+        255,
+        255
+    ],
+    "Brightness": 4,
+    "Radius": 2,
+    "WarmUpTime": 0.30000001,
+    "CoolDownTime": 0.5,
+    "HasLifeSpan": 1
+}

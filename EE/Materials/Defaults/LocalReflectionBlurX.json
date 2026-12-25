@@ -1,0 +1,10 @@
+{
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/EE/Shaders/PostFX/GaussBlurSeperableReflection.hlsl",
+    "PS:InvRenderTargetSize": [
+        0,
+        0
+    ],
+    "TX:Frame": "/EE/Materials/DownsampledTarget",
+    "DepthTest": 0
+}

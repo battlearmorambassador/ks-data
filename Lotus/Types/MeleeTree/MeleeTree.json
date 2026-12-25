@@ -1,0 +1,8 @@
+{
+    "LocalizeTag": "/Lotus/Language/Items/UnnamedStance",
+    "LocalizeDescTag": "/Lotus/Language/Items/UnnamedStanceDesc",
+    "IconTexture": "/Lotus/Interface/Cards/Images/Stances/StanceTest.png",
+    "AerialDirectionThresholds": {
+        "BP_CROUCH": 20
+    }
+}

@@ -1,0 +1,112 @@
+{
+    "Mesh": "/Keystone/Objects/Temporary/Abilities/SeaStar_skel.fbx",
+    "MeshScale": 2,
+    "OverrideMaterial": [
+        "/Keystone/Fx/Characters/Nautica/Abilities/SeaStar/SeaStarOMat"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Nautica/Abilities/SeaStar/SeaStarSpawn",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/Nautica/NauticaRainHealingLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicAvatarsWalkThrough",
+    "ReplicationOverride": "RO_ALWAYS",
+    "ReplicateCreator": 1,
+    "SequencedAnimations": [
+        "/Lotus/Animations/Tenno/Movement/Abilities/Nautica/SeaStarSpawn_anim.fbx",
+        "/Lotus/Animations/Tenno/Movement/Abilities/Nautica/SeaStarIdle_anim.fbx"
+    ],
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        30,
+        0,
+        0
+    ],
+    "Health": 100,
+    "AlwaysShowHealth": 1,
+    "AcceptedDamageTypes": [],
+    "DestructionDelay": 0.1,
+    "RemoveOnDestroy": 1,
+    "MasterCreateOnDestroy": {
+        "LocalRotation": [
+            -0.70710677,
+            0,
+            0,
+            0.70710677
+        ],
+        "Type": "/Keystone/Fx/Characters/Nautica/Abilities/SeaStar/SeaStarDestroy",
+        "Attach": 1,
+        "FadeOutOnDestruction": 1
+    },
+    "LifeSpan": 10,
+    "MaxHealth": 100,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/SeaStar.lua",
+        "Function": "Initialize",
+        "_minHeight": 1,
+        "_height": 6,
+        "_offsetFromCeiling": 0.1,
+        "_flyUpSpeed": 8,
+        "_RadiusIndicator": "/Keystone/Fx/Characters/Nautica/Abilities/SeaStar/SeaStarRadiusIndicatorDeco",
+        "_GeyserEffects": "/Keystone/Fx/Characters/Nautica/Abilities/SeaStar/SeastarGeyserDeco",
+        "_GeyserBaseEffects": "/Keystone/Fx/Characters/Nautica/Abilities/SeaStar/SeaStarGeyserBase",
+        "_ascendingSeqType": ""
+    },
+    "RunScriptOnReplica": 1,
+    "InWorldInfoType": "/Keystone/Game/Avatars/Other/TurretInWorldInfo"
+}

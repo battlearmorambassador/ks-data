@@ -1,0 +1,6 @@
+{
+    "Label": "Log Type Instance Report",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

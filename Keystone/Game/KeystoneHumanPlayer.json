@@ -1,0 +1,17 @@
+{
+    "HudStatusType": "KeystoneHudStatus",
+    "FreeCamInputFilter": "/Keystone/Input/ObserverInputFilter",
+    "KillCamSoundFX": {
+        "KillCamEnterSound": "/Keystone/Sounds/UI/KillCam/KillCamTransitionEnter",
+        "KillCamExitSound": "/Keystone/Sounds/UI/KillCam/KillCamTransitionExit"
+    },
+    "DeathCamCameraController": "DeathCamera",
+    "OwnDeathCamDelay": 3,
+    "KillerSpectateAngle": [
+        0,
+        1,
+        0,
+        0
+    ],
+    "DefaultAvatarType": "/Keystone/CardSet/Ray/Avatar/RayPulseTurret"
+}

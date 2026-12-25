@@ -1,0 +1,20 @@
+{
+    "MarketName": "/Keystone/Language/Market/GamePieceUpgrade",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceNauticaBronze.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/NauticaBronzeSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceNiiaBronze",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+    "RequisiteGamePieceLevel": 0,
+    "GameCredits": 300,
+    "AutoConsume": 1,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+        "/Keystone/CardSet/Nautica/Character/NauticaOctopus",
+        "/Keystone/CardSet/Nautica/Character/NauticaSwordfish"
+    ]
+}

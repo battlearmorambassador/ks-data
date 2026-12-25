@@ -1,0 +1,9 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/Query",
+    "FocalDistance": 5,
+    "FocalDepth": 250,
+    "FOV": 65,
+    "TrackTarget": 1,
+    "ZoomTarget": 1,
+    "ShakeStrength": 1
+}

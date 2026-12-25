@@ -1,0 +1,9 @@
+{
+    "Commands": [
+        "TranslateSnapComboWidget",
+        "RotateSnapComboWidget",
+        "ScaleSnapComboWidget",
+        ""
+    ],
+    "Expand": 1
+}

@@ -1,0 +1,53 @@
+{
+    "Phrases": {
+        "ENEMY_SPOTTED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "ColnyRayTurretEnemySpotted",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "useGlobalThrottle": 0,
+            "requiresTeammates": 0,
+            "playWhileBlocking": 0,
+            "listeners": "ENEMY_TEAM"
+        },
+        "PLAYER_SPOTTED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "ColnyRayTurretEnemySpotted",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ENEMY_TEAM"
+        }
+    }
+}

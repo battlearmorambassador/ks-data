@@ -1,0 +1,16 @@
+{
+    "CullDistance": 25,
+    "RootMotion": 1,
+    "Color": [
+        227,
+        201,
+        59,
+        255
+    ],
+    "Brightness": 0.1,
+    "Radius": 3,
+    "EffectRate": 0.5,
+    "EffectSecondary": 0.2,
+    "FlashDuration": 0,
+    "LifeSpan": 0.60000002
+}

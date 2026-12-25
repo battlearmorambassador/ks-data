@@ -1,0 +1,244 @@
+{
+    "UseLightMap": 1,
+    "BakeShadowsOnLightMaps": 1,
+    "UseLightProbes": 1,
+    "LightMap": [
+        "",
+        ""
+    ],
+    "LightMapCoords": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "LightMapNormalize": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "LightMapNormalize1": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "IndexedLightMaps": [],
+    "Mesh": "Cyclone_skel.fbx",
+    "MeshScale": 0.5,
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "DistortionMaterial": "CycloneTubeDistort",
+    "UseOcclusionQuery": 0,
+    "UseParentVisibility": 0,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                -3,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0.70710677,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "joint2",
+            "Type": "CycStaffMistAtt",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "joint2",
+            "Type": "CycStaffMistDisc",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                1,
+                0
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "joint18",
+            "Type": "CycStaffMistDiscTop",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                7.5,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "CycloneRainBellDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/Static",
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "AmbientAnimation": "Cyclone_anim.fbx",
+    "AmbientAnimationRate": 3,
+    "Health": 50,
+    "IgnoreDamageFromCreatorFaction": 1,
+    "NavMeshInfluence": "NMI_DEFAULT",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 0.5,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 1,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "Scalar1",
+            "TimeLength": 0.30000001,
+            "Multiplier": 1,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 1,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "Scalar1",
+            "TimeLength": 1,
+            "Multiplier": -1,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 1,
+            "Delay": 9,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 2,
+            "Multiplier": 0.5,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 8,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 1,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ],
+    "TeamMaterialRes": "CycloneTubeTeamMaterialOverride"
+}

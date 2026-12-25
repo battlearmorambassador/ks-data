@@ -1,0 +1,16 @@
+{
+    "CapsuleRadius": 0.75,
+    "CapsuleHeight": 1.25,
+    "StepHeight": 0,
+    "MaxSpeed": 4,
+    "JogSpeed": 4,
+    "RaycastCapsule": 1,
+    "Flyer": 1,
+    "Ghost": 1,
+    "TessellationMaxEdgeLength": 0,
+    "Acceleration": 20,
+    "AirAcceleration": 20,
+    "AirAccelDrag": 10,
+    "AirDecelDrag": 10,
+    "CollidesWithControllers": 0
+}

@@ -1,0 +1,617 @@
+{
+    "ShadowLightmaps": 1,
+    "Mesh": "/Keystone/Characters/Male/Winter/Winter_skel.fbx",
+    "MeshScale": 1.14,
+    "UseParentAnimState": 1,
+    "Icon": "",
+    "MaxHealth": 250,
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Kryos/KryosVoicebox",
+    "AnimControllerType": "/Keystone/AnimTree/CarythianBaseAnimTreeController",
+    "InventoryControllerType": "WinterInventoryController",
+    "ParticleEvents": [
+        {
+            "EventName": "DaggerMeleeFXFp",
+            "ParticleSys": "/Keystone/Fx/Weapons/Carythians/Dagger/CaryDaggerMeleeSpawnFp",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_C1_ROOT",
+            "LocalPosition": [
+                0.30000001,
+                0.2,
+                2.3
+            ],
+            "LocalRotation": [
+                0,
+                0.70710677,
+                0,
+                0.70710677
+            ],
+            "Context": "PEC_ALL"
+        }
+    ],
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FirstPersonArms/WinterFirstPerson/FPWinter"
+    },
+    "UseLegacyCameraCorrection": 1,
+    "MaxShield": 100,
+    "MaxArmor": 100,
+    "MaxParry": 100,
+    "BurnCardHeal": 0.30000001,
+    "Abilities": [
+        "/Keystone/Game/Abilities/WrathOfGodAbility",
+        "/Keystone/Game/Abilities/HealthSerumAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability"
+    ],
+    "CharacterSelectSpawnAnimation": "/Keystone/Animations/Diorama/Winter/CharacterSelectSpawn_anim.fbx",
+    "CharacterSelectIdleAnimation": "/Keystone/Animations/Diorama/Winter/CharacterSelectSpawnIdle_anim.fbx",
+    "CharacterSelectedAnimation": "/Keystone/Animations/Diorama/Winter/CharacterSelect_anim.fbx",
+    "CharacterSelectedIdleAnimation": "/Keystone/Animations/Diorama/Winter/CharacterSelectIdle_anim.fbx",
+    "CharacterSelectVictorySpawnAnimation": "/Keystone/Animations/Diorama/Winter/CharacterSelectSpawnIdle_anim.fbx",
+    "AvatarName": "WinterBase Bot",
+    "SlideEffects": [
+        {
+            "SurfaceType": "ST_DEFAULT",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopMetal"
+        },
+        {
+            "SurfaceType": "ST_METAL",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopMetal"
+        },
+        {
+            "SurfaceType": "ST_PERFORATED_METAL",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopMetal"
+        },
+        {
+            "SurfaceType": "ST_STONE",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopDirt"
+        },
+        {
+            "SurfaceType": "ST_FLUID",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopWater"
+        },
+        {
+            "SurfaceType": "ST_WOOD",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopDirt"
+        },
+        {
+            "SurfaceType": "ST_BRICK",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopDirt"
+        },
+        {
+            "SurfaceType": "ST_PIPE",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopMetal"
+        },
+        {
+            "SurfaceType": "ST_TEXTILE",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopDirt"
+        },
+        {
+            "SurfaceType": "ST_SNOW",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopSnow"
+        },
+        {
+            "SurfaceType": "ST_DEEP_SNOW",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopSnow"
+        },
+        {
+            "SurfaceType": "ST_ICE",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopIce"
+        },
+        {
+            "SurfaceType": "ST_IRON",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopMetal"
+        },
+        {
+            "SurfaceType": "ST_VEGETATION",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopDirt"
+        },
+        {
+            "SurfaceType": "ST_GRASS",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopDirt"
+        },
+        {
+            "SurfaceType": "ST_ARMOUR",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopMetal"
+        },
+        {
+            "SurfaceType": "ST_SLUDGE",
+            "Effect": {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Mobility/CarythWinterSlideLoopWater"
+        }
+    ]
+}

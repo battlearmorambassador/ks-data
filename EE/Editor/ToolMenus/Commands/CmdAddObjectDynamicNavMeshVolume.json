@@ -1,0 +1,4 @@
+{
+    "Label": "Nav Mesh Volume (Dynamic)",
+    "BaseType": "/EE/Types/Navigation/DynamicNavMeshVolume"
+}

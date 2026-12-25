@@ -1,0 +1,11 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Menus/Graphics/Icons/AvatarImages/AlphaTesterAvatar.png"
+    ],
+    "MarketName": "Alpha portrait [Dev]",
+    "MarketDescription": "Alpha portrait [Dev]",
+    "MarketCategory": "/Keystone/Skus/Categories/Test",
+    "Purchasable": 1,
+    "GameCredits": 1,
+    "DevClusterOnly": 1
+}

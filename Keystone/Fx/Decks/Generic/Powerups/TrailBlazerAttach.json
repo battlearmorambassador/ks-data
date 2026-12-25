@@ -1,0 +1,15 @@
+{
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "ReplicateCreator": 1,
+    "Active": 1,
+    "EdgeTime": 2,
+    "Subdivision": 6,
+    "Material": "TrailBlazerAttachTrailMat",
+    "Tint": [
+        208,
+        147,
+        98,
+        255
+    ]
+}

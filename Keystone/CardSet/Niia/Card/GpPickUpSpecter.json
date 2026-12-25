@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/PICKUP_SPECTER",
+    "Description": "/Keystone/Language/CardsGreatPlains/PICKUP_SPECTER_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/PICKUP_SPECTER_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/SpecterCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Niia/Buff/Items/GpGiveItemBuffSpecter",
+    "CooldownReductionAmount": 100,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdHeadshot"
+}

@@ -1,0 +1,58 @@
+{
+    "CullDistance": 16,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        2,
+        3
+    ],
+    "Size": [
+        0.024,
+        0.032000002
+    ],
+    "SpewCount": [
+        6,
+        6
+    ],
+    "Material": "EmberSingle",
+    "ColorMin": [
+        247,
+        139,
+        87,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0049999999,
+        0.0049999999
+    ],
+    "FadeInOut": [
+        0.1,
+        0.85000002
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        2,
+        2,
+        1
+    ],
+    "NozzleSize": 0.80000001,
+    "Speed": [
+        0.2,
+        0.80000001
+    ],
+    "Drag": 0.5,
+    "Mass": [
+        -0.039999999,
+        0.029999999
+    ],
+    "PushVector": [
+        1,
+        0,
+        1
+    ],
+    "PushMass": [
+        -0.5,
+        0.5
+    ]
+}

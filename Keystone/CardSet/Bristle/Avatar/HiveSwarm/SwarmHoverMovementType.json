@@ -1,0 +1,26 @@
+{
+    "MaxSpeed": 10,
+    "MaxYaw": 90,
+    "YawRate": 2,
+    "MaxAccel": 2,
+    "MaxLiftVel": 5,
+    "MaxLiftAccel": 1.2,
+    "MaxPitch": 45,
+    "MaxPitchRate": 45,
+    "MaxRollRate": 45,
+    "FullSpeedPitch": 5,
+    "FullSpeedRoll": 10,
+    "FullAccelPitch": 1.2,
+    "FullAccelRoll": 1.2,
+    "FullTurnRoll": -20,
+    "FullTurnPitch": 15,
+    "FullTurnYawThresh": [
+        3.1579001,
+        88
+    ],
+    "BankTurnHeightGain": 0.5,
+    "BankTurnHeightDrop": 0,
+    "YawAccel": 720,
+    "BankTurnSpeed": 0,
+    "CollisionSafetyMargin": 2
+}

@@ -1,0 +1,8 @@
+{
+    "Label": "Consolidate Selected Decorations",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled",
+        "/EE/Editor/ToolMenus/Conditions/CndSomethingSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndMoreThanOneDecorationSelected"
+    ]
+}

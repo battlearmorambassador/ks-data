@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PICKUP_PULSE_RIFLE_ALT",
+    "Description": "/Keystone/Language/CardsColony/PICKUP_PULSE_RIFLE_ALT_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/PICKUP_PULSE_RIFLE_ALT_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/StasisPistolCardArt",
+    "DrawCostA": 20,
+    "Buff": "/Keystone/CardSet/Ray/Buff/Items/ColonyGiveItemBuffRayGunAlt",
+    "CooldownEventsRequired": 0
+}

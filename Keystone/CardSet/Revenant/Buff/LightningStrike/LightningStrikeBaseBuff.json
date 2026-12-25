@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_LIGHTNING_STRIKE",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_LIGHTNING_STRIKE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantPowerUps.png",
+    "Duration": 5,
+    "BuffElements": [
+        "LightningStrikeBuff",
+        "LightningStrike2Buff",
+        "LightningStrike3Buff",
+        "LightningStrike4Buff"
+    ],
+    "PersistsAfterDeath": 0
+}

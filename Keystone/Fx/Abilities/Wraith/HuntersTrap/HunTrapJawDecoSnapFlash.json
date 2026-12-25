@@ -1,0 +1,45 @@
+{
+    "Mesh": "HunTrapJawCombined.fbx",
+    "MeshScale": 1.05,
+    "OverrideMaterial": [
+        "HunTrapJawCMatStart"
+    ],
+    "DepthSortBias": -30,
+    "UseParentVisibility": 0,
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.2,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.1,
+                0.1
+            ],
+            "BaseValue": 0,
+            "Delay": 0.25,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "Scalar1",
+            "TimeLength": 0.1,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                0.1
+            ],
+            "BaseValue": 0,
+            "Delay": 0.25,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

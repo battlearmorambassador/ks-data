@@ -1,0 +1,27 @@
+{
+    "Name": "/Keystone/Language/Abilities/BladeRush",
+    "Description": "/Keystone/Language/Abilities/BladeRush_Desc",
+    "DisplayInUI": 0,
+    "ExtendsBuffTypes": [
+        "",
+        ""
+    ],
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Game/Abilities/ProtectiveBlades.lua",
+        "Function": "Initialize",
+        "_externalEntityToSpawn": "/Keystone/CardSet/Imara/Weapon/MageBlades/MageBladesPrimaryExternalEntity",
+        "_spawnedEntitiesReorientationVel": 2,
+        "_spawnedExternalEntitiesRadius": 1.2,
+        "_spawnedExternalEntitiesHeightOffset": 0.30000001,
+        "_spawnedExternalEntitiesHeightOffsetVel": 1.8,
+        "_spawnedExternalEntitiesVel": 0.2,
+        "_spawnedExternalEntitiesPitch": 90,
+        "_spawnedExternalEntitiesPitchVel": 240,
+        "_spawnedEntitiesCollisionScale": 1,
+        "_damage": 5,
+        "_damageType": "DT_IMPACT",
+        "_cooldownPerHit": 2,
+        "_swordCount": 8
+    }
+}

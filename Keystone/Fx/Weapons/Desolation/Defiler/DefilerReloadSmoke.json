@@ -1,0 +1,120 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "DefilerReloadSmokeB",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "DefilerReloadSmokeC",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.25,
+        0.36000001
+    ],
+    "Size": [
+        0.079999998,
+        0.12
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.40000001
+        },
+        {
+            "Value": 1.6
+        }
+    ],
+    "EmissionTime": [
+        1.2,
+        1.2
+    ],
+    "DecayRegenByEmission": 1,
+    "SpewCount": [
+        92,
+        92
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeFlipANoClip",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        73,
+        72,
+        71,
+        200
+    ],
+    "ColorMax": [
+        134,
+        134,
+        134,
+        222
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.15000001,
+        0.40000001
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 0.1,
+    "NozzleBox": [
+        0.1,
+        0,
+        0
+    ],
+    "Speed": [
+        1,
+        2
+    ],
+    "Drag": 3
+}

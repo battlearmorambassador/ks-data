@@ -1,0 +1,7 @@
+{
+    "Label": "Sync to Latest",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndRevisionControlEnabled",
+        "/EE/Editor/ToolMenus/Conditions/CndSomethingSelected"
+    ]
+}

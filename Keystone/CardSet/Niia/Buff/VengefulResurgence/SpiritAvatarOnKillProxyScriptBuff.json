@@ -1,0 +1,7 @@
+{
+    "DisplayInUI": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/GreatPlains/VengefulResurgenceProxy.lua",
+        "Function": "OnKill"
+    }
+}

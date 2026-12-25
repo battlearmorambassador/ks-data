@@ -1,0 +1,14 @@
+{
+    "VelocitySoundEffect": {
+        "VelocitySoundRange": [
+            2,
+            10
+        ],
+        "VelocitySoundPitch": [
+            1.2,
+            1.8
+        ],
+        "VelocitySmoothTime": 0.1,
+        "VelocitySmoothOutTime": 0.5
+    }
+}

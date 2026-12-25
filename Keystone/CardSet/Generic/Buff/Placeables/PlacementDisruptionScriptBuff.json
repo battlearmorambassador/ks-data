@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/Abilities/PlacementDisruption",
+    "Duration": 2.5,
+    "Indestructable": 1,
+    "HostileBuff": 1,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/DisabledPlaceable",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/PlacementDisruption.lua",
+        "Function": "Initialize"
+    }
+}

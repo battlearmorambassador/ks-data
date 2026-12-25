@@ -1,0 +1,65 @@
+{
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        0.40000001,
+        0.40000001
+    ],
+    "Size": [
+        0.12,
+        0.12
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.5
+        }
+    ],
+    "RibbonSegmentLength": 0.1,
+    "EmissionTime": [
+        2,
+        2
+    ],
+    "BurstProbability": 0,
+    "SpewCount": [
+        150,
+        150
+    ],
+    "Shape": "SH_RIBBON",
+    "Material": "/Keystone/Fx/Common/RibbonTrailBasic",
+    "ColorMin": [
+        231,
+        202,
+        70,
+        255
+    ],
+    "ColorMax": [
+        231,
+        202,
+        70,
+        255
+    ],
+    "ColorKeys": [
+        [
+            231,
+            202,
+            70,
+            255
+        ],
+        [
+            226,
+            38,
+            188,
+            0
+        ]
+    ],
+    "FadeInOut": [
+        0.1,
+        0.1
+    ],
+    "EyeFadeDist": 2
+}

@@ -1,0 +1,18 @@
+{
+    "IrradianceVolumeGain": 0.5,
+    "SharpenSH": 1,
+    "Mesh": "DesoFlagD.fbx",
+    "ClothData": "DesoFlagD",
+    "Mass": 0.1,
+    "TestWind": [
+        0.5,
+        1
+    ],
+    "TestWindDir": [
+        0.70710677,
+        0,
+        0,
+        0.70710677
+    ],
+    "SimFPS": 20
+}

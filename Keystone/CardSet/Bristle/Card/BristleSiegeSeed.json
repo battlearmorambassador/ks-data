@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/PICKUP_SIEGESEED",
+    "Description": "/Keystone/Language/CardsBristle/PICKUP_SIEGESEED_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/PICKUP_SIEGESEED_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "Rarity": "RareRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/SiegeSeedCardArt",
+    "DrawCostA": 20,
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Item/GiveItemSiegeSeed"
+}

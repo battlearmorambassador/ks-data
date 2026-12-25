@@ -1,0 +1,15 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/SuperHeroCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/SuperHeroCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/SuperHeroCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/SuperHeroCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/SuperHeroCardsUnCommonOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionSuperHeroCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionSuperHeroCardPack_Desc",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/CardPacks/PackOneSmall.png",
+    "Purchasable": 1,
+    "GameCredits": 400
+}

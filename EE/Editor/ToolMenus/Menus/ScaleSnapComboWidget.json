@@ -1,0 +1,9 @@
+{
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectTransformScaleModeEnabled"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdScaleSnapComboWidget"
+    ],
+    "Expand": 1
+}

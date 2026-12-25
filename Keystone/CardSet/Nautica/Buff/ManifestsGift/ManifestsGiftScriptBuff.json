@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_MANIFESTS_GIFT",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_MANIFESTS_GIFT",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaBuffs.png",
+    "StackMax": 100,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/ManifestsGift.lua",
+        "Function": "Initialize",
+        "_itemToDrop": "/Keystone/CardSet/Nautica/Pickup/ManifestGift/ManifestGiftHealthPickup"
+    }
+}

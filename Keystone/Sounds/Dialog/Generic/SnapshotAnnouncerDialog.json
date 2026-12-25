@@ -1,0 +1,59 @@
+{
+    "AttackTime": 0.050000001,
+    "DecayTime": 0.5,
+    "EarlyDecayTime": 0.5,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/DialogBattleBarksLocal",
+            "gainAdjust": -19
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/DialogBattleBarks",
+            "gainAdjust": -28
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Sfx",
+            "gainAdjust": -4.5
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Music/MusicSubmix",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Gameplay",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersUltimate2D",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers3DNoDistFX",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepEnemy",
+            "gainAdjust": 4.5
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DSubMaster",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DSubMaster",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers2D",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers3D",
+            "gainAdjust": -6
+        }
+    ]
+}

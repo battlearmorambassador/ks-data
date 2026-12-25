@@ -1,0 +1,14 @@
+{
+    "AttackTime": 8,
+    "DecayTime": 8,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Music/MusicSubmix",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/UIMainMenuLoop",
+            "gainAdjust": -48
+        }
+    ]
+}

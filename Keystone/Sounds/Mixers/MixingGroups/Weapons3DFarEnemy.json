@@ -1,0 +1,12 @@
+{
+    "Link": "Weapons3DSubMaster",
+    "Gain": -8,
+    "MaxInstancesPlaying": 8,
+    "Evict": 1,
+    "UseOverrideAttenuationRadii": 1,
+    "OverrideAttenuationRadii": [
+        1,
+        250
+    ],
+    "AllowHeadOcclusion": 0
+}

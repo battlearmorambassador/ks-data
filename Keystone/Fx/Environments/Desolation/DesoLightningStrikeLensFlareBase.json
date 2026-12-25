@@ -1,0 +1,58 @@
+{
+    "Size": 1,
+    "LifeSpan": 0.40000001,
+    "FlareParams": [
+        {
+            "GridX": 0,
+            "GridY": 7,
+            "GridSizeX": 1,
+            "GridSizeY": 1,
+            "Tile": 0,
+            "Distance": 0,
+            "Size": 5,
+            "Aspect": 1,
+            "Tint": [
+                24,
+                255,
+                190,
+                255
+            ],
+            "Brightness": 1,
+            "Rotating": 0,
+            "Orientation": 0,
+            "SpinRate": 0,
+            "CenteringScale": 1,
+            "CenteringFade": 1,
+            "AxisConstraint": "AC_NONE",
+            "LensDirt": 0,
+            "LensDirtX": 0,
+            "LensDirtY": 0
+        },
+        {
+            "GridX": 0,
+            "GridY": 7,
+            "GridSizeX": 1,
+            "GridSizeY": 1,
+            "Tile": 0,
+            "Distance": 0,
+            "Size": 3,
+            "Aspect": 1,
+            "Tint": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "Brightness": 1,
+            "Rotating": 0,
+            "Orientation": 0,
+            "SpinRate": 0,
+            "CenteringScale": 1,
+            "CenteringFade": 1,
+            "AxisConstraint": "AC_NONE",
+            "LensDirt": 0,
+            "LensDirtX": 0,
+            "LensDirtY": 0
+        }
+    ]
+}

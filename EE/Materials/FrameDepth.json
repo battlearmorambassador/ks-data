@@ -1,0 +1,6 @@
+{
+    "Filter": "POINT",
+    "ColorSpace": "CS_LINEAR",
+    "TargetType": "TT_DEPTH",
+    "AntiAlias": 1
+}

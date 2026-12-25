@@ -1,0 +1,9 @@
+{
+    "Label": "&Visible Groups",
+    "Icon": "/EE/Editor/Toolbars/CommonTools/VisibleSmall.ico",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectToggleDecorationsVisibility",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectToggleCsgBrushVisibility",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectToggleIconsVisibility"
+    ]
+}

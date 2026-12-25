@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/CardPacks/SuperScienceCardPack"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionSuperScienceCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionSuperScienceCardPack_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/Placeholder.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

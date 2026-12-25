@@ -1,0 +1,9 @@
+{
+    "CastsShadows": 1,
+    "Mesh": "RayPosePewter.fbx",
+    "MeshScale": 0.050000001,
+    "AnimationScene": "/Keystone/Animations/Cinematic/MainMenu/PlayerPieceSpawn_anim.fbx",
+    "AnimationName": "WinterGamePieceRig",
+    "IgnoreParentRotation": 1,
+    "IgnoreParentScale": 1
+}

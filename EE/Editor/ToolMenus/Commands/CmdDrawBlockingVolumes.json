@@ -1,0 +1,6 @@
+{
+    "Label": "Debug &Blocking Volumes",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "ShowProgressOnFirstCount": 0,
+    "Part": "HEAD",
+    "IgnoreHitType": "DHT_MELEE",
+    "DamageType": "DT_IMPACT",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Headshot.png",
+    "TagsToHide": [
+        "KILL",
+        "MELEE_KILL"
+    ]
+}

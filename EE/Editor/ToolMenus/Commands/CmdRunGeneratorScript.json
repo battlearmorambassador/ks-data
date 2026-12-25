@@ -1,0 +1,6 @@
+{
+    "Label": "Run Script",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyGeneratorScriptSelected"
+    ]
+}

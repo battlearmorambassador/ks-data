@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_MELEE_PROTECTION",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_MELEE_PROTECTION",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantPowerUps.png",
+    "Duration": 30,
+    "BuffElements": [
+        "MeleeProtectionDamageBuff"
+    ],
+    "PersistsAfterDeath": 0,
+    "FirstPersonBuffEffect": "/Keystone/Fx/Decks/Desolation/Powerups/LeatherSkinAttachFP",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Decks/Desolation/Powerups/LeatherSkinAttachTP",
+    "Card": "/Keystone/CardSet/Revenant/Card/DesoPowerUpMeleeProtection"
+}

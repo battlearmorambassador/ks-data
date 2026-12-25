@@ -1,0 +1,8 @@
+{
+    "Label": "Light Ma&ps",
+    "KeyBinding": "KEY_7",
+    "KeyBindingLabel": 7,
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/BUFF_ABSORB",
+    "Description": "/Keystone/Language/CardsNautica/BUFF_ABSORB",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaBuffs.png",
+    "StackMax": 100,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Nautica/NauticaAbsorbActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Nautica/Abilities/Absorb/AbsorbSpawner",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Nautica/Abilities/Absorb/AbsorbSpawner3p",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/Absorb.lua",
+        "Function": "Initialize",
+        "_absorbedProportion": 0.1
+    }
+}

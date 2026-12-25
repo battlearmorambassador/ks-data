@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_TRAIL_BLAZER",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_TRAIL_BLAZER",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaPowerUps.png",
+    "Duration": 10,
+    "BuffElements": [
+        "TrailBlazerSpeedBuff"
+    ],
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "Card": "/Keystone/CardSet/Generic/Card/BuffTrailBlazer"
+}

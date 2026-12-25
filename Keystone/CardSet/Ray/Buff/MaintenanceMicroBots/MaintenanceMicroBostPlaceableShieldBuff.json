@@ -1,0 +1,7 @@
+{
+    "Name": "/Keystone/Language/CardsColony/BUFF_MAINTENANCE_MICRO_BOTS",
+    "Description": "/Keystone/Language/CardsColony/BUFF_MAINTENANCE_MICRO_BOTS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/CardArt/MagPlating_d.png",
+    "StackMax": 100,
+    "Shield": 25
+}

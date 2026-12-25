@@ -1,0 +1,19 @@
+{
+    "Name": "/Keystone/Language/Abilities/WhiteNoise",
+    "Description": "/Keystone/Language/Abilities/WhiteNoise",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Winter/WhiteNoise.png",
+    "Duration": 4,
+    "OnActivatedSound": {
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "OnAnimEventSoundEffects": [
+        {
+            "EventName": "SFXWinterWhiteNoiseCast",
+            "Sound": "/Keystone/Sounds/Powers/Carythian/CarythWhiteNoiseCast",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        }
+    ]
+}

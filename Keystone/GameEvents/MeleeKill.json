@@ -1,0 +1,16 @@
+{
+    "ShowProgressOnFirstCount": 0,
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "DamageSourceObjects": [
+        "/Keystone/Game/KeystoneMeleeWeapon"
+    ],
+    "GameTag": "MELEE_KILL",
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/MeleeKill.png",
+    "TagsToHide": [
+        "KILL"
+    ]
+}

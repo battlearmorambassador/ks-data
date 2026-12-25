@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Winter/Character/WinterHealthSerum"
+    ],
+    "MarketName": "/Keystone/Language/Progression/WinterStarterPack",
+    "MarketDescription": "/Keystone/Language/Progression/WinterStarterPack_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterWinter.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack",
+    "SubstituteProgressionItem": "/Keystone/Skus/CardPacks/MarketCardPackFive",
+    "UseConvertedCurrencies": 0,
+    "AutoConsume": 1
+}

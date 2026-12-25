@@ -1,0 +1,16 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "ShouldAddToNav": 1,
+    "Action": "JUMP_ACROSS",
+    "ActionText": "/Game/JumpAcross",
+    "MoveToLaunchAxis": 1,
+    "LandingPositionForwardOffset": -4,
+    "DebugLaunchSphereOffset": [
+        0,
+        0,
+        4
+    ],
+    "MaxUsageDistance": 1.5,
+    "MinimapMarkerCanStopHere": 0,
+    "RequiresAnimation": 1
+}

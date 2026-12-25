@@ -1,0 +1,23 @@
+{
+    "Name": "/Keystone/Language/Abilities/PhaseWalk",
+    "Description": "/Keystone/Language/Abilities/PhaseWalk",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Ray/PhaseWalk.png",
+    "Duration": 6,
+    "SetChampionAbilityStateOnRemoval": 1,
+    "RemovedChampionAbilityState": "CAS_END",
+    "BuffElements": [
+        "PhaseWalkScriptBuff",
+        "PhaseWalkDamageBuff",
+        "PhaseWalkSpeedBuff",
+        "PhaseWalkHealthBuff"
+    ],
+    "ChampionAbilityBuff": 1,
+    "ExtendsBuffTypes": [
+        "/Keystone/CardSet/Revenant/Buff/SoulDrain/SoulDrainBuff"
+    ],
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Colony/ColnyPhaseWalkExit"
+    },
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": ""
+}

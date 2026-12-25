@@ -1,0 +1,40 @@
+{
+    "Attribs": {
+        "EndEvents": [
+            "ShowArrow",
+            "NockArrow"
+        ]
+    },
+    "Events": [
+        {
+            "Time": 0,
+            "Event": "HideArrow",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0,
+            "Event": "UnnockArrow",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.44,
+            "Event": "ShowArrow",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0,
+            "Event": "HuntingBowLoad",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.74000001,
+            "Event": "NockArrow",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ]
+}

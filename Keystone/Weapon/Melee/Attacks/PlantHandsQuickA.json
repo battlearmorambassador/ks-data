@@ -1,0 +1,20 @@
+{
+    "Attack": {
+        "Animation": "/Lotus/Animations/Tenno/Movement/Bristle/PlantHands/MeleeAttackA"
+    },
+    "Recovery": {
+        "Animation": "/Lotus/Animations/Tenno/Movement/Bristle/PlantHands/MeleeRecoveryA_anim.fbx"
+    },
+    "Dash": {
+        "Animation": "/Lotus/Animations/Tenno/Movement/Bristle/PlantHands/MeleeDashA"
+    },
+    "FirstPersonAttack": {
+        "Animation": "/Keystone/Animations/FirstPerson/Bristle/CarnivorousHands/MeleeAttackA"
+    },
+    "FirstPersonRecovery": {
+        "Animation": "/Keystone/Animations/FirstPerson/Bristle/CarnivorousHands/MeleeRecoveryA_anim.fbx"
+    },
+    "FirstPersonDash": {
+        "Animation": "/Keystone/Animations/FirstPerson/Bristle/CarnivorousHands/MeleeDashA"
+    }
+}

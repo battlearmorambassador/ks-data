@@ -1,0 +1,11 @@
+{
+    "Name": "SyphonHarvestRetrieval",
+    "DisplayInUI": 0,
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/SyphonHarvestRetrieval.lua",
+        "Function": "Initialize",
+        "_orbAcceleration": 10,
+        "_orbMaxSpeed": 20
+    }
+}

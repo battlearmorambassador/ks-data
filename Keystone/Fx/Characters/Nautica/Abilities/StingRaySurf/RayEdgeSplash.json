@@ -1,0 +1,51 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "SleepOffscreen": 0,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        0.60000002,
+        0.89999998
+    ],
+    "Size": [
+        1,
+        2
+    ],
+    "SpewCount": [
+        32,
+        32
+    ],
+    "Material": "/Keystone/Fx/Characters/Nautica/NauticaSplashPMat",
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.5
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 0.2,
+    "NozzleBox": [
+        0.1,
+        0.1,
+        0.1
+    ],
+    "Speed": [
+        3,
+        5
+    ],
+    "Drag": 3,
+    "Mass": [
+        0.60000002,
+        1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/AirFlowVolumeY",
+    "FlowVelocity": [
+        1,
+        30,
+        1
+    ],
+    "FlowVelocityEndLife": [
+        0,
+        -50,
+        0
+    ]
+}

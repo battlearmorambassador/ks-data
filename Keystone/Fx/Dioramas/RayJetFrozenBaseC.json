@@ -1,0 +1,13 @@
+{
+    "DepthSortBias": -5,
+    "Size": [
+        0.64999998,
+        1
+    ],
+    "InitialCount": [
+        12,
+        12
+    ],
+    "Nozzle": "CONE",
+    "NozzleSize": 0.88
+}

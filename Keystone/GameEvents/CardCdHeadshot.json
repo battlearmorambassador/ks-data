@@ -1,0 +1,14 @@
+{
+    "HideChallenge": 1,
+    "UltimateReward": 1,
+    "ShowProgressOnFirstCount": 0,
+    "Part": "HEAD",
+    "IgnoreHitType": "DHT_MELEE",
+    "DamageType": "DT_IMPACT",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "CD_HEADSHOT",
+    "SimpleCheck": 1,
+    "Title": "Headshot"
+}

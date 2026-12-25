@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/POWERUP_ULTIPLIER",
+    "BuffGraphic": "/Keystone/Menus/Graphics/CardArt/TheUltiplierIcon_d.png",
+    "StackMax": 100,
+    "PersistsAfterDeath": 0,
+    "UltimatePointMultiplier": 4,
+    "Card": "/Keystone/CardSet/Generic/Card/PowerUpUltiplier"
+}

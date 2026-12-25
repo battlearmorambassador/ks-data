@@ -1,0 +1,26 @@
+{
+    "DecayTime": 0.1,
+    "EarlyDecayTime": 0.41,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2D",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DTail",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersAmbient3D",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersAmbient2D",
+            "gainAdjust": -48
+        }
+    ]
+}

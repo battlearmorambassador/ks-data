@@ -1,0 +1,34 @@
+{
+    "PatrolBehavior:Type": "PatrolBehavior",
+    "PatrolBehavior:StopRadius": 0.1,
+    "PatrolBehavior:NearDistance": 1,
+    "PatrolBehavior:SpeedMultiplier": 1,
+    "PatrolBehavior:AlertSpeedMultiplier": 1,
+    "PatrolBehavior:FailOnTargetAcquired": 1,
+    "PatrolBehavior:AimWhenIdle": 0,
+    "PatrolBehavior:AimWhenAlert": 1,
+    "PatrolBehavior:PermanentAlert": 0,
+    "PatrolBehavior:ForceIdleForSinglePointPatrols": 1,
+    "PatrolBehavior:GenericAnims": [],
+    "PatrolBehavior:MinPlayerDist": [
+        0,
+        0
+    ],
+    "PatrolBehavior:MinPlayerFov": 60,
+    "PatrolBehavior:AutoAssignClosestPatrol": 0,
+    "PatrolBehavior:SameZoneOnly": 1,
+    "PatrolBehavior:AutoPatrolRadius": 30,
+    "GuardBehavior:Type": "GuardBehavior",
+    "GuardBehavior:WaitAction:Type": "WaitAction",
+    "GuardBehavior:WaitAction:Enabled": 1,
+    "GuardBehavior:WaitAction:OnStartScript": {
+        "Script": ""
+    },
+    "GuardBehavior:WaitAction:OnDamagedScript": {
+        "Script": ""
+    },
+    "GuardBehavior:RandomFacingChange": [
+        0,
+        0
+    ]
+}

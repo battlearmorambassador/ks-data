@@ -1,0 +1,7 @@
+{
+    "Label": "&Tree",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Mode": "DM_TREE"
+}

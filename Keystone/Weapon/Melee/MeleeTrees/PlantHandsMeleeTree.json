@@ -1,0 +1,8 @@
+{
+    "EquippedAttackSets": {
+        "CC_GROUND": "/Keystone/Weapon/Melee/AttackSets/PlantHandsQuick",
+        "CC_GROUND_BRANCH_A": "/Keystone/Weapon/Melee/AttackSets/PlantHandsQuick",
+        "CC_GROUND_HEAVY": "/Keystone/Weapon/Melee/AttackSets/PlantHandsQuick",
+        "CC_AIR": "/Keystone/Weapon/Melee/AttackSets/PlantHandsQuick"
+    }
+}

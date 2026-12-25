@@ -1,0 +1,40 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                2
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Light/ProgressionUnlockLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        }
+    ],
+    "PhysicsBehavior": "",
+    "DrawOnTop": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "RemoveOnDestroy": 1,
+    "NavMeshInfluence": "NMI_NONE"
+}

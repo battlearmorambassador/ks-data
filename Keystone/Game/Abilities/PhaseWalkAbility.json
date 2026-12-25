@@ -1,0 +1,37 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/PhaseWalk",
+    "LocDesc": "/Keystone/Language/Abilities/PhaseWalk",
+    "LocLongDesc": "/Keystone/Language/Abilities/PhaseWalk_Desc",
+    "AppendedPhraseFilter": "PhaseWalk",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPRayPhaseWalkAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystonePhaseWalkAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Ray/PhaseWalk.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CancellingInputs": [
+        "ACTIVATE_ABILITY_1",
+        "ACTIVATE_ABILITY_2",
+        "ACTIVATE_ABILITY_3",
+        "ACTIVATE_ABILITY_4",
+        "ACTIVATE_ABILITY_0",
+        "POWER_HELD",
+        "POWER_TAPPED",
+        "ATTACK",
+        "PRE_ATTACK",
+        "MELEE"
+    ],
+    "CooldownDuration": 30,
+    "BuffType": [
+        "/Keystone/CardSet/Ray/Buff/PhaseWalk/PhaseWalkBuff"
+    ],
+    "AddBuffsOnAnimEvent": 1,
+    "RemoveBuffsOnEnd": 1,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Colony/ColnyPhaseWalkEnter"
+    },
+    "OverrideSurface": "ST_SYNTHETIC",
+    "DisableAiming": 1,
+    "LoopingAnimation": 1
+}

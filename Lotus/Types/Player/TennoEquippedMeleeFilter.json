@@ -1,0 +1,8 @@
+{
+    "PRE_ATTACK": 0,
+    "AIM_WEAPON": 0,
+    "MELEE": 0,
+    "MELEE_SWING": 1,
+    "MELEE_PARRY": 1,
+    "MELEE_CHANNEL": 1
+}

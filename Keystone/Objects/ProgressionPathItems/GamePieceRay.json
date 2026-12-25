@@ -1,0 +1,7 @@
+{
+    "Mesh": "/Keystone/Characters/Male/RaySpace/RayBoardGamePiece.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Characters/BodyParts/BasePewterMat",
+        "/Keystone/Characters/BodyParts/BaseRayOrange"
+    ]
+}

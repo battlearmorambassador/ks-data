@@ -1,0 +1,21 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/VineCage",
+    "LocDesc": "/Keystone/Language/Abilities/VineCage",
+    "LocLongDesc": "/Keystone/Language/Abilities/VineCage_Desc",
+    "AppendedPhraseFilter": "VineCage",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPBarkWallAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/Keystone3PBarkWallAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Bristle/VineCage.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 15,
+    "CastSound": {
+        "SoundResource": ""
+    },
+    "ModCard": {
+        "resource": "/Keystone/CardSet/Bristle/Card/BristleVineCage"
+    },
+    "CooldownBlockedByPlaceableItemType": "/Keystone/CardSet/Bristle/PickUp/VineCage/VineCageItem"
+}

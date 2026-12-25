@@ -1,0 +1,19 @@
+{
+    "Cards": [
+        "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunBase",
+        "/Keystone/CardSet/Ray/Card/OverheatCooldown",
+        "/Keystone/CardSet/Generic/Card/PowerUpAdditionalPlaceable",
+        "/Keystone/CardSet/Ray/Card/ColonyTurret",
+        "/Keystone/CardSet/Generic/Card/PowerUpReinforce",
+        "/Keystone/CardSet/Ray/Card/BuffEmergencyRepair",
+        "/Keystone/CardSet/Ray/Card/RepairEfficiency",
+        "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunBase",
+        "/Keystone/CardSet/Ray/Card/OverheatCooldown",
+        "/Keystone/CardSet/Ray/Card/ColonyTurret",
+        "/Keystone/CardSet/Generic/Card/PowerUpReinforce",
+        "/Keystone/CardSet/Ray/Card/BuffEmergencyRepair"
+    ],
+    "DeckName": "CombatRayAIDeck",
+    "Character": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+    "Locked": 1
+}

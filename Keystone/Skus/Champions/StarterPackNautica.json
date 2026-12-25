@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Nautica/Character/NauticaSeaStar"
+    ],
+    "MarketName": "/Keystone/Language/Progression/NauticaStarter",
+    "MarketDescription": "/Keystone/Language/Progression/NauticaStarter_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterNautica.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack",
+    "SubstituteProgressionItem": "/Keystone/Skus/CardPacks/MarketCardPackFive",
+    "AutoConsume": 1
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "&Server View",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

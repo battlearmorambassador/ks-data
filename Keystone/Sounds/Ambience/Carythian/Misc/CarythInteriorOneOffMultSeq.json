@@ -1,0 +1,67 @@
+{
+    "Channels": [
+        {
+            "LoopCount": 0,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "CarythIceDistantRobotics",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        2,
+                        10
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        },
+        {
+            "LoopCount": 0,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "CarythDistBang",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        2,
+                        10
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        },
+        {
+            "LoopCount": 0,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "CarythDistBang",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        2,
+                        10
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        }
+    ]
+}

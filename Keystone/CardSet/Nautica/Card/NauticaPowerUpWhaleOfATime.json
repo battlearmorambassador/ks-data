@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_WHALE_OF_A_TIME",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_WHALE_OF_A_TIME_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/POWERUP_WHALE_OF_A_TIME_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "Rarity": "RareRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaPowerUpsCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/WhaleOfATime/WhaleOfATimeScriptBuff",
+    "CooldownEventsRequired": 0
+}

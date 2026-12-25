@@ -1,0 +1,14 @@
+{
+    "Description": "",
+    "BuffGraphic": "",
+    "DamageDesc": "/Keystone/DamageDesc/GreatPlainsDamageDesc/TrapDamageDesc",
+    "DisplayInUI": 0,
+    "IgnoreHostility": 1,
+    "HostileBuff": 1,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "HealthMultiplierAppliedToMaxHealth": 0,
+    "HealthPerSecond": -20,
+    "HealthPerKillApplyToNpc": 0,
+    "MaxKills": 0
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Find and &Replace Materials...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

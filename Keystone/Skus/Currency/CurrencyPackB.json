@@ -1,0 +1,17 @@
+{
+    "MarketName": "/Keystone/Language/Market/CurrencyPackTwo",
+    "MarketDescription": "/Keystone/Language/Market/CurrencyPackTwo_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Currency",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Currency/CurrencySmallSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 0,
+    "AwardedGameCredits": 1365,
+    "Price[USD]": 999,
+    "Price[GBP]": 699,
+    "Price[EUR]": 999,
+    "Price[RUB]": 249,
+    "Price[BRL]": 1999,
+    "Price[JPY]": 980,
+    "Price[KRW]": 10500,
+    "Price[CAD]": 1099
+}

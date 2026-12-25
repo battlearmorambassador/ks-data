@@ -1,0 +1,8 @@
+{
+    "MENU_Y": 1,
+    "MENU_UP_FROM_ANALOG": 1,
+    "MENU_DOWN_FROM_ANALOG": 1,
+    "MENU_CLICK": 1,
+    "MENU_CANCEL": 1,
+    "MENU_CANCEL_ALT": 1
+}

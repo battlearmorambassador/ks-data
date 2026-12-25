@@ -1,0 +1,178 @@
+{
+    "UseLightProbes": 1,
+    "IrradianceVolumeGain": 5,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/HitEffects/BoltHitEffectSparks",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/HitEffects/BulletHitEffectSmoke",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0.0099999998
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/HitEffects/BoltHitEffectFlash",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "PoisonDartEffectCloud",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.80000001
+    ],
+    "Size": [
+        0.60000002,
+        1.1
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.5
+        },
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "InitialCount": [
+        5,
+        5
+    ],
+    "Material": "PoisonDartHitMat",
+    "AnimateTiles": 1,
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            255,
+            255,
+            255,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.2
+    ],
+    "NozzleDev": 0.75,
+    "Speed": [
+        0.80000001,
+        2
+    ],
+    "Drag": 3,
+    "Mass": [
+        0.30000001,
+        0.60000002
+    ]
+}

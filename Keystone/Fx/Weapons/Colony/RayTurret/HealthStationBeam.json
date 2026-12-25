@@ -1,0 +1,44 @@
+{
+    "AttachBone": "GAME_L1_WEAPON1",
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "HealStationBeamMat",
+    "Tint": [
+        246,
+        229,
+        48,
+        255
+    ],
+    "TexturePanRateV": 2,
+    "TextureScaleV": 0.025,
+    "NumPlanes": 1,
+    "Radius": 0.085000001,
+    "SectionLength": 0.050000001,
+    "SectionRotationMax": 90,
+    "MaxSections": 255,
+    "Waves": [
+        {
+            "Frequency": 0.80000001,
+            "Amplitude": [
+                0.1,
+                0.1,
+                0.1
+            ],
+            "RadiusAmplitude": 0,
+            "PhaseShift": 4
+        },
+        {
+            "Frequency": 2,
+            "Amplitude": [
+                0.02,
+                0.02,
+                0.02
+            ],
+            "RadiusAmplitude": 0,
+            "PhaseShift": 6
+        }
+    ],
+    "WaveTaperDistance": 0.5,
+    "WaveTaperExponent": 0.5,
+    "MaxLength": 40,
+    "GrowthRate": 200
+}

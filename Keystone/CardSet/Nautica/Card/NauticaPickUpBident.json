@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/PICKUP_BIDENT",
+    "Description": "/Keystone/Language/CardsNautica/PICKUP_BIDENT_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/PICKUP_BIDENT_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/WaterLanceCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/Item/NauticaGiveItemBuffBident",
+    "CooldownEventsRequired": 0
+}

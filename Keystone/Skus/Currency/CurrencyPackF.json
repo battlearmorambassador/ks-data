@@ -1,0 +1,17 @@
+{
+    "MarketName": "/Keystone/Language/Market/CurrencyPackSix",
+    "MarketDescription": "/Keystone/Language/Market/CurrencyPackSix_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Currency",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Currency/CurrencyJumboSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 0,
+    "AwardedGameCredits": 32500,
+    "Price[USD]": 19999,
+    "Price[GBP]": 14999,
+    "Price[EUR]": 17999,
+    "Price[RUB]": 3399,
+    "Price[BRL]": 33899,
+    "Price[JPY]": 20450,
+    "Price[KRW]": 216000,
+    "Price[CAD]": 21999
+}

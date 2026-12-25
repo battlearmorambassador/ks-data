@@ -1,0 +1,24 @@
+{
+    "Mesh": "CharmA_skel.fbx",
+    "ShouldReplicateLocalPositionRotation": 0,
+    "Level": "CharmAROM_physics.fbx",
+    "UseJointAttachement": 1,
+    "OverrideGravity": 1,
+    "OverrideGravityValue": 10,
+    "DragDirections": [
+        1,
+        1,
+        1
+    ],
+    "OwnerVelocityMergeFactor": 1,
+    "OwnerVelocityMergeDirections": [
+        1,
+        1,
+        1
+    ],
+    "AngularDriveDamping": 1000000,
+    "AngularDriveSpring": 1000000,
+    "DriveDamping": 1000000,
+    "DriveSpring": 1000000,
+    "OverrideIterations": 50
+}

@@ -1,0 +1,11 @@
+{
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyDecorationsSelected"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdAutoAvoidanceProperties",
+        "/EE/Editor/ToolMenus/Commands/CmdClearAvoidanceProperties",
+        ""
+    ],
+    "Expand": 1
+}

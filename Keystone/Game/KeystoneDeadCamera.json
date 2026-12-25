@@ -1,0 +1,6 @@
+{
+    "FallBobDepth": 0.5,
+    "TransitionToCameraSpotTime": 0,
+    "PostProcessConvergeSpeed": 100,
+    "ColorCorrectionConvergeSpeed": 100
+}

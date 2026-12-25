@@ -1,0 +1,77 @@
+{
+    "UseLightProbes": 1,
+    "DepthSortBias": 50,
+    "MaterialParams": [
+        {
+            "name": "AlphaAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1.5
+        },
+        {
+            "name": "LightingAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 0.5
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        5,
+        6
+    ],
+    "Size": [
+        15,
+        15
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "EmissionTime": [
+        20,
+        20
+    ],
+    "RegenCount": [
+        2,
+        2
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "AnimatePower": [
+        1,
+        2
+    ],
+    "AnimateRate": 3,
+    "ColorMin": [
+        111,
+        144,
+        83,
+        222
+    ],
+    "ColorMax": [
+        154,
+        206,
+        119,
+        222
+    ],
+    "DepthSort": 1,
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.30000001,
+        0.80000001
+    ],
+    "EyeFadeDist": 0.40000001,
+    "Nozzle": "SPHERE",
+    "Speed": [
+        0.2,
+        0.60000002
+    ],
+    "Drag": 1
+}

@@ -1,0 +1,19 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "Spherical": 1,
+    "Radius": 2,
+    "DebugColor": [
+        14,
+        170,
+        218,
+        255
+    ],
+    "DebugFillColor": [
+        39,
+        42,
+        45,
+        64
+    ],
+    "AcceptType": "/Keystone/CardSet/Generic/Avatar/KeystoneTurretAvatar",
+    "HostileBuff": "/Keystone/CardSet/Generic/Buff/Placeables/PermanentPlacementDisruptionScriptBuff"
+}

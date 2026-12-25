@@ -1,0 +1,5 @@
+{
+    "MaxResolution": "MR_256",
+    "EnableStreaming": 0,
+    "Filter": "BILINEAR"
+}

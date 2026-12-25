@@ -1,0 +1,25 @@
+{
+    "SizePerturbRange": [
+        2,
+        6.3489361
+    ],
+    "AspectRatio": 0.85000002,
+    "Range": 50,
+    "RangeFalloff": 0.380665,
+    "DepthCue": 0,
+    "QueryScale": 10,
+    "Material": "/Keystone/Materials/FX/FlareBlueishParticle",
+    "TileCount": 1,
+    "Tile": 1,
+    "Tint": [
+        0,
+        147,
+        255,
+        255
+    ],
+    "NoiseBlend": 0.25,
+    "NoiseStrength": 4,
+    "NoiseRate": 0.69999999,
+    "UseGrid": 0,
+    "GridSizeY": 1
+}

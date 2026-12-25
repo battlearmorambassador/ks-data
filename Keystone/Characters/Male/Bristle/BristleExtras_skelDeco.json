@@ -1,0 +1,8 @@
+{
+    "UseLightMap": 0,
+    "LightMapSize": "LM_2048x2048",
+    "ReceivesShadows": 1,
+    "CastsShadows": 1,
+    "Mesh": "BristleExtras_skel.fbx",
+    "UseParentAnimState": 1
+}

@@ -1,0 +1,63 @@
+{
+    "DepthSortBias": 8,
+    "UseParentDissolve": 0,
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        2,
+        6
+    ],
+    "Size": [
+        2,
+        5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "SpawnDelay": [
+        0,
+        0.30000001
+    ],
+    "InitialCount": [
+        3,
+        4
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "AnimatePower": [
+        1,
+        3
+    ],
+    "ColorMin": [
+        20,
+        19,
+        17,
+        200
+    ],
+    "ColorMax": [
+        61,
+        59,
+        57,
+        222
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.050000001,
+        0.60000002
+    ],
+    "EyeFadeDist": 0.40000001,
+    "Nozzle": "SPHERE",
+    "NozzleSize": 1,
+    "Speed": [
+        0.2,
+        5
+    ],
+    "Drag": 5
+}

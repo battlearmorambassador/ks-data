@@ -1,0 +1,6 @@
+{
+    "Description": "Poisoned",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/Poison.png",
+    "DamageDesc": "/Keystone/DamageDesc/PoisonDamageDesc",
+    "HealthPerSecond": -20
+}

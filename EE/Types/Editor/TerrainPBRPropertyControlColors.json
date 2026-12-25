@@ -1,0 +1,6 @@
+{
+    "PC_PROPERTY_EVEN": "/EE/Editor/PropertyBox/TerrainPBREvenRowColors",
+    "PC_PROPERTY_ODD": "/EE/Editor/PropertyBox/TerrainPBROddRowColors",
+    "PC_PROPERTY_EVEN_OVERRIDDEN": "/EE/Editor/PropertyBox/TerrainPBREvenRowOverriddenColors",
+    "PC_PROPERTY_ODD_OVERRIDDEN": "/EE/Editor/PropertyBox/TerrainPBROddRowOverriddenColors"
+}

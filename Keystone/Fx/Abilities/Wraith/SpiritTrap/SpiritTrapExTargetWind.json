@@ -1,0 +1,8 @@
+{
+    "Radius": 20,
+    "Force": [
+        -30,
+        -30
+    ],
+    "IsolatedTo": "SpiritTrapExBitsPS"
+}

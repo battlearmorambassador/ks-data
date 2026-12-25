@@ -1,0 +1,748 @@
+{
+    "Mesh": "HighNoon_skel.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0.029999999,
+                0.68000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/HighNoon/HighNoonMuzzleFlash",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.1,
+                0.039999999,
+                0.80000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleFlashLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.039999999,
+                0.68000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/HighNoon/HighNoonTracers",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.039999999,
+                0.68000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/MuzzleFlashes/MuzzleFlashBasicSmoke",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.039999999,
+                0.68000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/HighNoon/HighNoonMuzzleFlashDistort",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.039999999,
+                0.68000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/HighNoon/HighNoonMuzzleFlashMesh",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_SIGHT",
+            "Type": "HighNoonSightDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "OnEnter": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/3D/DesoHighNoonMech3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/3D/Enemy/DesoHighNoonMech3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "/Lotus/Animations/Tenno/Movement/Revenant/Shotgun/FireHighNoonWEP_anim.fbx",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/3D/DesoHighNoonPunch3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/3D/Enemy/DesoHighNoonPunch3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/3D/DesoHighNoonShot3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/3D/Enemy/DesoHighNoonShot3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/3D/DesoHighNoonTail3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/3D/Enemy/DesoHighNoonTail3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "/Lotus/Animations/Tenno/Movement/Revenant/Shotgun/FireHighNoonWEP_anim.fbx",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/3D/DesoHighNoonShot3DFar",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/3D/Enemy/DesoHighNoonShot3DFarEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "/Lotus/Animations/Tenno/Movement/Revenant/Shotgun/FireHighNoonWEP_anim.fbx",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        }
+    ],
+    "OnAnimEvent": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/DesoHighNoonEquip",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXDesoHighNoonEquip",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/DesoHighNoonLoadShell",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [
+                "StopReload"
+            ],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXDesoHighNoonLoadShell",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoHighNoon/DesoHighNoonPump",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [
+                "StopReload"
+            ],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXDesoHighNoonPump",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "/Lotus/Animations/Tenno/Movement/Revenant/Shotgun/FireHighNoonWEP_anim.fbx",
+            "name": "FireWEP",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        }
+    ],
+    "PART_CHARMS": {
+        "LocalPosition": [
+            -0.090000004,
+            0.025,
+            0.083999999
+        ],
+        "LocalRotation": [
+            0,
+            1,
+            0,
+            0
+        ],
+        "Type": "/Keystone/Weapon/KeystoneDummyAttachment"
+    }
+}

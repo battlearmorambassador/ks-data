@@ -1,0 +1,15 @@
+{
+    "ApexParameterClassname": "TurbulenceFSAssetParams",
+    "GridXRange": {
+        "Min": "EGR_16",
+        "Max": "EGR_32"
+    },
+    "GridYRange": {
+        "Min": "EGR_16",
+        "Max": "EGR_32"
+    },
+    "GridZRange": {
+        "Min": "EGR_16",
+        "Max": "EGR_32"
+    }
+}

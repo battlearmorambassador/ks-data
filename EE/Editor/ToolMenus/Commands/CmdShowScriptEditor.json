@@ -1,0 +1,6 @@
+{
+    "Label": "Launch Script Editor",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

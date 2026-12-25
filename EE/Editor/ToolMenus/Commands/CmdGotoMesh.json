@@ -1,0 +1,9 @@
+{
+    "Label": "Mesh",
+    "KeyBinding": "CTRL+SHIFT+KEY_G",
+    "KeyBindingLabel": "Ctrl+Shift+G",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSomethingSelected"
+    ],
+    "FilterType": "/EE/Types/GraphicsRes/Mesh"
+}

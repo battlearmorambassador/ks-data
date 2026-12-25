@@ -1,0 +1,19 @@
+{
+    "AttackTime": 0.2,
+    "DecayTime": 0.2,
+    "EarlyDecayTime": 3.3,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FoleyCharacterLocal",
+            "gainAdjust": -12
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayerLocal",
+            "gainAdjust": -12
+        }
+    ]
+}

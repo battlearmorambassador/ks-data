@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsColony/BUFF_MAINTENANCE_MICRO_BOTS",
+    "Description": "/Keystone/Language/CardsColony/BUFF_MAINTENANCE_MICRO_BOTS_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/BUFF_MAINTENANCE_MICRO_BOTS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "Rarity": "LegendaryRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayBuffsCardArt",
+    "DrawCostA": 45,
+    "Buff": "/Keystone/CardSet/Ray/Buff/MaintenanceMicroBots/MaintenanceMicroBotsShieldScriptBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdDevicePlaced"
+}

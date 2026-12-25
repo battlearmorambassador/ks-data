@@ -1,0 +1,419 @@
+{
+    "InventorySlot": "SLOT_2",
+    "IsDroppable": 1,
+    "NearPlaneFocusAiming": 0,
+    "NearPlanePullBackDepth": 1,
+    "DM_HIP": {
+        "focalNearTransitionTime": 0.0099999998,
+        "focalFarTransitionTime": 0.0099999998
+    },
+    "DM_AIM": {
+        "enabled": 0,
+        "focalWeaponNearPlane": 0,
+        "focalWeaponNearDepth": 0,
+        "focalNearPlane": 0,
+        "focalFarDepth": 0,
+        "focalNearTransitionTime": 0.0099999998,
+        "focalFarTransitionTime": 0.0099999998
+    },
+    "Behaviors": [
+        {
+            "fire:Type": "/EE/Types/Game/WeaponRangedFireBehavior",
+            "fire:WeaponRangedFireBehavior": {
+                "DrawAttack": 0,
+                "DrawAttackTime": 5,
+                "AiUsageInfo": {
+                    "preferences": {
+                        "setAimTarget": 1,
+                        "setAimSource": 1,
+                        "ignoreNonVisible": 0,
+                        "shootAtCover": 1,
+                        "controlReload": 1,
+                        "allowFireWhileBlocking": 0,
+                        "reloadThreshold": 0,
+                        "controlAim": 0,
+                        "continuousAim": 1,
+                        "minimumAimMask": 0.89999998,
+                        "ShootOnStaggerProbability": 0.1,
+                        "StaggerTimeOut": 1,
+                        "minAngleToTurn": 0,
+                        "onlyFireWithinRangeMultiplier": 0,
+                        "aimAtPart": "TORSO",
+                        "firingPreferences": {
+                            "firingType": "FT_NORMAL",
+                            "burstTime": [
+                                0,
+                                0
+                            ],
+                            "burstPauseTime": [
+                                0,
+                                0
+                            ],
+                            "chargeTime": [
+                                0,
+                                0
+                            ],
+                            "fireRate": [
+                                0,
+                                0
+                            ]
+                        }
+                    },
+                    "aimError": [
+                        4,
+                        10
+                    ],
+                    "aimGraph": "/EE/Types/Npc/WeaponAimGraphs/StandardAimGraph",
+                    "desiredAttackState": "AS_SHORT_RANGE",
+                    "attackWeight": 1,
+                    "desiredAttackRange": [
+                        5,
+                        25
+                    ]
+                },
+                "IgnoreFireIterations": 0,
+                "IsSilenced": 0,
+                "DamageHandlerType": "",
+                "HIP_FIRE_ACCURACY:Type": "/EE/Types/Game/WeaponAccuracyInfo",
+                "HIP_FIRE_ACCURACY:WeaponAccuracyInfo": {
+                    "Spread": {
+                        "SHOOTING": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "MOVEMENT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "ROTATION": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "CHARGE_AMOUNT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "recoveryRate": 1,
+                        "recoveryDelay": 1,
+                        "viewMovementSpreadMinInput": 0.2,
+                        "viewRotationSpreadMinSpeed": 1
+                    }
+                },
+                "AIMED_ACCURACY:Type": "/EE/Types/Game/WeaponAccuracyInfo",
+                "AIMED_ACCURACY:WeaponAccuracyInfo": {
+                    "Spread": {
+                        "SHOOTING": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "MOVEMENT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "ROTATION": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "CHARGE_AMOUNT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "recoveryRate": 1,
+                        "recoveryDelay": 1,
+                        "viewMovementSpreadMinInput": 0.2,
+                        "viewRotationSpreadMinSpeed": 1
+                    }
+                },
+                "HIP_CAMERA_RECOIL": {
+                    "EnableRotation": 1,
+                    "TeleportLateralKicks": 0,
+                    "TeleportLateralKickRange": [
+                        -10,
+                        10
+                    ],
+                    "KickRotationX": [
+                        0,
+                        0
+                    ],
+                    "KickRotationY": [
+                        0,
+                        0
+                    ],
+                    "KickRotationZ": [
+                        0,
+                        0
+                    ],
+                    "RotationViewKickOverrides": [],
+                    "AutoRecovery": 0,
+                    "RotationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:RotationCentreAccel": 200,
+                    "Pre-recovery:RotationCentreAccelScaled": 0.25,
+                    "Pre-recovery:RotationFrictionByAxis": [
+                        2,
+                        2,
+                        2
+                    ],
+                    "Recovery:RotationCentreAccelRecovery": 700,
+                    "Recovery:RotationCentreAccelScaledRecovery": 0.25,
+                    "Recovery:RotationCentreFriction": 50,
+                    "EnableTranslation": 1,
+                    "KickTranslationX": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationY": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationZ": [
+                        0,
+                        0
+                    ],
+                    "TranslationViewKickOverrides": [],
+                    "TranslationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:TranslationCentreAccel": 200,
+                    "Pre-recovery:TranslationCentreAccelScaled": 0.25,
+                    "Pre-recovery:TranslationFriction": 2,
+                    "Recovery:TranslationCentreAccelRecovery": 700,
+                    "Recovery:TranslationCentreFriction": 50,
+                    "JerkPerShot": 0,
+                    "FOVJerk": 0
+                },
+                "AIMED_CAMERA_RECOIL": {
+                    "EnableRotation": 1,
+                    "TeleportLateralKicks": 0,
+                    "TeleportLateralKickRange": [
+                        -10,
+                        10
+                    ],
+                    "KickRotationX": [
+                        0,
+                        0
+                    ],
+                    "KickRotationY": [
+                        0,
+                        0
+                    ],
+                    "KickRotationZ": [
+                        0,
+                        0
+                    ],
+                    "RotationViewKickOverrides": [],
+                    "AutoRecovery": 0,
+                    "RotationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:RotationCentreAccel": 200,
+                    "Pre-recovery:RotationCentreAccelScaled": 0.25,
+                    "Pre-recovery:RotationFrictionByAxis": [
+                        2,
+                        2,
+                        2
+                    ],
+                    "Recovery:RotationCentreAccelRecovery": 700,
+                    "Recovery:RotationCentreAccelScaledRecovery": 0.25,
+                    "Recovery:RotationCentreFriction": 50,
+                    "EnableTranslation": 1,
+                    "KickTranslationX": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationY": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationZ": [
+                        0,
+                        0
+                    ],
+                    "TranslationViewKickOverrides": [],
+                    "TranslationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:TranslationCentreAccel": 200,
+                    "Pre-recovery:TranslationCentreAccelScaled": 0.25,
+                    "Pre-recovery:TranslationFriction": 2,
+                    "Recovery:TranslationCentreAccelRecovery": 700,
+                    "Recovery:TranslationCentreFriction": 50,
+                    "JerkPerShot": 0,
+                    "FOVJerk": 0
+                },
+                "SpreadCalculation": "ADDITIVE_SPREAD_CALCULATION",
+                "fireIterations": 1,
+                "UniformRandomness": 0.40000001,
+                "ammoRequirement": 1,
+                "ScaleAmmoRequirement": 0,
+                "RoundUpAmmoConsumption": 0,
+                "AmmoConsumptionDivisor": 0,
+                "ammoType": "/EE/Types/Game/AmmoEx",
+                "aimMode": "AIM_MODE_IRON_SIGHTS"
+            },
+            "impact:Type": "/EE/Types/Game/WeaponImpactBehavior",
+            "impact:WeaponImpactBehavior": {
+                "AttackData": {
+                    "Type": "DT_IMPACT",
+                    "Amount": 10,
+                    "ProcChance": 0.1,
+                    "ForcedProcs": [],
+                    "ForcedDeathProcs": [],
+                    "HitType": "DHT_NONE",
+                    "ProcExtraTime": 0
+                },
+                "PvpForcedProcs": [],
+                "PvpForcedDeathProcs": [],
+                "DamageUpgradeTypes": [
+                    "WEAPON_DAMAGE_AMOUNT"
+                ],
+                "damageFallOff": [
+                    1,
+                    2
+                ],
+                "damageFallOffMinDamage": 1,
+                "PlayerDamageMultiplier": 1,
+                "PvpDamageMultiplier": 1,
+                "PlayerScaleDamageMultiplierByMissionLevel": 0,
+                "UltimatePointsAmount": 0,
+                "GrantUltimatePoints": "DAMAGE_AND_HEAL",
+                "XPAmount": 0,
+                "GrantXP": "DAMAGE_AND_HEAL",
+                "instantImpulse": 250,
+                "additionalForce": [
+                    0,
+                    0,
+                    0
+                ],
+                "impulseFallOff": [
+                    10,
+                    1000
+                ],
+                "minImpulseFallOff": 1,
+                "applyPushVelocity": 0,
+                "pushMagnitude": [
+                    0.5,
+                    1
+                ],
+                "pushMagnitudeFallOff": [
+                    10,
+                    100
+                ],
+                "OverridePushAngle": 0,
+                "PushAngle": [
+                    0,
+                    90
+                ],
+                "hitEffect": "",
+                "hitEffectAlt": "",
+                "HealingAmount": 0,
+                "HealingTypes": [],
+                "HealingHealthTypes": [
+                    "HealthBiological",
+                    "HealthArmor",
+                    "HealthShield"
+                ],
+                "AltEffectHands": [],
+                "ragdollChance": 0,
+                "criticalHitChance": 0,
+                "criticalHitDamageMultiplier": 1,
+                "ConsumeAmmoWhenDamageDealt": 0,
+                "AmmoConsumedWhenHitVulnerableTarget": 0,
+                "AmmoConsumedWhenHitInvulnerableTarget": 0,
+                "UseDeltaModifierOnAmmoConsumed": 1,
+                "HealOwnerWhenDamageDealt": 0,
+                "HealOwnerWhenHitVulnerableTarget": 0,
+                "BuffsToApply": [],
+                "cameraImpactStrength": [
+                    0,
+                    0
+                ],
+                "cameraImpactDisplaceTime": [
+                    0,
+                    0
+                ],
+                "cameraImpactRecoveryTime": [
+                    0,
+                    0
+                ],
+                "cameraImpactOffset": [
+                    0,
+                    0
+                ],
+                "fpCameraImpactStrength": [
+                    1.5,
+                    2
+                ],
+                "fpCameraImpactDisplaceTime": [
+                    0,
+                    0
+                ],
+                "fpCameraImpactRecoveryTime": [
+                    0.15000001,
+                    0.2
+                ],
+                "fpCameraImpactOffset": [
+                    0.15000001,
+                    0.30000001
+                ],
+                "UseNextShotDamageBonus": 1
+            },
+            "state:Type": "/EE/Types/Game/WeaponStateBehavior",
+            "state:WeaponStateBehavior": {
+                "DamageDesc": "",
+                "reloadTime": 2,
+                "ModeSwitchTime": 1,
+                "fireRate": 60,
+                "autoReloadEmptyTime": 0,
+                "AmmoTakenPerReload": -1,
+                "DoPreFire": 0,
+                "EnableReloadEmpty": 0,
+                "AnimWeaponType": "WEAPONTYPE_NORMAL",
+                "CanFireWhileRunning": 0,
+                "UseReloadTimeBetweenShots": 0,
+                "WaitForFireAnimEvent": 0,
+                "OnlyGiveAmmoOnReloadCompleteEvent": 0,
+                "IsAlternateFire": 0,
+                "LocTag": "",
+                "BehaviorTag": "",
+                "TrackProjectiles": 0,
+                "MaxNumProjectiles": 0,
+                "PvpMaxNumProjectiles": 0,
+                "CooldownMaxTime": 0,
+                "OverheatMaxHeat": 0,
+                "OverheatTime": 0,
+                "OverheatHeatGainedOnFire": 0,
+                "OverheatCooldownModifier": 1,
+                "AmmoOverheatSound": "",
+                "OverheatSoundResetThreshold": 10,
+                "AllowReloadWhileRunning": 0,
+                "AllowModeSwitchWhileRunning": 0
+            }
+        }
+    ]
+}

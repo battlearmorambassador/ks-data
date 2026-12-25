@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Bristle/Character/BristleVineCage"
+    ],
+    "MarketName": "/Keystone/Language/Characters/BristleVineCage",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/BristleVineCageSmall.png",
+    "IsUnique": 1,
+    "UseConvertedCurrencies": 1,
+    "GameCredits": 960,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Bristle/Character/BristleVineCage"
+    ]
+}

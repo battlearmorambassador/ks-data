@@ -1,0 +1,6 @@
+{
+    "RadioGroup": "CSG Mode Presets",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

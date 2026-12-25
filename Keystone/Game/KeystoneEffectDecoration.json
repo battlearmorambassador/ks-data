@@ -1,0 +1,8 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "UseLightProbes": 0,
+    "PhysicsBehavior": "",
+    "RemoveOnDestroy": 1,
+    "NavMeshInfluence": "NMI_NONE"
+}

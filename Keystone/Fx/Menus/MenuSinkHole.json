@@ -1,0 +1,6 @@
+{
+    "Mesh": "MenuSinkHole.fbx",
+    "OverrideMaterial": [
+        "MenuSinkHoleMat"
+    ]
+}

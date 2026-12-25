@@ -1,0 +1,53 @@
+{
+    "Mesh": "/EE/Editor/Darkitect/Objects/UnitCube.lwo",
+    "OverrideMaterial": [
+        "/EE/Editor/Darkitect/Materials/Invisible"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                1,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Nautica/Abilities/Piranha/PiranhaRingADeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "IsCenterBaseOriented": 1,
+    "Dimensions": [
+        4.5,
+        2,
+        4.5
+    ],
+    "AttackData": {
+        "Type": "DT_SLASH",
+        "Amount": 5,
+        "ProcChance": 0.25
+    },
+    "OnHitSound": "/Keystone/Sounds/Powers/Nautica/NauticaPiranhasActivate",
+    "DamageOverTimeInterval": 0.5,
+    "DamageSource": "ATTACHED_PARENT",
+    "DamageAttachedParent": 0
+}

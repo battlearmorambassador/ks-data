@@ -1,0 +1,6 @@
+{
+    "EnableStreaming": 0,
+    "Compression": "COLOR",
+    "Filter": "TRILINEAR",
+    "Clamp": "CLAMP"
+}

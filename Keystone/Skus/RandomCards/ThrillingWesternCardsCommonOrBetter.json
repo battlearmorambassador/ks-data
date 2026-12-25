@@ -1,0 +1,13 @@
+{
+    "CardList": "/Keystone/Skus/ItemLists/ThrillingWesternCardList",
+    "RarityRelativeProbability[CommonRarity]": 96,
+    "RarityRelativeProbability[UncommonRarity]": 3,
+    "RarityRelativeProbability[RareRarity]": 0.94999999,
+    "RarityRelativeProbability[LegendaryRarity]": 0.050000001,
+    "RarityRelativeProbabilities": [
+        96,
+        3,
+        0.94999999,
+        0.050000001
+    ]
+}

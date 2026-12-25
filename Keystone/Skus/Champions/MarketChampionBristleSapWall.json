@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Bristle/Character/BristleSapShield"
+    ],
+    "MarketName": "/Keystone/Language/Characters/BristleSapShield",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/BristleSapShieldSmall.png",
+    "IsUnique": 1,
+    "GameCredits": 1240,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Bristle/Character/BristleSapShield"
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/NiiaEffects.lua",
+        "Function": "TriggerSetChildProperties",
+        "_Timelength": 1,
+        "_Delay": 0,
+        "_StartValue": 0,
+        "_EndValue": 1,
+        "_AttachmentScaleMultiplier": 1,
+        "_SpewCountBase": 1,
+        "_SetRadius": 0,
+        "_SetScale": 0,
+        "_SetColor": 1,
+        "_HideIfEnemy": 0,
+        "_HideTotemEffectsForAllies": 1,
+        "_IsTrueAttachment": 1,
+        "_trapTrigger": "",
+        "_trapOffset": 0.5,
+        "_trapBone": "GAME_C1_ROOT",
+        "_DecalFadeTime": 0.60000002,
+        "_TrapDuration": 5,
+        "_attachUs": [
+            "/Keystone/Fx/Abilities/Wraith/GroundingTotem/GrndTotemRangeDeco",
+            "/Keystone/Fx/Abilities/Wraith/GroundingTotem/GrndTotemQuakeSpawner"
+        ],
+        "_HideTotemEffectsForAlliesAttachment": "/Keystone/Fx/Abilities/Wraith/GroundingTotem/GrndTotemQuakeCameraShakeSpawner",
+        "_DoSelfEmissiveTint": 1,
+        "_DoScaleLerp": 1,
+        "_totemMaxScale": 5
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "ReplicateCreator": 1,
+    "Spherical": 1,
+    "Radius": 12,
+    "Script": {
+        "Script": "/Keystone/Scripts/Triggers/GroundingTotemTrigger.lua",
+        "Function": "Initialize",
+        "_hitTrapType": "GroundingTotemPlaced",
+        "_triggerType": "GroundingTotemTrigger",
+        "_hostileBuffRes": "/Keystone/CardSet/Niia/Buff/GroundingTotem/GroundingTotemBuff"
+    },
+    "ScriptRequiresUpdate": 1,
+    "HostileBuff": "/Keystone/CardSet/Niia/Buff/GroundingTotem/GroundingTotemBuff"
+}

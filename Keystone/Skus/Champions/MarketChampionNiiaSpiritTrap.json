@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Niia/Character/NiiaSpiritTrap"
+    ],
+    "MarketName": "/Keystone/Language/Characters/NiiaSpiritTrap",
+    "MarketDescription": "/Keystone/Language/Market/MarketChampionNiiaSpiritTrap_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/NiiaSpiritSmall.png",
+    "IsUnique": 1,
+    "GameCredits": 2020,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Niia/Character/NiiaSpiritTrap"
+    ]
+}

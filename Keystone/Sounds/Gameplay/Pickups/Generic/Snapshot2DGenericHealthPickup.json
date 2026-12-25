@@ -1,0 +1,83 @@
+{
+    "AttackTime": 0.2,
+    "DecayTime": 2,
+    "EarlyDecayTime": 3.0999999,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -18
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DSubMaster",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2D",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DLoop",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DMech",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DPunch",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DTail",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Gameplay",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers3D",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers2D",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/HEBulletSurface",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/HEBulletSurfaceAltLocal",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/HEBulletSurfaceLocal",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersAmbient2D",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersAmbient3D",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/WeaponsProjectile2D",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/WeaponsProjectile3D",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/WeaponsReload2D",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/WeaponsReload3D",
+            "gainAdjust": -9
+        }
+    ]
+}

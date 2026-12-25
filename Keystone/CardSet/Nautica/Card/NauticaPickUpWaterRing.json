@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/PICKUP_WATERRING",
+    "Description": "/Keystone/Language/CardsNautica/PICKUP_WATERRING_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/PICKUP_WATERRING_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "Rarity": "UncommonRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/WaterRingCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/Item/NauticaGiveItemBuffWaterRing",
+    "CooldownEventsRequired": 0
+}

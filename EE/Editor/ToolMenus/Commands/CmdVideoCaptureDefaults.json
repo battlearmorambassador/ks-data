@@ -1,0 +1,8 @@
+{
+    "Label": "Capture Video Clip",
+    "KeyBinding": "CTRL+KEY_F6",
+    "KeyBindingLabel": "Ctrl+F6",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

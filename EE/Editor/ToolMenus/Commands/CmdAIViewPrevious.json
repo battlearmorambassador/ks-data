@@ -1,0 +1,8 @@
+{
+    "Label": "View Previous Agent",
+    "KeyBinding": "CTRL+SHIFT+KEY_RBRACKET",
+    "KeyBindingLabel": "Ctrl+Shift+]",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

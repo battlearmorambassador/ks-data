@@ -1,0 +1,14 @@
+{
+    "Technique": "USE_PROJECTOR",
+    "Projector": "OathkeeperHitProjector",
+    "Material": "OathkeeperHitDecalMat",
+    "LifeSpan": 15,
+    "Size": [
+        1,
+        2.5
+    ],
+    "SprayAmount": 50,
+    "SprayRange": 10,
+    "SprayDeviation": 0,
+    "MaxCount": 60
+}

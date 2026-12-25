@@ -1,0 +1,40 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_TRAMPLE",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_TRAMPLE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "Duration": 15,
+    "BuffElements": [
+        "TrampleSpeedBuff",
+        "TrampleDecorationDamageTriggerBuff"
+    ],
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleTrampleDeactivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleTrampleActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "OnAnimEventSoundEffects": [
+        {
+            "EventName": "FPStepL",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Attacks/BristleFistTrampleImpactLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "FPStepR",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Attacks/BristleFistTrampleImpactLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        }
+    ],
+    "PersistsAfterDeath": 0,
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/TrampleAttach1P",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/TrampleAttachTP",
+    "TriggerType": "TramplePushTriggerVolume"
+}

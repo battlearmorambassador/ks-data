@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_MAD_MORTAR",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_MAD_MORTAR_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/POWERUP_MAD_MORTAR_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "Rarity": "RareRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristlePowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Bristle/Buff/MadMortar/MadMortarSpeedBuff"
+}

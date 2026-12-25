@@ -1,0 +1,57 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 0
+        }
+    ],
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "LightningRifleBeamMat",
+    "TexturePanRateV": -0.079999998,
+    "TextureScaleV": 0.12,
+    "NumPlanes": 1,
+    "Radius": 0.12,
+    "RadiusTaper": 2,
+    "RadiusTaperDist": 1,
+    "SectionLength": 0.2,
+    "SectionRotationMax": 45,
+    "MaxSections": 60,
+    "Waves": [
+        {
+            "Frequency": 2,
+            "Amplitude": [
+                1,
+                1,
+                1
+            ],
+            "RadiusAmplitude": 0,
+            "PhaseShift": 8
+        }
+    ],
+    "WaveTaperDistance": 0,
+    "CurveControlPoints": [
+        [
+            0.5,
+            0.5,
+            0.5
+        ],
+        [
+            0.5,
+            0.5,
+            0.5
+        ]
+    ],
+    "CurveTaperDistance": 0,
+    "CurvePointsAreRandom": 1,
+    "BlendCurveControlPoints": [
+        [
+            0.5,
+            1,
+            0.5
+        ]
+    ],
+    "MaxLength": 500,
+    "GrowthRate": 500
+}

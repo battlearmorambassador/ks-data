@@ -1,0 +1,105 @@
+{
+    "OverrideMaterial": [
+        "SiegeBoulderA"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SiegeBoulderVisualization",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        }
+    ],
+    "SetChildrenVisibility": 1,
+    "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+    "AttackData": {
+        "Type": "DT_IMPACT",
+        "Amount": 0,
+        "ProcChance": 0
+    },
+    "ExplosiveAttack": {
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_FIRE",
+        "DT_ELECTRICITY",
+        "DT_EXPLOSION",
+        "DT_PHYSICAL"
+    ],
+    "DamageRadius": 6,
+    "DamageRadiusFalloffStart": 3,
+    "MinExplosionDamage": 30,
+    "HitEffect": "SiegeBoulderHitFX",
+    "DieEffect": "/Keystone/Fx/Characters/Bristle/Weapons/SiegeBoulderLand",
+    "DieEffectOffset": [
+        0,
+        0,
+        0
+    ],
+    "IgnoreCollisionsWithSameType": 1,
+    "SetAutoChildThrower": 1,
+    "Toughness": 600,
+    "MaxLife": 3,
+    "SetLifeOnImpact": 1,
+    "RayMoveTestRadius": 0.44,
+    "SweepRadius": 0.44,
+    "WhizzByRadius": 10,
+    "Health": 600,
+    "AngleSpeed": [
+        10,
+        10
+    ],
+    "AllowPuncture": 0,
+    "StopOnAvatars": 0,
+    "CanBeReflected": 0,
+    "CanBeAttracted": 0,
+    "EmbedAttack": {
+        "Type": "DT_FIRE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "EmbedDeathAttack": {
+        "Amount": 90
+    },
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 20,
+    "KinematicMaxSpeed": 20,
+    "KinematicNoiseRate": 0.000099999997,
+    "KinematicGravity": 1,
+    "KinematicGravityMultiplier": 3,
+    "KinematicRestitution": 0,
+    "KinematicRestitutionParallel": 0,
+    "KinematicBulletRaycast": 0,
+    "ProjectileReplication": "SYNCED_AUTONOMOUS",
+    "ApplyColorCustomization": 1
+}

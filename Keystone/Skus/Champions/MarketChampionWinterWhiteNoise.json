@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Winter/Character/WinterWhiteNoise"
+    ],
+    "MarketName": "/Keystone/Language/Characters/WinterWhiteNoise",
+    "MarketDescription": "/Keystone/Language/Market/MarketChampionWinterWhiteNoise_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/WinterWhiteNoiseSmall.png",
+    "IsUnique": 1,
+    "UseConvertedCurrencies": 1,
+    "GameCredits": 2592,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Winter/Character/WinterWhiteNoise"
+    ]
+}

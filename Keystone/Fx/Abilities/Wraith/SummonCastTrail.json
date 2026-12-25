@@ -1,0 +1,26 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 5
+        }
+    ],
+    "ReplicateCreator": 1,
+    "Active": 1,
+    "EdgeTime": 2,
+    "Length": 0.079999998,
+    "Subdivision": 6,
+    "Material": "/Keystone/Fx/Decks/Desolation/Powerups/MeleeMonsterTrailMat",
+    "Tint": [
+        43,
+        225,
+        234,
+        255
+    ],
+    "Lifespan": [
+        3,
+        3
+    ]
+}

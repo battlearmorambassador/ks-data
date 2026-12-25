@@ -1,0 +1,24 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_MANIFESTS_FURY",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_MANIFESTS_FURY",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaBuffs.png",
+    "StackMax": 100,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Nautica/NauticaManifestsFuryActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/ManifestsFury.lua",
+        "Function": "Initialize",
+        "_damageTrigger": "ManifestFuryDamageTrigger",
+        "_SeastarFuryMat": "/Keystone/Fx/Characters/Nautica/Abilities/ManifestFury/SeaStarOMatManiFury",
+        "_SeastarFuryAttachment": "/Keystone/Fx/Characters/Nautica/Abilities/ManifestFury/SeaStarFuryAttachPS",
+        "_SeastarFuryOffset": [
+            0,
+            -4,
+            0
+        ],
+        "_SwordfishFuryMat": "/Keystone/Fx/Characters/Nautica/Abilities/ManifestFury/SwordfishOMatFury",
+        "_SwordfishFuryAttachment": "/Keystone/Fx/Characters/Nautica/Abilities/ManifestFury/SwordfishFuryAttachPS"
+    }
+}

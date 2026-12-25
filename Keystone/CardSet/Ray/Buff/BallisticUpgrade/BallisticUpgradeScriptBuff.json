@@ -1,0 +1,18 @@
+{
+    "Name": "/Keystone/Language/CardsColony/BUFF_BALLISTIC_UPGRADE",
+    "Description": "/Keystone/Language/CardsColony/BUFF_BALLISTIC_UPGRADE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Ray/RayBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Ray/Card/BallisticUpgrade",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/BuffTurrets.lua",
+        "Function": "Initialize",
+        "_turretTypes": [
+            "/Keystone/CardSet/Ray/Avatar/ColonyTurretAvatar",
+            "/Keystone/CardSet/Ray/Avatar/PulseTurretAvatar",
+            "/Keystone/CardSet/Ray/Avatar/UFOTurretAvatar"
+        ],
+        "_placementBuff": "BallisticUpgradeDamageBuff",
+        "_removeTurretBuffsOnRemove": 0
+    }
+}

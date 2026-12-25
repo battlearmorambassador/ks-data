@@ -1,0 +1,62 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 3
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.2,
+        0.64999998
+    ],
+    "Size": [
+        0.02,
+        0.050000001
+    ],
+    "InitialCount": [
+        24,
+        32
+    ],
+    "Shape": "SH_SPIN_SPRITE",
+    "Material": "RockChunksMat",
+    "ColorMin": [
+        123,
+        110,
+        79,
+        255
+    ],
+    "ColorMax": [
+        144,
+        133,
+        107,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.2,
+        0.2
+    ],
+    "FadeInOut": [
+        0,
+        0.40000001
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleDev": 0.55000001,
+    "Speed": [
+        1,
+        6
+    ],
+    "Drag": 1,
+    "Mass": [
+        0.5,
+        1
+    ],
+    "PushMass": [
+        1,
+        1
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "UseLightProbes": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.80000001,
+        1.6
+    ],
+    "Size": [
+        2,
+        4
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "GrowthRate": [
+        1,
+        2
+    ],
+    "SpawnDelay": [
+        0,
+        0.1
+    ],
+    "InheritParentScale": 1,
+    "InitialCount": [
+        16,
+        16
+    ],
+    "Shape": "SH_LINE",
+    "Material": "/Keystone/Fx/Abilities/Wraith/SpiritTrap/SpiritTrapExCloudsPMat",
+    "AnimateTiles": 1,
+    "ColorKeys": [
+        [
+            235,
+            255,
+            254,
+            60
+        ],
+        [
+            37,
+            43,
+            44,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0080000004,
+        0.0080000004
+    ],
+    "FadeInOut": [
+        0.1,
+        0.1
+    ],
+    "NozzleMeshScale": [
+        0,
+        0,
+        0
+    ],
+    "NozzleDev": 0.30000001,
+    "NozzleSize": 1,
+    "Speed": [
+        3,
+        8
+    ],
+    "Drag": 3
+}

@@ -1,0 +1,14 @@
+{
+    "Spline": 1,
+    "Thickness": 0.2,
+    "DrawHorizontalToWorld": 1,
+    "Material": "BristleSiegeAimSplineMat",
+    "Tint": [
+        185,
+        71,
+        231,
+        255
+    ],
+    "FadeInLength": 10,
+    "AngleOffsetPerSpline": 12
+}

@@ -1,0 +1,16 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "Mesh": "/Keystone/Objects/Carythian/Props/CaryRaidBeacon_skel.fbx",
+    "PhysicsBehavior": "",
+    "LandingCollisionVolume": [
+        1.5,
+        2,
+        2.5
+    ],
+    "LandingCollisionOffset": [
+        0,
+        0.80000001,
+        -0.5
+    ],
+    "VerticalOffset": -0.80000001
+}

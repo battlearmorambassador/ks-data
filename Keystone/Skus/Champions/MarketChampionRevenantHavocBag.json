@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Revenant/Character/RevenantHavocBag"
+    ],
+    "MarketName": "/Keystone/Language/Characters/RevenantHavocBag",
+    "MarketDescription": "/Keystone/Language/Market/MarketChampionRevenantHavocBag_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/RevenantHavocGrenade.png",
+    "GameCredits": 1700,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Revenant/Character/RevenantHavocBag"
+    ]
+}

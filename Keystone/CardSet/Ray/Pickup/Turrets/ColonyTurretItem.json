@@ -1,0 +1,21 @@
+{
+    "PickUpText": "/Keystone/Language/Weapons/DefaultWeaponPickUp",
+    "IsDroppable": 0,
+    "PlacementType": "ColonyTurretPlacement",
+    "HasAgent": 1,
+    "PlacedTypeRes": "/Keystone/CardSet/Ray/Avatar/ColonyTurretAvatar",
+    "AgentTypeRes": "/Keystone/NpcAgent/Colony/ColonyTurretAgent",
+    "ForwardOffset": 1.6,
+    "CollisionSweepStartOffset": [
+        0,
+        0.30000001,
+        0
+    ],
+    "PlacementScript": {
+        "Script": "/Keystone/Scripts/TurretScripts/MachineGunTurret.lua",
+        "Function": "Initialize",
+        "_destroyActionType": "/Keystone/Game/CreatorPlacementDestroyAction",
+        "_destroyOnCharacterSwitch": 1,
+        "_destroyOnCharacterDeath": 0
+    }
+}

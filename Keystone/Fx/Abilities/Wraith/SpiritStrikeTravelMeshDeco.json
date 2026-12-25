@@ -1,0 +1,76 @@
+{
+    "Mesh": "SpiritStrikeTravelMesh.fbx",
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 0
+        }
+    ],
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "ScriptInstance": {
+        "Script": "/Keystone/Game/Abilities/SpiritDash.lua",
+        "Function": "DecoEffect",
+        "_damage": 20,
+        "_radius": 2,
+        "_frequencyMultiplier": 1,
+        "_speed": 25,
+        "_dashDistance": 8,
+        "_commonDash": "",
+        "_uncommonDash": "",
+        "_doubleDashBuff": "",
+        "_doubleDashBuffAbility": "",
+        "_commonDashDistance": 1.5,
+        "_uncommonDashDistance": 30,
+        "_secondDashCooldown": 0,
+        "_resetVelocity": 1,
+        "_damageType": "DT_SLASH",
+        "_damageInLineEffect": "",
+        "_swingEffect": "",
+        "_teleportStartEffect": "",
+        "_teleportEndEffect": "",
+        "_colorCorrection": "",
+        "_travelDeco": "",
+        "_autoAttackRadius": 2,
+        "_autoAttackBuffs": [
+            "/Keystone/CardSet/Niia/Buff/DashStrike/DashStrikeBuff"
+        ],
+        "_activeAnim": "",
+        "_avatarType": "",
+        "_targetableTypes": [],
+        "_playImpactSounds": 1,
+        "_impactSound": ""
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        0,
+        0,
+        1
+    ],
+    "RandomMeshScale": [
+        0.80000001,
+        1.2
+    ],
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 2,
+            "Multiplier": 2,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

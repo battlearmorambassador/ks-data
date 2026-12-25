@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/Abilities/SmokeGrenade",
+    "Duration": 0,
+    "DisplayInUI": 0,
+    "Indestructable": 1,
+    "BuffElements": [
+        "SmokeGrenadeScriptBuff"
+    ]
+}

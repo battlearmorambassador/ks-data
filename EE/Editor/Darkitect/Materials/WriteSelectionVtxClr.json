@@ -1,0 +1,10 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "Shaders/VertexSelection.hlsl",
+    "CastShadow": 0,
+    "DepthWrite": 1,
+    "AlphaTest": 1,
+    "AlphaTestValue": 1,
+    "DoubleSided": 1
+}

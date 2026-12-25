@@ -1,0 +1,43 @@
+{
+    "VisibleRange": 30,
+    "EnemyNearDistance": 25,
+    "EnemyOnTopDistance": 5,
+    "MiniMapSections": 8,
+    "RotationOffset": -22.5,
+    "MiniMapIcons[KeystoneMiniMapMarkerType::MMMT_GENERIC]": {
+        "icon": "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png"
+    },
+    "MiniMapIcons[KeystoneMiniMapMarkerType::MMMT_FRIEND]": {
+        "icon": "/Keystone/Menus/Graphics/Icons/Markers/FriendlyRadarMarker.png"
+    },
+    "MiniMapIcons[KeystoneMiniMapMarkerType::MMMT_ENEMY]": {
+        "icon": "/Keystone/Menus/Graphics/Icons/Markers/EnemyRadarMarker.png",
+        "drawOrder": 2,
+        "clampToEdge": 1
+    },
+    "MiniMapIcons[KeystoneMiniMapMarkerType::MMMT_MOD_ALIVE]": {
+        "icon": "/Keystone/Menus/Graphics/Icons/Markers/ShardForRingIcon.png",
+        "drawOrder": 3
+    },
+    "MiniMapIcons[KeystoneMiniMapMarkerType::MMMT_MOD_NOT_AVAILABLE]": {
+        "icon": "/Keystone/Menus/Graphics/Icons/Markers/ShardForRingIcon.png",
+        "drawOrder": 3
+    },
+    "MiniMapIcons[KeystoneMiniMapMarkerType::MMMT_MOD_SYPHONING]": {
+        "icon": "/Keystone/Menus/Graphics/Icons/Markers/ShardForRingIcon.png",
+        "drawOrder": 3
+    },
+    "MiniMapIcons[KeystoneMiniMapMarkerType::MMMT_MOD_REPAIRABLE]": {
+        "icon": "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png",
+        "drawOrder": 3,
+        "clampToEdge": 1
+    },
+    "MiniMapIcons[KeystoneMiniMapMarkerType::MMMT_ESCAPE_ZONE]": {
+        "icon": "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png",
+        "clampToEdge": 1
+    },
+    "WeaponFirePingTime": 1.5,
+    "WeaponFireAltFadeTime": 0.60000002,
+    "VerticalVisibleRange": 100,
+    "RunningThreshold": 5
+}

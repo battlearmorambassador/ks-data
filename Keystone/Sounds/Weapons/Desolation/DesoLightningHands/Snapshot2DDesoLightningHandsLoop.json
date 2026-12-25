@@ -1,0 +1,51 @@
+{
+    "AttackTime": 0.1,
+    "DecayTime": 0.30000001,
+    "EarlyDecayTime": 1,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -40
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers3D",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FoleyCharacterLocal",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FoleyCharacter",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayer",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayerLocal",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/WeaponsFoley3D",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers2D",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3D",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DMech",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DPunch",
+            "gainAdjust": -15
+        }
+    ]
+}

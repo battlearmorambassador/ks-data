@@ -1,0 +1,28 @@
+{
+    "AttackTime": 0.050000001,
+    "DecayTime": 0.34999999,
+    "EarlyDecayTime": 2.5999999,
+    "MinimumGainForDucking": -8,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers2D",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers3D",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DSubMaster",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DSubMaster",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -12
+        }
+    ]
+}

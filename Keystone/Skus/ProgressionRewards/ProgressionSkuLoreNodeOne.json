@@ -1,0 +1,11 @@
+{
+    "MarketName": "/Keystone/Language/Progression/LoreNodeOne",
+    "MarketDescription": "/Keystone/Language/Progression/LoreNodeOne_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/Lore_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/Lore.png",
+    "IsUnique": 0,
+    "AwardedGameCredits": 300
+}

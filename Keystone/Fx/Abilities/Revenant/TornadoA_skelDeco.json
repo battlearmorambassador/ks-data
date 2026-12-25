@@ -1,0 +1,37 @@
+{
+    "Mesh": "TornadoA_skel.fbx",
+    "MeshScale": 1.25,
+    "OverrideMaterial": [
+        "",
+        "TornadoMatAMagnetic"
+    ],
+    "UseParentVisibility": 0,
+    "ScriptInstance": {
+        "Script": "/Keystone/Game/Abilities/WrackAndRuin.lua",
+        "Function": "TornadoDecoEffects",
+        "_range": -1,
+        "_decorationType": "",
+        "_beamType": "",
+        "_lightType": "",
+        "_activeAnim": "",
+        "_activeFPAnim": "",
+        "_defaultHitCooldown": 1.5,
+        "_damageType": "DT_IMPACT",
+        "_damage": 5,
+        "_tornadoType": "",
+        "_decoAttachTypes": [
+            "TornadoBaseTurbulenceDeco",
+            "TornadoEnergy_skelDeco"
+        ],
+        "_postFxAttach": "TornadoPostSpawner"
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "ReplicateCreator": 1,
+    "AmbientAnimation": "TornadoA_anim.fbx",
+    "AmbientAnimationRate": 0.5,
+    "MaterialsLowSpec": [
+        "/EE/Materials/Hidden"
+    ],
+    "Health": 500000
+}

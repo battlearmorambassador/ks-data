@@ -1,0 +1,5 @@
+{
+    "PickupSound": "/Keystone/Sounds/Gameplay/Pickups/Generic/GenericHealthPickup",
+    "DestroyAfterCollecting": 1,
+    "BuffType": "/Keystone/Game/Buffs/Common/SyphonHarvest/SyphonHarvestOrbBuff"
+}

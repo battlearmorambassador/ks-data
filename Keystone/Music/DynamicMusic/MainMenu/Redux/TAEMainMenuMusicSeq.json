@@ -1,0 +1,225 @@
+{
+    "TransitionArray": [
+        {
+            "FromState": 0,
+            "ToState": 1,
+            "TransitionSound": "",
+            "CrossFadeInTime": 0.1,
+            "CrossFadeInType": "CFT_LINEAR",
+            "CrossFadeOutTime": 0.5,
+            "CrossFadeOutType": "CFT_LINEAR",
+            "CrossFadeOutCascadeDelay": 0,
+            "CrossFadeOutTrackOrder": []
+        },
+        {
+            "FromState": 1,
+            "ToState": 0,
+            "TransitionSound": "Transitions/TAEMainMenuGongTransition",
+            "CrossFadeInTime": 0.5,
+            "CrossFadeInType": "CFT_LINEAR",
+            "CrossFadeOutTime": 2,
+            "CrossFadeOutType": "CFT_LINEAR",
+            "CrossFadeOutCascadeDelay": 0,
+            "CrossFadeOutTrackOrder": []
+        }
+    ],
+    "DefaultTransition": {
+        "CrossFadeInTime": 0.1,
+        "CrossFadeOutTime": 1
+    },
+    "MusicQueries": [
+        {
+            "PresetName": "TAEMainMenuB",
+            "Sequencer": "",
+            "MultiTrackMusic": "TAEMainMenuB",
+            "MixEffect": "",
+            "FaderPresets": [
+                0
+            ],
+            "RandomizeFaderTime": [
+                30,
+                90
+            ],
+            "Intensity": [
+                0,
+                100
+            ],
+            "AlertedAgents": [
+                0,
+                100
+            ],
+            "LocallyTargetingAgents": [
+                0,
+                100
+            ],
+            "TotalTargetingAgents": [
+                0,
+                100
+            ],
+            "PerformDistanceChecks": 0,
+            "NearbyAgents": [
+                0,
+                100
+            ],
+            "NearbyAllyAgents": [
+                0,
+                100
+            ],
+            "NearbyEnemyPlayers": [
+                0,
+                100
+            ],
+            "NearbyAllyPlayers": [
+                0,
+                100
+            ],
+            "NearnessThreshold": [
+                0,
+                100
+            ],
+            "DistanceToObjective": [
+                0,
+                0
+            ],
+            "ValidTimeInState": [
+                0,
+                0
+            ],
+            "MinReevalDelay": 0,
+            "MinTimePostStateFail": 0,
+            "ChanceToPlay": 1,
+            "ValidPreviousStates": [
+                1
+            ],
+            "VariableLinks": []
+        },
+        {
+            "PresetName": "TAEMainMenu",
+            "Sequencer": "",
+            "MultiTrackMusic": "TAEMainMenu",
+            "MixEffect": "",
+            "FaderPresets": [
+                0
+            ],
+            "RandomizeFaderTime": [
+                30,
+                90
+            ],
+            "Intensity": [
+                0,
+                100
+            ],
+            "AlertedAgents": [
+                0,
+                100
+            ],
+            "LocallyTargetingAgents": [
+                0,
+                100
+            ],
+            "TotalTargetingAgents": [
+                0,
+                100
+            ],
+            "PerformDistanceChecks": 0,
+            "NearbyAgents": [
+                0,
+                100
+            ],
+            "NearbyAllyAgents": [
+                0,
+                100
+            ],
+            "NearbyEnemyPlayers": [
+                0,
+                100
+            ],
+            "NearbyAllyPlayers": [
+                0,
+                100
+            ],
+            "NearnessThreshold": [
+                0,
+                100
+            ],
+            "DistanceToObjective": [
+                0,
+                0
+            ],
+            "ValidTimeInState": [
+                17.85,
+                17.85
+            ],
+            "MinReevalDelay": 0,
+            "MinTimePostStateFail": 17.9,
+            "ChanceToPlay": 1,
+            "ValidPreviousStates": [
+                -1
+            ],
+            "VariableLinks": []
+        },
+        {
+            "PresetName": "TAEMainMenuC",
+            "Sequencer": "",
+            "MultiTrackMusic": "TAEMainMenuC",
+            "MixEffect": "",
+            "FaderPresets": [],
+            "RandomizeFaderTime": [
+                0,
+                0
+            ],
+            "Intensity": [
+                0,
+                100
+            ],
+            "AlertedAgents": [
+                0,
+                100
+            ],
+            "LocallyTargetingAgents": [
+                0,
+                100
+            ],
+            "TotalTargetingAgents": [
+                0,
+                100
+            ],
+            "PerformDistanceChecks": 0,
+            "NearbyAgents": [
+                0,
+                100
+            ],
+            "NearbyAllyAgents": [
+                0,
+                100
+            ],
+            "NearbyEnemyPlayers": [
+                0,
+                100
+            ],
+            "NearbyAllyPlayers": [
+                0,
+                100
+            ],
+            "NearnessThreshold": [
+                0,
+                100
+            ],
+            "DistanceToObjective": [
+                0,
+                0
+            ],
+            "ValidTimeInState": [
+                0,
+                0
+            ],
+            "MinReevalDelay": 0,
+            "MinTimePostStateFail": 0,
+            "ChanceToPlay": 1,
+            "ValidPreviousStates": [
+                0
+            ],
+            "VariableLinks": []
+        }
+    ]
+}

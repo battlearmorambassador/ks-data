@@ -1,0 +1,230 @@
+{
+    "Phrases": {
+        "ON_CAST_ABILITY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastAbilityBRemNautica00780_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastAbilityBRemNautica00790_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastAbilityBRemNautica00800_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastAbilityBRemNautica00810_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastAbilityBRemNautica00820_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastAbilityBRemNautica00830_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastAbilityBRemNautica00840_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastAbilityBRemNautica00850_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastAbilityBNautica00690_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastAbilityBNautica00700_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastAbilityBNautica00710_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastAbilityBNautica00720_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastAbilityBNautica00730_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastAbilityBNautica00740_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastAbilityBNautica00750_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "HeroPowerAbility_SwordfishAbility"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemNautica00870_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemNautica00880_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemNautica00890_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemNautica00900_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemNautica00910_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemNautica00920_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemNautica00930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemNautica00940_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemNautica00950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemNautica00960_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNautica00770_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNautica00780_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNautica00790_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNautica00800_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNautica00810_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNautica00820_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNautica00830_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNautica00840_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNautica00850_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNautica00860_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "HeroPowerAbility_OctopusAbility"
+                }
+            ],
+            "delay": 1
+        },
+        "ON_CHAMPION_SELECT": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica00940_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica00950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica00960_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica00970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica00980_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica00990_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica01000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica01080_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica01090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica01100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica01110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBNautica01120_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ]
+        }
+    }
+}

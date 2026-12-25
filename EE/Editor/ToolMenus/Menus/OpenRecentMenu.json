@@ -1,0 +1,15 @@
+{
+    "Label": "Open Recent...",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdOpenRecent0",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenRecent1",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenRecent2",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenRecent3",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenRecent4",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenRecent5",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenRecent6",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenRecent7",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenRecent8",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenRecent9"
+    ]
+}

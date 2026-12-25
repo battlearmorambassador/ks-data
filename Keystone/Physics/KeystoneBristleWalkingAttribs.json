@@ -1,0 +1,8 @@
+{
+    "CapsuleRadius": 1,
+    "CapsuleHeight": 2.5,
+    "CapsuleCrouchRadius": 1,
+    "MaxSpeed": 7,
+    "CoverWalkSpeed": 2,
+    "CrouchCoverWalkSpeed": 2
+}

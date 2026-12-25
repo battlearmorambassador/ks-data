@@ -1,0 +1,501 @@
+{
+    "BankDefaults": {
+        "MixingGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayer",
+        "MixPriority": "LOW",
+        "Gain": [
+            4,
+            6
+        ],
+        "Pitch": [
+            0.94999999,
+            1.05
+        ]
+    },
+    "Samples": [
+        {
+            "Sample": "BristleStepMetalK.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "BristleStepMetalA.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "BristleStepMetalB.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "BristleStepMetalC.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "BristleStepMetalD.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "BristleStepMetalE.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "BristleStepMetalF.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "BristleStepMetalG.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "BristleStepMetalH.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "BristleStepMetalI.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "BristleStepMetalJ.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        }
+    ],
+    "LocalBank": "BristleStepMetalLocal"
+}

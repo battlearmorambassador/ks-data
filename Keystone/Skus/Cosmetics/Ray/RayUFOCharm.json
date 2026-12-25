@@ -1,0 +1,21 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Ray/Charms/RayUFOCharmUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/RayUFOCharm",
+    "MarketDescription": "/Keystone/Language/Market/RayUFOCharm",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Charms/RayCharmA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Charms/RayCharmASmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 410,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "/Keystone/CardSet/Ray/Character/RayProtoTurret"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Ray/Charms/RayUFOCharmUpgrade",
+        "RayUFOCharm"
+    ]
+}

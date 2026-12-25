@@ -1,0 +1,25 @@
+{
+    "Name": "/Keystone/Language/Characters/WinterWhiteNoise",
+    "Description": "/Keystone/Language/Characters/WinterWhiteNoiseCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/AssaultClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterWhiteNoiseCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/WinterWhiteNoise.png",
+    "CharacterName": "/Keystone/Language/Characters/Winter",
+    "CharacterClassDesc": "/Keystone/Language/Characters/WinterWhiteNoise_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/WinterC_Desc",
+    "Avatar": "/Keystone/CardSet/Winter/Avatar/WinterWhiteNoise",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Winter/Avatar/WinterWhiteNoiseCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Winter/WinterWhiteNoise.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Winter/WinterWhiteNoise.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Winter/WinterWhiteNoise.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Winter/WinterWhiteNoise.png",
+    "Diorama": "/Keystone/Levels/Dioramas/Winter/WinterA.level",
+    "BoardPieceMesh": "",
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Winter/Weapon/OathKeeper/Cosmetics/OathkeeperJungleUpgrade",
+        "/Keystone/CardSet/Winter/Weapon/OathKeeper/Cosmetics/OathkeeperTigerUpgrade",
+        "/Keystone/CardSet/Winter/Weapon/TyphonAlt/Cosmetics/TyphonAltStormtrooperUpgrade",
+        "/Keystone/Weapon/Cosmetics/GenericCharmUpgrade",
+        "/Keystone/CardSet/Winter/Charms/WinterChestCharmUpgrade"
+    ]
+}

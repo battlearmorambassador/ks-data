@@ -1,0 +1,77 @@
+{
+    "MirrorDraw": "MF_CULL_FROM_MIRRORS",
+    "UseOcclusionQuery": 0,
+    "Size": 8,
+    "AspectRatio": 1,
+    "Range": 50,
+    "DepthCue": 0.89999998,
+    "OcclusionAttenExponent": 0.1,
+    "OcclusionUsesVelocity": 0,
+    "FlareBoundsExpansion": 1.727031,
+    "TileCount": 16,
+    "Tile": 15,
+    "Tint": [
+        34,
+        116,
+        116,
+        255
+    ],
+    "ScreenAspect": 0.85000002,
+    "GridX": 6,
+    "GridY": 6,
+    "AttenByParentDissolve": 0,
+    "FlareParams": [
+        {
+            "GridX": 6,
+            "GridY": 0,
+            "GridSizeX": 2,
+            "GridSizeY": 2,
+            "Tile": 0,
+            "Distance": 0,
+            "Size": 8,
+            "Aspect": 1,
+            "Tint": [
+                98,
+                222,
+                222,
+                255
+            ],
+            "Brightness": 1,
+            "Rotating": 0,
+            "Orientation": 0,
+            "SpinRate": 0,
+            "CenteringScale": 1,
+            "CenteringFade": 1,
+            "AxisConstraint": "AC_NONE",
+            "LensDirt": 0,
+            "LensDirtX": 0,
+            "LensDirtY": 0
+        },
+        {
+            "GridX": 4,
+            "GridY": 0,
+            "GridSizeX": 2,
+            "GridSizeY": 2,
+            "Tile": 0,
+            "Distance": 0,
+            "Size": 5,
+            "Aspect": 0.25,
+            "Tint": [
+                95,
+                243,
+                247,
+                255
+            ],
+            "Brightness": 0.60000002,
+            "Rotating": 0,
+            "Orientation": 0,
+            "SpinRate": 0,
+            "CenteringScale": 1,
+            "CenteringFade": 1,
+            "AxisConstraint": "AC_NONE",
+            "LensDirt": 0,
+            "LensDirtX": 0,
+            "LensDirtY": 0
+        }
+    ]
+}

@@ -1,0 +1,145 @@
+{
+    "Mesh": "Swordfish_skel.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Fx/Characters/Nautica/Abilities/Swordfish/SwordfishOMat"
+    ],
+    "UseParentVisibility": 0,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/Nautica/NauticaSwordFishActivateSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SwordfishDamageTrigger",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SwordfishTriggerVolume",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.5,
+                0
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Nautica/PuddleDynaDecalProj",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/Swordfish.lua",
+        "Function": "BeginThrowState",
+        "_lifespan": 8,
+        "_groundMoveSpeedFactor": 1,
+        "_swimAnimation": "",
+        "_swimAnimationSpeed": 1,
+        "_swimEffect": "/Keystone/Fx/Characters/Nautica/Abilities/Swordfish/SwordFishSwim",
+        "_swimLoopSoundRes": "/Keystone/Sounds/Powers/Nautica/NauticaSwordFishSwimLoop",
+        "_destroyEffect": "/Keystone/Fx/Characters/Nautica/Abilities/Swordfish/SwordFishExplode",
+        "_hitGroundEffect": "/Keystone/Fx/Characters/Nautica/Abilities/Swordfish/SwordFishGroundHit",
+        "_hitGroundEffectVelocity": -8,
+        "_oscillationFrequency": 4,
+        "_oscillationOffset": 0,
+        "_oscillationAngle": 8
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "AmbientAnimation": "Idle_anim.fbx"
+}

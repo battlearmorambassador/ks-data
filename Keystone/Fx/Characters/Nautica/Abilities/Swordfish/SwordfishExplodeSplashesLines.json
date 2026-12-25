@@ -1,0 +1,107 @@
+{
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        0.5,
+        0.60000002
+    ],
+    "Size": [
+        3,
+        4
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 0.95999998
+        },
+        {
+            "Value": 0.98000002
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "Aspect": [
+        0.029999999,
+        0.2
+    ],
+    "InitialCount": [
+        5,
+        5
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeAFlowMapped",
+    "ColorMin": [
+        111,
+        91,
+        248,
+        255
+    ],
+    "ColorMax": [
+        107,
+        118,
+        237,
+        255
+    ],
+    "ColorKeys": [
+        [
+            229,
+            220,
+            255,
+            255
+        ],
+        [
+            50,
+            0,
+            147,
+            255
+        ],
+        [
+            13,
+            0,
+            36,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Pivot": [
+        0,
+        1,
+        0
+    ],
+    "FadeInOut": [
+        0.1,
+        0.30000001
+    ],
+    "EyeFadeDist": 0.5,
+    "ParticleMeshes": [
+        "/Keystone/Fx/Water/SplashOmni.fbx"
+    ],
+    "MeshUsesColor": 1,
+    "MeshUsesDissolve": 1,
+    "Nozzle": "SPHERE",
+    "NozzleBox": [
+        0.30000001,
+        0.30000001,
+        0.30000001
+    ],
+    "FlowVelocity": [
+        1,
+        24,
+        1
+    ],
+    "FlowVelocityEndLife": [
+        0,
+        -40,
+        0
+    ]
+}

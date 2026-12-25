@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_DROP_IN_THE_OCEAN",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_DROP_IN_THE_OCEAN",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaPowerUps.png",
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Nautica/NauticaDropInTheOceanActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "PersistsAfterDeath": 0,
+    "FixedRespawnTime": 1.5
+}

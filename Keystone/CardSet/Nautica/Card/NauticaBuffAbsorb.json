@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/BUFF_ABSORB",
+    "Description": "/Keystone/Language/CardsNautica/BUFF_ABSORB_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/BUFF_ABSORB_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaBuffsCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/Absorb/AbsorbScriptBuff",
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdHealing"
+}

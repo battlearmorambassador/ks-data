@@ -1,0 +1,58 @@
+{
+    "UseParentVisibility": 0,
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/NauticaEffects.lua",
+        "Function": "SetWorldPos",
+        "_Delay": 0,
+        "_TimeLength": 1,
+        "_HeightMin": 0.1,
+        "_HeightMax": 1,
+        "_SpreadMin": 0.1,
+        "_SpreadMax": 1,
+        "_PeakTimeRatio": 0.60000002,
+        "_DissolveIn": 0
+    },
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "TridentHiddenDamageBeam",
+    "Tint": [
+        0,
+        0,
+        0,
+        255
+    ],
+    "TexturePanRateV": -3,
+    "TextureScaleV": 0.003,
+    "NumPlanes": 2,
+    "Radius": 0.40000001,
+    "RadiusTaper": 0,
+    "RadiusTaperDist": 2,
+    "SectionLength": 0.050000001,
+    "SectionRotationMax": 90,
+    "MaxSections": 256,
+    "WaveTaperDistance": 0.80000001,
+    "WaveTaperExponent": 2,
+    "MaxLength": 15,
+    "GrowthRate": 8,
+    "RetractRate": 8,
+    "DoPostUpdate": 1,
+    "FollowPlayerAutoChild": {
+        "Type": "/Keystone/Sounds/Weapons/Nautica/Trident/3D/NauticaTridentDamageBeamLoop3DSeq"
+    },
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 0.1,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsAmplitude": 1,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

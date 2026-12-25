@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_VENGEFUL_RESURGENCE",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_VENGEFUL_RESURGENCE_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_VENGEFUL_RESURGENCE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "LegendaryRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaPowerUpCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Niia/Buff/VengefulResurgence/VengefulResurgenceScriptBuff",
+    "CooldownEventsRequired": 0
+}

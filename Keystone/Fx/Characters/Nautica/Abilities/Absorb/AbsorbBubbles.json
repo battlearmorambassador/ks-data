@@ -1,0 +1,78 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 4
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.60000002
+    ],
+    "Size": [
+        0.0099999998,
+        0.029999999
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1.6
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "SpewCount": [
+        20,
+        20
+    ],
+    "Material": "/Keystone/Fx/Characters/Nautica/NauticaBubblesPMat",
+    "ColorMin": [
+        66,
+        237,
+        255,
+        0
+    ],
+    "ColorMax": [
+        41,
+        235,
+        255,
+        0
+    ],
+    "FadeInOut": [
+        0.1,
+        0.30000001
+    ],
+    "Nozzle": "SHELL",
+    "NozzleSize": 0.60000002,
+    "SkeletalBoneMask": [
+        "GAME_C1_SPINE3"
+    ],
+    "InvertSkeletalMask": 1,
+    "Speed": [
+        -2,
+        -1
+    ],
+    "Drag": 2
+}

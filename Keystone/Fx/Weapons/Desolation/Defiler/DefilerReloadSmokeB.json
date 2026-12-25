@@ -1,0 +1,49 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1,
+        1.6
+    ],
+    "Size": [
+        0.40000001,
+        0.5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.40000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "InitialCount": [
+        2,
+        3
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeAFlowMapped",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        78,
+        77,
+        74,
+        120
+    ],
+    "ColorMax": [
+        107,
+        103,
+        100,
+        128
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.2
+    ],
+    "NozzleDev": 0.2,
+    "Speed": [
+        0.5,
+        1
+    ],
+    "Drag": 3
+}

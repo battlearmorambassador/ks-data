@@ -1,0 +1,19 @@
+{
+    "Name": "/Keystone/Language/Abilities/BristleAbilityRegen",
+    "Description": "/Keystone/Language/Abilities/BristleAbilityRegen",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "Duration": 2.5,
+    "BuffElements": [
+        "AbilityRegenHealthRegenBuff",
+        "AbilityRegenSpeedDeBuff"
+    ],
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleRegenerativeRootsDeactivate"
+    },
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleRegenerativeRootsActivate"
+    },
+    "PersistsAfterDeath": 0,
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/Abilities/RegenAttachFP",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/Abilities/RegenAttachTP"
+}

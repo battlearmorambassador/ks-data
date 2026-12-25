@@ -1,0 +1,8 @@
+{
+    "RadioGroup": "Transform Coordinate Mode",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled",
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectTransformModeEnabled"
+    ],
+    "Index": 3183328701
+}

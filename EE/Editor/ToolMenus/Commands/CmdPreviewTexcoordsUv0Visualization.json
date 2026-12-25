@@ -1,0 +1,5 @@
+{
+    "Label": "UV0 (Diffuse)",
+    "RadioGroup": "PreviewWindowVisualization",
+    "Visualization": "TEXCOORDS_UV_0"
+}

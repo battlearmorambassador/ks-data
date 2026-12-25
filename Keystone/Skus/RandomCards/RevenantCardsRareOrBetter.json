@@ -1,0 +1,11 @@
+{
+    "CardList": "/Keystone/Skus/ItemLists/RevenantNoStarterCardList",
+    "RarityRelativeProbability[RareRarity]": 86,
+    "RarityRelativeProbability[LegendaryRarity]": 14,
+    "RarityRelativeProbabilities": [
+        0,
+        0,
+        86,
+        14
+    ]
+}

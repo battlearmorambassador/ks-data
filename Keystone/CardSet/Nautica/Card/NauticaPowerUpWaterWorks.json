@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/BUFF_WATER_WORKS",
+    "Description": "/Keystone/Language/CardsNautica/BUFF_WATER_WORKS_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/BUFF_WATER_WORKS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaPowerUpsCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/WaterWorks/WaterWorksScriptBuff",
+    "CooldownEventsRequired": 0
+}

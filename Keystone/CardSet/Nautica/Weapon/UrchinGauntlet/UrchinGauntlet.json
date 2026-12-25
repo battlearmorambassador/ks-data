@@ -1,0 +1,630 @@
+{
+    "PickUpMesh": "/Keystone/CardSet/Revenant/Weapon/Dentist/Dentist.fbx",
+    "InventorySlot": "SLOT_2",
+    "FIRST_PERSON_ATTACHMENT": {
+        "MAIN_HAND": {
+            "BoneName": "GAME_R1_WEAPON1",
+            "Type": "UrchinGauntletAttachmentEx"
+        }
+    },
+    "THIRD_PERSON_ATTACHMENT": {
+        "MAIN_HAND": {
+            "LocalPosition": [
+                0,
+                -0.016000001,
+                0.0080000004
+            ],
+            "LocalRotation": [
+                0.017452,
+                0,
+                0,
+                0.99984801
+            ],
+            "BoneName": "GAME_R1_WEAPON1",
+            "Type": "UrchinGauntletAttachmentEx3P"
+        }
+    },
+    "GripType": "MELEE_ONE_HAND",
+    "SubGripType": "RAYGUN",
+    "AmmoAmount": 16,
+    "LocalizeTag": "/Keystone/Language/CardsNautica/PICKUP_URCHIN_GAUNTLET",
+    "LocalizeDescTag": "/Keystone/Language/CardsNautica/PICKUP_URCHIN_GAUNTLET_DESC",
+    "IconTexture": "/Keystone/Menus/Graphics/Icons/KillMethods/Nautica/UrchinGauntlet.png",
+    "AimLocalPosition": [
+        0.001,
+        -0.0115,
+        0.096000001
+    ],
+    "AimLocalRotation": [
+        0,
+        2.45,
+        0
+    ],
+    "GripPositionOffset": [
+        -0.059999999,
+        -0.085000001,
+        0.18000001
+    ],
+    "GripRotationOffset": [
+        0.13302299,
+        0.75440598,
+        -0.63302201,
+        0.11162
+    ],
+    "ZoomLevels": [
+        {
+            "OverrideCameraShake": 0,
+            "zoomShake": {
+                "ShakeFactorPos": 0.039999999,
+                "ShakeFactorRot": [
+                    0.079999998,
+                    0.079999998,
+                    0.079999998
+                ],
+                "ShakeSpeed": 2,
+                "ShakeAmbient": 0,
+                "ShakeDampening": 1.5,
+                "SwaySpeed": 1,
+                "SwayAmplitude": 0.1
+            },
+            "aimFOVMultiplier": 1.4,
+            "Upgrades": []
+        }
+    ],
+    "DM_AIM": {
+        "focalWeaponNearPlane": 0.094999999,
+        "focalWeaponNearDepth": 0.0089999996,
+        "focalNearPlane": 0
+    },
+    "Behaviors": [
+        {
+            "fire:Type": "/Keystone/Game/KeystoneProjectileFireBehavior",
+            "fire:KeystoneProjectileFireBehavior": {
+                "DrawAttack": 0,
+                "DrawAttackTime": 5,
+                "AiUsageInfo": {
+                    "preferences": {
+                        "setAimTarget": 1,
+                        "setAimSource": 1,
+                        "ignoreNonVisible": 0,
+                        "shootAtCover": 1,
+                        "controlReload": 1,
+                        "allowFireWhileBlocking": 0,
+                        "reloadThreshold": 0,
+                        "controlAim": 0,
+                        "continuousAim": 0,
+                        "minimumAimMask": 0.89999998,
+                        "ShootOnStaggerProbability": 0.1,
+                        "StaggerTimeOut": 1,
+                        "minAngleToTurn": 0,
+                        "onlyFireWithinRangeMultiplier": 0,
+                        "aimAtPart": "TORSO",
+                        "firingPreferences": {
+                            "firingType": "FT_NORMAL",
+                            "burstTime": [
+                                0,
+                                0
+                            ],
+                            "burstPauseTime": [
+                                0,
+                                0
+                            ],
+                            "chargeTime": [
+                                0,
+                                0
+                            ],
+                            "fireRate": [
+                                0,
+                                0
+                            ]
+                        }
+                    },
+                    "aimError": [
+                        4,
+                        10
+                    ],
+                    "aimGraph": "",
+                    "desiredAttackState": "AS_SHORT_RANGE",
+                    "attackWeight": 1,
+                    "desiredAttackRange": [
+                        5,
+                        25
+                    ]
+                },
+                "IgnoreFireIterations": 0,
+                "IsSilenced": 0,
+                "DamageHandlerType": "",
+                "HIP_FIRE_ACCURACY:Type": "/EE/Types/Game/WeaponAccuracyInfo",
+                "HIP_FIRE_ACCURACY:WeaponAccuracyInfo": {
+                    "Spread": {
+                        "SHOOTING": {
+                            "range": [
+                                4,
+                                4
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "MOVEMENT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "ROTATION": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "CHARGE_AMOUNT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "recoveryRate": 1,
+                        "recoveryDelay": 1,
+                        "viewMovementSpreadMinInput": 0.2,
+                        "viewRotationSpreadMinSpeed": 1
+                    }
+                },
+                "AIMED_ACCURACY:Type": "/EE/Types/Game/WeaponAccuracyInfo",
+                "AIMED_ACCURACY:WeaponAccuracyInfo": {
+                    "Spread": {
+                        "SHOOTING": {
+                            "range": [
+                                4,
+                                4
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "MOVEMENT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "ROTATION": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "CHARGE_AMOUNT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "recoveryRate": 1,
+                        "recoveryDelay": 1,
+                        "viewMovementSpreadMinInput": 0.2,
+                        "viewRotationSpreadMinSpeed": 1
+                    }
+                },
+                "HIP_CAMERA_RECOIL": {
+                    "EnableRotation": 1,
+                    "TeleportLateralKicks": 0,
+                    "TeleportLateralKickRange": [
+                        -10,
+                        10
+                    ],
+                    "KickRotationX": [
+                        0,
+                        0
+                    ],
+                    "KickRotationY": [
+                        0,
+                        0
+                    ],
+                    "KickRotationZ": [
+                        0,
+                        0
+                    ],
+                    "RotationViewKickOverrides": [],
+                    "AutoRecovery": 0,
+                    "RotationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:RotationCentreAccel": 200,
+                    "Pre-recovery:RotationCentreAccelScaled": 0.25,
+                    "Pre-recovery:RotationFrictionByAxis": [
+                        2,
+                        2,
+                        2
+                    ],
+                    "Recovery:RotationCentreAccelRecovery": 700,
+                    "Recovery:RotationCentreAccelScaledRecovery": 0.25,
+                    "Recovery:RotationCentreFriction": 50,
+                    "EnableTranslation": 1,
+                    "KickTranslationX": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationY": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationZ": [
+                        0,
+                        0
+                    ],
+                    "TranslationViewKickOverrides": [],
+                    "TranslationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:TranslationCentreAccel": 200,
+                    "Pre-recovery:TranslationCentreAccelScaled": 0.25,
+                    "Pre-recovery:TranslationFriction": 2,
+                    "Recovery:TranslationCentreAccelRecovery": 700,
+                    "Recovery:TranslationCentreFriction": 50,
+                    "JerkPerShot": 0.079999998,
+                    "FOVJerk": 0.079999998
+                },
+                "AIMED_CAMERA_RECOIL": {
+                    "EnableRotation": 1,
+                    "TeleportLateralKicks": 0,
+                    "TeleportLateralKickRange": [
+                        -10,
+                        10
+                    ],
+                    "KickRotationX": [
+                        0,
+                        0
+                    ],
+                    "KickRotationY": [
+                        0,
+                        0
+                    ],
+                    "KickRotationZ": [
+                        0,
+                        0
+                    ],
+                    "RotationViewKickOverrides": [],
+                    "AutoRecovery": 0,
+                    "RotationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:RotationCentreAccel": 200,
+                    "Pre-recovery:RotationCentreAccelScaled": 0.25,
+                    "Pre-recovery:RotationFrictionByAxis": [
+                        2,
+                        2,
+                        2
+                    ],
+                    "Recovery:RotationCentreAccelRecovery": 700,
+                    "Recovery:RotationCentreAccelScaledRecovery": 0.25,
+                    "Recovery:RotationCentreFriction": 50,
+                    "EnableTranslation": 1,
+                    "KickTranslationX": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationY": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationZ": [
+                        0,
+                        0
+                    ],
+                    "TranslationViewKickOverrides": [],
+                    "TranslationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:TranslationCentreAccel": 200,
+                    "Pre-recovery:TranslationCentreAccelScaled": 0.25,
+                    "Pre-recovery:TranslationFriction": 2,
+                    "Recovery:TranslationCentreAccelRecovery": 700,
+                    "Recovery:TranslationCentreFriction": 50,
+                    "JerkPerShot": 0.079999998,
+                    "FOVJerk": 0.079999998
+                },
+                "spreadUniform": 1,
+                "SpreadCalculation": "ADDITIVE_SPREAD_CALCULATION",
+                "fireIterations": 10,
+                "ammoRequirement": 1,
+                "ScaleAmmoRequirement": 0,
+                "RoundUpAmmoConsumption": 0,
+                "AmmoConsumptionDivisor": 0,
+                "ammoType": "/Keystone/Weapons/KeystoneAmmoPowerWeapon",
+                "aimMode": "AIM_MODE_IRON_SIGHTS",
+                "AimIgnoresProjectile": 0,
+                "projectileType": "UrchinGauntletProjectile",
+                "AimIgnoresChargedProjectile": 0,
+                "chargedProjectileType": "UrchinGauntletProjectile",
+                "UseCameraPosition": 0,
+                "useWeaponAttachmentLaunchPos": 0,
+                "useProjectileLaunchBone": 0,
+                "usePrevResults": 0,
+                "projectileLaunchBone": "GAME_R1_WEAPON1",
+                "projectileLaunchOffset": [
+                    0,
+                    0,
+                    0
+                ],
+                "projectileLaunchDirectionOffset": [
+                    0,
+                    0,
+                    0
+                ],
+                "projectileImpulse": [
+                    0,
+                    0
+                ],
+                "projectileUpImpulse": [
+                    0,
+                    0
+                ],
+                "projectileTorque": [
+                    0,
+                    0,
+                    0
+                ],
+                "chargeRotation": [
+                    0,
+                    0
+                ],
+                "playerDamageMultiplier": 1,
+                "projectileSequenceList": [],
+                "chargedProjectileSequenceList": [],
+                "advanceProjectileSequenceOnFire": 1,
+                "calculateLobAngle": 0,
+                "lobVerticalOffset": 0,
+                "horizontalDeviationAngle": 0,
+                "OwnProjectiles": 0,
+                "AlwaysUseAimEndPoint": 0,
+                "ApplyWeaponMaterialsToProjectile": 0,
+                "ApplyFlightSpeedToLaunchImpulse": 0,
+                "MultishotAmmoSpread": 0,
+                "ChargedProjectileMinSpeed": -1,
+                "ChargedProjectileMaxSpeed": -1,
+                "UseSpawnedExternalEntitiesForLaunchPos": 0,
+                "UseFanSpread": 0,
+                "StartAngle": 0,
+                "EndAngle": 45,
+                "SpreadRotationOffset": 0,
+                "DrawGrenadeArc": 0,
+                "DrawGrenadeArcAimMode": "HIP_AND_AIM",
+                "FudgeAngle": 0,
+                "MetersPerRay": 0.5,
+                "MaxRays": 0,
+                "ArcEffectType": "",
+                "ArcEndEffectType": "",
+                "SplineSpeed": 1,
+                "SplineDrawType": "",
+                "AttenuateForCharge": 0,
+                "UseAmmo": 1,
+                "ConsumeRemainingClip": 0,
+                "AttenuateSpreadForCharge": 0,
+                "MinChargeSpreadAtten": 1,
+                "MaxChargeSpreadAtten": 1,
+                "OverridePunctureDepthForCharge": 0,
+                "MinChargePunctureDepth": 0,
+                "MaxChargePunctureDepth": 1,
+                "SpreadExtraProjectiles": 0,
+                "AttenuateFireIterationsForCharge": 0,
+                "UseWeaponBoneAsTrajectory": 0
+            },
+            "impact:Type": "/EE/Types/Game/WeaponImpactBehavior",
+            "impact:WeaponImpactBehavior": {
+                "AttackData": {
+                    "Type": "DT_IMPACT",
+                    "Amount": 5,
+                    "ProcChance": 0,
+                    "ForcedProcs": [],
+                    "ForcedDeathProcs": [],
+                    "HitType": "DHT_NONE",
+                    "ProcExtraTime": 0
+                },
+                "PvpForcedProcs": [],
+                "PvpForcedDeathProcs": [],
+                "DamageUpgradeTypes": [
+                    "WEAPON_DAMAGE_AMOUNT"
+                ],
+                "damageFallOff": [
+                    20,
+                    20
+                ],
+                "damageFallOffMinDamage": 0,
+                "PlayerDamageMultiplier": 1,
+                "PvpDamageMultiplier": 1,
+                "PlayerScaleDamageMultiplierByMissionLevel": 0,
+                "UltimatePointsAmount": 0,
+                "GrantUltimatePoints": "DAMAGE_AND_HEAL",
+                "XPAmount": 0,
+                "GrantXP": "DAMAGE_AND_HEAL",
+                "instantImpulse": 250,
+                "additionalForce": [
+                    0,
+                    0,
+                    0
+                ],
+                "impulseFallOff": [
+                    10,
+                    1000
+                ],
+                "minImpulseFallOff": 1,
+                "applyPushVelocity": 0,
+                "pushMagnitude": [
+                    0.5,
+                    1
+                ],
+                "pushMagnitudeFallOff": [
+                    10,
+                    100
+                ],
+                "OverridePushAngle": 0,
+                "PushAngle": [
+                    0,
+                    90
+                ],
+                "hitEffect": "/Keystone/Fx/HitEffects/UnthrottledBulletHitEffect",
+                "hitEffectAlt": "",
+                "HealingAmount": 0,
+                "HealingTypes": [],
+                "HealingHealthTypes": [
+                    "HealthBiological",
+                    "HealthArmor",
+                    "HealthShield"
+                ],
+                "AltEffectHands": [],
+                "ragdollChance": 0,
+                "criticalHitChance": 0,
+                "criticalHitDamageMultiplier": 2,
+                "ConsumeAmmoWhenDamageDealt": 0,
+                "AmmoConsumedWhenHitVulnerableTarget": 0,
+                "AmmoConsumedWhenHitInvulnerableTarget": 0,
+                "UseDeltaModifierOnAmmoConsumed": 1,
+                "HealOwnerWhenDamageDealt": 0,
+                "HealOwnerWhenHitVulnerableTarget": 0,
+                "HealOwnerWhenHitInvulnerableTarget": 0,
+                "BuffsToApply": [
+                    "/Keystone/CardSet/Nautica/Buff/PoisonedWaters/PoisonedWatersHealthBuff"
+                ],
+                "cameraImpactStrength": [
+                    0,
+                    0
+                ],
+                "cameraImpactDisplaceTime": [
+                    0,
+                    0
+                ],
+                "cameraImpactRecoveryTime": [
+                    0,
+                    0
+                ],
+                "cameraImpactOffset": [
+                    0,
+                    0
+                ],
+                "fpCameraImpactStrength": [
+                    1.2,
+                    1.2
+                ],
+                "fpCameraImpactDisplaceTime": [
+                    0.02,
+                    0.02
+                ],
+                "fpCameraImpactRecoveryTime": [
+                    0.15000001,
+                    0.2
+                ],
+                "fpCameraImpactOffset": [
+                    0.15000001,
+                    0.30000001
+                ],
+                "UseNextShotDamageBonus": 1
+            },
+            "state:Type": "/Keystone/Game/KeystoneAutomaticShotgunStateBehavior",
+            "state:KeystoneAutomaticShotgunStateBehavior": {
+                "DamageDesc": "/Keystone/DamageDesc/Nautica/UrchinGauntletDamageDesc",
+                "reloadTime": 2,
+                "ModeSwitchTime": 1,
+                "fireRate": 60,
+                "autoReloadEmptyTime": 0,
+                "AmmoTakenPerReload": -1,
+                "DoPreFire": 0,
+                "EnableReloadEmpty": 0,
+                "AnimWeaponType": "WEAPONTYPE_NORMAL",
+                "CanFireWhileRunning": 0,
+                "UseReloadTimeBetweenShots": 0,
+                "WaitForFireAnimEvent": 0,
+                "OnlyGiveAmmoOnReloadCompleteEvent": 0,
+                "IsAlternateFire": 0,
+                "LocTag": "",
+                "BehaviorTag": "",
+                "TrackProjectiles": 0,
+                "MaxNumProjectiles": 0,
+                "PvpMaxNumProjectiles": 0,
+                "CooldownMaxTime": 0,
+                "OverheatMaxHeat": 0,
+                "OverheatTime": 0,
+                "OverheatHeatGainedOnFire": 0,
+                "OverheatCooldownModifier": 1,
+                "AmmoOverheatSound": "",
+                "OverheatSoundResetThreshold": 10,
+                "AllowReloadWhileRunning": 0,
+                "AllowModeSwitchWhileRunning": 0,
+                "AllowReloadResume": 0,
+                "ReloadType": "ONCE",
+                "ReloadLoopingStartTime": 0.5,
+                "ReloadLoopingLoopTime": 0.5,
+                "ReloadLoopingEndTime": 0.5,
+                "ClipIsBattery": 0,
+                "BatteryRegenDelay": 1,
+                "BatteryRegenTime": 0.2,
+                "BatteryAimingRegenModifier": 1,
+                "BatteryOverheatOnEmpty": 0,
+                "AmmoRegeneratedAnimEvent": "",
+                "SpawnExternalEntityOnAmmoChange": 0,
+                "CanAim": 1,
+                "RefillAmmoWhenNotUsed": 1,
+                "SpawnExternalEntityType": "",
+                "QueueFiring": 0,
+                "QueueDelay": 0.1,
+                "ContinuousFireRateAtten": [
+                    1,
+                    1
+                ],
+                "ContinuousMaxShots": 0,
+                "Overspin": 0,
+                "SpindownTime": 0,
+                "SpinUpTime": 0,
+                "LowAmmoAmount": -1,
+                "OverrideEarlyOutReloadDelayTime": 0.5,
+                "OverrideEarlyOutPlayingAnimation": "",
+                "OverrideEarlyOutAnimationTargetBlendAlpha": 0.69999999
+            }
+        }
+    ],
+    "InfiniteClipSizeForNpcs": 1,
+    "AmmoCapacity": 16,
+    "AmmoClipSize": 16,
+    "UIReticuleAim": 0,
+    "Custom Animations": {
+        "WS_RELOAD_LOOP": "/Keystone/Animations/FirstPerson/TwoHanded/Defiler/ReloadLoop_anim.fbx",
+        "WS_RELOAD_END": "/Keystone/Animations/FirstPerson/TwoHanded/Defiler/ReloadEnd_anim.fbx"
+    },
+    "ReticleSlots": [
+        "/Keystone/Game/Reticles/ShotgunReticle"
+    ],
+    "MaxInventoryAmmo": 0,
+    "AltFireClipSize": 1,
+    "HolsterCategory": "SHOTGUN",
+    "HolsterPosOffset": [
+        -0.1,
+        0,
+        -0.1
+    ],
+    "HolsterRotOffset": [
+        -0.172987,
+        -0.015134,
+        -0.085832,
+        0.98106003
+    ],
+    "FPWeaponSubTree": "/Keystone/AnimTree/KeystoneFPLightningHandSubTree.animtree",
+    "ThirdPersonWeaponSubTree": "/Keystone/AnimTree/Keystone3PShotgunSubTree.animtree",
+    "EnergyColor": [
+        233,
+        143,
+        26,
+        230
+    ],
+    "DeathType": "HEAVY",
+    "WeaponGraphic": "/Keystone/Menus/Graphics/Icons/KillMethods/Nautica/UrchinGauntlet.png",
+    "AltFireWeaponGraphic": "/Keystone/Menus/Graphics/Icons/Weapons/DesoDefilerAssaultRifle.png",
+    "Custom Third Person Animations": {
+        "WS_RELOAD": "/Lotus/Animations/Tenno/Movement/Revenant/Shotgun/ReloadDefilerStart_anim.fbx",
+        "WS_RELOAD_LOOP": "/Lotus/Animations/Tenno/Movement/Revenant/Shotgun/ReloadDefiler_anim.fbx",
+        "WS_RELOAD_END": "/Lotus/Animations/Tenno/Movement/Revenant/Shotgun/ReloadDefilerEnd_anim.fbx"
+    },
+    "AltFireLocalizeTag": "/Keystone/Language/Weapons/ShrapnelBlast",
+    "AltFireLocalizeDescTag": "/Keystone/Language/Weapons/ShrapnelBlastDesc"
+}

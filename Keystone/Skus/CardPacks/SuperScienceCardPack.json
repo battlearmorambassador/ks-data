@@ -1,0 +1,16 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/SuperScienceCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/SuperScienceCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NoFocusSuperScienceCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NoFocusSuperScienceCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/SuperScienceCardsUnCommonOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionSuperScienceCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionSuperScienceCardPack_Desc",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/CardPacks/PackOneSmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 320
+}

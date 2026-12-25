@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/BUFF_WATER_WORKS",
+    "Description": "/Keystone/Language/CardsNautica/BUFF_WATER_WORKS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaPowerUps.png",
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Nautica/NauticaWaterworksPuddleActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "HealthPerSecond": 2,
+    "TimerTickRate": 0.1
+}

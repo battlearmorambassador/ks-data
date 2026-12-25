@@ -1,0 +1,6 @@
+{
+    "MaxResolution": "MR_2048",
+    "EnableStreaming": 0,
+    "Filter": "BILINEAR_ANISOTROPIC",
+    "Clamp": "CLAMP"
+}

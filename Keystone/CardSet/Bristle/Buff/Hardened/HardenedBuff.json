@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_HARDENED",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_HARDENED",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericPowerUps.png",
+    "Duration": 0,
+    "BuffElements": [
+        "HardenedShieldBuff"
+    ],
+    "StackMax": 100,
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Bristle/Card/PowerUpHardened"
+}

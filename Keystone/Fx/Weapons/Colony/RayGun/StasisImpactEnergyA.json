@@ -1,0 +1,54 @@
+{
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.40000001,
+        0.60000002
+    ],
+    "Size": [
+        0.55000001,
+        0.75
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "InitialCount": [
+        12,
+        12
+    ],
+    "Material": "StasisEnergyMat",
+    "ColorMin": [
+        241,
+        90,
+        31,
+        255
+    ],
+    "ColorMax": [
+        190,
+        57,
+        30,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.2
+    ],
+    "NozzleDev": 1,
+    "NozzleBox": [
+        0.5,
+        0,
+        0.5
+    ],
+    "Speed": [
+        1,
+        4
+    ],
+    "Drag": 4
+}

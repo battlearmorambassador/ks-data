@@ -1,0 +1,30 @@
+{
+    "Label": "Tools",
+    "Icon": "/EE/Editor/Darkitect/Icons/SideToolbarBackground.ico",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdCopyAndRedirect",
+        "/EE/Editor/ToolMenus/Commands/CmdCollapseParentType",
+        "/EE/Editor/ToolMenus/Commands/CmdBatchMoveFromClipboard",
+        "/EE/Editor/ToolMenus/Commands/CmdBatchDeleteFromClipboard",
+        "/EE/Editor/ToolMenus/Commands/CmdShowDependencyGraphContext",
+        "/EE/Editor/ToolMenus/Commands/CmdAddToSoundBank",
+        "/EE/Editor/ToolMenus/Commands/CmdMakeSoundBank",
+        "/EE/Editor/ToolMenus/Commands/CmdMakeMaterial",
+        "/EE/Editor/ToolMenus/Commands/CmdMakeIndividualSoundBanks",
+        "/EE/Editor/ToolMenus/Commands/CmdMakeIndividualSoundSequencers",
+        "/EE/Editor/ToolMenus/Commands/CmdMakeDecorationTemplate",
+        "/EE/Editor/ToolMenus/Commands/CmdMakeMirroredAnimation",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdAdjustEventDeltas",
+        "/EE/Editor/ToolMenus/Commands/CmdMakeOcclusionMap",
+        "/EE/Types/ScriptCommands/CmdGraphVizScript",
+        "/EE/Editor/ToolMenus/Commands/CmdAddToVoiceBox",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdCopySelectionSet",
+        "/EE/Editor/ToolMenus/Commands/CmdPasteSelectionSet",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdSelectLocalDependencies",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleDebugMode"
+    ]
+}

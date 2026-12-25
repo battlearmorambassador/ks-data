@@ -1,0 +1,6 @@
+{
+    "Label": "Show History",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndExactSelectionCountOne"
+    ]
+}

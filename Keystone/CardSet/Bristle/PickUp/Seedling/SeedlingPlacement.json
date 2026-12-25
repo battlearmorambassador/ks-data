@@ -1,0 +1,16 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "Mesh": "/Keystone/CardSet/Bristle/Weapon/SpearSeed/SpearSeed_skel.fbx",
+    "PhysicsBehavior": "",
+    "LandingCollisionVolume": [
+        1.5,
+        2,
+        1.5
+    ],
+    "LandingCollisionOffset": [
+        0,
+        0.80000001,
+        0
+    ],
+    "VerticalOffset": -0.30000001
+}

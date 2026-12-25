@@ -1,0 +1,14 @@
+{
+    "DisplayRange": [
+        10,
+        5000
+    ],
+    "Icon": "/Keystone/Menus/Graphics/Icons/Markers/KeystoneIcon.png",
+    "MarkerType": "MMMT_MOD_ALIVE",
+    "DefaultFriendlyLoc": "/Keystone/Language/Gameplay/Defend",
+    "DefaultHostileLoc": "/Keystone/Language/Gameplay/Attack",
+    "DefaultNeutralLoc": "/Keystone/Language/Gameplay/Capturing",
+    "UpdatedFriendlyLoc": "/Keystone/Language/Gameplay/Contested",
+    "UpdatedHostileLoc": "/Keystone/Language/Gameplay/Contested",
+    "UpdatedNeutralLoc": "/Keystone/Language/Gameplay/Contested"
+}

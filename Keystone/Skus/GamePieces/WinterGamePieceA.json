@@ -1,0 +1,21 @@
+{
+    "MarketName": "/Keystone/Language/Market/GamePieceUpgrade",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceWinterBronze.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/WinterBronzeSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceWinterBronze",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+    "RequisiteGamePieceLevel": 0,
+    "GameCredits": 300,
+    "ShouldDisplayItems": 0,
+    "AutoConsume": 1,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+        "/Keystone/CardSet/Winter/Character/WinterRaidBeacon",
+        "/Keystone/CardSet/Winter/Character/WinterWhiteNoise"
+    ]
+}

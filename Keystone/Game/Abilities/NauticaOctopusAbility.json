@@ -1,0 +1,19 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/Octopus",
+    "LocLongDesc": "/Keystone/Language/Abilities/Octopus_Desc",
+    "AppendedPhraseFilter": "OctopusAbility",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPRayTurretAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneRayTurretAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Nautica/Octopus.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 30,
+    "CastSound": {
+        "SoundResource": ""
+    },
+    "ModCard": {
+        "resource": "/Keystone/CardSet/Nautica/Card/NauticaOctopus"
+    }
+}

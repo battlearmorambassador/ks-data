@@ -1,0 +1,10 @@
+{
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Ray/Card/PlasmaTorch",
+    "BaseAmountAdjustment": 40,
+    "ApplyToRanged": 0,
+    "ApplyToType": [
+        "/Keystone/CardSet/Generic/Avatar/KeystoneTurretAvatar",
+        "/Keystone/Game/KeystoneDecoration"
+    ]
+}

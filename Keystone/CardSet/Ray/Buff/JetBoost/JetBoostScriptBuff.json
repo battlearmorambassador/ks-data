@@ -1,0 +1,40 @@
+{
+    "Name": "/Keystone/Language/CardsColony/BUFF_JET_BOOST",
+    "Description": "/Keystone/Language/CardsColony/BUFF_JET_BOOST_DESC",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Colony/ColonyPowerUps.png",
+    "DamageDesc": "/Keystone/DamageDesc/ExplosionDamageDesc",
+    "DisplayInUI": 0,
+    "StackMax": 100,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Colony/ColnyJetBoostActivate"
+    },
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Ray/Card/ColonyBuffJetBoost",
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Colony/JetBoostScriptBuff.lua",
+        "Function": "Update",
+        "_inputFilter": "JetBoostInputFilter",
+        "_liftOffSpeed": 25,
+        "_liftOffHeight": 5,
+        "_boostSpeed": 50,
+        "_boostDistance": 20,
+        "_hoveringTime": 1,
+        "_damageRadiusMin": 2.3,
+        "_damageRadiusMax": 5,
+        "_damageFalloff": 2,
+        "_damage": 150,
+        "_knockBackRadiusMin": 2.3,
+        "_knockBackRadiusMax": 4.5999999,
+        "_knockBackFalloff": 2,
+        "_knockBackImpulse": 10,
+        "_knockBackUpwardsImpulse": 5,
+        "_groundTargetEffect": "/Keystone/Fx/Abilities/Revenant/WrackAndRuinBurstShockwaveDeco",
+        "_clampHeading": 45,
+        "_clampPitch": 40,
+        "_surfaceImpactSound": "/Keystone/Sounds/Mods/Colony/ColnyJetBoostSlam",
+        "_dashForwardSound": "/Keystone/Sounds/Mods/Colony/ColnyJetBoostDash",
+        "_dashAttachEffect": "/Keystone/Fx/Characters/Ray/JetBoostAttach",
+        "_endPointBurstEffect": "/Keystone/Fx/Characters/Ray/JetBoostDamagePoint"
+    }
+}

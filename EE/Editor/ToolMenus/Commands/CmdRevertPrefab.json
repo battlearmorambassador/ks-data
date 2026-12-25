@@ -1,0 +1,6 @@
+{
+    "Label": "Revert Prefab",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyPrefabsSelected"
+    ]
+}

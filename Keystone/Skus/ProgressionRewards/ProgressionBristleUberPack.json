@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/ItemLists/BristleCardList"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionBristleUberPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionBristleUberPack_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/CardPacks",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CardPack_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterBristle.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

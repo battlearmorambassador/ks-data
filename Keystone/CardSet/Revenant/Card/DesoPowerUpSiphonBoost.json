@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_ANARCHIST",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_ANARCHIST_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/POWERUP_ANARCHIST_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Buff",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/Anarchist/AnarchistBuff"
+}

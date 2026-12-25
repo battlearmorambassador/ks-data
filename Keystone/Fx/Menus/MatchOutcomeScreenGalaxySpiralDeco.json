@@ -1,0 +1,7 @@
+{
+    "Mesh": "MenuGalaxySpiral.fbx",
+    "MeshScale": 0.60000002,
+    "OverrideMaterial": [
+        "MatchOutcomeGalaxySpiralCMat"
+    ]
+}

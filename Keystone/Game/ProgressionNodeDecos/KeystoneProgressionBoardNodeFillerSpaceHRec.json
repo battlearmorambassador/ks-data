@@ -1,0 +1,9 @@
+{
+    "Mesh": "/Keystone/Menus/Graphics/Background/NodeSpaceRectangleH.fbx",
+    "MeshScale": 0.07,
+    "OverrideMaterial": [
+        "/Keystone/Menus/Graphics/Background/NodeSpaceInteriorRegularAlt",
+        "/Keystone/Menus/Graphics/Background/NodeSpaceInteriorRegularAlt",
+        "/Keystone/Menus/Graphics/Background/NodeSpaceInteriorRegularAlt"
+    ]
+}

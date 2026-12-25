@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/POWERUP_ULTIPLIER",
+    "Description": "/Keystone/Language/CardsGeneric/POWERUP_ULTIPLIER_DESC",
+    "KeystoneCardSet": "/Keystone/CardSet/Generic/Generic",
+    "Rarity": "UncommonRarity",
+    "CardType": "Buff",
+    "Buff": "/Keystone/CardSet/Generic/Buff/Ultiplier/UltiplierBuff"
+}

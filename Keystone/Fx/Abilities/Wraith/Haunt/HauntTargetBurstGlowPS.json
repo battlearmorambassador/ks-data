@@ -1,0 +1,73 @@
+{
+    "OverrideMaterial": [
+        ""
+    ],
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1,
+        1
+    ],
+    "Size": [
+        2.3,
+        2.3
+    ],
+    "SizeKeys": [
+        {
+            "Value": 2
+        },
+        {
+            "Value": 0.5
+        },
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 0.1
+        }
+    ],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Material": "/Keystone/Fx/Common/CurvedBasicGlowMatNotDepthTest",
+    "RandomStartFrame": 1,
+    "ColorKeys": [
+        [
+            255,
+            246,
+            225,
+            255
+        ],
+        [
+            29,
+            56,
+            53,
+            255
+        ],
+        [
+            21,
+            11,
+            0,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "FadeInOut": [
+        0.1,
+        0.1
+    ]
+}

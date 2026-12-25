@@ -1,0 +1,43 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Weapons/Bristle/SwarmBomb/BristleSwarmBombInsectLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "Shape": "SPHERE",
+    "Height": 1.2,
+    "Radius": 1,
+    "HitEffect": "/Keystone/Fx/Characters/Bristle/Weapons/BristleSwarmHit",
+    "DebugColor": [
+        24,
+        244,
+        58,
+        96
+    ]
+}

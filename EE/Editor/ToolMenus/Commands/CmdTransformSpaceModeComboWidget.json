@@ -1,0 +1,10 @@
+{
+    "Label": "Local Space     ",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ],
+    "Items": [
+        "CmdDarkitectSetTransformationSpaceModeWorld",
+        "CmdDarkitectSetTransformationSpaceModeLocal"
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "ShowProgressOnFirstCount": 0,
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "KILL",
+    "XPReward": 10,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Kill.png"
+}

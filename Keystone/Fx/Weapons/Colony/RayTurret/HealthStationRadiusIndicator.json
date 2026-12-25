@@ -1,0 +1,32 @@
+{
+    "Mesh": "/Keystone/Fx/Common/CylinderB.fbx",
+    "OverrideMaterial": [
+        "AmmoStationRingMat"
+    ],
+    "MaterialParams": [
+        {
+            "name": "TintColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.055,
+                0.44999999,
+                0.64999998,
+                1
+            ]
+        },
+        {
+            "name": "HighColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.0043000001,
+                0.79000002,
+                0.79000002,
+                1
+            ]
+        }
+    ],
+    "UseParentVisibility": 0,
+    "AcceptedDamageTypes": []
+}

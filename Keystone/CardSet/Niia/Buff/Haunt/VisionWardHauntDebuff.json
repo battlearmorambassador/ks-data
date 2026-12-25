@@ -1,0 +1,13 @@
+{
+    "Description": "HAUNTED!",
+    "AppliedDescription": "HAUNTED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericDebuffs.png",
+    "HostileBuff": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/GreatPlains/VisionWardHauntDebuff.lua",
+        "Function": "Initialize",
+        "_vexingHauntBuff": "/Keystone/CardSet/Niia/Buff/VexingHaunt/VexingHauntBuff",
+        "_hauntDamageDeBuff": "VisionWardHauntDamageDebuff",
+        "_vexingHauntDeBuff": "/Keystone/CardSet/Niia/Buff/VexingHaunt/VexingHauntDeBuff"
+    }
+}

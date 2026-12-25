@@ -1,0 +1,15 @@
+{
+    "Name": "Sword Rain",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/PowersArchitect/Nuke.png",
+    "Duration": 0,
+    "PersistsAfterDeath": 0,
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Game/Abilities/SwordRain.lua",
+        "Function": "OnActivate",
+        "_castEffect": "",
+        "_activateEffect": "",
+        "_deactivateEffect": "",
+        "_victimBuff": "SwordRainVictimBuff"
+    }
+}

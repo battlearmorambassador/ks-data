@@ -1,0 +1,2428 @@
+{
+    "Mesh": "/Keystone/CardSet/Winter/Weapon/TyphonUpgrade/TyphonUpgrade_skel.fbx",
+    "OverrideMaterial": [
+        "",
+        "",
+        ""
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0.090000004,
+                0.57999998
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Carythians/Typhon/TyphonMK2MuzzleFlash",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.090000004,
+                0.57999998
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Carythians/Typhon/TyphonMuzzleFlashSmoke",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.1,
+                0.090000004,
+                0.69999999
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Carythians/Typhon/TyphonMuzzleFlashLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.090000004,
+                0.57999998
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Carythians/Typhon/TyphonMuzzleFlashMesh",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "OnEnter": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradePowerAim",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "AIM_ONLY",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradePower",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_ONLY",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeShot",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_ONLY",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "/Keystone/Animations/FirstPerson/TwoHanded/TyphonUpgrade/FireTyphonUpgradeWEP_anim.fbx",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [
+                1
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeMech",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_ONLY",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "/Keystone/Animations/FirstPerson/TwoHanded/TyphonUpgrade/ReloadTyphonUpgradeWEP_anim.fbx",
+            "state": "WS_RELOAD",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "/Keystone/Animations/FirstPerson/TwoHanded/TyphonUpgrade/ReloadTyphonUpgradeWEP_anim.fbx",
+            "state": "WS_RELOAD",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 1,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Tails/Generic/Interior/TailGenericBInteriorMedium",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "MEDIUM",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [
+                1
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Tails/Generic/Interior/TailGenericBInteriorSmall",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "SMALL",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [
+                1
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Tails/Generic/Interior/TailGenericBInteriorMedium",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "MEDIUM",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 1,
+            "activeBehaviorIndexIgnoreList": [
+                0
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Tails/Generic/Interior/TailGenericBInteriorSmall",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "SMALL",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 1,
+            "activeBehaviorIndexIgnoreList": [
+                0
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/Typhon/CarythTyphonDryFireLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_EMPTY_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_READY",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeMechAim",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "AIM_ONLY",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeShotAim",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "AIM_ONLY",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeDryFireLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_EMPTY",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeMechClip",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 1,
+            "ammoInClipRangeLimit": [
+                0,
+                0.34999999
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 1,
+            "ammoInClipPitchRange": [
+                0.98000002,
+                1.02
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradePunch",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        }
+    ],
+    "OnAnimEvent": [
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "/Keystone/Animations/FirstPerson/TwoHanded/TyphonUpgrade/FireTyphonUpgradeWEP_anim.fbx",
+            "name": "FireWEP",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/Typhon/CarythTyphonReloadStartLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXCarythReloadStart",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/Typhon/CarythTyphonReloadStartLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXCarythReloadStart",
+            "matchParam": 1,
+            "activeBehaviorIndex": 1,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/Typhon/CarythTyphonReloadLoadLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXCarythReloadLoad",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/Typhon/CarythTyphonReloadLoadLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXCarythReloadLoad",
+            "matchParam": 1,
+            "activeBehaviorIndex": 1,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/Typhon/CarythTyphonReloadCloseLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXCarythReloadClose",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/Typhon/CarythTyphonReloadCloseLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXCarythReloadClose",
+            "matchParam": 1,
+            "activeBehaviorIndex": 1,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/SiegeRail/CarythSiegeRailEquipLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXWeaponEquip",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/SiegeRail/CarythSiegeRailUnequipLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXWeaponUnequip",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeReloadALocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXTyphonUpgradeReloadA",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeReloadBLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXTyphonUpgradeReloadB",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeReloadCylinderSpinLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXTyphonUpgradeCylinderSpin",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeReloadCylinderSpinEndLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXTyphonUpgradeCylinderSpinEnd",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeIdleLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "SFXTyphonUpgradeIdleA",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "/Keystone/Animations/FirstPerson/TwoHanded/TyphonUpgrade/ReloadTyphonUpgradeWEP_anim.fbx",
+            "name": "ReloadTyphonUpgradeWEP",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        }
+    ],
+    "OnFiringStarted": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeShotInitial",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_ONLY",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeShotAimInitial",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "AIM_ONLY",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeMechInitial",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_ONLY",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeMechAimInitial",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "AIM_ONLY",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Tails/Generic/Interior/TailGenericBInteriorSmall",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "SMALL",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Tails/Generic/Interior/TailGenericBInteriorMedium",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "MEDIUM",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradePunchInitial",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradePower",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradePowerInitial",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        }
+    ],
+    "OnFiringStopped": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeTail",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "LARGE",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        }
+    ],
+    "OnEnterAimResponses": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeAimEnterLocal",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [
+                "SFXEnterAimResponseCancel"
+            ],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_OWNER",
+            "animation": "",
+            "name": "",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        }
+    ],
+    "OnExitAim": {
+        "sound": "/Keystone/Sounds/Weapons/Carythian/TyphonUpgrade/TyphonUpgradeAimExitLocal",
+        "stopSoundEventNames": [
+            "SFXExitAimResponseCancel"
+        ],
+        "condition": "RF_OWNER"
+    },
+    "PART_CHARMS": {
+        "LocalPosition": [
+            -0.055,
+            0.079999998,
+            0.15000001
+        ],
+        "LocalRotation": [
+            0,
+            1,
+            0,
+            0
+        ],
+        "Type": "/Keystone/Weapon/KeystoneDummyAttachment"
+    },
+    "FirePosition": {
+        "LocalPosition": [
+            0,
+            0.079999998,
+            0.55000001
+        ]
+    }
+}

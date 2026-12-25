@@ -1,0 +1,9 @@
+{
+    "UseLightMap": 0,
+    "Mesh": "/Keystone/Characters/Female/Nautica/NauticaHair_skel.fbx",
+    "OverrideMaterial": [
+        "NauticaHairOctopus"
+    ],
+    "LitTransparency": 1,
+    "UseParentAnimState": 1
+}

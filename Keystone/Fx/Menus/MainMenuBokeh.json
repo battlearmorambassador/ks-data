@@ -1,0 +1,71 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 0.2
+        }
+    ],
+    "UseParentVisibility": 0,
+    "ReplicationOverride": "RO_NEVER",
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "SleepOffscreen": 0,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        4,
+        8
+    ],
+    "Size": [
+        0.40000001,
+        1
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.40000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "RegenCount": [
+        64,
+        64
+    ],
+    "Material": "MainMenuBokehBMat",
+    "ColorMin": [
+        67,
+        84,
+        48,
+        36
+    ],
+    "ColorMax": [
+        45,
+        95,
+        83,
+        30
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.40000001,
+        0.40000001
+    ],
+    "DrawRelative": 1,
+    "DrawRelativeToCamera": 1,
+    "Nozzle": "MESH",
+    "NozzleMesh": "MenuBokehEmitter.fbx",
+    "NozzleBox": [
+        1,
+        0.80000001,
+        1
+    ],
+    "NozzleSize": 0.80000001,
+    "Drag": 3,
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocity": [
+        0.079999998,
+        0.0099999998,
+        0.079999998
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/PICKUP_WAVEBRACER",
+    "Description": "/Keystone/Language/CardsNautica/PICKUP_WAVEBRACER_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/PICKUP_WAVEBRACER_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/WaveBracerCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/Item/NauticaGiveItemBuffWaveBracer",
+    "CooldownEventsRequired": 0
+}

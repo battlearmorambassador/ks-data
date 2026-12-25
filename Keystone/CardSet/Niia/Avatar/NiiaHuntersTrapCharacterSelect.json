@@ -1,0 +1,12 @@
+{
+    "InventoryControllerType": "NiiaInventoryControllerCharacterSelect",
+    "Abilities": [
+        "/Keystone/Game/Abilities/NiiaHauntAbility",
+        "/Keystone/Game/Abilities/HuntersTrapAbility",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard01Ability",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard02Ability",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard03Ability"
+    ],
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnInCharacterSelect",
+    "AvatarName": "Niia Bot"
+}

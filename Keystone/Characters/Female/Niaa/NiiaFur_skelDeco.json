@@ -1,0 +1,11 @@
+{
+    "AmbientLight": [
+        32,
+        32,
+        32,
+        0
+    ],
+    "Mesh": "NiiaFur_skel.fbx",
+    "LitTransparency": 1,
+    "UseParentAnimState": 1
+}

@@ -1,0 +1,12 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/CreepyMonsterCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/CreepyMonsterCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/CreepyMonsterCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/CreepyMonsterCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/CreepyMonsterCardsRareOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionCreepyMonsterLCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionCreepyMonsterLCardPack_Desc",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png"
+}

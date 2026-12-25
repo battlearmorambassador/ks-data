@@ -1,0 +1,70 @@
+{
+    "SurfaceSensitiveEffects": [
+        {
+            "AnimEventSymbols": [
+                "StepL"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Colony/Foley/Footsteps/Walk/ColnyFootstepWalkEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Colony/Foley/Footsteps/Walk/ColnyFootstepCrouchEnemy"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "StepR"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Colony/Foley/Footsteps/Walk/ColnyFootstepWalkEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Colony/Foley/Footsteps/Walk/ColnyFootstepCrouchEnemy"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "LandSoft"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "Land/ColnyFootstepLandEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        },
+        {
+            "AnimEventSymbols": [
+                "LandHeavy"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "Land/ColnyFootstepLandEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        }
+    ]
+}

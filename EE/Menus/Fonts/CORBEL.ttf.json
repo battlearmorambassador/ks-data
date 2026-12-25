@@ -1,0 +1,52 @@
+{
+    "LanguageTTF": [
+        {
+            "Language": "en",
+            "TTF": "CORBEL.ttf",
+            "FaceName": "Corbel",
+            "MaxPointSize": 0
+        },
+        {
+            "Language": "ja",
+            "TTF": "DFP-KaKouGothic-W5.ttf",
+            "FaceName": "DFPGothicP-W5",
+            "MaxPointSize": 30
+        },
+        {
+            "Language": "ru",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 60
+        },
+        {
+            "Language": "pl",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 60
+        },
+        {
+            "Language": "uk",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 60
+        },
+        {
+            "Language": "zh",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 60
+        },
+        {
+            "Language": "tc",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 60
+        },
+        {
+            "Language": "ko",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 60
+        }
+    ]
+}

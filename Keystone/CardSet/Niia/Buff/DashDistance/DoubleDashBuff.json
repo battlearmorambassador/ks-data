@@ -1,0 +1,7 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_DOUBLE_DASH",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_DOUBLE_DASH_DESC",
+    "ChampionAbilityBuff": 1,
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffSwiftDash"
+}

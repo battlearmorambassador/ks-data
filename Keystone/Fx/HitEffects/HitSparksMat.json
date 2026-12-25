@@ -1,0 +1,7 @@
+{
+    "COLOR_MAPPING_FADE": 1,
+    "PS:UnlitAtten": 4,
+    "TX:DiffuseMap": "/Keystone/Fx/Electrical/SparksThick_d.png",
+    "AlphaTestValue": 1,
+    "DoubleSided": 1
+}

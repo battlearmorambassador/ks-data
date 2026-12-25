@@ -1,0 +1,9 @@
+{
+    "Link": "Weapons3DSubMaster",
+    "Gain": -8,
+    "UseOverrideAttenuationRadii": 1,
+    "OverrideAttenuationRadii": [
+        2,
+        210
+    ]
+}

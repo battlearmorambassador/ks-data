@@ -1,0 +1,6 @@
+{
+    "Fuel": 75,
+    "FuelPerSecond": 40,
+    "FuelRegenPerSecond": 20,
+    "JumpCost": 25
+}

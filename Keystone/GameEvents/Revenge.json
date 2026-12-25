@@ -1,0 +1,12 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/KillWhoKilledYou.lua",
+        "Function": "MatchAttackEvent"
+    },
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Payback.png"
+}

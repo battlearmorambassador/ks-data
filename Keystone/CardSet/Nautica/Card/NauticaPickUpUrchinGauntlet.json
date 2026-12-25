@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/PICKUP_URCHIN_GAUNTLET",
+    "Description": "/Keystone/Language/CardsNautica/PICKUP_URCHIN_GAUNTLET_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/PICKUP_URCHIN_GAUNTLET_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/UrchinGauntletCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/Item/NauticaGiveItemBuffUrchinGauntlet",
+    "CooldownEventsRequired": 0
+}

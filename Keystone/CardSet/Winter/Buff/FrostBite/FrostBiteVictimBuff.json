@@ -1,0 +1,10 @@
+{
+    "Description": "CHILLED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/Chill.png",
+    "DamageDesc": "/Keystone/DamageDesc/CarythianDamageDesc/FristBiteMeleeDamageDesc",
+    "Duration": 2,
+    "HostileBuff": 1,
+    "DurationMax": 10,
+    "HealthPerSecond": -10,
+    "TimerTickRate": 0.5
+}

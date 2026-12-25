@@ -1,0 +1,67 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/SingleObjectiveGameRules.lua",
+        "_stageDefendTime": 240
+    },
+    "SpawnPolicy": "KeystoneTDMSpawnPolicy",
+    "RoundOverDelay": 20,
+    "RoundDuration": 900,
+    "SuddenDeathEnabled": 1,
+    "ScoreLimit": 4,
+    "MaxCapturePoints": 0,
+    "TimeRemainingEvents": [
+        {
+            "timeRemaining": 300,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "FiveMin",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "2x Siphoning Speed!",
+            "siphonSpeedMultiplier": 2
+        },
+        {
+            "timeRemaining": 60,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "OneMin",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "One Minute Remaining!",
+            "siphonSpeedMultiplier": 2
+        },
+        {
+            "timeRemaining": 30,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "ThirtySec",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "Thirty Seconds Remaining!",
+            "siphonSpeedMultiplier": 2
+        },
+        {
+            "timeRemaining": 10,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "TenSec",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "Ten Seconds Remaining!",
+            "siphonSpeedMultiplier": 2
+        },
+        {
+            "timeRemaining": 0,
+            "announcerPhrase": "INVALID_PHRASE",
+            "filter": "",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "Sudden Death! 4x Siphoning Speed",
+            "siphonSpeedMultiplier": 4
+        }
+    ],
+    "KeystoneNodeMode": 1,
+    "OpenHands": 1,
+    "AssistNotificationSound": "/Keystone/Sounds/UI/Rewards/HUDAssistRewardNotification",
+    "ModCountForVulnerability": 0,
+    "TeamScoreMultiplierMedals": 0,
+    "TeamScoreMultiplierObjectiveDamage": 1,
+    "AllowObjectiveMovement": 1,
+    "KeystoneGameType": "SINGLE_OBJECTIVE"
+}

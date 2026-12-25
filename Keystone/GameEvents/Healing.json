@@ -1,0 +1,17 @@
+{
+    "ShowProgressOnFirstCount": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/Healing.lua",
+        "Function": "MatchAttackEvent",
+        "_capHealAmount": 100
+    },
+    "Injury": "HEAL",
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "HEALING",
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Heal.png",
+    "SimpleCheck": 1
+}

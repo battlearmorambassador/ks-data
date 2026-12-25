@@ -1,0 +1,15 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/BUFF_WATER_WORKS",
+    "Description": "/Keystone/Language/CardsNautica/BUFF_WATER_WORKS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaBuffs.png",
+    "OnActivatedSound": {
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "PersistsAfterDeath": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/WaterWorks.lua",
+        "Function": "Initialize",
+        "_waterPool": "WaterWorksPuddleDecoration",
+        "_waterWorksPowerUp": "WaterWorksScriptBuff"
+    }
+}

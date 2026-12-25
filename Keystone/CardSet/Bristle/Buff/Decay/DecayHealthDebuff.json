@@ -1,0 +1,17 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_DECAY",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_DECAY",
+    "AppliedDescription": "/Keystone/Language/CardsBristle/POWERUP_DECAY",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericDebuffs.png",
+    "DamageDesc": "/Keystone/DamageDesc/Bristle/DecayDamageDesc",
+    "HostileBuff": 1,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleDebrisPileTriggerActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Decaying1P",
+    "HealthPerSecond": -20,
+    "Lifesteal": 1,
+    "LifestealBuff": "/Keystone/CardSet/Generic/Buff/Lifesteal",
+    "DamageType": "DT_CORROSIVE"
+}

@@ -1,0 +1,15 @@
+{
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdPick",
+        "/EE/Editor/ToolMenus/Commands/CmdGotoProperty",
+        "/EE/Editor/ToolMenus/Commands/CmdGotoDialogProperty",
+        "/EE/Editor/ToolMenus/Commands/CmdPropertyShellOpen",
+        "/EE/Editor/ToolMenus/Commands/CmdPropertyShellExplore",
+        "/EE/Editor/ToolMenus/Commands/CmdUndo",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdWindowCut",
+        "/EE/Editor/ToolMenus/Commands/CmdWindowCopy",
+        "/EE/Editor/ToolMenus/Commands/CmdWindowPaste",
+        "/EE/Editor/ToolMenus/Commands/CmdWindowClear"
+    ]
+}

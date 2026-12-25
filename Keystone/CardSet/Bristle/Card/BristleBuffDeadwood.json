@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/BUFF_DEADWOOD",
+    "Description": "/Keystone/Language/CardsBristle/BUFF_DEADWOOD_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/BUFF_DEADWOOD_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristleBuffsCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Deadwood/DeadwoodScriptBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

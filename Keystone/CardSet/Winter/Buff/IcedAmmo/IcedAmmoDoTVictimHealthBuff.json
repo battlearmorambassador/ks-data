@@ -1,0 +1,12 @@
+{
+    "Description": "CHILLED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/Chill.png",
+    "DamageDesc": "/Keystone/DamageDesc/CarythianDamageDesc/IcedAmmoDamageDesc",
+    "Duration": 2,
+    "HostileBuff": 1,
+    "DurationMax": 3,
+    "Card": "/Keystone/CardSet/Winter/Card/CaryBuffCryoShots",
+    "HealthPerSecond": -10,
+    "HealthPerKillApplyToNpc": 0,
+    "TimerTickRate": 0.5
+}

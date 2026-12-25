@@ -1,0 +1,6 @@
+{
+    "Label": "Select Chain",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyConnectiveTriggersSelected"
+    ]
+}

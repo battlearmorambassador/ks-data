@@ -1,0 +1,10 @@
+{
+    "Injury": "ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "AnyDeath": 0,
+    "GameTag": "STREAK_STOPPED",
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Killjoy.png"
+}

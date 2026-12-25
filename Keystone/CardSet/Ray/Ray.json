@@ -1,0 +1,7 @@
+{
+    "CardSetName": "/Keystone/Language/Factions/Colony",
+    "Description": "/Keystone/Language/Factions/ColonyDesc",
+    "Graphic": "/Keystone/Menus/Graphics/Icons/Factions/RayIcon.png",
+    "UIIcon": "<COLONY>",
+    "IsChampionCardSet": 1
+}

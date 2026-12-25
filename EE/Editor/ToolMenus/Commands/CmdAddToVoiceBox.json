@@ -1,0 +1,6 @@
+{
+    "Label": "Add To Voice Box...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlySoundsSelected"
+    ]
+}

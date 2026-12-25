@@ -1,0 +1,5 @@
+{
+    "DIFFUSE": "DIFFUSE_MAP",
+    "PS:Shine": 0.30000001,
+    "TX:DiffuseMap": "Textures/Default_d.png"
+}

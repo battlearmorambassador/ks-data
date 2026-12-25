@@ -1,0 +1,57 @@
+{
+    "Life": [
+        0.80000001,
+        1
+    ],
+    "Size": [
+        0.44,
+        0.62
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 2.8
+        }
+    ],
+    "Aspect": [
+        0.80000001,
+        1.2
+    ],
+    "GrowthRate": [
+        0.2,
+        1
+    ],
+    "SpawnDelay": [
+        0,
+        0
+    ],
+    "InitialCount": [
+        8,
+        8
+    ],
+    "Material": "/Lotus/Fx/Explosions/ExplosionFlipSmokeBillow",
+    "ColorMin": [
+        255,
+        251,
+        249,
+        32
+    ],
+    "ColorMax": [
+        255,
+        255,
+        255,
+        64
+    ],
+    "FadeInOut": [
+        0.1,
+        1
+    ],
+    "NozzleSize": 0.15000001,
+    "Speed": [
+        4,
+        6
+    ],
+    "Drag": 3
+}

@@ -1,0 +1,96 @@
+{
+    "ShadowLightmaps": 1,
+    "Mesh": "/Keystone/Characters/Male/CarythianGrunt/CarythianGrunt_skel.fbx",
+    "MeshScale": 1.5,
+    "AnimateMaster": 1,
+    "UseParentAnimState": 1,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Carythia/Minions/CarySummonSpawn",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_ARM1",
+            "Type": "/Keystone/Characters/Male/Kyros/Cloth/KyrosSkeletalCloth",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneKryosWalk",
+    "Icon": "/Keystone/Menus/Graphics/ChampionPortraits/Special/Empty.png",
+    "MaxHealth": 150,
+    "AnimControllerType": "/Keystone/AnimTree/GruntAnimTreeController",
+    "CameraControllerType": "WinterCamera",
+    "DamageControllerType": "/Keystone/Game/FFADamageController",
+    "InventoryControllerType": "WinterMinionInventoryController",
+    "FacialMorphHeadAttachmentType": "/Keystone/CardSet/Revenant/Avatar/RevenantHeadMorphsDeco",
+    "DefaultFacialMorph": "FM_RAGE",
+    "Alert Morph Name": "Morphs.Alert",
+    "Rage Morph Name": "Morphs.AngryBrow",
+    "Fear Morph Name": "Morphs.Fear",
+    "Dead Morph Name": "Morphs.Dead",
+    "Smug Morph Name": "Morphs.Smug",
+    "Pain Morph Name": "Morphs.Pain",
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FirstPersonArms/WinterFirstPerson/FPWinter"
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/CarythianFPAnimTreeController",
+    "UseLegacyCameraCorrection": 1,
+    "MaxShield": 150,
+    "MaxArmor": 150,
+    "MaxParry": 100,
+    "Abilities": [
+        "/Keystone/Game/Abilities/WrathOfGodAbility",
+        "/Keystone/Game/Abilities/HealthSerumAbility"
+    ],
+    "AvatarName": "/Keystone/Language/Characters/CarythianMinion",
+    "PrimaryPlacementType": "WALL"
+}

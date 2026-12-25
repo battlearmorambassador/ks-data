@@ -1,0 +1,37 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 8,
+    "Life": [
+        0.30000001,
+        0.51999998
+    ],
+    "Size": [
+        0.15000001,
+        0.30000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "EmissionTime": [
+        0.5,
+        0.5
+    ],
+    "SpewCount": [
+        48,
+        48
+    ],
+    "Material": "/Keystone/Fx/Decks/GreatPlains/GreatPlainsEnergyFlowMapped",
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.2
+    ],
+    "NozzleDev": 1
+}

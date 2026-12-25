@@ -1,0 +1,5 @@
+{
+    "SpeedMultiplier": 1.2,
+    "EnemyActivityInfluence": "BestRed",
+    "FailOnAreaUninfluenced": 1
+}

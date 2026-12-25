@@ -1,0 +1,33 @@
+{
+    "Attribs": {
+        "TransitionTime": 0.1,
+        "TransitionOutTime": 0.1
+    },
+    "Events": [
+        {
+            "Time": 0.1,
+            "Event": "JumpStart",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.2,
+            "Event": "StepL",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.2,
+            "Event": "QuickFoley",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.60000002,
+            "Event": "JumpStartImpulse",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ],
+    "TrimEnd": 3
+}

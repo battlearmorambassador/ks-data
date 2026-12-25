@@ -1,0 +1,6 @@
+{
+    "Label": "ToggleMoveRequest",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

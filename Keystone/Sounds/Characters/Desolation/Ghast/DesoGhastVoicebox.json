@@ -1,0 +1,120 @@
+{
+    "Phrases": {
+        "ON_DEATH": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "DesoGhastVocalIdle",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "playWhileBlocking": 1
+        },
+        "ON_DAMAGED_INITIAL": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Characters/Desolation/Grunt/Vocals/DesoGruntPain",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakChance": 0.89999998,
+            "delay": 0.2,
+            "playWhileBlocking": 1
+        },
+        "ON_DAMAGED_NOT_KILLED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Characters/Desolation/Grunt/Vocals/DesoGruntPain",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.64999998,
+            "delay": 0.2,
+            "playWhileBlocking": 1
+        },
+        "ON_SPRINT": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "DesoGhastVocalAttack",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "DesoGhastAttackVocal"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.25,
+            "useGlobalThrottle": 1
+        },
+        "ON_SPRINT_END": {
+            "barkSelectors": []
+        },
+        "ON_CUSTOM_EVENT": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "DesoGhastVocalIdle",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "DesoGhastIdleVocal"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.75,
+            "delay": 1,
+            "playWhileBlocking": 1
+        }
+    }
+}

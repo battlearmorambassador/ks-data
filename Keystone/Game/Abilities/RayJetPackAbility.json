@@ -1,0 +1,70 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/JumpJets",
+    "LocDesc": "/Keystone/Language/Abilities/JumpJets",
+    "LocLongDesc": "/Keystone/Language/Abilities/JumpJets_Desc",
+    "AbilityType": "ModifierAbility",
+    "IsMobility": 1,
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPModifierAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Ray/JetPack.png",
+    "Inputs": [
+        "POWER_TAPPED"
+    ],
+    "StartCooldownOnActivate": 0,
+    "ShouldReplicate": 1,
+    "AbilityMovie": "/Keystone/Menus/Weapons/Jetpack/JetpackFuel.swf",
+    "RequiresUpdate": 1,
+    "StopAimingOnActivate": 0,
+    "Script": {
+        "Script": "JetPackRedux.lua",
+        "Function": "Update",
+        "_tapShiftSpeed": 8,
+        "_mDecel": -5,
+        "_mInitialVel": 7,
+        "_initialVelForHover": 7,
+        "_decelForHover": -1,
+        "_strafeVelocity": 15,
+        "_strafeAngle": 75,
+        "_gravityOnWhileStrafing": 1,
+        "_tappingMaintainsCurrentHeight": 0,
+        "_preserverMomentumWhenHitGroundWhileStrafing": 0,
+        "_hoverSound": "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackForwardLoop",
+        "_ActivateSounds": [
+            "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackActivateStageTwo",
+            "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackActivateStageTwo",
+            "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackActivateStageOne",
+            "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackMobilityActivate"
+        ],
+        "_ActivateSoundsThresholds": [
+            0,
+            20,
+            85,
+            90
+        ],
+        "_DeactivateSounds": [
+            "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackDeactivateStageThree",
+            "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackDeactivateStageThree",
+            "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackDeactivateStageTwo",
+            "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackMobilityDeactivate"
+        ],
+        "_PlayDeactivateOnActivateDelta": 0.1,
+        "_DeactivateSoundsThresholds": [
+            0,
+            25,
+            50,
+            75
+        ],
+        "_DashingSoundPlayOnce": "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackDiveMovement",
+        "_DashingSoundLoop": "",
+        "_DashingEffect": "/Keystone/Fx/Characters/Ray/JetBoostAttach",
+        "_ImpactEffect": "/Keystone/Fx/Characters/Ray/JetBoostDamagePoint",
+        "_lightType": "/Keystone/Fx/Characters/Ray/JetPackFPLight",
+        "_jetEffectMainType": "/Keystone/Fx/Characters/Ray/RayJetEffectDeco",
+        "_takeOffEffect": "/Keystone/Fx/Characters/Ray/RayJetTakeOff"
+    },
+    "FuelPerSecond": 30,
+    "FuelRegenPerSecond": 10,
+    "FuelRegenDelay": 5,
+    "JumpWithInsufficientCost": 0,
+    "MinHoverTapCost": 0,
+    "MinFuelUse": 20
+}

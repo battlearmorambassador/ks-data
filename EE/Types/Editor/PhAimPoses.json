@@ -1,0 +1,7 @@
+{
+    "StartButton": "/EE/Editor/PreviewWindow/PhAnimationStart.ico",
+    "StepBackButton": "/EE/Editor/PreviewWindow/PhAnimationStepBack.ico",
+    "StepFwdButton": "/EE/Editor/PreviewWindow/PhAnimationStepFwd.ico",
+    "ControlBarFont": "/EE/Editor/Fonts/Property",
+    "ControlBarColor": "/EE/Editor/PreviewWindow/ControlBarColors"
+}

@@ -1,0 +1,7 @@
+{
+    "Label": "Add %s",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndExactSelectionCountOne",
+        "/EE/Editor/ToolMenus/Conditions/CndAddableTypeSelected"
+    ]
+}

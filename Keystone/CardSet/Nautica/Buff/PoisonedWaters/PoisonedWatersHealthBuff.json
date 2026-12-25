@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_POISONED",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_POISONED",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/Poison.png",
+    "Duration": 3,
+    "HostileBuff": 1,
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Poisoned1P",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Poisoned3P",
+    "HealthPerSecond": -10
+}

@@ -1,0 +1,194 @@
+{
+    "DebugFont": "/EE/Menus/Fonts/DebugFont",
+    "FontMaterialWithDepth": "/EE/Menus/Fonts/FontMaterialDepthTest",
+    "KeyScale": 1.4,
+    "KeyTextScale": 0.94999999,
+    "KeyTextColor": [
+        155,
+        155,
+        155,
+        255
+    ],
+    "AnimatedPlatformKey": "/EE/Materials/Defaults/Emissive",
+    "CommonPlatformKeys": [
+        {
+            "Name": "STICK_SWOOSH_CW",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/StickSwooshCW",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "STICK_SWOOSH_CCW",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/StickSwooshCCW",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "ARROW_RIGHT",
+            "Material": "/EE/Interface/Graphics/Chevron",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "REGISTERED_TRADEMARK",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/RegisteredTrademark",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "REGISTERED_TM_SMALL",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/RegisteredTMSmall",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "TM_SMALL",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/TrademarkSmall",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_SWIPE_UP",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/PS4ArrowUp",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_SWIPE_DOWN",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/PS4ArrowDown",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_SWIPE_LEFT",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/PS4ArrowLeft",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_SWIPE_RIGHT",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/PS4ArrowRight",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_MOTION_PRESS",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/PS4MotionPress",
+            "AnimatedTexture": ""
+        }
+    ],
+    "XboxPlatformKeys": [
+        {
+            "Name": "GAMEPAD_X",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonA",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_CIRCLE",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonB",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_SQUARE",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonX",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_TRIANGLE",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonY",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_L2",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonLB",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_R2",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonRB",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_L1",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonLTrigger",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_R1",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonRTrigger",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_RX",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/AnalogStickR",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_LY",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/AnalogStickL",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_RY",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/AnalogStickR",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_LX",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/AnalogStickL",
+            "AnimatedTexture": ""
+        }
+    ],
+    "Ps3PlatformKeys": [
+        {
+            "Name": "GAMEPAD_X",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonCross",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_CIRCLE",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonCircle",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_SQUARE",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonSquare",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_TRIANGLE",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonTriangle",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_L1",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonLOne",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_R1",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonROne",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_L2",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonLTwo",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_R2",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonRTwo",
+            "AnimatedTexture": "/EE/Interface/Graphics/PlatformKeys/AnimatedKey"
+        },
+        {
+            "Name": "GAMEPAD_RX",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/AnalogStickR",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_LY",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/AnalogStickL",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_RY",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/AnalogStickR",
+            "AnimatedTexture": ""
+        },
+        {
+            "Name": "GAMEPAD_LX",
+            "Material": "/EE/Interface/Graphics/PlatformKeys/AnalogStickL",
+            "AnimatedTexture": ""
+        }
+    ]
+}

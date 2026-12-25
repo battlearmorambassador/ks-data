@@ -1,0 +1,20 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Winter/Charms/WinterChestCharmUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/WinterChestCharm",
+    "MarketDescription": "/Keystone/Language/Market/WinterChestCharm",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Charms/WinterCharmA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Charms/WinterCharmASmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 310,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Winter/Character/WinterHealthSerum"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Winter/Charms/WinterChestCharmUpgrade",
+        "WinterChestCharm"
+    ]
+}

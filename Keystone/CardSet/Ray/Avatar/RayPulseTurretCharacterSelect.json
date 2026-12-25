@@ -1,0 +1,21 @@
+{
+    "OverrideMaterial": [
+        "",
+        "",
+        "",
+        "",
+        "/Keystone/Characters/Male/RaySpace/RaySpaceEngineer/RaySpaceHelmetEngineerMAT",
+        "/Keystone/Characters/Male/RaySpace/VisorOpaqueMat",
+        "/Keystone/Characters/Male/RaySpace/RaySpaceEngineer/RayJetPackEngineerMAT",
+        "/Keystone/Characters/Male/RaySpace/RaySpaceEngineer/RaySpaceEngineerMAT"
+    ],
+    "Abilities": [
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard01Ability",
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard02Ability",
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/RayJetPackAbility",
+        "/Keystone/Game/Abilities/RobbyAbility"
+    ],
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnInCharacterSelect",
+    "AvatarName": "Ray Bot"
+}

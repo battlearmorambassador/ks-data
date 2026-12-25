@@ -1,0 +1,6 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/ABILITY_OCTOPUS",
+    "Description": "/Keystone/Language/CardsNautica/ABILITY_OCTOPUS_DESC",
+    "CardType": "Placeable",
+    "Buff": "/Keystone/CardSet/Nautica/Buff/Item/GiveItemBuffNauticaOctopus"
+}

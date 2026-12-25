@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/BUFF_LASTING_WALLS",
+    "Description": "/Keystone/Language/CardsBristle/BUFF_LASTING_WALLS_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/BUFF_LASTING_WALLS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristleBuffsCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Bristle/Buff/LastingWalls/LastingWallsBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdDevicePlaced"
+}

@@ -1,0 +1,16 @@
+{
+    "MarketName": "/Keystone/Language/Market/GamePieceUpgrade",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceWinterGold.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/WinterGoldSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceWinterGold",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+    "RequisiteGamePieceLevel": 2,
+    "GameCredits": 600,
+    "ShouldDisplayItems": 0,
+    "AutoConsume": 1
+}

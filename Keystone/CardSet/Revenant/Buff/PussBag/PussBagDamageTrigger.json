@@ -1,0 +1,18 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "Spherical": 1,
+    "Radius": 4,
+    "IgnorerTypes": [
+        "/Keystone/CardSet/Generic/Avatar/KeystoneTurretAvatar"
+    ],
+    "AttackData": {
+        "Type": "DT_VIRAL",
+        "ProcChance": 0.5
+    },
+    "OnHitSound": "/Keystone/Sounds/Gameplay/Damage/SmokeDamageHit",
+    "DamageOverTimeInterval": 0.5,
+    "DamageDuration": 5,
+    "ContinueDOTAfterDurationEnds": 0,
+    "DamageSource": "PLAYER_AVATAR",
+    "DamageDesc": "/Keystone/DamageDesc/DesolationDamageDesc/SmogBagBetterBagDamageDesc"
+}

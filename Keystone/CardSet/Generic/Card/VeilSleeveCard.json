@@ -1,0 +1,6 @@
+{
+    "KeystoneCardSet": "/Keystone/CardSet/Generic/Generic",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Special/VeilCard",
+    "IsResurrectionCard": 1,
+    "DrawCostA": 10
+}

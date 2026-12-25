@@ -1,0 +1,113 @@
+{
+    "DefaultReverb": "/Keystone/Sounds/ReverbSettings/Default/DefaultMedium",
+    "NullReverb": "/EE/Sounds/ReverbSettings/Generic/None",
+    "SlomoReverb": "/EE/Sounds/ReverbSettings/Effects/Slomo",
+    "DefaultDistanceReverb": "/Keystone/Sounds/ReverbSettings/Distance/DefaultDistance",
+    "DefaultOcclusionSetting": "/Keystone/Sounds/OcclusionSettings/Default",
+    "HeadOcclusion": {
+        "OcclusionSetting": "/Keystone/Sounds/OcclusionSettings/HeadOcclusion",
+        "HeadScaleX": 0.66670001,
+        "ConeHalfAngleUnfiltered": 49.999992,
+        "ConeHalfAngleFiltered": 159.9998
+    },
+    "ObstructionOcclusionSettings": {
+        "defaultObstructionOcclusion": "/Keystone/Sounds/OcclusionSettings/DefaultObstruction"
+    },
+    "DistanceMixing": {
+        "DryWetCurve": {
+            "Type": "FC_LOG_SIGMOID",
+            "K": -1.73
+        },
+        "DryWetRange": [
+            5,
+            85
+        ],
+        "ReverbWetDryMix": 0.40000001,
+        "DistanceParams": {
+            "EnableFilter": 1,
+            "OutputGain": 2.5,
+            "FilterSettings": {
+                "Type": "FS_BAND_PASS",
+                "Frequency": 350,
+                "Resonance": 0.66666698
+            },
+            "EffectChain": [
+                {
+                    "Type": "ECS_ECHO",
+                    "EnableEffect": 1,
+                    "EchoSettings": {
+                        "WetDryMix": 0.44999999,
+                        "Feedback": 0.101961,
+                        "Delay": 120
+                    },
+                    "EqSettings": {
+                        "FrequencyCenter0": 100,
+                        "Gain0": 0,
+                        "Bandwidth0": 1,
+                        "FrequencyCenter1": 800,
+                        "Gain1": 0,
+                        "Bandwidth1": 1,
+                        "FrequencyCenter2": 2000,
+                        "Gain2": 0,
+                        "Bandwidth2": 1,
+                        "FrequencyCenter3": 10000,
+                        "Gain3": 0,
+                        "Bandwidth3": 1
+                    }
+                },
+                {
+                    "Type": "ECS_EQ",
+                    "EnableEffect": 1,
+                    "EchoSettings": {
+                        "WetDryMix": 0.5,
+                        "Feedback": 0.5,
+                        "Delay": 500
+                    },
+                    "EqSettings": {
+                        "FrequencyCenter0": 75,
+                        "Gain0": 1,
+                        "Bandwidth0": 1,
+                        "FrequencyCenter1": 800,
+                        "Gain1": -4.5,
+                        "Bandwidth1": 1.5,
+                        "FrequencyCenter2": 2000,
+                        "Gain2": -1,
+                        "Bandwidth2": 1,
+                        "FrequencyCenter3": 1000,
+                        "Gain3": 0,
+                        "Bandwidth3": 1
+                    }
+                }
+            ]
+        }
+    },
+    "CinematicMixer": "/Keystone/Sounds/Mixers/MixingGroups/Sfx",
+    "DefaultUpmix": "/Keystone/Sounds/Mixers/Upmixes/Default",
+    "ReverbUpmix": "/Keystone/Sounds/Mixers/Upmixes/Reverb",
+    "SpeakerSetups": {
+        "SetupMono": "/EE/Sounds/Mixer/SpeakerSetup_Mono",
+        "SetupStereo": "/EE/Sounds/Mixer/SpeakerSetup_Stereo",
+        "Setup5_1": "/EE/Sounds/Mixer/SpeakerSetup_5_1",
+        "Setup7_1": "/EE/Sounds/Mixer/SpeakerSetup_7_1"
+    },
+    "SilencedWeaponGainReduction": 0,
+    "ReducedGainByFireRate2D": 0.80000001,
+    "ReducedGainByFireRate3D": 1.5,
+    "DefaultReverbs": [
+        {
+            "Setting": "/Keystone/Sounds/ReverbSettings/Default/DefaultSmall",
+            "Volume": 1000,
+            "Density": 1
+        },
+        {
+            "Setting": "/Keystone/Sounds/ReverbSettings/Default/DefaultMedium",
+            "Volume": 25000,
+            "Density": 1
+        },
+        {
+            "Setting": "/Keystone/Sounds/ReverbSettings/Default/DefaultExterior",
+            "Volume": 100000,
+            "Density": 1
+        }
+    ]
+}

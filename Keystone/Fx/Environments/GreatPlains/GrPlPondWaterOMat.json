@@ -1,0 +1,54 @@
+{
+    "CUBE_MAPPING": "ZONE_MAP",
+    "HEIGHT_FIELD_WATER": 1,
+    "SURFACE_SLUDGE": 1,
+    "VS:PanUV0": [
+        0.0099999998,
+        -0.0099999998,
+        2,
+        2
+    ],
+    "VS:PanUV1": [
+        -0.02,
+        0.050000001,
+        1,
+        1
+    ],
+    "VS:TintColor": [
+        0.018999999,
+        0.072999999,
+        0.086000003,
+        0.85000002
+    ],
+    "VS:BaseColor": [
+        0.063000001,
+        0.73000002,
+        0.66000003,
+        1
+    ],
+    "VS:Transition": 0.80000001,
+    "VS:PeakColor": [
+        0,
+        0,
+        0,
+        1
+    ],
+    "VS:uvWaveScale": 0.1,
+    "PS:Hardness": 10,
+    "PS:NormalStrength": 0.25,
+    "PS:HeightFieldNormalStrength": 16,
+    "PS:SludgeParams": [
+        0.1,
+        0.029999999
+    ],
+    "PS:SludgeTintColor": [
+        0.82999998,
+        1,
+        0.97000003,
+        1
+    ],
+    "TX:NormalMap0": "/Keystone/Fx/Water/WaterWrap_n.png",
+    "TX:NormalMap1": "/Keystone/Fx/Water/WaterWrap_n.png",
+    "TX:HeightField": "/EE/Types/GraphicsRes/FluidHeightFieldPingPong",
+    "TX:SludgeMap": "/Sandbox/Mario/Water_d.png"
+}

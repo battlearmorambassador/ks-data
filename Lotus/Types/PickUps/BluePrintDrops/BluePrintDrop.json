@@ -1,0 +1,9 @@
+{
+    "IrradianceVolumeGain": 10,
+    "Mesh": "/Lotus/Objects/Tenno/Ships/Liset/Bridge/TnoLisetScreenProjectorPlusCollision.fbx",
+    "MeshScale": 8,
+    "AutoSimChildren": [],
+    "DestroyWhenItemTaken": 0,
+    "AutonomousPickup": 1,
+    "PickUpActionType": "/Lotus/Types/PickUps/BluePrintAutoPickUp"
+}

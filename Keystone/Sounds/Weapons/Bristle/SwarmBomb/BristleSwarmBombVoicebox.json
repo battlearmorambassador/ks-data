@@ -1,0 +1,112 @@
+{
+    "Phrases": {
+        "ON_DEATH": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "playWhileBlocking": 1
+        },
+        "ON_DAMAGED_INITIAL": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "BristleSwarmBombInsectPainHit",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakChance": 0.75,
+            "delay": 0.2,
+            "playWhileBlocking": 1
+        },
+        "ON_DAMAGED_NOT_KILLED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "BristleSwarmBombInsectPainHit",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.75,
+            "delay": 0.2,
+            "playWhileBlocking": 1
+        },
+        "ON_SPRINT": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Characters/Desolation/Ghast/DesoGhastVocalAttack",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "DesoGhastAttackVocal"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.25,
+            "useGlobalThrottle": 1
+        },
+        "ON_SPRINT_END": {
+            "barkSelectors": []
+        },
+        "ON_ENEMY_SPOTTED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "BristleSwarmBombAttack",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "useGlobalThrottle": 0
+        },
+        "ON_CUSTOM_EVENT": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.75,
+            "delay": 1,
+            "playWhileBlocking": 1
+        }
+    }
+}

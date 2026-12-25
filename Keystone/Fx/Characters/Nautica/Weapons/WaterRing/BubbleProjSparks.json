@@ -1,0 +1,91 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 3
+        }
+    ],
+    "UseParentVisibility": 0,
+    "ReplicationOverride": "RO_NEVER",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.80000001,
+        1.5
+    ],
+    "Size": [
+        0.0049999999,
+        0.0099999998
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1.6
+        }
+    ],
+    "DistanceScale": 1,
+    "EmissionTime": [
+        0.38,
+        0.38
+    ],
+    "DecayRegenByEmission": 1,
+    "SpewCount": [
+        512,
+        512
+    ],
+    "Material": "BubbleCloudyMat",
+    "ColorMin": [
+        89,
+        89,
+        89,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.059999999,
+        0.40000001
+    ],
+    "EyeFadeDist": 0.029999999,
+    "Nozzle": "SPHERE",
+    "NozzleBox": [
+        0.30000001,
+        1.8,
+        0.30000001
+    ],
+    "NozzleSize": 0.15000001,
+    "Speed": [
+        0.1,
+        0.30000001
+    ],
+    "Mass": [
+        -0.16,
+        0
+    ],
+    "FlowVelocityEndLife": [
+        1,
+        1,
+        1
+    ]
+}

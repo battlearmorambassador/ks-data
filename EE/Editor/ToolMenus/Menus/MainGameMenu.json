@@ -1,0 +1,11 @@
+{
+    "Commands": [
+        "MainGameFile",
+        "MainGameView",
+        "MainGameDarkitect",
+        "MainGameVisModes",
+        "MainAI",
+        "MainDebugCommands",
+        "MainHelp"
+    ]
+}

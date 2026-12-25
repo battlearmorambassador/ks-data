@@ -1,0 +1,6 @@
+{
+    "Label": "Trip &ReportBug",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

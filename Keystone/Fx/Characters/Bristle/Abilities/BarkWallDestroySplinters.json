@@ -1,0 +1,61 @@
+{
+    "UseLightProbes": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1,
+        1.25
+    ],
+    "Size": [
+        2,
+        3
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 3
+        }
+    ],
+    "InitialCount": [
+        3,
+        4
+    ],
+    "Shape": "SH_MESH",
+    "Material": "/Keystone/Objects/Western/Structural/WestWoodTileBrownD",
+    "RandOrientation": 1,
+    "Spin": [
+        -0.02,
+        0.02
+    ],
+    "FadeInOut": [
+        0.050000001,
+        0.30000001
+    ],
+    "ParticleMeshes": [
+        "/Keystone/Fx/Characters/Bristle/BristleWoodChipsA.fbx"
+    ],
+    "MeshUsesDissolve": 1,
+    "LightingOffset": [
+        0,
+        0,
+        1
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 1,
+    "NozzleBox": [
+        0.5,
+        4,
+        2.4000001
+    ],
+    "NozzleSize": 3,
+    "Speed": [
+        -1,
+        1
+    ],
+    "Mass": [
+        1,
+        1
+    ]
+}

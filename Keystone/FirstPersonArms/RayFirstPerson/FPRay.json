@@ -1,0 +1,7 @@
+{
+    "Mesh": "/Keystone/Characters/Male/RaySpace/RaySpaceFPArms/RaySpaceFP_skel.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Characters/Male/RaySpace/RaySpaceEngineer/RaySpaceFPArmsEngineerMat",
+        "/Keystone/Characters/Male/RaySpace/RaySpaceEngineer/RaySpaceFPArmsEngineerMat"
+    ]
+}

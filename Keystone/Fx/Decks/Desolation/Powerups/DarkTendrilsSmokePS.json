@@ -1,0 +1,55 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1,
+        1.6
+    ],
+    "Size": [
+        0.2,
+        0.40000001
+    ],
+    "SpewCount": [
+        30,
+        30
+    ],
+    "Material": "DarkTendrilsSmokePMat",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        48,
+        196,
+        1,
+        32
+    ],
+    "ColorMax": [
+        29,
+        82,
+        18,
+        64
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.5
+    ],
+    "Nozzle": "SHELL",
+    "NozzleSize": 0.1,
+    "Speed": [
+        0.1,
+        0.2
+    ],
+    "Drag": 3,
+    "Mass": [
+        -0.050000001,
+        0
+    ],
+    "PushVector": [
+        0,
+        1,
+        0
+    ],
+    "PushMass": [
+        1,
+        1
+    ]
+}

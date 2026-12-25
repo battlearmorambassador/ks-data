@@ -1,0 +1,11 @@
+{
+    "Height": 1,
+    "Radius": 0.5,
+    "DebugColor": [
+        244,
+        24,
+        24,
+        96
+    ],
+    "PhysicsMaterial": "/EE/Types/Physics/Materials/Wood"
+}

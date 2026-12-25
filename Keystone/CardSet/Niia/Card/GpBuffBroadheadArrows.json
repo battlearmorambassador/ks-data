@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_BROADHEAD_ARROWS",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_BROADHEAD_ARROWS_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_BROADHEAD_ARROWS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaBuffCardArt",
+    "DrawCostA": 50,
+    "Buff": "/Keystone/CardSet/Niia/Buff/BroadheadArrow/BroadheadArrowsDamageBuff",
+    "CooldownReductionAmount": 100,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdHeadshot"
+}

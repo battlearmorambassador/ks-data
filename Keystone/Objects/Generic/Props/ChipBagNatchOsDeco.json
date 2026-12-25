@@ -1,0 +1,7 @@
+{
+    "LightMapSize": "LM_1024x1024",
+    "ReceivesShadows": 1,
+    "CastsShadows": 1,
+    "Mesh": "ChipBagB.fbx",
+    "MeshScale": 0.88999999
+}

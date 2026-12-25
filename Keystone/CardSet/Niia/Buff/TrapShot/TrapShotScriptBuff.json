@@ -1,0 +1,26 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_TRAP_SHOT",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_TRAP_SHOT",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaPowerUps.png",
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/TrapShot/TrapShotProj",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/TrapShot/TrapShotProj",
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffTrapShot",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/GreatPlains/TrapShot.lua",
+        "Function": "Initialize",
+        "_uses": 1,
+        "_ignoreLimits": 1,
+        "_niiaTrapAbilities": [
+            "/Keystone/Game/Abilities/HuntersTrapAbility",
+            "/Keystone/Game/Abilities/SpiritTrapAbility",
+            "/Keystone/Game/Abilities/VisionWardAbility"
+        ],
+        "_placementItemType": [
+            "/Keystone/CardSet/Niia/Pickup/HuntersTrap/HuntersTrapItem",
+            "/Keystone/CardSet/Niia/Pickup/SpiritTrap/SpiritTrapItem",
+            "/Keystone/CardSet/Niia/Pickup/VisionWard/VisionWardItem"
+        ]
+    }
+}

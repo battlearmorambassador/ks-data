@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/PLACEMENT_SEEDLING",
+    "Description": "/Keystone/Language/CardsBristle/PLACEMENT_SEEDLING_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/PLACEMENT_SEEDLING_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "Rarity": "RareRarity",
+    "CardType": "Animation",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristlePowerUpsCardArt",
+    "DrawCostA": 5,
+    "CooldownEventsRequired": 0,
+    "AnimSequence": "/Keystone/AnimNotifies/Seedling/SeedlingAnimSequence"
+}

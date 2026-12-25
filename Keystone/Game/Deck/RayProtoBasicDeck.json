@@ -1,0 +1,22 @@
+{
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterRay.png",
+    "Cards": [
+        "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunBase",
+        "/Keystone/CardSet/Ray/Card/OverheatCooldown",
+        "/Keystone/CardSet/Generic/Card/PowerUpAdditionalPlaceable",
+        "/Keystone/CardSet/Ray/Card/ColonyTurret",
+        "/Keystone/CardSet/Generic/Card/PowerUpReinforce",
+        "/Keystone/CardSet/Ray/Card/BuffEmergencyRepair",
+        "/Keystone/CardSet/Ray/Card/RepairEfficiency",
+        "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunBase",
+        "/Keystone/CardSet/Ray/Card/OverheatCooldown",
+        "/Keystone/CardSet/Ray/Card/ColonyTurret",
+        "/Keystone/CardSet/Generic/Card/PowerUpReinforce",
+        "/Keystone/CardSet/Ray/Card/BuffEmergencyRepair"
+    ],
+    "DeckName": "/Keystone/Language/DeckInfo/PROTORAYSTARTER",
+    "MarketDescription": "/Keystone/Language/DeckInfo/PROTORAYSTARTER_DESC",
+    "Character": "/Keystone/CardSet/Ray/Character/RayProtoTurret",
+    "Locked": 1,
+    "DeckType": "DECK_PROGRESSION"
+}

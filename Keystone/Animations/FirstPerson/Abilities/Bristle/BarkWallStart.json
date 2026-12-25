@@ -1,0 +1,23 @@
+{
+    "Events": [
+        {
+            "Time": 0.63999999,
+            "Event": "BeginActivatingCard",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.40000001,
+            "Event": "ActivateCardLeadUpEffect",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.1,
+            "Event": "SFXChampionFoleyCardEquip",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ],
+    "TrimEnd": 80
+}

@@ -1,0 +1,11 @@
+{
+    "Icon": "/EE/Editor/Darkitect/Icons/SideToolbarBackground.ico",
+    "Commands": [
+        "BrowserStatic",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdGoBack",
+        "/EE/Editor/ToolMenus/Commands/CmdGoForward",
+        "/EE/Editor/ToolMenus/Commands/CmdRefresh",
+        ""
+    ]
+}

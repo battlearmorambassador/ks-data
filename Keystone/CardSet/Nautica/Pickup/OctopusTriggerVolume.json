@@ -1,0 +1,14 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "ReplicationOverride": "RO_ALWAYS",
+    "Spherical": 1,
+    "Radius": 5,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/Octopus.lua",
+        "Function": "Initialize",
+        "_tentacleType": "OctopusTentacle",
+        "_heldBuffType": "OctopusHeldBuff",
+        "_heldInputFilter": "OctopusHeldInputFilter"
+    },
+    "ScriptRequiresUpdate": 1
+}

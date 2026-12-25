@@ -1,0 +1,7 @@
+{
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "Categories/Progression",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/BoardGameItem_d.png",
+    "IsUnique": 0
+}

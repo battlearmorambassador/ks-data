@@ -1,0 +1,53 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.25,
+        0.40000001
+    ],
+    "Size": [
+        0.029999999,
+        0.039999999
+    ],
+    "DistanceScale": 1,
+    "SpewCount": [
+        128,
+        128
+    ],
+    "Shape": "SH_LINE",
+    "Material": "/Keystone/Fx/HitEffects/HitSparksMat",
+    "ColorMin": [
+        39,
+        82,
+        36,
+        255
+    ],
+    "ColorMax": [
+        21,
+        90,
+        17,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.1,
+        0.2
+    ],
+    "FadeInOut": [
+        0.40000001,
+        0.5
+    ],
+    "Nozzle": "RING",
+    "NozzleDev": 0.02,
+    "NozzleBox": [
+        5,
+        1.2,
+        0
+    ],
+    "NozzleSize": 10,
+    "Speed": [
+        6,
+        12
+    ],
+    "Drag": 1
+}

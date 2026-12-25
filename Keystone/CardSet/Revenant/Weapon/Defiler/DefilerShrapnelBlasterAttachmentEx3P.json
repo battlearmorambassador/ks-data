@@ -1,0 +1,1022 @@
+{
+    "Mesh": "/Keystone/CardSet/Revenant/Weapon/DefilerAlternate/DefilerAlternate_skel.fbx",
+    "OverrideMaterial": [
+        "",
+        ""
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0.07,
+                0.55000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleFlash",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.07,
+                0.55000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleFlashSmoke",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.15000001,
+                0,
+                0.69999999
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleFlashLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.07,
+                0.55000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleFlashMesh",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.07,
+                0.55000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleFlashDistort",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.07,
+                0.69999999
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleLines",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.079999998,
+                0.029999999
+            ],
+            "LocalRotation": [
+                -0.287606,
+                0.64597398,
+                0.287606,
+                0.64597398
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/MuzzleFlashPistolShell",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "OnEnter": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/3D/DesoShrapnelBlastAltMech3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/3D/Enemy/DesoShrapnelBlastAltMech3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 1,
+            "randomPitchSeed": [
+                0.97000003,
+                1.03
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/3D/DesoShrapnelBlastAltPunch3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/3D/Enemy/DesoShrapnelBlastAltPunch3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 1,
+            "randomPitchSeed": [
+                0.97000003,
+                1.03
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/3D/DesoShrapnelBlastAltShot3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/3D/Enemy/DesoShrapnelBlastAltShot3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 1,
+            "randomPitchSeed": [
+                0.97000003,
+                1.03
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/3D/DesoShrapnelBlastAltTail3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/3D/Enemy/DesoShrapnelBlastAltTail3DEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/3D/DesoShrapnelBlastAltShot3DFar",
+            "playerType": "PT_ANY",
+            "soundEnemy": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/3D/Enemy/DesoShrapnelBlastShot3DFarEnemy",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 1,
+            "randomPitchSeed": [
+                0.97000003,
+                1.03
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "/Keystone/Animations/FirstPerson/TwoHanded/Defiler/IdleWEP_anim.fbx",
+            "state": "WS_READY",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "/Keystone/Animations/FirstPerson/TwoHanded/Defiler/IdleWEP_anim.fbx",
+            "state": "WS_EQUIP",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "/Lotus/Animations/Tenno/Movement/Rifle/ReloadDefilerWEP_anim.fbx",
+            "state": "WS_RELOAD",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/DesoShrapnelBlastDryFire3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_EMPTY_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_READY",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_ALWAYS",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": ""
+            }
+        }
+    ],
+    "OnAnimEvent": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoDefiler/DesoDefilerEquip",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXDesoDefilerEquip",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/DesoShrapnelBlastAltPumpForward",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXDesoShrapnelBlastAltPump",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/DesoShrapnelBlastReloadShellInsert",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXDesoDefilerAltLoadShell",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "/Keystone/Animations/FirstPerson/TwoHanded/Defiler/FireWEP_anim.fbx",
+            "name": "FireWEP",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "/Keystone/Sounds/Weapons/Desolation/DesoShrapnelBlast/DesoShrapnelBlastReloadPump",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_NON_OWNER",
+            "animation": "",
+            "name": "SFXDesoDefilerAltPump",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": ""
+            },
+            "overrideTag": ""
+        }
+    ],
+    "PART_CHARMS": {
+        "LocalPosition": [
+            -0.090000004,
+            0.075000003,
+            0.086000003
+        ],
+        "LocalRotation": [
+            0,
+            1,
+            0,
+            0
+        ],
+        "Type": "/Keystone/Weapon/KeystoneDummyAttachment"
+    },
+    "FirePosition": {
+        "LocalPosition": [
+            0,
+            0.1,
+            0.23999999
+        ]
+    }
+}

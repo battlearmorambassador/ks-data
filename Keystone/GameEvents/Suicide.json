@@ -1,0 +1,12 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/Suicide.lua",
+        "Function": "MatchAttackEvent"
+    },
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Suicide.png",
+    "SimpleCheck": 1
+}

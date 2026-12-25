@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_CHAMPIONABILITYFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_CHAMPIONABILITYFOCUS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Class/ControlBuffs.png",
+    "BuffElements": [
+        "ChampionAbilityFocusChampionAbilityBuff",
+        "ChampionAbilityFocusChampionPowerDeBuff"
+    ],
+    "StackMax": 100
+}

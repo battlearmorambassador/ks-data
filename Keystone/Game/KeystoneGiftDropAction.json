@@ -1,0 +1,13 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "Spherical": 1,
+    "Radius": 2,
+    "Action": "PICKUP",
+    "ActionPriority": "CA_PRIORITY_MEDIUM",
+    "ActionText": "/Keystone/Language/Menus/HUD_GiftDrop",
+    "ActionSound": "/Keystone/Sounds/UI/HUD/HUDDestroyPlaceable",
+    "Script": {
+        "Script": "/Keystone/Scripts/Actions/DropGift.lua",
+        "Function": "Initialize"
+    }
+}

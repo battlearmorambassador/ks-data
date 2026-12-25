@@ -1,0 +1,6 @@
+{
+    "Label": "Log Smart Pointer Report",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

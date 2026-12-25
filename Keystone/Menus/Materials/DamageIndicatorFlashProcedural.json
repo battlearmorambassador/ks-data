@@ -1,0 +1,38 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/Keystone/Fx/Shaders/FlashDamageProcedural.hlsl",
+    "NEAR_DEATH": 0,
+    "POISON": 0,
+    "VS:SphericalNormals": 1,
+    "VS:CubeMapEyePos": [
+        0,
+        1,
+        1
+    ],
+    "PS:Atten": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:TintColor": [
+        0.75999999,
+        0.075999998,
+        0.00047999999,
+        1
+    ],
+    "PS:TintColorTwo": [
+        0.046,
+        0.00065,
+        0.00065,
+        1
+    ],
+    "PS:TestValue": 0,
+    "TX:DiffuseMap": "/EE/Materials/Basic/White_d.png",
+    "TX:DamageMap": "/Keystone/Fx/Common/SmoothBillow_d.png",
+    "TX:LensStretchMap": "/Keystone/Fx/Menus/LensStretchA_d.png",
+    "CastShadow": 0,
+    "DepthTest": 0,
+    "DoubleSided": 1
+}

@@ -1,0 +1,11 @@
+{
+    "Others": [
+        "/Keystone/GameRules/KeystoneGameConfig"
+    ],
+    "Include": [
+        "EngineManifest",
+        "/Keystone/GameRules/Manifest",
+        "/Keystone/GameRules/MPManifest"
+    ],
+    "IncludeEditor": 1
+}

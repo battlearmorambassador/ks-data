@@ -1,0 +1,18 @@
+{
+    "AppliedDescriptionForSource": "Trap Triggered",
+    "DamageDesc": "/Keystone/DamageDesc/GreatPlainsDamageDesc/TrapDamageDesc",
+    "Duration": 2,
+    "DisplayInUI": 0,
+    "IgnoreHostility": 1,
+    "HostileBuff": 1,
+    "StackMax": 99,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "FirstPersonBuffEffect": "/Keystone/Fx/Abilities/Wraith/FireSpiritTrap/FireSpiritTrapExplosionSpawnerTarget",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Abilities/Wraith/FireSpiritTrap/FireSpiritTrapExplosionSpawnerTarget",
+    "Health": -100,
+    "HealthMultiplierAppliedToMaxHealth": 0,
+    "HealthPerKillApplyToNpc": 0,
+    "DamageType": "DT_EXPLOSION",
+    "MaxKills": 0
+}

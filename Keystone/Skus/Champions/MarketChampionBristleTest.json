@@ -1,0 +1,16 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+        "/Keystone/CardSet/Bristle/Character/BristleSapShield",
+        "/Keystone/CardSet/Bristle/Character/BristleVineCage",
+        "/Keystone/Skus/ItemLists/BristleCardList",
+        "/Keystone/Skus/ItemLists/BristleCardList",
+        "/Keystone/Game/Deck/Bristle/BristleBasicDeck"
+    ],
+    "MarketName": "BristleTest",
+    "MarketDescription": "High Health Higher Walls",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Special/PlaceholderSmall.png",
+    "GameCredits": 10,
+    "DevClusterOnly": 1
+}

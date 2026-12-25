@@ -1,0 +1,8 @@
+{
+    "Label": "Terrain Edit Mode",
+    "Icon": "/EE/Editor/Darkitect/Icons/Terrain.ico",
+    "IconPressed": "/EE/Editor/Darkitect/Icons/TerrainPressed.ico",
+    "IconHot": "/EE/Editor/Darkitect/Icons/TerrainHot.ico",
+    "IconDisabled": "/EE/Editor/Darkitect/Icons/TerrainDisabled.ico",
+    "Index": 63
+}

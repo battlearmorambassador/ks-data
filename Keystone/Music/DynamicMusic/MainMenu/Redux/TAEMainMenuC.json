@@ -1,0 +1,97 @@
+{
+    "Tracks": [
+        {
+            "Music": "TAEMainMenuBass",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuBrass",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuDrums",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuMelody",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuPerc",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuStringHorn",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuSynth",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuSynthB",
+            "Volume": 1
+        }
+    ],
+    "FaderPresets": [
+        {
+            "volumes": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "transitionInTime": 10,
+            "fadeType": "CFT_LINEAR"
+        },
+        {
+            "volumes": [
+                1,
+                0,
+                1,
+                1,
+                0.5,
+                1,
+                1,
+                0
+            ],
+            "transitionInTime": 10,
+            "fadeType": "CFT_LINEAR"
+        },
+        {
+            "volumes": [
+                1,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                1
+            ],
+            "transitionInTime": 10,
+            "fadeType": "CFT_LINEAR"
+        },
+        {
+            "volumes": [
+                1,
+                0,
+                1,
+                0,
+                1,
+                1,
+                1,
+                1
+            ],
+            "transitionInTime": 10,
+            "fadeType": "CFT_LINEAR"
+        }
+    ],
+    "StartTimes": [
+        19.48
+    ]
+}

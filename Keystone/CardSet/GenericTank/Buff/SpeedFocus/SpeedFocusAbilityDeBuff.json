@@ -1,0 +1,6 @@
+{
+    "AbilityRecurrenceSpeedMultipliers": {
+        "HeroPowerAbility": 1.15,
+        "ModifierAbility": 1.15
+    }
+}

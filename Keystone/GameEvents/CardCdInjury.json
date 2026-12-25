@@ -1,0 +1,18 @@
+{
+    "HideChallenge": 1,
+    "UltimateReward": 1,
+    "ShowProgressOnFirstCount": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/CardCdInjury.lua",
+        "Function": "MatchAttackEvent",
+        "_capDamageAmount": 5
+    },
+    "Injury": "ANY",
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "CD_INJURY",
+    "SimpleCheck": 1,
+    "Title": "Injury"
+}

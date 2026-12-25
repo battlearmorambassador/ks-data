@@ -1,0 +1,6 @@
+{
+    "Label": "Flush Auto-Kill",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

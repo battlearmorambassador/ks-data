@@ -1,0 +1,27 @@
+{
+    "Blend": "BLEND_OPAQUE",
+    "SOFT_CLIP": 0,
+    "VS:TintColor": [
+        0.40000001,
+        0.49000001,
+        0.20999999,
+        1
+    ],
+    "VS:BaseColor": [
+        0.023,
+        0.028000001,
+        0.0027000001,
+        1
+    ],
+    "VS:PeakColor": [
+        0.017999999,
+        0.017000001,
+        0.00092999998,
+        0.5
+    ],
+    "PS:EnviroAtten": 0.25,
+    "PS:LocalReflectionNoiseFrequency": 5,
+    "PS:LocalReflectionNoiseSpread": 0.0049999999,
+    "TX:CubeMap": "/Lotus/Materials/Cubemaps/OrokinA_cube0.png",
+    "DepthWrite": 1
+}

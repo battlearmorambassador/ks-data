@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_RAPID_RELOAD",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_RAPID_RELOAD",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericPowerUps.png",
+    "BuffElements": [
+        "RapidReloadSpeedBuff"
+    ],
+    "WeaponBuff": 1,
+    "StackMax": 2,
+    "Card": "/Keystone/CardSet/Generic/Card/BuffRapidReload"
+}

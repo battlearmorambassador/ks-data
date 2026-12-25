@@ -1,0 +1,6 @@
+{
+    "Label": "Log Replication Stats",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "Name": "/Keystone/Language/CardsColony/BUFF_HEAL_CHAIN",
+    "Description": "/Keystone/Language/CardsColony/BUFF_HEAL_CHAIN",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Ray/RayBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Ray/Card/HealChain",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/BuffTurrets.lua",
+        "Function": "Initialize",
+        "_turretTypes": [
+            "/Keystone/CardSet/Ray/Pickup/Turrets/HealTurretPlaced",
+            "/Keystone/CardSet/Ray/Pickup/Turrets/HealStationPlaced"
+        ],
+        "_placementBuff": "HealChainTurretBuff",
+        "_removeTurretBuffsOnRemove": 0
+    }
+}

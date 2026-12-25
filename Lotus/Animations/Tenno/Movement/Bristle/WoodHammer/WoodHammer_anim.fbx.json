@@ -1,0 +1,10 @@
+{
+    "Events": [
+        {
+            "Time": 0.63,
+            "Event": "WoodHammerGroundSlam",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ]
+}

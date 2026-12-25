@@ -1,0 +1,6 @@
+{
+    "Label": "Generate OcclusionMap...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyNormalMapSelected"
+    ]
+}

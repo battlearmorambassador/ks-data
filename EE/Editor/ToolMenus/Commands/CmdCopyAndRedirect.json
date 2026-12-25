@@ -1,0 +1,9 @@
+{
+    "Label": "Copy and Redirect...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSomethingSelected"
+    ],
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndInstanceSelected"
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "Events": [
+        {
+            "Time": 0.47999999,
+            "Event": "SFXBristleMeleeWhoosh",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.67000002,
+            "Event": "WoodHammerGroundSlam",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ]
+}

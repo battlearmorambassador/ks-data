@@ -1,0 +1,59 @@
+{
+    "Blend": "BLEND_PREMULT_ALPHA",
+    "MAPPING": "CM_USING_TINT_COLOR",
+    "FLIP_SECOND_TEX": 1,
+    "RED_VERT_MULTIPLY": 1,
+    "SOFT_CLIP": 1,
+    "FRESNEL_MASK": 1,
+    "RIPPLE": 1,
+    "VS:Pan": [
+        1.5,
+        -0.30000001,
+        1
+    ],
+    "VS:PanSecond": [
+        1,
+        2,
+        1
+    ],
+    "VS:uvScales": [
+        1,
+        1.5,
+        1,
+        3
+    ],
+    "PS:Scalar2": 0.5,
+    "PS:TintColor": [
+        0.88,
+        0.2,
+        0.018999999,
+        1
+    ],
+    "PS:Hardness": 1,
+    "PS:FresnelPower": 2,
+    "PS:RipplePan": [
+        0,
+        0,
+        1,
+        1
+    ],
+    "PS:RippleScale": [
+        0.1,
+        0.1
+    ],
+    "PS:LowColor": [
+        0.75999999,
+        0.17,
+        0.050999999,
+        1
+    ],
+    "PS:HighColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "TX:DiffuseMap": "/Keystone/Fx/Fire/FireBillowWrap_d.png",
+    "TX:SecondaryMap": "/Keystone/Fx/Common/ThickRing_d.png",
+    "TX:NormalMap": "/Keystone/Fx/Water/WaterWrap_n.png"
+}

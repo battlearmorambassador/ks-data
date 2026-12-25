@@ -1,0 +1,8 @@
+{
+    "Attacks": [
+        "/Keystone/Weapon/Melee/Attacks/FistsOfTheForestQuickA",
+        "/Keystone/Weapon/Melee/Attacks/FistsOfTheForestQuickB",
+        "/Keystone/Weapon/Melee/Attacks/FistsOfTheForestQuickALoop"
+    ],
+    "LocTag": "/Keystone/Language/Melee/HeavyHandsPrimaryQuick"
+}

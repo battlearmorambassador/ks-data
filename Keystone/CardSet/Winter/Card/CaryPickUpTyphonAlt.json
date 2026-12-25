@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/PICKUP_TYPHON_ALT",
+    "Description": "/Keystone/Language/CardsCarythia/PICKUP_TYPHON_ALT_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/PICKUP_TYPHON_ALT_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/MariditeTyphonCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Winter/Buff/Items/CaryGiveItemBuffTyphonAlt"
+}

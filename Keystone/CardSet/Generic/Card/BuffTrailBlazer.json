@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_TRAIL_BLAZER",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_TRAIL_BLAZER_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/BUFF_TRAIL_BLAZER_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaPowerUpCardArt",
+    "DrawCostA": 5,
+    "Buff": "/Keystone/CardSet/Generic/Buff/TrailBlazer/TrailBlazerBuff",
+    "CooldownEventsRequired": 0
+}

@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_HEALTHFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_HEALTHFOCUS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Class/TankBuffs.png",
+    "BuffElements": [
+        "FocusHealthHealthBuff",
+        "/Keystone/CardSet/GenericTank/Buff/SpeedFocus/SpeedFocusAbilityDeBuff"
+    ],
+    "StackMax": 100
+}

@@ -1,0 +1,7 @@
+{
+    "Label": "Debug",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdDamageLOS",
+        "/EE/Editor/ToolMenus/Commands/CmdDamageLOSAlt"
+    ]
+}

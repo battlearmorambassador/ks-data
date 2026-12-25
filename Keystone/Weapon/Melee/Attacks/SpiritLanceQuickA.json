@@ -1,0 +1,99 @@
+{
+    "Attack": {
+        "Animation": "/Keystone/Animations/ThirdPerson/Melee/SpiritLance/SpiritLanceAttack_anim.fbx",
+        "Blocking": 1
+    },
+    "UnequippedHolster": {
+        "Animation": "/Keystone/Animations/ThirdPerson/Melee/SpiritLance/SpiritLanceHolster_anim.fbx"
+    },
+    "AttackProperties": {
+        "ExtraProcs": [
+            "PT_BIG_STAGGER"
+        ]
+    },
+    "PerSwingOverrides": [
+        {
+            "overrideAttackProperties": 0,
+            "attackProperties": {
+                "BaseDamageAtten": 1,
+                "ImpulseAtten": 1,
+                "DamagePctAtten": {
+                    "DT_IMPACT": 1,
+                    "DT_PUNCTURE": 1,
+                    "DT_SLASH": 1,
+                    "DT_FIRE": 1,
+                    "DT_FREEZE": 1,
+                    "DT_ELECTRICITY": 1,
+                    "DT_POISON": 1,
+                    "DT_ENERGY": 1,
+                    "DT_EXPLOSION": 1,
+                    "DT_RADIATION": 1,
+                    "DT_GAS": 1,
+                    "DT_MAGNETIC": 1,
+                    "DT_VIRAL": 1,
+                    "DT_CORROSIVE": 1,
+                    "DT_RADIANT": 1,
+                    "DT_CINEMATIC": 1,
+                    "DT_SHIELD_DRAIN": 1,
+                    "DT_HEALTH_DRAIN": 1,
+                    "DT_ENERGY_DRAIN": 1,
+                    "DT_FINISHER": 1
+                },
+                "ProcChanceAtten": 1,
+                "ExtraProcs": []
+            },
+            "pvpAttackProperties": {
+                "BaseDamageAtten": 1,
+                "ImpulseAtten": 1,
+                "DamagePctAtten": {
+                    "DT_IMPACT": 1,
+                    "DT_PUNCTURE": 1,
+                    "DT_SLASH": 1,
+                    "DT_FIRE": 1,
+                    "DT_FREEZE": 1,
+                    "DT_ELECTRICITY": 1,
+                    "DT_POISON": 1,
+                    "DT_ENERGY": 1,
+                    "DT_EXPLOSION": 1,
+                    "DT_RADIATION": 1,
+                    "DT_GAS": 1,
+                    "DT_MAGNETIC": 1,
+                    "DT_VIRAL": 1,
+                    "DT_CORROSIVE": 1,
+                    "DT_RADIANT": 1,
+                    "DT_CINEMATIC": 1,
+                    "DT_SHIELD_DRAIN": 1,
+                    "DT_HEALTH_DRAIN": 1,
+                    "DT_ENERGY_DRAIN": 1,
+                    "DT_FINISHER": 1
+                },
+                "ProcChanceAtten": 1,
+                "ExtraProcs": []
+            }
+        }
+    ],
+    "Recovery": {
+        "Animation": "/Keystone/Animations/ThirdPerson/Melee/SpiritLance/SpiritLanceHold_anim.fbx",
+        "Blocking": 1
+    },
+    "Dash": {
+        "Animation": "/Keystone/Animations/ThirdPerson/Melee/SpiritLance/SpiritLanceDash_anim.fbx",
+        "Blocking": 1
+    },
+    "FirstPersonAttack": {
+        "Animation": "/Keystone/Animations/FirstPerson/Melee/SpiritLance/MeleeBSwing",
+        "Blocking": 1
+    },
+    "FirstPersonUnequippedHolster": {
+        "Animation": "/Keystone/Animations/FirstPerson/Melee/Sword/MeleeToEquip_anim.fbx"
+    },
+    "FirstPersonRecovery": {
+        "Animation": "/Keystone/Animations/FirstPerson/Melee/SpiritLance/MeleeBEnd",
+        "Blocking": 1
+    },
+    "FirstPersonDash": {
+        "Animation": "/Keystone/Animations/FirstPerson/Melee/SpiritLance/MeleeBStart",
+        "Blocking": 1
+    },
+    "RecoveryWaitTime": 0.001
+}

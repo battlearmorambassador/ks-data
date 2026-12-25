@@ -1,0 +1,80 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        }
+    ],
+    "UseParentDissolve": 0,
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.60000002,
+        0.60000002
+    ],
+    "Size": [
+        0.050000001,
+        0.050000001
+    ],
+    "DistanceScale": 1,
+    "RibbonSegmentLength": 0.039999999,
+    "EmissionTime": [
+        0.30000001,
+        0.30000001
+    ],
+    "SpewCount": [
+        256,
+        256
+    ],
+    "Shape": "SH_RIBBON",
+    "Material": "/Keystone/Fx/Characters/Bristle/Weapons/SwarmBombTrailMat",
+    "RibbonWarmUpLength": 0,
+    "ColorMin": [
+        20,
+        19,
+        19,
+        255
+    ],
+    "ColorMax": [
+        20,
+        19,
+        19,
+        255
+    ],
+    "ColorKeys": [
+        [
+            123,
+            40,
+            8,
+            255
+        ],
+        [
+            21,
+            90,
+            17,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            255
+        ]
+    ],
+    "FadeInOut": [
+        0.1,
+        0.2
+    ],
+    "NozzleDev": 1,
+    "NozzleBox": [
+        1,
+        3,
+        1
+    ],
+    "Speed": [
+        0,
+        1
+    ]
+}

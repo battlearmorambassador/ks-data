@@ -1,0 +1,7 @@
+{
+    "Label": "Show In Game Text Tool",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Arguments": "-igt"
+}

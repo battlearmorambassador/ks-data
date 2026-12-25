@@ -1,0 +1,16 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/BristleCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/BristleCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/BristleCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/BristleCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/BristleCardsRareOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/LegendaryBristleCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/LegendaryBristleCardPack_Desc",
+    "IsCardPack": 1,
+    "MarketCategory": "/Keystone/Skus/Categories/CardPacks",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterBristle.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/CardPacks/KeystoneCardPackDeco"
+}

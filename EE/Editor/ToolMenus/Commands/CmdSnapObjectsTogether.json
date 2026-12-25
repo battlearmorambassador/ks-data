@@ -1,0 +1,6 @@
+{
+    "Label": "Snap Objects Together",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndObjectsHasSnapPoints"
+    ]
+}

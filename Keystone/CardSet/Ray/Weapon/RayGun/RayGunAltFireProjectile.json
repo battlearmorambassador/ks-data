@@ -1,0 +1,146 @@
+{
+    "LocalPosition": [
+        0,
+        0,
+        1.6
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "StasisGunProjectileVisualization",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "ReplicationOverride": "RO_NEVER",
+    "AttackData": {
+        "Amount": 0,
+        "ProcChance": 0
+    },
+    "ExplosiveAttack": {
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_FIRE",
+        "DT_ELECTRICITY",
+        "DT_EXPLOSION",
+        "DT_PHYSICAL"
+    ],
+    "HitEffect": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunAltHitEffect",
+    "DieEffect": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunStasisImpact",
+    "DieEffectOffset": [
+        0,
+        0,
+        0.1
+    ],
+    "SetAutoChildThrower": 1,
+    "MaxLife": 1,
+    "MaxLifeVariance": 0.1,
+    "RayMoveTestRadius": 0.2,
+    "SweepRadius": 0.2,
+    "WhizzBySound": "/Keystone/Sounds/Weapons/Impacts/Ballistic/Whizzby/LaserWhizzby",
+    "WhizzByRadius": 5,
+    "EmbedAttack": {
+        "Type": "DT_FIRE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "EmbedDeathAttack": {
+        "Amount": 90
+    },
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 20,
+    "KinematicMaxSpeed": 20,
+    "KinematicBulletRaycast": 0,
+    "OnReleaseOverrides": [
+        {
+            "Property": "PO_SIZE",
+            "Value": {
+                "Range": [
+                    1,
+                    4
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_LERP"
+            }
+        },
+        {
+            "Property": "PO_VELOCITY",
+            "Value": {
+                "Range": [
+                    10,
+                    50
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_REVERSE_SQUARE"
+            }
+        },
+        {
+            "Property": "PO_DAMAGE",
+            "Value": {
+                "Range": [
+                    10,
+                    54
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_LERP"
+            }
+        },
+        {
+            "Property": "PO_MAXLIFE",
+            "Value": {
+                "Range": [
+                    2,
+                    10
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_REVERSE_LERP"
+            }
+        }
+    ],
+    "OnAddingBuffOverides": [
+        {
+            "Property": "PO_DURATION",
+            "Value": {
+                "Range": [
+                    1,
+                    5
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_LERP"
+            }
+        }
+    ],
+    "ApplyColorCustomization": 1
+}

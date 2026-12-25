@@ -1,0 +1,132 @@
+{
+    "ShadowLightmaps": 1,
+    "Mesh": "/Keystone/Characters/Male/Bristle/Bristle_skel.fbx",
+    "UseParentAnimState": 1,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Characters/Male/Bristle/BristleExtras_skelDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Characters/Male/Bristle/BristleHands_skelDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneBristleWalk",
+    "EyeOffset": [
+        0,
+        1.85,
+        0
+    ],
+    "CrouchOffset": [
+        0,
+        1.6,
+        0
+    ],
+    "MaxHealth": 500,
+    "AnimControllerType": "/Keystone/AnimTree/BristleBaseAnimTreeController",
+    "CameraControllerType": "BristleCamera",
+    "DamageControllerType": "BristleDamageController",
+    "InventoryControllerType": "BristleInventoryController",
+    "RaycastProxy": {
+        "Type": "Hitproxies/KeystoneFullBodyBristle"
+    },
+    "CollisionProxy": {
+        "Type": "Hitproxies/BristleFullBodyCollision"
+    },
+    "CanBePushed": 0,
+    "FirstPersonProxy": {
+        "LocalPosition": [
+            0,
+            0,
+            0
+        ],
+        "Type": "/Keystone/FPBristle"
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/BristleFPAnimTreeController",
+    "WeaponLag": {
+        "ObjectLag": {
+            "bones": [
+                "GAME_R1_CLAV1",
+                "GAME_L1_CLAV1"
+            ],
+            "positionStrength": [
+                -0.00125,
+                -0.00019999999,
+                -0.0020000001
+            ],
+            "positionTime": 1,
+            "rotationTime": 1,
+            "offsetRotationStrength": [
+                -0.0020000001,
+                0,
+                -0.0020000001
+            ]
+        }
+    },
+    "UseLegacyCameraCorrection": 1,
+    "MaxShield": 500,
+    "MaxArmor": 500,
+    "MaxParry": 100,
+    "Abilities": [
+        "/Keystone/CardSet/Bristle/Abilities/BristleActivateActionCard01Ability",
+        "/Keystone/CardSet/Bristle/Abilities/BristleActivateActionCard02Ability",
+        "/Keystone/CardSet/Bristle/Abilities/BristleActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/BristleSiegeModeAbility"
+    ],
+    "CharacterSelectSpawnAnimation": "/Keystone/Animations/Diorama/Bristle/CharacterSelectSpawn_anim.fbx",
+    "CharacterSelectIdleAnimation": "/Keystone/Animations/Diorama/Bristle/CharacterSelectIdle_anim.fbx",
+    "HealthRegenerationDisabled": 1,
+    "AvatarName": "BristleBase Bot",
+    "PrimaryPlacementType": "WALL"
+}

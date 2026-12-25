@@ -1,0 +1,167 @@
+{
+    "DisplayName": "Name Me",
+    "DefaultSlomoTransitionInSeconds": 1,
+    "DefaultSlomoTransitionOutSeconds": 1,
+    "UseStamina": 1,
+    "HumanPlayerType": "/Keystone/Game/KeystoneHumanPlayer",
+    "DeadAvatarType": "/Keystone/Game/KeystoneDeadAvatar",
+    "PauseMenuMovie": "/Keystone/Menus/Pause.swf",
+    "TeamInfo": [
+        {
+            "Faction": "UNASSIGNED",
+            "AvatarTypes": [
+                "/Keystone/Game/KeystoneDeadAvatar"
+            ],
+            "AgentTypes": [],
+            "MaxPlayers": 32
+        },
+        {
+            "Faction": "TEAM1",
+            "AvatarTypes": [
+                "/Keystone/Game/KeystoneAvatar"
+            ],
+            "AgentTypes": [],
+            "MaxPlayers": 5
+        },
+        {
+            "Faction": "TEAM2",
+            "AvatarTypes": [
+                "/Keystone/Game/KeystoneAvatar"
+            ],
+            "AgentTypes": [],
+            "MaxPlayers": 5
+        },
+        {
+            "Faction": "TEAM3",
+            "AvatarTypes": [
+                "/Keystone/Game/KeystoneObserverAvatar"
+            ],
+            "AgentTypes": [],
+            "MaxPlayers": 5
+        }
+    ],
+    "Script": {
+        "Script": "/Keystone/Scripts/KeystoneNodeGameRules.lua",
+        "Function": "OnLevelLoaded",
+        "_keystoneNodeModeGameType": "KeystoneNodeModeGameRules",
+        "_keystoneAvatarType": "/Keystone/Game/KeystoneAvatar",
+        "_keystoneRegeneratingDeco": "/Keystone/Fx/Decks/Desolation/Powerups/MeleeMonsterAttachProj"
+    },
+    "RunScriptOnClients": 1,
+    "SpawnPolicy": "/EE/Types/GameRules/FreeForAllSpawnPolicy",
+    "PlayerStatsType": "/Keystone/Game/KeystonePlayerStats",
+    "ScoreBoardMenuMovie": "/Keystone/Menus/ScoreboardRedux.swf",
+    "ModsAndBuffsMovie": "/Keystone/Menus/ViewModsBuffs.swf",
+    "RoundOverMenuMovie": "/Keystone/Menus/EndGameProgression.swf",
+    "ReticleMovie": "/Keystone/Menus/ReticleUI.swf",
+    "PlayerInventoryType": "/Keystone/Game/KeystonePlayerInventory",
+    "AnnouncerVoiceBox": "/Keystone/Game/KeystoneAnnouncerVoiceBox",
+    "SpawnOffset": [
+        0,
+        0.30000001,
+        0
+    ],
+    "CountdownDefault": 5,
+    "MaxTurns": 1,
+    "TurretTypes": [
+        "/Keystone/Weapon/Turrets/TurretDecoration",
+        "/Keystone/CardSet/Generic/Avatar/KeystoneTurretAvatar"
+    ],
+    "MinionTypes": [
+        "/Keystone/CardSet/Revenant/Avatar/Ghast",
+        "/Keystone/CardSet/Revenant/Avatar/Grunt",
+        "/Keystone/CardSet/Revenant/Avatar/Minion"
+    ],
+    "PlayerAbilityPlacementTypes": [
+        "/Keystone/CardSet/Ray/Avatar/PulseTurretAvatar",
+        "/Keystone/CardSet/Niia/Pickup/VisionWard/VisionWardPlaced",
+        "/Keystone/CardSet/Winter/Pickup/RaidBeacon/RaidBeaconSpawnerPlaced"
+    ],
+    "MainMenuMovie": "/Keystone/Menus/MainMenu.swf",
+    "BackgroundMovie": "/Keystone/Menus/Background.swf",
+    "ChooseCharacterMovie": "/Keystone/Menus/ChooseCharacter.swf",
+    "DeathOverlayMovie": "/Keystone/Menus/InvisibleDeathOverlay.swf",
+    "ReticleAttachedMovie": "/Keystone/Menus/ReticleAttachedUI.swf",
+    "ChampionHelpMovie": "/Keystone/Menus/ChampionHelp.swf",
+    "MiniMapType": "/Keystone/Game/KeystoneMiniMap",
+    "ScoreboardInputEnabled": 1,
+    "BotDeckTypes": [
+        "/Keystone/Game/Deck/NiiaBasicDeck",
+        "/Keystone/Game/Deck/RayBasicDeck",
+        "/Keystone/Game/Deck/RevenantBasicDeck",
+        "/Keystone/Game/Deck/WinterBasicDeck"
+    ],
+    "BotNames": [
+        "Helen",
+        "Zhora",
+        "Dot",
+        "Eve",
+        "Alita",
+        "Marvin",
+        "Jet",
+        "Torg",
+        "Norby",
+        "Robot"
+    ],
+    "DefaultKeystoneCharacter": "/Keystone/CardSet/Ray/Character/RayPhaseWalk",
+    "HeadshotDamageDesc": "/Keystone/DamageDesc/HeadshotDamageDesc",
+    "UndefinedDamageIcon": "/Keystone/Menus/Graphics/Icons/Silhouettes/Placeholder.png",
+    "SpawnDeathCamTime": 8,
+    "SpawnTransitionTime": 0,
+    "SpawnTotalWaitTime": 12,
+    "ForcedRespawnTime": 0,
+    "ResurrectionSpawnerBeaconType": "/Keystone/CardSet/Generic/Buff/Resurrect/ResurrectionSpawnerBeacon",
+    "RespawnInWorldInfoType": "/Keystone/Game/KeystoneRespawnInWorldInfo",
+    "GameplayMixingGroups": [
+        "/Keystone/Sounds/Mixers/MixingGroups/WeaponsFoley2D",
+        "/Keystone/Sounds/Mixers/MixingGroups/Weapons2D",
+        "/Keystone/Sounds/Mixers/MixingGroups/Weapons3D",
+        "/Keystone/Sounds/Mixers/MixingGroups/WeaponsFoley3D",
+        "/Keystone/Sounds/Mixers/MixingGroups/WeaponsReload2D",
+        "/Keystone/Sounds/Mixers/MixingGroups/WeaponsReload3D",
+        "/Keystone/Sounds/Mixers/MixingGroups/Powers2D",
+        "/Keystone/Sounds/Mixers/MixingGroups/Powers3D",
+        "/Keystone/Sounds/Mixers/MixingGroups/PlayerShield2D",
+        "/Keystone/Sounds/Mixers/MixingGroups/PlayerShield3D",
+        "/Keystone/Sounds/Mixers/MixingGroups/HEBulletSurface",
+        "/Keystone/Sounds/Mixers/MixingGroups/HEBulletSurfaceLocal",
+        "/Keystone/Sounds/Mixers/MixingGroups/HEMeleeSurface",
+        "/Keystone/Sounds/Mixers/MixingGroups/HEMeleeSurfaceLocal",
+        "/Keystone/Sounds/Mixers/MixingGroups/Gameplay",
+        "/Keystone/Sounds/Mixers/MixingGroups/GameplayLocal",
+        "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayer",
+        "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayerLocal",
+        "/Keystone/Sounds/Mixers/MixingGroups/FoleyCharacter",
+        "/Keystone/Sounds/Mixers/MixingGroups/FoleyCharacterLocal",
+        "/Keystone/Sounds/Mixers/MixingGroups/PowersHitEffect",
+        "/Keystone/Sounds/Mixers/MixingGroups/DialogAnnouncer"
+    ],
+    "NeutralColor": [
+        130,
+        130,
+        130,
+        0
+    ],
+    "AllyColor": [
+        22,
+        173,
+        195,
+        255
+    ],
+    "EnemyColor": [
+        214,
+        110,
+        37,
+        230
+    ],
+    "KillNotificationSound": "/Keystone/Sounds/UI/Rewards/KillRewardNotification",
+    "TeamScoreMultiplierMedals": 0,
+    "TeamScoreMultiplierModDamage": 0,
+    "IntermissionTime": 30,
+    "StatsResetDisconnectTime": 120,
+    "IntermissionMovie": "/Keystone/Menus/IntermissionLobby.swf",
+    "ManifestToLoad": "Manifest",
+    "RoundEndingDuration": 2,
+    "RoundEndingPostProcess": "/Keystone/Game/EndOfMatch/KeystoneEndOfMatchPostProcessVolume",
+    "RoundEndingSequencer": "/Keystone/Sounds/UI/EndOfMatch/UIEndOfMatchSlowDownSeq"
+}

@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Winter/Character/WinterRaidBeacon"
+    ],
+    "MarketName": "/Keystone/Language/Characters/WinterRaidBeacon",
+    "MarketDescription": "/Keystone/Language/Market/MarketChampionWinterRaidBeacon_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/WinterRaidBeaconSmall.png",
+    "IsUnique": 1,
+    "GameCredits": 2160,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Winter/Character/WinterRaidBeacon"
+    ]
+}

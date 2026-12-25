@@ -1,0 +1,10 @@
+{
+    "ProjectileOverrides": [
+        {
+            "WeaponType": "/Keystone/CardSet/Winter/Weapon/CarythianPistol/CarythianPistol",
+            "ProjectileTypes": [
+                "/Keystone/CardSet/Winter/Weapon/PenetratorOathkeeper/PenetratorOathkeeperProjectile"
+            ]
+        }
+    ]
+}

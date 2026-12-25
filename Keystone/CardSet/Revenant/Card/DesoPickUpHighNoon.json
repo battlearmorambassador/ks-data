@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/PICKUP_HIGH_NOON",
+    "Description": "/Keystone/Language/CardsDesolation/PICKUP_HIGH_NOON_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/PICKUP_HIGH_NOON_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "Rarity": "UncommonRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/MayhemCardArt",
+    "DrawCostA": 50,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/Items/DesoGiveItemBuffHighNoon",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

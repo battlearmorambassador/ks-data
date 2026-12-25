@@ -1,0 +1,53 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 8
+        }
+    ],
+    "UseParentVisibility": 0,
+    "UseParentAnimState": 1,
+    "Material": "DamageBeamPMat",
+    "Tint": [
+        255,
+        140,
+        117,
+        255
+    ],
+    "TexturePanRateV": -5,
+    "TextureScaleV": 0.0060000001,
+    "NumPlanes": 1,
+    "Radius": 0.079999998,
+    "RadiusTaperDist": 2,
+    "SectionLength": 0.1,
+    "SectionRotationMax": 90,
+    "MaxSections": 128,
+    "WaveTaperDistance": 0.80000001,
+    "WaveTaperExponent": 2,
+    "CreateSplineToEndPosition": 1,
+    "MaxLength": 40,
+    "GrowthRate": 200,
+    "DoPostUpdate": 1,
+    "FollowPlayerAutoChild": {
+        "Type": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/3D/NauticaWaterBeamDamageLoop3DSeq"
+    },
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 0.1,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsAmplitude": 1,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

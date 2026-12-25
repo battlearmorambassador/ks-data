@@ -1,0 +1,29 @@
+{
+    "TextFont": "/EE/Editor/Fonts/TreeView",
+    "TextGroupFont": "/EE/Editor/Fonts/TreeViewGroup",
+    "LayerBackgroundBitmap": "TitlebarBackground.bmp",
+    "LayerInactiveBackgroundBitmap": "TitlebarBackgroundInactive.bmp",
+    "ExpandBitmap": "Expand.bmp",
+    "CollapseBitmap": "Collapse.bmp",
+    "RevisionControlUnknownIcon": "Unknown.ico",
+    "RevisionControlNotInDepotIcon": "NotInDepot.ico",
+    "RevisionControlNotOpenIcon": "NotOpen.ico",
+    "RevisionControlOpenedForEditIcon": "OpenForEdit.ico",
+    "RevisionControlOpenedForAddIcon": "OpenedForAdd.ico",
+    "RevisionControlOpenedForOfflineIcon": "OpenForOffline.ico",
+    "VisibleIcon": "Visible.ico",
+    "NotVisibleIcon": "Hidden.ico",
+    "SelectableIcon": "Selectable.ico",
+    "NotSelectableIcon": "NotSelectable.ico",
+    "HiddenIcon": "Hidden.ico",
+    "TypeColors": [
+        {
+            "type": "/EE/Materials/Defaults/PBR",
+            "color": "/EE/Editor/Browser/PBRColor"
+        },
+        {
+            "type": "/EE/Materials/Defaults/TerrainPBR",
+            "color": "/EE/Editor/Browser/TerrainPBRColor"
+        }
+    ]
+}

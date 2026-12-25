@@ -1,0 +1,25 @@
+{
+    "Name": "/Keystone/Language/Characters/WinterRaidBeacon",
+    "Description": "/Keystone/Language/Characters/WinterRaidBeaconCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/AssaultClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterRaidBeaconCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/WinterRaidBeacon.png",
+    "CharacterName": "/Keystone/Language/Characters/Winter",
+    "CharacterClassDesc": "/Keystone/Language/Characters/WinterRaidBeacon_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/WinterB_Desc",
+    "Avatar": "/Keystone/CardSet/Winter/Avatar/WinterRaidBeacon",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Winter/Avatar/WinterRaidBeaconCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Winter/WinterRaidBeacon.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Winter/WinterRaidBeacon.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Winter/WinterRaidBeacon.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Winter/WinterRaidBeacon.png",
+    "Diorama": "/Keystone/Levels/Dioramas/Winter/WinterA.level",
+    "BoardPieceMesh": "",
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Winter/Weapon/OathKeeper/Cosmetics/OathkeeperJungleUpgrade",
+        "/Keystone/CardSet/Winter/Weapon/OathKeeper/Cosmetics/OathkeeperTigerUpgrade",
+        "/Keystone/CardSet/Winter/Weapon/TyphonAlt/Cosmetics/TyphonAltStormtrooperUpgrade",
+        "/Keystone/Weapon/Cosmetics/GenericCharmUpgrade",
+        "/Keystone/CardSet/Winter/Charms/WinterChestCharmUpgrade"
+    ]
+}

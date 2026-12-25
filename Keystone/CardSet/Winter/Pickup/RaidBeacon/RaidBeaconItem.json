@@ -1,0 +1,26 @@
+{
+    "PickUpText": "/Keystone/Language/Weapons/DefaultWeaponPickUp",
+    "IsDroppable": 0,
+    "PlacementType": "RaidBeaconPlacement",
+    "PlacedTypeRes": "RaidBeaconSpawnerPlaced",
+    "ForwardOffset": 2,
+    "CollisionSweepStartOffset": [
+        0,
+        0.30000001,
+        0
+    ],
+    "PlacementScript": {
+        "Script": "/Keystone/Scripts/TurretScripts/GenericSpawn.lua",
+        "Function": "Initialize",
+        "_destroyActionType": "/Keystone/Game/KeystonePlacementDestroyAction",
+        "_keystoneDamageTriggerType": "/Keystone/Game/KeystoneDamageTrigger",
+        "_keystoneTriggerVolumeType": "/Keystone/Game/KeystoneTriggerVolume",
+        "_keystoneSpawnerType": "/Keystone/Game/KeystoneSpawnerBeacon",
+        "_isTeamSpawner": 0,
+        "_isSetTeam": 1,
+        "_destroyOnCharacterSwitch": 1,
+        "_destroyOnCharacterDeath": 1,
+        "_placementItemSound": ""
+    },
+    "IgnoreCollisionToAvatarOwner": 1
+}

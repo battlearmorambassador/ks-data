@@ -1,0 +1,10 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+    "Action": "EMPLACEMENT",
+    "ActionPriority": "CA_PRIORITY_HIGHEST",
+    "ActionText": "/Keystone/Language/Menus/HUD_PressToPlace",
+    "ActionSound": "/Keystone/Sounds/UI/HUD/HUDPlaceableDeployed",
+    "IsExclusive": 0,
+    "EnablePrePress": 0,
+    "ExecuteBeforeDestroy": 1
+}

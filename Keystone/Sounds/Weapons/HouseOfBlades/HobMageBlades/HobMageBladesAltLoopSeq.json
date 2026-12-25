@@ -1,0 +1,27 @@
+{
+    "AllowReplay": 1,
+    "Channels": [
+        {
+            "LoopCount": 1,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "HobMageBladesAltLoop3D",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        0,
+                        0
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 1,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        }
+    ],
+    "AllowZoneCulling": 0
+}

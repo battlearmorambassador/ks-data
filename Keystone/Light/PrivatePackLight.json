@@ -1,0 +1,14 @@
+{
+    "UseParentAnimState": 1,
+    "Color": [
+        255,
+        244,
+        230,
+        255
+    ],
+    "Brightness": 0.2,
+    "FalloffExponent": 1.589927,
+    "Radius": 6.1613989,
+    "FastDynamicLight": 1,
+    "PrivateLight": 1
+}

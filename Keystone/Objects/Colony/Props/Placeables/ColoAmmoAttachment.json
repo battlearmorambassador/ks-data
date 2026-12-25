@@ -1,0 +1,13 @@
+{
+    "Mesh": "ColoAmmoAttachment.fbx",
+    "OverrideMaterial": [
+        ""
+    ],
+    "PhysicsBehavior": "",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        30,
+        0,
+        0
+    ]
+}

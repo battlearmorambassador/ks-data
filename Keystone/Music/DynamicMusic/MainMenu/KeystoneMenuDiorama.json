@@ -1,0 +1,84 @@
+{
+    "Tracks": [
+        {
+            "Music": "KeystoneMenuOneHorns",
+            "Volume": 0.89999998
+        },
+        {
+            "Music": "KeystoneMenuOnePerc",
+            "Volume": 0.89999998
+        },
+        {
+            "Music": "KeystoneMenuOnePercB",
+            "Volume": 0.89999998
+        },
+        {
+            "Music": "KeystoneMenuOnePercC",
+            "Volume": 0.89999998
+        },
+        {
+            "Music": "KeystoneMenuOneVocals",
+            "Volume": 0.89999998
+        },
+        {
+            "Music": "KeystoneMenuOneStrings",
+            "Volume": 0.89999998
+        },
+        {
+            "Music": "KeystoneMenuOneTexture",
+            "Volume": 0.89999998
+        },
+        {
+            "Music": "KeystoneMenuOneWoodwinds",
+            "Volume": 0.89999998
+        }
+    ],
+    "FaderPresets": [
+        {
+            "volumes": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "transitionInTime": 25,
+            "fadeType": "CFT_LINEAR"
+        },
+        {
+            "volumes": [
+                1,
+                0.85000002,
+                1,
+                1,
+                0.75,
+                1,
+                1,
+                0.75
+            ],
+            "transitionInTime": 25,
+            "fadeType": "CFT_LINEAR"
+        },
+        {
+            "volumes": [
+                0.89999998,
+                1,
+                0.75,
+                1,
+                1,
+                1,
+                0.75,
+                1
+            ],
+            "transitionInTime": 25,
+            "fadeType": "CFT_LINEAR"
+        }
+    ],
+    "StartTimes": [
+        11.3,
+        99
+    ]
+}

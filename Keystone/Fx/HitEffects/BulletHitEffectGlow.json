@@ -1,0 +1,43 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.5,
+        1
+    ],
+    "Size": [
+        0.029999999,
+        0.050000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "InitialCount": [
+        1,
+        2
+    ],
+    "Shape": "SH_PLANE",
+    "Material": "/Keystone/Fx/Common/BasicGlowMat",
+    "ColorMin": [
+        230,
+        200,
+        40,
+        255
+    ],
+    "ColorMax": [
+        230,
+        105,
+        30,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.2
+    ]
+}

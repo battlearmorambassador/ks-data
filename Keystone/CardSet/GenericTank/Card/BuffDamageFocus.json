@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_DAMAGEFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_DAMAGEFOCUS_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/BUFF_DAMAGEFOCUS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/GenericTank/GenericTank",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Class/TankClassCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/GenericTank/Buff/DamageFocus/DamageFocusBaseBuff",
+    "CooldownEventsRequired": 0
+}

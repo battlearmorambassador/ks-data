@@ -1,0 +1,10 @@
+{
+    "Mesh": "/Keystone/Fx/Common/CylinderB.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Fx/Weapons/Colony/RayTurret/AmmoStationRingMat"
+    ],
+    "AcceptedDamageTypes": [
+        "DT_INVALID"
+    ],
+    "Invulnerable": 1
+}

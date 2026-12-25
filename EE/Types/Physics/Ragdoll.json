@@ -1,0 +1,38 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "ReceivesLighting": 1,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "MotionBlurred": 1,
+    "AttachmentDeformerType": "CULL",
+    "RespondToDamageImpulse": 1,
+    "LinearDamping": 0.001,
+    "AngularDamping": 0.001,
+    "ApplyInitialImpulse": 1,
+    "Vertical": [
+        1,
+        2
+    ],
+    "Horizontal": [
+        1,
+        2
+    ],
+    "ProxyImpulseRatio": 1,
+    "AnimationBlendOutTime": 0,
+    "BoneHead": "GAME_C1_HEAD1",
+    "BoneSpine": "GAME_C1_SPINE5",
+    "BonePelvis": "GAME_C1_HIP1",
+    "BoneArmL": "GAME_L1_ARM1",
+    "BoneWristL": "GAME_L1_ARM3",
+    "BoneThighL": "GAME_L1_LEG1",
+    "BoneShinL": "GAME_L1_LEG2",
+    "BoneArmR": "GAME_R1_ARM1",
+    "BoneWristR": "GAME_R1_ARM3",
+    "BoneThighR": "GAME_R1_LEG1",
+    "BoneShinR": "GAME_R1_LEG2",
+    "DeathTorque": [
+        1000,
+        1500
+    ],
+    "ReplicationJointType": "Joints/RagdollReplicationJoint"
+}

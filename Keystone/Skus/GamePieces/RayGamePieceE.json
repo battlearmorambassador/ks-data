@@ -1,0 +1,15 @@
+{
+    "MarketName": "/Keystone/Language/Market/RayEmerald",
+    "MarketDescription": "/Keystone/Language/Market/RayEmerald_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceRayEmerald.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/RayEmeraldSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceRayGold",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+    "RequisiteGamePieceLevel": 4,
+    "GameCredits": 800,
+    "AutoConsume": 1
+}

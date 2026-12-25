@@ -1,0 +1,19 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "BoardTraversedBeamMat",
+    "Tint": [
+        217,
+        255,
+        0,
+        255
+    ],
+    "NumPlanes": 1,
+    "Radius": 0.012,
+    "RadiusTaper": 0,
+    "SectionRotationMax": 0,
+    "MaxSections": 250,
+    "WaveTaperDistance": 1,
+    "CurveTaperDistance": 0,
+    "MaxLength": 500,
+    "GrowthRate": 200
+}

@@ -1,0 +1,18 @@
+{
+    "Attribs": {
+        "StartEvents": [
+            "SFXChampionFoleyHandBeamFail"
+        ],
+        "EndEvents": [
+            "SFXChampionFoleyHandBeamFail"
+        ]
+    },
+    "Events": [
+        {
+            "Time": 0.0099999998,
+            "Event": "IdleNoTargetFX",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ]
+}

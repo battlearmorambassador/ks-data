@@ -1,0 +1,8 @@
+{
+    "Label": "Trap Underflow",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Group": "Math",
+    "Name": "TrapUnderflow"
+}

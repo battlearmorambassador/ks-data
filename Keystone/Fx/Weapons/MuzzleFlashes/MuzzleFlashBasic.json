@@ -1,0 +1,54 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        }
+    ],
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.1,
+        0.15000001
+    ],
+    "Size": [
+        0.14,
+        0.2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "DistanceScale": 2,
+    "BurstCount": [
+        1,
+        2
+    ],
+    "Material": "/Keystone/Fx/Weapons/Carythians/CryoGun/CryoGunMuzzleFlashPmat",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        230,
+        173,
+        52,
+        255
+    ],
+    "ColorMax": [
+        235,
+        139,
+        38,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.69999999
+    ],
+    "DrawRelative": 1,
+    "NozzleDev": 0.85256398
+}

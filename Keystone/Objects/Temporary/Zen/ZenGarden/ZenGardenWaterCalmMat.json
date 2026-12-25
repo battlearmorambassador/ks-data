@@ -1,0 +1,44 @@
+{
+    "VS:PanUV0": [
+        0.039999999,
+        0.039999999,
+        0.69999999,
+        0.69999999
+    ],
+    "VS:PanUV1": [
+        -0.039999999,
+        -0.039999999,
+        0.69999999,
+        0.69999999
+    ],
+    "VS:TintColor": [
+        0.037,
+        0.056000002,
+        0.011,
+        0.94999999
+    ],
+    "VS:BaseColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "VS:Transition": 0.80000001,
+    "VS:PeakColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "VS:uvWaveScale": 0.1,
+    "PS:EnviroAtten": 0.1,
+    "PS:Hardness": 4,
+    "PS:NormalStrength": 0.25,
+    "PS:LocalReflectionParams": [
+        0.111,
+        0.88999999,
+        5,
+        1
+    ],
+    "TX:CubeMap": ""
+}

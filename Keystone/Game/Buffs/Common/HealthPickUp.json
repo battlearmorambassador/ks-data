@@ -1,0 +1,12 @@
+{
+    "Name": "Health Pickup",
+    "Description": "Health Pickup",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Ray/HealStation.png",
+    "Duration": 1.5,
+    "StackMax": 100,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Gameplay/Pickups/Generic/GenericHealthPickup"
+    },
+    "Health": 30,
+    "MaxHealthDisablesPickup": 1
+}

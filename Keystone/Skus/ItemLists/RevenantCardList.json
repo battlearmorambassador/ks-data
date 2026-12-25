@@ -1,0 +1,29 @@
+{
+    "Cards": [
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpHighNoon",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpLightningGun",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpRiptide",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpDefiler",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpDefilerUpgrade",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffHighPowerDentistRounds",
+        "/Keystone/CardSet/Revenant/Card/DesoPowerUpInstantBag",
+        "/Keystone/CardSet/Revenant/Card/DesoPowerUpMeleeProtection",
+        "/Keystone/CardSet/Revenant/Card/DesoPowerUpChargedHatchet",
+        "/Keystone/CardSet/Generic/Card/BuffRapidReload",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffBattleScarred",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffSerratedAmmo",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffShotgunRange",
+        "/Keystone/CardSet/Generic/Card/PowerUpSteadyHand",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffLightningStrike",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffDoubleBag",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpLightningHand",
+        "/Keystone/CardSet/Revenant/Card/DesoPowerUpShockSkin",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffMeleeBoost",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffBetterBag",
+        "/Keystone/CardSet/GenericAssault/Card/BuffBallisticFocus",
+        "/Keystone/CardSet/GenericAssault/Card/BuffEnergyFocus",
+        "/Keystone/CardSet/GenericAssault/Card/BuffExplosiveFocus",
+        "/Keystone/CardSet/GenericAssault/Card/BuffMeleeFocus",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpDefilerAlt"
+    ]
+}

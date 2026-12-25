@@ -1,0 +1,24 @@
+{
+    "UseLightProbes": 1,
+    "SharpenSH": 1,
+    "Mesh": "GrndTotDestructionA.fbx",
+    "PhysicsBehavior": "/EE/Types/Physics/DynamicAvatarsWalkThrough",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 1,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 1,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

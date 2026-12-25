@@ -1,0 +1,11 @@
+{
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/KillMethods/Generic/Trap.png",
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "Script": {
+        "Script": "/Keystone/Scripts/Abilities/HuntersTrap.lua",
+        "Function": "Initialize",
+        "_grenadeType": "/Keystone/CardSet/Niia/Weapon/SpiritTrap/SpiritTrapFastProjectile",
+        "_boneName": "GAME_R1_WEAPON3"
+    }
+}

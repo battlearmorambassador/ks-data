@@ -1,0 +1,15 @@
+{
+    "CullDistance": 25,
+    "Color": [
+        124,
+        208,
+        231,
+        255
+    ],
+    "Brightness": 2,
+    "Radius": 1.6,
+    "LightEffect": "FLICKER_PERLIN",
+    "EffectRate": 2,
+    "EffectSecondary": 0.2,
+    "FlashDuration": 0
+}

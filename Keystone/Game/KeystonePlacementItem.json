@@ -1,0 +1,16 @@
+{
+    "InventorySlot": "SLOT_8",
+    "MaxGroundRaycastDistance": 3.5,
+    "ValidMaterialOverride": "/Keystone/Fx/Pickups/ValidPlacementMat",
+    "InvalidMaterialOverride": "/Keystone/Fx/Pickups/InvalidPlacementMat",
+    "ContextActionTypes": [
+        "KeystonePlacementAction",
+        "KeystonePlacementCancelAction"
+    ],
+    "InvalidEntityTypes": [
+        "KeystoneDestroyObjective"
+    ],
+    "ValidEntityTypes": [
+        "KeystonePlacement"
+    ]
+}

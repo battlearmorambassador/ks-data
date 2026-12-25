@@ -1,0 +1,12 @@
+{
+    "UseLightMap": 0,
+    "AmbientLight": [
+        3,
+        3,
+        3,
+        0
+    ],
+    "Mesh": "NauticaHair_skel.fbx",
+    "LitTransparency": 1,
+    "UseParentAnimState": 1
+}

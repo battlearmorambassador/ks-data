@@ -1,0 +1,11 @@
+{
+    "SchematicViewType": "DefaultSchematicView",
+    "NodeStyle": "PortEditorNodeStyle",
+    "InputSocketStyle": "DepGraphInputPortStyle",
+    "OutputSocketStyle": "DepGraphOutputPortStyle",
+    "EdgeStyle": "DefaultEdgeStyle",
+    "HotEdgeStyle": "HotEdgeStyle",
+    "ColdEdgeStyle": "ColdEdgeStyle",
+    "HoverEdgeStyle": "DefaultHoverEdgeStyle",
+    "ToolBar": "/EE/Editor/ToolMenus/Menus/PortEditorViewToolBar"
+}

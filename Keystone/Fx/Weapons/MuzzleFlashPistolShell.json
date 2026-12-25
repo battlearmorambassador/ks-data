@@ -1,0 +1,36 @@
+{
+    "UseLightProbes": 1,
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.5,
+        0.80000001
+    ],
+    "BurstCount": [
+        1,
+        1
+    ],
+    "Shape": "SH_MESH",
+    "Material": "PistolShellMat",
+    "FadeInOut": [
+        0,
+        0.80000001
+    ],
+    "ParticleMeshes": [
+        "PistolShell.fbx"
+    ],
+    "LightingOffset": [
+        0,
+        0,
+        2
+    ],
+    "NozzleDev": 0.059999999,
+    "Speed": [
+        1,
+        2.5
+    ],
+    "Mass": [
+        1,
+        1
+    ]
+}

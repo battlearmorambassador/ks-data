@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsHouseOfBlades/BUFF_SERRATED_BLADES",
+    "Description": "/Keystone/Language/CardsHouseOfBlades/BUFF_SERRATED_BLADES_BLURB",
+    "WeaponBuff": 1,
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Imara/Card/HoBSerratedBlades",
+    "ApplyToRanged": 0,
+    "ApplyToWeaponSlot": "SLOT_3",
+    "BuffsAppliedOnDamage": [
+        "SerratedBladesBleedBuff"
+    ]
+}

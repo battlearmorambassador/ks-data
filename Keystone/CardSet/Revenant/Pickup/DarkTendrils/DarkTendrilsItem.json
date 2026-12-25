@@ -1,0 +1,32 @@
+{
+    "PickUpText": "/Keystone/Language/Weapons/DefaultWeaponPickUp",
+    "IsDroppable": 0,
+    "PlacementType": "DarkTendrilsPlacement",
+    "PlacedTypeRes": "DarkTendrilsPlaced",
+    "DisableSpawnPlacement": 1,
+    "DisableEnemySpawnOnly": 1,
+    "ForwardOffset": 2,
+    "RotationalOffset": [
+        90,
+        0,
+        0
+    ],
+    "CollisionSweepStartOffset": [
+        0,
+        0.30000001,
+        0
+    ],
+    "PlacementScript": {
+        "Script": "/Keystone/Scripts/TurretScripts/GenericSpawn.lua",
+        "Function": "Initialize",
+        "_destroyActionType": "/Keystone/Game/CreatorPlacementDestroyAction",
+        "_keystoneDamageTriggerType": "/Keystone/Game/KeystoneDamageTrigger",
+        "_keystoneTriggerVolumeType": "/Keystone/Game/KeystoneTriggerVolume",
+        "_keystoneSpawnerType": "/Keystone/Game/KeystoneSpawnerBeacon",
+        "_isTeamSpawner": 1,
+        "_isSetTeam": 1,
+        "_destroyOnCharacterSwitch": 0,
+        "_destroyOnCharacterDeath": 0,
+        "_placementItemSound": ""
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "UseParentVisibility": 0,
+    "IgnoreParentRotation": 1,
+    "Active": 1,
+    "EdgeTime": 0.18000001,
+    "Length": 0.40000001,
+    "Subdivision": 12,
+    "EaseInRate": 0,
+    "Material": "MadeBladeWeaponTrailMat",
+    "TextureScale": 0.1,
+    "Tint": [
+        243,
+        203,
+        46,
+        255
+    ],
+    "TintOnlyAlpha": 1
+}

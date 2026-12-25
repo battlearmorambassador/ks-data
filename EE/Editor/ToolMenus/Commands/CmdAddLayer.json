@@ -1,0 +1,6 @@
+{
+    "Label": "&Add Layer",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

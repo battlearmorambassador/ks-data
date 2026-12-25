@@ -1,0 +1,86 @@
+{
+    "ReceivesShadows": 1,
+    "ShadowLightmaps": 1,
+    "OverrideMaterial": [
+        "",
+        "/Keystone/Characters/Female/Nautica/NauticaSwordFish/NauticaEyesSwordfish",
+        "/Keystone/Characters/Female/Nautica/NauticaSwordFish/NauticaGemsSwordfish",
+        "/Keystone/Characters/Female/Nautica/NauticaSwordFish/NauticaSwordFishHairCap",
+        "/Keystone/Characters/Female/Nautica/NauticaSwordFish/NauticaHeadSwordfish",
+        "/Keystone/Characters/Female/Nautica/NauticaSwordFish/NauticaLegsSwordFish",
+        "/Keystone/Characters/Female/Nautica/NauticaSwordFish/NauticaTorsoSwordFish",
+        "/Keystone/Characters/Female/Nautica/NauticaSwordFish/NauticaTorsoScalesSwordFish"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Characters/Female/Nautica/NauticaSwordFish/NauticaHairSwordFishSkelDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HIP1",
+            "Type": "/Keystone/Characters/Female/Nautica/NauticaSwordFish/NauticaSkirtSkeletalClothSwordfish",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Nautica/NauticaSwordfishVoicebox",
+    "AnimControllerType": "/Keystone/AnimTree/NauticaAnimTreeController",
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FirstPersonArms/NauticaFirstPerson/FPNauticaSwordfish"
+    },
+    "Abilities": [
+        "/Keystone/Game/Abilities/NauticaSwordfishAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/NauticaSprintMobilityAbility"
+    ]
+}

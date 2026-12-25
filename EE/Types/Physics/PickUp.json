@@ -1,0 +1,5 @@
+{
+    "CollisionAttributes": "/EE/Types/Collision/PickUp",
+    "UseCCD": 1,
+    "CameraCollisionBehavior": "CC_CULL"
+}

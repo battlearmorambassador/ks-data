@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_DEADLY_CURRENTS_DAMAGE_BUFF",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_DEADLY_CURRENTS_DAMAGE_BUFF",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericPowerUps.png",
+    "StackMax": 100,
+    "BaseAmountAdjustment": 2,
+    "RemoveDamageBonusOnHeal": 1
+}

@@ -1,0 +1,11 @@
+{
+    "Movie": "/Keystone/Menus/InWorldTargetInfo.swf",
+    "AnimConstantAttachPart": "TORSO",
+    "OwnerAttachBone": "GAME_C1_HIP1",
+    "Offset": [
+        0,
+        0,
+        0
+    ],
+    "OffsetTowardsCamera": 0.5
+}

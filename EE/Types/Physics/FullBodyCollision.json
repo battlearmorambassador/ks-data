@@ -1,0 +1,8 @@
+{
+    "PhysicsBehavior": "KinematicAvatarProxy",
+    "Height": 1.7,
+    "Radius": 0.30000001,
+    "NoRaycastCollision": 1,
+    "NormalCollision": 1,
+    "PhysicsMaterial": ""
+}

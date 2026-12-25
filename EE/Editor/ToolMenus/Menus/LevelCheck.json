@@ -1,0 +1,10 @@
+{
+    "Label": "Check Level..",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdCheckLevelAll",
+        "",
+        "LevelChecks",
+        "",
+        "GeneralChecks"
+    ]
+}

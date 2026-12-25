@@ -1,0 +1,160 @@
+{
+    "IconMeshList": [
+        {
+            "type": "/EE/Types/Engine/AnimationAction",
+            "mesh": "/EE/Editor/Darkitect/Objects/AnimationAction.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/BlockingVolume",
+            "mesh": "/EE/Editor/Darkitect/Objects/BlockingVolumePoint.lwo"
+        },
+        {
+            "type": "/EE/Types/Game/CheckPoint",
+            "mesh": "/EE/Editor/Darkitect/Objects/CheckPoint.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/Decoration",
+            "mesh": ""
+        },
+        {
+            "type": "/EE/Types/Engine/Entity",
+            "mesh": "/EE/Editor/Darkitect/Objects/Entity.lwo"
+        },
+        {
+            "type": "/EE/Types/Npc/NpcSpawnPoint",
+            "mesh": "/EE/Editor/Darkitect/Objects/AgentSpawn.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/Light",
+            "mesh": "/EE/Editor/Darkitect/Objects/LightBulb.lwo"
+        },
+        {
+            "type": "/EE/Types/Effects/LensFlare",
+            "mesh": "/EE/Editor/Darkitect/Objects/LensFlare.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/DecalProjector",
+            "mesh": "/EE/Editor/Darkitect/Objects/DecalProjector.lwo"
+        },
+        {
+            "type": "/EE/Types/Npc/Hint",
+            "mesh": "/EE/Editor/Darkitect/Objects/NPCHint.lwo"
+        },
+        {
+            "type": "/EE/Types/Effects/ParticleSys",
+            "mesh": "/EE/Editor/Darkitect/Objects/ParticleSys.lwo"
+        },
+        {
+            "type": "/EE/Types/Effects/ParticleHose",
+            "mesh": "/EE/Editor/Darkitect/Objects/ParticleSys.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/PlayerSpawn",
+            "mesh": "/EE/Editor/Darkitect/Objects/PlayerSpawn.lwo"
+        },
+        {
+            "type": "/EE/Types/Game/Comment",
+            "mesh": "/EE/Editor/Darkitect/Objects/SituationHint.lwo"
+        },
+        {
+            "type": "/EE/Types/Npc/NpcSpawnControl",
+            "mesh": "/EE/Editor/Darkitect/Objects/SquadSpawn.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/VolumeEntity",
+            "mesh": "/EE/Editor/Darkitect/Objects/Trigger.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/ZoneAttribs",
+            "mesh": "/EE/Editor/Darkitect/Objects/ZoneAttribs.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/CoverPoint",
+            "mesh": "/EE/Editor/Darkitect/Objects/CoverPoint.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/Sequencer",
+            "mesh": "/EE/Editor/Darkitect/Objects/Sequencer.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/AnimPath",
+            "mesh": "/EE/Editor/Darkitect/Objects/MoverPlaceholderMesh.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/Mover",
+            "mesh": "/EE/Editor/Darkitect/Objects/MoverPlaceholderMesh.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/DoorMover",
+            "mesh": "/EE/Editor/Darkitect/Objects/MoverPlaceholderMesh.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/PortTimer",
+            "mesh": "/EE/Editor/Darkitect/Objects/PortTimer.lwo"
+        },
+        {
+            "type": "/EE/Types/Npc/PatrolRoute",
+            "mesh": "/EE/Editor/Darkitect/Objects/NPCGuardControl.lwo"
+        },
+        {
+            "type": "/EE/Types/Effects/PortCounter",
+            "mesh": "/EE/Editor/Darkitect/Objects/PortCounter.lwo"
+        },
+        {
+            "type": "/EE/Types/Game/JumpAction",
+            "mesh": "/EE/Editor/Darkitect/Objects/JumpAction.lwo"
+        },
+        {
+            "type": "/EE/Types/Game/LoadTrigger",
+            "mesh": "/EE/Editor/Darkitect/Objects/LoadSceneTrigger.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/AnimPathKey",
+            "mesh": "/EE/Editor/Darkitect/Objects/MoverKey.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/MoverKey",
+            "mesh": "/EE/Editor/Darkitect/Objects/MoverKey.lwo"
+        },
+        {
+            "type": "/EE/Types/Npc/DefenseHint",
+            "mesh": "/EE/Editor/Darkitect/Objects/NPCHint.lwo"
+        },
+        {
+            "type": "/EE/Types/Npc/TargetHint",
+            "mesh": "/EE/Editor/Darkitect/Objects/NPCHint.lwo"
+        },
+        {
+            "type": "/EE/Types/Npc/Waypoint",
+            "mesh": "/EE/Editor/Darkitect/Objects/NPCHint.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/LightProbe",
+            "mesh": "/EE/Editor/Darkitect/Objects/LightProbeSphere.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/ConversationTree",
+            "mesh": "/EE/Editor/Darkitect/Objects/UseContextActionGoal.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/ContextAction",
+            "mesh": "/EE/Editor/Darkitect/Objects/AnimationAction.lwo"
+        },
+        {
+            "type": "/EE/Types/Engine/ScriptTrigger",
+            "mesh": "/EE/Editor/Darkitect/Objects/ListGoal.lwo"
+        },
+        {
+            "type": "EE/Types/Framework/LevelPortal",
+            "mesh": "/EE/Editor/Darkitect/Objects/PortalArrow.fbx"
+        },
+        {
+            "type": "EE/Types/Darkitect/NavMeshVolume",
+            "mesh": "/EE/Editor/Darkitect/Objects/NavMeshVolume.fbx"
+        },
+        {
+            "type": "EE/Types/Navigation/DynamicNavMeshVolume",
+            "mesh": "/EE/Editor/Darkitect/Objects/DynamicNavMeshVolume.fbx"
+        }
+    ]
+}

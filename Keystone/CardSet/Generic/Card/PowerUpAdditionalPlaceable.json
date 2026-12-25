@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/POWERUP_ADDITIONAL_PLACEABLE",
+    "Description": "/Keystone/Language/CardsGeneric/POWERUP_ADDITIONAL_PLACEABLE_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/POWERUP_ADDITIONAL_PLACEABLE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayBuffsCardArt",
+    "DrawCostA": 60,
+    "Buff": "/Keystone/CardSet/Generic/Buff/Placeables/AdditionalPlaceableBuff"
+}

@@ -1,0 +1,6 @@
+{
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdShowCursor",
+        "/EE/Editor/ToolMenus/Commands/CmdQuit"
+    ]
+}

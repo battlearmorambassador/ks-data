@@ -1,0 +1,14 @@
+{
+    "Color": [
+        167,
+        255,
+        242,
+        255
+    ],
+    "Brightness": 10,
+    "FalloffExponent": 1,
+    "Radius": 1,
+    "WarmUpTime": 0.2,
+    "HasLifeSpan": 1,
+    "LifeSpan": 0.30000001
+}

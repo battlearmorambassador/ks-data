@@ -1,0 +1,28 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_TRAP_RANGE",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_TRAP_RANGE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaBuffs.png",
+    "DisplayInUI": 1,
+    "Singleton": 1,
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffTrapRange",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/GreatPlains/TrapRangeScript.lua",
+        "Function": "Initialize",
+        "_radiusIncrement": 0.5,
+        "_targetIncrement": 0,
+        "_stackRadius": 1,
+        "_stackTargets": 0,
+        "_maxStack": 100,
+        "_keystoneTriggerType": "/Keystone/Game/KeystoneTriggerVolume",
+        "_keystoneWindSpiritTrapTriggerType": "/Keystone/CardSet/Niia/Pickup/WindSpiritTrap/WindSpiritTrapTrigger",
+        "_applyToPlacementTypes": [
+            "/Keystone/CardSet/Niia/Pickup/HuntersTrap/HuntersTrapItem",
+            "/Keystone/CardSet/Niia/Pickup/SpiritTrap/SpiritTrapItem",
+            "/Keystone/CardSet/Niia/Pickup/FireSpiritTrap/FireTrapItem",
+            "/Keystone/CardSet/Niia/Pickup/WindSpiritTrap/WindSpiritTrapItem",
+            "/Keystone/CardSet/Niia/Pickup/VisionWard/VisionWardItem"
+        ],
+        "_buffToCount": "TrapRangeScriptBuff"
+    }
+}

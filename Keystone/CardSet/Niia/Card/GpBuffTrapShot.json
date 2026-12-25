@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_TRAP_SHOT",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_TRAP_SHOT_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_TRAP_SHOT_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "UncommonRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaPowerUpCardArt",
+    "DrawCostA": 5,
+    "Buff": "/Keystone/CardSet/Niia/Buff/TrapShot/TrapShotScriptBuff",
+    "CooldownEventsRequired": 0
+}

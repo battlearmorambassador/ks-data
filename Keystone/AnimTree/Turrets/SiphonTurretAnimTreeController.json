@@ -1,0 +1,25 @@
+{
+    "AnimTree": "SiphonTurretAnimTree.animtree",
+    "ParticleEvents": [
+        {
+            "EventName": "SFXColnyTurretRepair",
+            "ParticleSys": "/Keystone/Fx/Weapons/Colony/RayTurret/TurretRepair",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_ALL"
+        }
+    ]
+}

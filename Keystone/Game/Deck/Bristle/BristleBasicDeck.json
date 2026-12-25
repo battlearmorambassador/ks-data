@@ -1,0 +1,23 @@
+{
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CardChampion_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterBristle.png",
+    "Cards": [
+        "/Keystone/CardSet/Bristle/Card/PowerUpHardened",
+        "/Keystone/CardSet/Bristle/Card/BristlePickUpLogClub",
+        "/Keystone/CardSet/Bristle/Card/BristleTrample",
+        "/Keystone/CardSet/Bristle/Card/BristleBuffLastingWalls",
+        "/Keystone/CardSet/Bristle/Card/BristlePowerUpRegenRoot",
+        "/Keystone/CardSet/Bristle/Card/BristlePlacementSeedling",
+        "/Keystone/CardSet/Bristle/Card/PowerUpHardened",
+        "/Keystone/CardSet/Bristle/Card/BristlePickUpLogClub",
+        "/Keystone/CardSet/Bristle/Card/BristleTrample",
+        "/Keystone/CardSet/Bristle/Card/BristleBuffLastingWalls",
+        "/Keystone/CardSet/Bristle/Card/BristlePowerUpRegenRoot",
+        "/Keystone/CardSet/Bristle/Card/BristlePlacementSeedling"
+    ],
+    "DeckName": "/Keystone/Language/DeckInfo/DECK_BRISTLE_STATER_NAME",
+    "MarketDescription": "/Keystone/Language/DeckInfo/DECK_BRISTLE_STARTER_DESC",
+    "Character": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+    "Locked": 1,
+    "DeckType": "DECK_PROGRESSION"
+}

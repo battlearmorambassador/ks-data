@@ -1,0 +1,10 @@
+{
+    "LightMapSize": "LM_1024x1024",
+    "ReceivesShadows": 1,
+    "CastsShadows": 1,
+    "Mesh": "SodaCan.fbx",
+    "MeshScale": 1.1,
+    "OverrideMaterial": [
+        "SodaCanCola"
+    ]
+}

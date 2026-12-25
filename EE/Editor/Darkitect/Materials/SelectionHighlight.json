@@ -1,0 +1,17 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "Shaders/SelectionHighlight.hlsl",
+    "DX11_TESSELLATION_TYPE": "SMOOTH_TESSELLATION_EXPENSIVE",
+    "DX11_TESSELLATION_DISPLACEMENT": 0,
+    "VS:TessellationSmoothingFactor": 1,
+    "PS:HighlightColor": [
+        0.0034,
+        0.18000001,
+        0.23999999,
+        0.13
+    ],
+    "CastShadow": 0,
+    "AlphaTestValue": 0,
+    "DoubleSided": 1
+}

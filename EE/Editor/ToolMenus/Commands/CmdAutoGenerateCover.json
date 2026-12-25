@@ -1,0 +1,6 @@
+{
+    "Label": "Auto Generate Cover - Experimental",
+    "IgnoreTypes": [
+        "/EE/Types/Engine/VolumeEntity"
+    ]
+}

@@ -1,0 +1,4 @@
+{
+    "Label": "Player Spawn",
+    "BaseType": "/EE/Types/Engine/PlayerSpawn"
+}

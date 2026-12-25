@@ -1,0 +1,15 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_INSTANT_BAG",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_INSTANT_BAG",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantPowerUps.png",
+    "Duration": 5,
+    "BuffElements": [
+        "/Keystone/Game/Buffs/Common/SpeedTimesTwo"
+    ],
+    "ActivateOnRefreshDuration": 1,
+    "PersistsAfterDeath": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Desolation/InstantBag.lua",
+        "Function": "Initialize"
+    }
+}

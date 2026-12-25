@@ -1,0 +1,92 @@
+{
+    "FirstPersonSubTree": {
+        "SubTree": "KeystoneFPSeedlingAbilitySubTree.animtree",
+        "Handler:KeystoneAnimNotifyHandler": {
+            "Notifies": [
+                {
+                    "EventName": "ShowSeedlingDeco",
+                    "TargetContext": "ReplicaOnly",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionCreateDecoration",
+                            "Action:KeystoneAnimNotifyActionCreateDecoration": {
+                                "Decoration": {
+                                    "EntityType": "SeedlingDecoration",
+                                    "Name": "FP_SEEDLING_DECO",
+                                    "Attach": 1,
+                                    "AttachBoneName": "GAME_L1_WEAPON1",
+                                    "Position:Type": "/Keystone/AnimNotifies/KeystoneVectorBindingConstant",
+                                    "Position:KeystoneVectorBindingConstant": {
+                                        "Value": [
+                                            0,
+                                            0,
+                                            0
+                                        ]
+                                    },
+                                    "Rotation:Type": "/Keystone/AnimNotifies/KeystoneRotationBinding",
+                                    "Rotation:KeystoneRotationBinding": []
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "EventName": "HideSeedlingDeco",
+                    "TargetContext": "MasterOnly",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionCreateProjectile",
+                            "Action:KeystoneAnimNotifyActionCreateProjectile": {
+                                "Projectile": {
+                                    "EntityType": "SeedlingProjectile",
+                                    "Name": "",
+                                    "Attach": 0,
+                                    "Position:Type": "/Keystone/AnimNotifies/KeystoneVectorBindingBonePosition",
+                                    "Position:KeystoneVectorBindingBonePosition": {
+                                        "Entity:Type": "/Keystone/AnimNotifies/KeystoneEntityBindingSourceEntity",
+                                        "Entity:KeystoneEntityBindingSourceEntity": [],
+                                        "BoneName": "GAME_L1_WEAPON1",
+                                        "PreviousFrame": 0,
+                                        "PositionOffset": [
+                                            0,
+                                            0,
+                                            0
+                                        ]
+                                    },
+                                    "Rotation:Type": "/Keystone/AnimNotifies/KeystoneRotationBindingBoneRotation",
+                                    "Rotation:KeystoneRotationBindingBoneRotation": {
+                                        "Entity:Type": "/Keystone/AnimNotifies/KeystoneEntityBindingSourceEntity",
+                                        "Entity:KeystoneEntityBindingSourceEntity": [],
+                                        "BoneName": "GAME_L1_WEAPON1",
+                                        "PreviousFrame": 0
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "EventName": "HideSeedlingDeco",
+                    "TargetContext": "ReplicaOnly",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionDestroyEntity",
+                            "Action:KeystoneAnimNotifyActionDestroyEntity": {
+                                "EntityName": "FP_SEEDLING_DECO"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "ThirdPersonSubTree": {
+        "SubTree": "KeystoneSeedlingAbilitySubTree.animtree"
+    }
+}

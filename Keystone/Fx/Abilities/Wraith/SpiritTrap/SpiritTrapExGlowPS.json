@@ -1,0 +1,57 @@
+{
+    "DepthSortBias": -30,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.80000001,
+        0.80000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.40000001
+        }
+    ],
+    "DistanceScale": 0.30000001,
+    "InheritParentScale": 1,
+    "InitialCount": [
+        3,
+        3
+    ],
+    "Material": "/Keystone/Fx/Common/CurvedBasicGlowMat",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "ColorKeys": [
+        [
+            229,
+            255,
+            248,
+            255
+        ],
+        [
+            153,
+            238,
+            215,
+            255
+        ],
+        [
+            11,
+            109,
+            84,
+            255
+        ],
+        [
+            6,
+            0,
+            102,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.059999999,
+        0.30000001
+    ]
+}

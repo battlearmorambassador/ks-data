@@ -1,0 +1,6 @@
+{
+    "Label": "&Goto",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndPropertySelected"
+    ]
+}

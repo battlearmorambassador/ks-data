@@ -1,0 +1,447 @@
+{
+    "RingDist": [
+        1,
+        4
+    ],
+    "SuccessRadius": 2,
+    "MoveFacingControl": "MFC_FACE_TARGET",
+    "FollowerPositions": [
+        [
+            1,
+            0,
+            2.5
+        ],
+        [
+            -1,
+            0,
+            2.5
+        ],
+        [
+            2.25,
+            0,
+            1.5
+        ],
+        [
+            -2.25,
+            0,
+            1.5
+        ],
+        [
+            3,
+            0,
+            0
+        ],
+        [
+            -3,
+            0,
+            0
+        ]
+    ],
+    "FormationRole": "FR_ALWAYS_FOLLOWER",
+    "LeaderAction:Type": "/EE/Types/Npc/GenericBehaviorSelector",
+    "LeaderAction:DefaultReevaluationDelay": 0,
+    "LeaderAction:Actions": [
+        "/EE/Types/Npc/Action",
+        "/EE/Types/Npc/StormTargetOrderBehavior",
+        "/EE/Types/Npc/SearchForTargetBehavior",
+        "/EE/Types/Npc/TacPosIdealDistanceBehavior",
+        "/EE/Types/Npc/ControlledShootBehavior",
+        "/EE/Types/Npc/GuardTactic"
+    ],
+    "LeaderAction:Action": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        }
+    },
+    "LeaderAction:StormTargetOrderBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "TimeSinceLastSeen": 5,
+        "MaxDistToTarget": 5,
+        "ConsiderOrderType": 1,
+        "Order": "StormTarget",
+        "FailsOnTargetAcquired": 1,
+        "SuccessRadius": 1,
+        "DesiredPosture": "WALK",
+        "UseNearTargetPosture": 0,
+        "DesiredPostureNearTarget": "WALK",
+        "DesiredPostureOutOfView": "RUN",
+        "MaxOffNavDistance": 5,
+        "TargetMovedRadius": 6,
+        "OnFailureReevalTime": 2,
+        "OnSuccessReevalTime": 10,
+        "TryShoot": 1,
+        "TargetFaction": ""
+    },
+    "LeaderAction:SearchForTargetBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "StartAtTimeSinceLastSeen": [
+            8,
+            12
+        ],
+        "ReInvestigateTimeRange": [
+            8,
+            12
+        ],
+        "ShouldAim": 1,
+        "CanRun": 0,
+        "StopSearchIfNoTarget": 0,
+        "StopSearchOnAwarenessLevel": "AW_IDLE",
+        "MaintainedAwarenessLevel": "AW_ALERT",
+        "SeekCoverDelayPostSearch": 5,
+        "OnArrivalBehaviors": [
+            "/EE/Types/Npc/SearchForTargetInAreaBehavior"
+        ],
+        "SearchForTargetInAreaBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "ShouldAim": 1,
+            "CanRun": 0,
+            "SearchRadius": [
+                10,
+                20
+            ],
+            "PauseTimeRange": [
+                5,
+                10
+            ],
+            "SeekCoverDelayPostSearch": 5
+        }
+    },
+    "LeaderAction:TacPosIdealDistanceBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "FailOnQueryFailure": 0,
+        "RandomizeRange": 0,
+        "UseWeaponRange": 0,
+        "IdealDistance": [
+            15,
+            20
+        ],
+        "GenerateFromTarget": 1,
+        "ScoreDistanceFromTarget": 1,
+        "ScoreDirectionFromTarget": 1,
+        "DistanceFromSelfRange": [
+            5,
+            10
+        ],
+        "EvaluateDistance": [
+            0,
+            100
+        ],
+        "StopRadius": 1,
+        "UpdateDestinationInterval": 1,
+        "UpdateDestinationDistance": 1,
+        "ForceRepositionTime": 0,
+        "OnlyTravelWhenVisible": 1,
+        "CompleteTravelWhenTargetLost": 1,
+        "AllowRetreat": 1,
+        "AllowRun": 0,
+        "LookAtTarget": 0,
+        "LockTarget": 0,
+        "WalkFacingControl": "MFC_FACE_TARGET",
+        "RunFacingControl": "MFC_FACE_MOVEDIR",
+        "SpeedMultiplier": [
+            1,
+            1
+        ],
+        "SamplePointSpacing": 3,
+        "DoTacVisTrace": 1,
+        "WantTargetVisible": 1,
+        "WaitPeriodAfterVisibilityViolation": 0,
+        "PrioritizeVisibility": 0,
+        "DistanceScoreCurve": {
+            "m": -3,
+            "k": 2,
+            "b": 1,
+            "c": 0.5,
+            "logistic": 0
+        },
+        "DirectionScoreCurve": {
+            "m": 1000,
+            "k": 1,
+            "b": 0,
+            "c": 0.75,
+            "logistic": 1
+        },
+        "AimWhileMoving": 1,
+        "ShootingDistance": 1,
+        "ChangeWeapons": 0,
+        "WeaponSlot": "SLOT_1",
+        "WeaponHand": "MAIN_HAND",
+        "EquipStyle": "ES_PLAY_EQUIP_ANIM"
+    },
+    "LeaderAction:ControlledShootBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "GoodTargetTimeout": 0.2,
+        "SetAimTarget": 1,
+        "RequireAim": 1,
+        "AllowAlternateAim": 1,
+        "ShootAtCoverEnabled": 1,
+        "AttackSegmentTime": [
+            3,
+            6
+        ],
+        "WaitSegmentTime": [
+            1,
+            3
+        ],
+        "FireBursts": 0,
+        "AimWhenPausing": 1,
+        "AimWhenStopping": 0,
+        "DecorativeReloads": 1,
+        "UseSuppressiveFire": 0,
+        "SuppressionTargetDistDiff": 2.5,
+        "IgnoreColinearTeamMates": 1,
+        "ReturnToCoverOnDamage": 0,
+        "ReturnToCoverDamageThreshold": 0.5,
+        "ExitCoverOnDamageDuringWait": 0,
+        "ExitCoverOnDamageDuringWaitDamageThreshold": 0.5,
+        "PushoutFromCrouchDistance": 0.30000001,
+        "RequireCover": 0,
+        "SuppressionUnderFireTime": 3,
+        "LookAtTarget": 0,
+        "LookHorizRate": 40,
+        "LookVertRate": 20,
+        "LookTargetOffset": [
+            0,
+            0,
+            0
+        ]
+    },
+    "LeaderAction:GuardTactic": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "LookAtNearbyTeammates": 1,
+        "LookAtNearbyPlayer": 0,
+        "LookAtTarget": 1,
+        "NearbyTeammatesThreshold": 10,
+        "PlayerBias": 0.60000002,
+        "PatrolBehavior:Type": "/EE/Types/Npc/PatrolBehavior",
+        "PatrolBehavior:Enabled": 1,
+        "PatrolBehavior:OnStartScript": {
+            "Script": ""
+        },
+        "PatrolBehavior:OnDamagedScript": {
+            "Script": ""
+        },
+        "PatrolBehavior:DefaultReevaluationDelay": 0,
+        "PatrolBehavior:StopRadius": 0.1,
+        "PatrolBehavior:NearDistance": 1,
+        "PatrolBehavior:SpeedMultiplier": 1,
+        "PatrolBehavior:AlertSpeedMultiplier": 1,
+        "PatrolBehavior:FailOnTargetAcquired": 1,
+        "PatrolBehavior:AimWhenIdle": 0,
+        "PatrolBehavior:AimWhenAlert": 1,
+        "PatrolBehavior:PermanentAlert": 0,
+        "PatrolBehavior:ForceIdleForSinglePointPatrols": 1,
+        "PatrolBehavior:GenericAnims": [],
+        "PatrolBehavior:MinPlayerDist": [
+            0,
+            0
+        ],
+        "PatrolBehavior:MinPlayerFov": 60,
+        "PatrolBehavior:AutoAssignClosestPatrol": 0,
+        "PatrolBehavior:SameZoneOnly": 1,
+        "PatrolBehavior:AutoPatrolRadius": 30,
+        "RandomWalkBehavior:Type": "/EE/Types/Npc/Behavior",
+        "RandomWalkBehavior:Enabled": 1,
+        "RandomWalkBehavior:OnStartScript": {
+            "Script": ""
+        },
+        "RandomWalkBehavior:OnDamagedScript": {
+            "Script": ""
+        },
+        "RandomWalkBehavior:DefaultReevaluationDelay": 0,
+        "GuardBehavior:Type": "/EE/Types/Npc/GuardBehavior",
+        "GuardBehavior:Enabled": 1,
+        "GuardBehavior:OnStartScript": {
+            "Script": ""
+        },
+        "GuardBehavior:OnDamagedScript": {
+            "Script": ""
+        },
+        "GuardBehavior:DefaultReevaluationDelay": 0,
+        "GuardBehavior:WaitAction:Type": "/EE/Types/Npc/WaitAction",
+        "GuardBehavior:WaitAction:Enabled": 1,
+        "GuardBehavior:WaitAction:OnStartScript": {
+            "Script": ""
+        },
+        "GuardBehavior:WaitAction:OnDamagedScript": {
+            "Script": ""
+        },
+        "GuardBehavior:RandomFacingChange": [
+            0,
+            0
+        ]
+    },
+    "LeaderAction:FailOnChildFailure": 0,
+    "FollowerAction:Type": "/EE/Types/Npc/GenericBehaviorSelector",
+    "FollowerAction:DefaultReevaluationDelay": 0,
+    "FollowerAction:Actions": [
+        "/EE/Types/Npc/Action",
+        "/EE/Types/Npc/UseGrenadeBehavior",
+        "/EE/Types/Npc/ControlledShootBehavior",
+        "/EE/Types/Npc/WaitBehavior"
+    ],
+    "FollowerAction:Action": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        }
+    },
+    "FollowerAction:UseGrenadeBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "RequireCover": 0,
+        "TargetLighting": "TL_ALWAYS",
+        "TargetToSideRange": [
+            0.5,
+            1.5
+        ],
+        "TargetAvatarType": "",
+        "MinimumThrowDelay": 8,
+        "StationaryRadius": 3,
+        "StationaryTime": 5,
+        "WaitForAction:Type": "/EE/Types/Npc/WaitForAction",
+        "WaitForAction:Enabled": 1,
+        "WaitForAction:OnStartScript": {
+            "Script": ""
+        },
+        "WaitForAction:OnDamagedScript": {
+            "Script": ""
+        },
+        "TurnToAction:Type": "/EE/Types/Npc/TurnToAction",
+        "TurnToAction:Enabled": 1,
+        "TurnToAction:OnStartScript": {
+            "Script": ""
+        },
+        "TurnToAction:OnDamagedScript": {
+            "Script": ""
+        },
+        "WaitForActionTimeout": 2,
+        "TurnActionTimeout": 1.5,
+        "MinThrowDistance": 4,
+        "TimeToWaitAfterThrow": 0,
+        "CanInterrupt": 0,
+        "CheckArc": 1,
+        "DoTurn": 1,
+        "Gravity": -9.8000002,
+        "FromCoverMinTargetThreat": -5,
+        "FromOpenMinTargetThreat": 0
+    },
+    "FollowerAction:ControlledShootBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "GoodTargetTimeout": 0.2,
+        "SetAimTarget": 1,
+        "RequireAim": 1,
+        "AllowAlternateAim": 1,
+        "ShootAtCoverEnabled": 1,
+        "AttackSegmentTime": [
+            3,
+            6
+        ],
+        "WaitSegmentTime": [
+            1,
+            3
+        ],
+        "FireBursts": 0,
+        "AimWhenPausing": 1,
+        "AimWhenStopping": 1,
+        "DecorativeReloads": 1,
+        "UseSuppressiveFire": 0,
+        "SuppressionTargetDistDiff": 2.5,
+        "IgnoreColinearTeamMates": 1,
+        "ReturnToCoverOnDamage": 0,
+        "ReturnToCoverDamageThreshold": 0.5,
+        "ExitCoverOnDamageDuringWait": 0,
+        "ExitCoverOnDamageDuringWaitDamageThreshold": 0.5,
+        "PushoutFromCrouchDistance": 0.30000001,
+        "RequireCover": 0,
+        "SuppressionUnderFireTime": 3,
+        "LookAtTarget": 0,
+        "LookHorizRate": 40,
+        "LookVertRate": 20,
+        "LookTargetOffset": [
+            0,
+            0,
+            0
+        ]
+    },
+    "FollowerAction:WaitBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "TimeOut": 600,
+        "CoverOnly": 0,
+        "AimPosture": 1,
+        "MinimalEnemyDistance": 0,
+        "TrackTarget": 1,
+        "Peek": 0,
+        "FailOnDamaged": 1,
+        "PreventShooting": 0,
+        "StopMovingOnEnter": 0
+    },
+    "FollowerAction:FailOnChildFailure": 0
+}

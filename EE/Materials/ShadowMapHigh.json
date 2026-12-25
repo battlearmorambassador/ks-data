@@ -1,0 +1,9 @@
+{
+    "Compression": "DISABLED",
+    "Filter": "POINT",
+    "ColorSpace": "CS_LINEAR",
+    "TargetType": "TT_SHADOW_MAP",
+    "TargetSize": "TS_EXPLICIT",
+    "TargetWidth": 1024,
+    "TargetHeight": 1024
+}

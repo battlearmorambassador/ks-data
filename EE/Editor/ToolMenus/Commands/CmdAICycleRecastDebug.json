@@ -1,0 +1,16 @@
+{
+    "Label": "Cycle Recast Debug View",
+    "KeyBinding": "CTRL+ALT+KEY_8",
+    "KeyBindingLabel": "Ctrl+Alt+8",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "View": 0,
+    "Navmesh": 0,
+    "CycleRecastDebug": 1,
+    "ModesToCycle": [
+        "RDDS_MESH",
+        "RDDS_WALKABLE",
+        "RDDS_REGION_CONNECTIONS"
+    ]
+}

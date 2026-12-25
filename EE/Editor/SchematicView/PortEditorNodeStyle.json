@@ -1,0 +1,21 @@
+{
+    "Title": {
+        "Font": "/EE/Editor/Fonts/PortNodeTitle",
+        "Color": [
+            0,
+            0,
+            0,
+            255
+        ]
+    },
+    "SubTitle": {
+        "Font": "/EE/Editor/Fonts/PortNodeSubTitle",
+        "Color": [
+            32,
+            32,
+            32,
+            255
+        ],
+        "TopOffset": 0
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Menu",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdOpenPortsForEdit"
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1,
+        2
+    ],
+    "Size": [
+        0.039999999,
+        0.079999998
+    ],
+    "InitialCount": [
+        128,
+        128
+    ],
+    "Shape": "SH_SPIN_SPRITE",
+    "Material": "/Keystone/Fx/Characters/Bristle/BristlePetalMat",
+    "ColorMin": [
+        105,
+        61,
+        107,
+        255
+    ],
+    "ColorMax": [
+        151,
+        116,
+        170,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.1,
+        0.2
+    ],
+    "FadeInOut": [
+        0.30000001,
+        0.30000001
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 0.85256398,
+    "NozzleBox": [
+        2,
+        2,
+        1
+    ],
+    "NozzleSize": 3,
+    "Speed": [
+        3,
+        24
+    ],
+    "Drag": 4,
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocity": [
+        8,
+        8,
+        8
+    ],
+    "FlowVelocityEndLife": [
+        4,
+        4,
+        4
+    ],
+    "FlowScale": [
+        0.5,
+        0.5,
+        0.5
+    ]
+}

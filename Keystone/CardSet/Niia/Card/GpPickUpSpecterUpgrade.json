@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/PICKUP_SPECTER_UPGRADE",
+    "Description": "/Keystone/Language/CardsGreatPlains/PICKUP_SPECTER_UPGRADE_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/PICKUP_SPECTER_UPGRADE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "UncommonRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/DreamcatcherCardArt",
+    "DrawCostA": 60,
+    "Buff": "/Keystone/CardSet/Niia/Buff/Items/GpGiveItemBuffSpecterUpgrade",
+    "CooldownReductionAmount": 100,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdHeadshot"
+}

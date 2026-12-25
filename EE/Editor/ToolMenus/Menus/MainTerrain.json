@@ -1,0 +1,10 @@
+{
+    "Label": "Terrain",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectSetEditTerrainModeDisabled",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectSetEditTerrainModeMask",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectSetEditTerrainModeVertex",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdTerrainSeed"
+    ]
+}

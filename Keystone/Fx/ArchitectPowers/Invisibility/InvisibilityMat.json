@@ -1,0 +1,39 @@
+{
+    "FRESNEL_MASK": 1,
+    "INVERT_FRESNEL": 1,
+    "RIPPLE": 1,
+    "VS:PanSecond": [
+        1,
+        1,
+        0
+    ],
+    "VS:uvScales": [
+        32,
+        32,
+        0.5,
+        0.5
+    ],
+    "PS:Scalar2": 0.2,
+    "PS:Scalar1": 0.5,
+    "PS:TintColor": [
+        0.044,
+        0.37,
+        0.69999999,
+        1
+    ],
+    "PS:FresnelPower": 0.5,
+    "PS:RipplePan": [
+        0.1,
+        1,
+        0.5,
+        0.5
+    ],
+    "PS:RippleScale": [
+        0.40000001,
+        0.2
+    ],
+    "TX:DiffuseMap": "/Keystone/Fx/Common/NoiseA_e.png",
+    "TX:SecondaryMap": "/Keystone/Fx/Common/ThickRing_d.png",
+    "TX:NormalMap": "/Keystone/Fx/Common/SmoothWrap_n.png",
+    "DoubleSided": 1
+}

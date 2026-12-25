@@ -1,0 +1,6 @@
+{
+    "Label": "Show &Log",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

@@ -1,0 +1,93 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Sludge",
+    "BakeEmissive": [
+        163,
+        134,
+        0,
+        255
+    ],
+    "Shader0": "/EE/Shaders/Ocean.hlsl",
+    "CUBE_MAPPING": "CUBE_MAP",
+    "INVERT_RED_VERT": 0,
+    "WAVES": 0,
+    "OFFSET_WAVES_ALONG_NORMAL": 0,
+    "USE_UV_FOR_WAVES": 0,
+    "EXTRUDE_BLUE_VERTEX": 0,
+    "CLAMP_NEGATIVE_Y": 0,
+    "SCALE_WAVES": 0,
+    "REFLECTED_WAVES": 0,
+    "USE_V_POSITION_FOR_BLUE_EXTRUDE": 0,
+    "SOFT_CLIP": 1,
+    "HEIGHT_FIELD_WATER": 0,
+    "SURFACE_SLUDGE": 1,
+    "TEXTURE_CLIP": 0,
+    "TINT_CUBE_MAP": 0,
+    "FOG": 1,
+    "SURFACE_FLOW": 1,
+    "AMBIENT_SPEC": 0,
+    "OPACITY": 1,
+    "VS:PanUV0": [
+        -0.0099999998,
+        0,
+        5,
+        0.30000001
+    ],
+    "VS:PanUV1": [
+        -0.0099999998,
+        -0.0099999998,
+        5,
+        1
+    ],
+    "VS:UVOffsets": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "VS:TintColor": [
+        0.44,
+        0.27000001,
+        0.61000001,
+        0.89999998
+    ],
+    "VS:BaseColor": [
+        0.075000003,
+        0.032000002,
+        0.12,
+        1
+    ],
+    "VS:Transition": 0.82200003,
+    "VS:PeakColor": [
+        0.50999999,
+        0,
+        0,
+        1
+    ],
+    "PS:EnviroAtten": 0.85000002,
+    "PS:Hardness": 10,
+    "PS:NormalStrength": 0.50950003,
+    "PS:SludgeParams": [
+        0.69999999,
+        0.1
+    ],
+    "PS:SludgeTintColor": [
+        0.28,
+        0.13,
+        0.40000001,
+        1
+    ],
+    "PS:FlowAmount": 0.5,
+    "PS:FlowSpeed": 0.1,
+    "PS:FlowUV": 3,
+    "PS:FlowPan": -0.1,
+    "TX:NormalMap0": "/Keystone/Fx/Common/SmoothWrap_n.png",
+    "TX:NormalMap1": "/Keystone/Fx/Common/SmoothWrap_n.png",
+    "TX:CubeMap": "/Keystone/Levels/DesolationDeck/Desolation/0_pcube0.png",
+    "TX:SludgeMap": "DesoSludgeFoam_d.png",
+    "TX:FlowMap": "/Keystone/Fx/Common/FlowMapD_d.png",
+    "CastShadow": 0,
+    "AlphaTestValue": 50,
+    "AlphaWrite": 0,
+    "CullInMirrors": 1
+}

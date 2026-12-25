@@ -1,0 +1,47 @@
+{
+    "VERTEX_EFFECT": "SCALE_VERTEX_BY_NORMAL",
+    "FRESNEL_MASK": 1,
+    "INVERT_FRESNEL": 1,
+    "RIPPLE": 1,
+    "VS:PanSecond": [
+        0.1,
+        0.60000002,
+        0
+    ],
+    "VS:uvScales": [
+        1,
+        1,
+        0.40000001,
+        1
+    ],
+    "VS:nScales": [
+        0.0099999998,
+        0.0099999998,
+        0.0099999998
+    ],
+    "VS:nScalesFade": 1,
+    "VS:ClipSpaceScale": 0,
+    "PS:Scalar2": 0.80000001,
+    "PS:Scalar1": 0.5,
+    "PS:TintColor": [
+        0.16,
+        0.28,
+        0.085000001,
+        0.87
+    ],
+    "PS:FresnelPower": 1,
+    "PS:RipplePan": [
+        0,
+        0,
+        1,
+        1
+    ],
+    "PS:RippleScale": [
+        0.2,
+        0.2
+    ],
+    "TX:DiffuseMap": "/Keystone/Fx/Common/ThinRing_d.png",
+    "TX:SecondaryMap": "/Keystone/Fx/Common/ThickRing_d.png",
+    "TX:NormalMap": "/Keystone/Characters/Male/Bristle/BristleTorso_n.png",
+    "DoubleSided": 1
+}

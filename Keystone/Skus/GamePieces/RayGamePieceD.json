@@ -1,0 +1,15 @@
+{
+    "MarketName": "/Keystone/Language/Market/RayPlatinum",
+    "MarketDescription": "/Keystone/Language/Market/RayPlatinum_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceRayPlatinum.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/RayPlatinumSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceRayGold",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+    "RequisiteGamePieceLevel": 3,
+    "GameCredits": 700,
+    "AutoConsume": 1
+}

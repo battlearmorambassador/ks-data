@@ -1,0 +1,12 @@
+{
+    "StopOnDamage": 1,
+    "CombatOnly": 1,
+    "ShouldRun": 1,
+    "GlobalActionCooldown": 15,
+    "ValidActionTypes": [
+        ""
+    ],
+    "MoveAction:SuccessRadius": 1.4,
+    "MoveAction:SucceedImmediately": 1,
+    "AlignToAction:AlignAngleThreshold": 45
+}

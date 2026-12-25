@@ -1,0 +1,9 @@
+{
+    "DamageDesc": "/Keystone/DamageDesc/ColonyDamageDesc/RepairToolDamageDesc",
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "FirstPersonBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Burning1P",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Burning3P",
+    "HealthPerSecond": -10,
+    "DamageType": "DT_FIRE"
+}

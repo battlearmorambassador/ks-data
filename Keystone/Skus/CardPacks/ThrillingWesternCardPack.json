@@ -1,0 +1,14 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/ThrillingWesternCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/ThrillingWesternCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NoFocusThrillingWesternCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NoFocusThrillingWesternCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/ThrillingWesternCardsUnCommonOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionThrillingWesternCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionThrillingWesternCardPack_Desc",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/CardPacks/PackOneSmall.png",
+    "GameCredits": 360
+}

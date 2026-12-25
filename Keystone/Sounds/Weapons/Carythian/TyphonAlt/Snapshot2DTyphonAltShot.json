@@ -1,0 +1,51 @@
+{
+    "AttackTime": 0.1,
+    "DecayTime": 1,
+    "EarlyDecayTime": 4.0999999,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -40
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayerLocal",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayer",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3D",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DMech",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DPunch",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DTurret",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersAmbient2D",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersAmbient3D",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/GameplayLocal",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Music/MusicSubmix",
+            "gainAdjust": -5
+        }
+    ]
+}

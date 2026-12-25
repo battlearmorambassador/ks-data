@@ -1,0 +1,24 @@
+{
+    "GuaranteedItems": [
+        "FoundersBItems"
+    ],
+    "MarketName": "Seeker Upgrade",
+    "MarketDescription": "Upgrade to Seeker Founders Pack",
+    "FoundersLevelConferred": 2,
+    "MarketCategory": "/Keystone/Skus/Categories/Founders",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/FounderTier2.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Bundles/FounderTier2Small.png",
+    "Purchasable": 1,
+    "BetaKeys": 4,
+    "RequisiteFoundersLevel": 1,
+    "Price[USD]": 3000,
+    "Price[GBP]": 2299,
+    "Price[EUR]": 2799,
+    "Price[RUB]": 499,
+    "Price[BRL]": 5599,
+    "Price[JPY]": 2980,
+    "Price[KRW]": 32000,
+    "Price[CAD]": 3299,
+    "ShouldDisplayItems": 0,
+    "ExternalWeb": "gamelogin?redirect=founders"
+}

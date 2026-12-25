@@ -1,0 +1,7 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_DASH_1M",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_DASH_1M_DESC",
+    "ChampionAbilityBuff": 1,
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffDash1m"
+}

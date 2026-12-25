@@ -1,0 +1,27 @@
+{
+    "AvatarTypes": {
+        "STANDARD": "/Keystone/CardSet/Ray/Avatar/UFOTurretAvatar",
+        "EXIMUS": "",
+        "RARE": ""
+    },
+    "NewAdditionalInventory": [
+        {
+            "item": "/Keystone/CardSet/Ray/Weapon/RayTurret/UFOTurret",
+            "forceEquip": 1,
+            "hand": "MAIN_HAND"
+        }
+    ],
+    "KeystoneTurretShootBehavior": {
+        "DelayForAim": 0.30000001,
+        "LookHorizRate": 0,
+        "LookVertRate": 0,
+        "LookTargetOffset": [
+            0,
+            0.75,
+            0
+        ]
+    },
+    "VerticalFov": 90,
+    "IdleVerticalFov": 90,
+    "ViewIdleDistance": 80
+}

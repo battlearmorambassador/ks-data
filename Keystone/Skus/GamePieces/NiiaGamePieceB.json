@@ -1,0 +1,15 @@
+{
+    "MarketName": "/Keystone/Language/Market/GamePieceUpgrade",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceNiiaSilver.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/NiiaSilverSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceNiiaSilver",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+    "RequisiteGamePieceLevel": 1,
+    "GameCredits": 500,
+    "AutoConsume": 1
+}

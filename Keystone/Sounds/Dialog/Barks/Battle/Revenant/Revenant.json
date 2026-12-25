@@ -1,0 +1,2959 @@
+{
+    "Phrases": {
+        "ON_GAME_START": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbGameStartRemRevenant00290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbGameStartRemRevenant00300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbGameStartRemRevenant00310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbGameStartRemRevenant00320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbGameStartRemRevenant00330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbGameStartRemRevenant00340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01040_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbGameStartRevenant00240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbGameStartRevenant00250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbGameStartRevenant00290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbGameStartRevenant00300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemRevenant01040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartRevenant00930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartRevenant00960_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartRevenant00990_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbGameStartRespRevenant00750_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbGameStartRespRevenant00760_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbGameStartRespRevenant00770_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbGameStartRespRevenant00780_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbGameStartRespRevenant00790_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbGameStartRespRevenant00800_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.69999999,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_KILL": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbOpponentKilledRemRevenant00330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOpponentKilledRemRevenant00340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOpponentKilledRemRevenant00350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOpponentKilledRemRevenant00360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOpponentKilledRemRevenant00370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOpponentKilledRemRevenant00380_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01130_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01140_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01170_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01180_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01190_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01200_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemRevenant01220_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbOpponentKilledRevenant00270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOpponentKilledRevenant00280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOpponentKilledRevenant00290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOpponentKilledRevenant00310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOpponentKilledRevenant00320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOpponentKilledRevenant00330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01050_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01060_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01070_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01080_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledRevenant01100_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbOpponentKilledRespRevenant01020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOpponentKilledRespRevenant01030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOpponentKilledRespRevenant01040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOpponentKilledRespRevenant01050_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOpponentKilledRespRevenant01060_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOpponentKilledRespRevenant01070_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.60000002,
+            "delay": 1.7,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_KILL_MELEE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbOnMeleeKillRemRevenant01310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnMeleeKillRemRevenant01320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnMeleeKillRemRevenant01330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnMeleeKillRemRevenant01340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnMeleeKillRemRevenant01350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnMeleeKillRemRevenant01360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemRevenant01360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemRevenant01370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemRevenant01380_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemRevenant01390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemRevenant01400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemRevenant01410_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbOnMeleeKillRevenant01250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnMeleeKillRevenant01260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnMeleeKillRevenant01270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnMeleeKillRevenant01280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnMeleeKillRevenant01290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnMeleeKillRevenant01300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKill/BbOnMeleeKillRevenant01320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKill/BbOnMeleeKillRevenant01330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKill/BbOnMeleeKillRevenant01340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKill/BbOnMeleeKillRevenant01350_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbOnMeleeKillRespRevenant01500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnMeleeKillRespRevenant01510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnMeleeKillRespRevenant01520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnMeleeKillRespRevenant01530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnMeleeKillRespRevenant01540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnMeleeKillRespRevenant01550_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 1,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_KILL_SECONDARY_WEAPON": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbOnSecondaryKillRemRevenant01250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnSecondaryKillRemRevenant01260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnSecondaryKillRemRevenant01270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnSecondaryKillRemRevenant01280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnSecondaryKillRemRevenant01290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnSecondaryKillRemRevenant01300_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbOnSecondaryKillRevenant01190_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnSecondaryKillRevenant01200_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnSecondaryKillRevenant01210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnSecondaryKillRevenant01220_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnSecondaryKillRevenant01230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnSecondaryKillRevenant01240_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.5,
+            "delay": 0.76999998,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_DEATH": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00620_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "playWhileBlocking": 1
+        },
+        "ON_RESPAWN": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbOnRespawnRemRevenant01560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnRespawnRemRevenant01570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnRespawnRemRevenant01580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnRespawnRemRevenant01590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnRespawnRemRevenant01600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnRespawnRemRevenant01610_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbOnRespawnRevenant01500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnRespawnRevenant01510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnRespawnRevenant01520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnRespawnRevenant01530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnRespawnRevenant01540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnRespawnRevenant01550_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawn/BbOnRespawnRevenant01570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawn/BbOnRespawnRevenant01580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawn/BbOnRespawnRevenant01590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawn/BbOnRespawnRevenant01600_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbOnRespawnRespRevenant01620_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnRespawnRespRevenant01630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnRespawnRespRevenant01640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnRespawnRespRevenant01650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnRespawnRespRevenant01660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnRespawnRespRevenant01670_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 1.1,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_TEAMMATE_KILL_PROXIMITY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbTeamatesKillInProximityRemRevenant00390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbTeamatesKillInProximityRemRevenant00400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbTeamatesKillInProximityRemRevenant00410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbTeamatesKillInProximityRemRevenant00420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbTeamatesKillInProximityRemRevenant00430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbTeamatesKillInProximityRemRevenant00440_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbTeamatesKillInProximityRevenant00300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbTeamatesKillInProximityRevenant00310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbTeamatesKillInProximityRevenant00320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbTeamatesKillInProximityRevenant00340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbTeamatesKillInProximityRevenant00350_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbTeamatesKillInProximityRespRevenant00450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbTeamatesKillInProximityRespRevenant00460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbTeamatesKillInProximityRespRevenant00470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbTeamatesKillInProximityRespRevenant00480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbTeamatesKillInProximityRespRevenant00490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbTeamatesKillInProximityRespRevenant00500_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "speakChance": 0.85000002,
+            "delay": 0.5,
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_TEAMMATE_DEATH_PROXIMITY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbTeamatesDeathInProximityRemRevenant00450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbTeamatesDeathInProximityRemRevenant00460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbTeamatesDeathInProximityRemRevenant00470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbTeamatesDeathInProximityRemRevenant00480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbTeamatesDeathInProximityRemRevenant00490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbTeamatesDeathInProximityRemRevenant00500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityRem/BbTeamatesDeathInProximityRemRevenant01110_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbTeamatesDeathInProximityRevenant00330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbTeamatesDeathInProximityRevenant00340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbTeamatesDeathInProximityRevenant00350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbTeamatesDeathInProximityRevenant00370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximity/BbTeamatesDeathInProximityRevenant01080_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximity/BbTeamatesDeathInProximityRevenant01090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximity/BbTeamatesDeathInProximityRevenant01100_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbTeamatesDeathInProximityRespRevenant01080_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbTeamatesDeathInProximityRespRevenant01090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbTeamatesDeathInProximityRespRevenant01100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbTeamatesDeathInProximityRespRevenant01110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbTeamatesDeathInProximityRespRevenant01120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbTeamatesDeathInProximityRespRevenant01130_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.85000002,
+            "delay": 0.5,
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_HEALTH_FULLY_REGENERATED": {
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_DAMAGED_INITIAL": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00620_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbPainGruntRevenant00490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00550_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 0.1,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1
+        },
+        "ON_DAMAGED_NOT_KILLED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPainGruntRemRevenant00620_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbPainGruntRevenant00490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPainGruntRevenant00550_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbDamageTakenRespRevenant01140_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDamageTakenRespRevenant01150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDamageTakenRespRevenant01160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDamageTakenRespRevenant01170_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDamageTakenRespRevenant01180_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDamageTakenRespRevenant01190_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "speakChance": 0.5,
+            "delay": 0.1,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1
+        },
+        "ON_EQUIP_SECONDARY_WEAPON": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbOnEquipSecondaryWeaponRemRevenant01010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnEquipSecondaryWeaponRemRevenant01080_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnEquipSecondaryWeaponRemRevenant01090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnEquipSecondaryWeaponRemRevenant01100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnEquipSecondaryWeaponRemRevenant01110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnEquipSecondaryWeaponRemRevenant01120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00620_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbOnEquipSecondaryWeaponRevenant00670_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnEquipSecondaryWeaponRevenant00680_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnEquipSecondaryWeaponRevenant00690_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnEquipSecondaryWeaponRevenant00700_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnEquipSecondaryWeaponRevenant00710_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnEquipSecondaryWeaponRevenant00720_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpWeaponRevenant00390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpWeaponRevenant00400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpWeaponRevenant00410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpWeaponRevenant00430_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbOnEquipSecondaryWeaponRespRevenant01130_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnEquipSecondaryWeaponRespRevenant01140_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnEquipSecondaryWeaponRespRevenant01150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnEquipSecondaryWeaponRespRevenant01160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnEquipSecondaryWeaponRespRevenant01170_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnEquipSecondaryWeaponRespRevenant01180_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.75,
+            "delay": 0.2,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_PICKUP_WEAPON": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpWeaponRemRevenant00620_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbPickUpWeaponRevenant00390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpWeaponRevenant00400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpWeaponRevenant00410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpWeaponRevenant00430_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbPickUpWeaponRespRevenant01200_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbPickUpWeaponRespRevenant01210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbPickUpWeaponRespRevenant01220_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbPickUpWeaponRespRevenant01230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbPickUpWeaponRespRevenant01240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbPickUpWeaponRespRevenant01250_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "delay": 0.5,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_PICKUP_POWER": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbPickUpPowerUpRemRevenant00630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpPowerUpRemRevenant00640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpPowerUpRemRevenant00650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpPowerUpRemRevenant00660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpPowerUpRemRevenant00670_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbPickUpPowerUpRemRevenant00680_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbPickUpPowerUpRevenant00420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpPowerUpRevenant00430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpPowerUpRevenant00440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpPowerUpRevenant00460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpPowerUpRevenant01010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbPickUpPowerUpRevenant01020_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbPickUpPowerUpRespRevenant01260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbPickUpPowerUpRespRevenant01270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbPickUpPowerUpRespRevenant01280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbPickUpPowerUpRespRevenant01290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbPickUpPowerUpRespRevenant01300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbPickUpPowerUpRespRevenant01310_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "delay": 0.5,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_PICKUP_PLACEABLE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbOnPlaceablePickedUpRemRevenant00810_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnPlaceablePickedUpRemRevenant00820_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnPlaceablePickedUpRemRevenant00830_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnPlaceablePickedUpRemRevenant00840_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnPlaceablePickedUpRemRevenant00850_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnPlaceablePickedUpRemRevenant00860_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemRevenant01340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemRevenant01360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemRevenant01370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemRevenant01380_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpRevenant01340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpRevenant01350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpRevenant01370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpRevenant01380_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbOnPlaceablePickedUpRespRevenant01380_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnPlaceablePickedUpRespRevenant01390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnPlaceablePickedUpRespRevenant01400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnPlaceablePickedUpRespRevenant01410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnPlaceablePickedUpRespRevenant01420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnPlaceablePickedUpRespRevenant01430_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "delay": 0.2,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_PLACE_PLACEABLE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbDropPlaceableRemRevenant00870_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbDropPlaceableRemRevenant00880_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbDropPlaceableRemRevenant00890_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbDropPlaceableRemRevenant00900_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbDropPlaceableRemRevenant00910_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbDropPlaceableRemRevenant00920_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlacebleRem/BbDropPlacebleRemRevenant00930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlacebleRem/BbDropPlacebleRemRevenant00940_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlacebleRem/BbDropPlacebleRemRevenant00950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlacebleRem/BbDropPlacebleRemRevenant00960_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlacebleRem/BbDropPlacebleRemRevenant00970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlacebleRem/BbDropPlacebleRemRevenant00980_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlacebleRem/BbDropPlacebleRemRevenant00990_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlacebleRem/BbDropPlacebleRemRevenant01000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlacebleRem/BbDropPlacebleRemRevenant01010_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbDropPlacebleRevenant00500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbDropPlacebleRevenant00510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbDropPlacebleRevenant00520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbDropPlacebleRevenant00530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbDropPlacebleRevenant00540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleRevenant01250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleRevenant01260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleRevenant01270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleRevenant01290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleRevenant01300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleRevenant01310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleRevenant01320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleRevenant01330_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbDropPlaceableRespRevenant01440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDropPlaceableRespRevenant01450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDropPlaceableRespRevenant01460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDropPlaceableRespRevenant01470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDropPlaceableRespRevenant01480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDropPlaceableRespRevenant01490_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                3
+            ],
+            "delay": 0.41999999,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_KEYSTONE_DAMAGE": {
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_KEYSTONE_DESTROY": {
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_FRAGMENT_DAMAGE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "delay": 2.5,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_FRAGMENT_DESTROY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbDestroyModRemRevenant00750_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbDestroyModRemRevenant00760_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbDestroyModRemRevenant00770_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbDestroyModRemRevenant00780_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbDestroyModRemRevenant00790_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbDestroyModRemRevenant00800_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbDestroyModRevenant00450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbDestroyModRevenant00460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbDestroyModRevenant00470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbDestroyModRevenant00490_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbDestroyModRespRevenant01320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDestroyModRespRevenant01330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDestroyModRespRevenant01340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDestroyModRespRevenant01350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDestroyModRespRevenant01360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbDestroyModRespRevenant01370_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 4,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_JUMP": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "BbExertJumpGruntRevenant00560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00620_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00630_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Walk"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "BbExertJumpGruntRevenant00560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00620_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbExertJumpGruntRevenant00630_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Run"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.75,
+            "delay": 0.1,
+            "listeners": "TEAM"
+        },
+        "ON_MELEE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "BbMeleeGruntRevenant",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbMeleeGruntRevenantLocal",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "delay": 0.050000001,
+            "listeners": "TEAM"
+        },
+        "ON_MELEE_HIT": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbOnMeleeHitRemRevenant01500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnMeleeHitRemRevenant01510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnMeleeHitRemRevenant01520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnMeleeHitRemRevenant01530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnMeleeHitRemRevenant01540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnMeleeHitRemRevenant01550_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbOnMeleeHitRevenant01440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnMeleeHitRevenant01450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnMeleeHitRevenant01460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnMeleeHitRevenant01470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnMeleeHitRevenant01480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnMeleeHitRevenant01490_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "Response/BbOnMeleeHitRespRevenant01560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnMeleeHitRespRevenant01570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnMeleeHitRespRevenant01580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnMeleeHitRespRevenant01590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnMeleeHitRespRevenant01600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Response/BbOnMeleeHitRespRevenant01610_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "speakChance": 0.5,
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_SECONDARY_HIT": {
+            "speakInterval": [
+                0,
+                0
+            ],
+            "speakChance": 0.25,
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_SPRINT": {
+            "speakChance": 0.85000002,
+            "delay": 4,
+            "listeners": "TEAM"
+        },
+        "ON_SPRINT_LOW_HEALTH": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "BbBreathingContinuousRevenantLocal",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "delay": 2,
+            "listeners": "TEAM"
+        },
+        "ON_SPRINT_END": {
+            "barkSelectors": [],
+            "listeners": "TEAM"
+        },
+        "ON_CAST_ABILITY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "Remote/BbOnUsingPowerRemRevenant00970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnUsingPowerRemRevenant00980_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnUsingPowerRemRevenant00990_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "Remote/BbOnUsingPowerRemRevenant01000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityARem/BbOnCastQAbilityARemRevenant01100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityARem/BbOnCastQAbilityARemRevenant01110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityARem/BbOnCastQAbilityARemRevenant01120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityARem/BbOnCastQAbilityARemRevenant01130_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityARem/BbOnCastQAbilityARemRevenant01140_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "BbOnUsingPowerRevenant00610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnUsingPowerRevenant00620_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnUsingPowerRevenant00630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnUsingPowerRevenant00640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnUsingPowerRevenant00650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbOnUsingPowerRevenant00660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityA/BbOnCastQAbilityARevenant00990_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityA/BbOnCastQAbilityARevenant01000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityA/BbOnCastQAbilityARevenant01010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityA/BbOnCastQAbilityARevenant01020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityA/BbOnCastQAbilityARevenant01030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityA/BbOnCastQAbilityARevenant01040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityA/BbOnCastQAbilityARevenant01050_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "HeroPowerAbility_PussBag"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01180_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01190_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01200_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01220_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityBRem/BbOnCastQAbilityBRemRevenant01290_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01060_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01070_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01080_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01130_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01140_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityB/BbOnCastQAbilityBRevenant01170_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "HeroPowerAbility_HavocBag"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemRevenant01390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemRevenant01400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemRevenant01410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemRevenant01420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemRevenant01430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemRevenant01440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemRevenant01450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemRevenant01460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityCRem/BbOnCastQAbilityCRemRevenant01470_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCRevenant01300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCRevenant01310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCRevenant01320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCRevenant01330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCRevenant01340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCRevenant01350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCRevenant01360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCRevenant01370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCRevenant01380_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "HeroPowerAbility_MeatBag"
+                }
+            ],
+            "delay": 1.48,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_CAST_ABILITY_FAILED": {
+            "listeners": "TEAM"
+        },
+        "ON_BURN_CARD": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "delay": 0.44999999,
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_ENEMY_BEHIND_FRIENDLY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemRevenant00730_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemRevenant00740_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemRevenant00750_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemRevenant00760_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemRevenant00770_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemRevenant00780_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemRevenant00790_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_ENEMY_SPOTTED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemRevenant01180_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemRevenant01190_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemRevenant01200_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemRevenant01220_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemRevenant01230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemRevenant01240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemRevenant01250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemRevenant01260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemRevenant01270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemRevenant01280_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01060_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01070_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01080_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01130_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01140_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedRevenant01170_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BbGameStartRevenant00260_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00670_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00680_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00690_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00700_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00710_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00720_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00730_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00740_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00750_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00760_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00770_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00780_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00790_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00800_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00810_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00820_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00830_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00850_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00860_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_ENEMY_DEFENSE_SPOTTED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemRevenant01450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemRevenant01460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemRevenant01470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemRevenant01480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemRevenant01490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemRevenant01500_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedRevenant01390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedRevenant01400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedRevenant01410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedRevenant01420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedRevenant01430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedRevenant01440_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00670_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00680_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00690_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00700_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00710_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00720_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00730_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00740_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00750_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00760_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00770_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00780_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00790_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00800_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00810_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00820_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00830_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00850_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00860_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_FRIENDLY_DEFENSE_KILLED_ENEMY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemRevenant01450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemRevenant01460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemRevenant01470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemRevenant01480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemRevenant01490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemRevenant01500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemRevenant01510_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillRevenant01390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillRevenant01400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillRevenant01410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillRevenant01420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillRevenant01430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillRevenant01440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillRevenant01450_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00670_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00680_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00690_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00700_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00710_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00720_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00730_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00740_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00750_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00760_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00770_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00780_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00790_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00800_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00810_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00820_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00830_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00850_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespRevenant00860_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_CUSTOM_EVENT": {
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_CHAMPION_SELECT": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectARevenant01290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectARevenant01300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectARevenant01310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectARevenant01320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectARevenant01330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectARevenant01340_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 1,
+            "useGlobalThrottle": 0,
+            "listeners": "LOCAL_PLAYER"
+        }
+    }
+}

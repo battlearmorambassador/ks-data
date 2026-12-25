@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_CHARGEDHATCHET",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_CHARGEDHATCHET_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/POWERUP_CHARGEDHATCHET_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantPowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Revenant/Buff/ChargedHatchet/ChargedHatchetDamageBuff",
+    "CooldownEventsRequired": 0
+}

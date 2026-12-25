@@ -1,0 +1,10 @@
+{
+    "Abilities": [
+        "/Keystone/Game/Abilities/HealthSerumAbility",
+        "/Keystone/Game/Abilities/WinterIceSlideMobilityAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability"
+    ],
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnInCharacterSelect"
+}

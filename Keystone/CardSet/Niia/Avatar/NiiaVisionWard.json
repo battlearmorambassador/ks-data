@@ -1,0 +1,67 @@
+{
+    "OverrideMaterial": [
+        "",
+        "/Keystone/Characters/Female/Niaa/NiaaDeadlyHuntress/NiaaDownDeadlyHuntress",
+        "",
+        "/Keystone/Characters/Female/Niaa/NiaaEyes",
+        "",
+        "/Keystone/Characters/Female/Niaa/NiaaDeadlyHuntress/NiaaTopDeadlyHuntress",
+        "/Keystone/Characters/Female/Wraith01/WraithVisionWard/WraithHeadGear2VisionWardMAT",
+        ""
+    ],
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneWraithWalk",
+    "EyeOffset": [
+        0,
+        1.14,
+        0
+    ],
+    "CrouchOffset": [
+        0,
+        0.64999998,
+        0
+    ],
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Niia/NiiaSpiritTracker",
+    "AnimControllerType": "/Keystone/AnimTree/WraithAnimTreeController",
+    "CameraControllerType": "NiiaCamera",
+    "SoundEvents": [
+        {
+            "EventName": "SFXSummonStart",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlWraithSummonAbilityStart",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXSummonRise",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlWraithSummonAbilityRise",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXSummonHit",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlWraithSummonAbilityHit",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        }
+    ],
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FirstPersonArms/NiiaFirstPerson/FPNiiaVisionWard"
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/WraithFPAnimTreeController",
+    "MaxShield": 225,
+    "Abilities": [
+        "/Keystone/Game/Abilities/NiiaHauntAbility",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard01Ability",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard02Ability",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/VisionWardAbility"
+    ],
+    "AvatarName": "NiiaVisionWard Bot",
+    "BeginUltimateEffect": "/Keystone/Fx/Abilities/Wraith/SummonCast",
+    "ActivateUltimateEffect": "/Keystone/Fx/Abilities/Wraith/SummonBurst"
+}

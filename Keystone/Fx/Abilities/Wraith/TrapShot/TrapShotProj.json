@@ -1,0 +1,8 @@
+{
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "Material": "TrapShotProjCMat",
+    "Fadeup": 0.30000001,
+    "UseAttachRoot": 0,
+    "CloneOnParentAnimStateSiblings": 0
+}

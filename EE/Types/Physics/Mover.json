@@ -1,0 +1,4 @@
+{
+    "CollisionAttributes": "/EE/Types/Collision/MoverVolume",
+    "PhysicsType": "PT_KINEMATIC"
+}

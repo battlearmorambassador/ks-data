@@ -1,0 +1,6 @@
+{
+    "RayCollision": "NONE",
+    "VolumeCollision": "NONE",
+    "ShadowType": "SHADOW_NONE",
+    "AutoLOD": "AL_DISABLED"
+}

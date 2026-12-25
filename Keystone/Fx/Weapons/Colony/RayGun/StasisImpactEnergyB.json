@@ -1,0 +1,48 @@
+{
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1.8,
+        3.5
+    ],
+    "Size": [
+        1.2,
+        1.5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "InitialCount": [
+        4,
+        4
+    ],
+    "Material": "StasisEnergyMat",
+    "ColorMin": [
+        166,
+        57,
+        14,
+        255
+    ],
+    "ColorMax": [
+        162,
+        53,
+        10,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.25
+    ],
+    "NozzleBox": [
+        0.5,
+        0,
+        0.5
+    ]
+}

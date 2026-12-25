@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_ICE_SLIDE_KICK",
+    "Description": "KNOCKBACK !",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/KnockBack.png",
+    "Duration": 2,
+    "CreditOwnerOnVictimSuicide": 1,
+    "DisplayMarkerOnAvatarOwner": 1,
+    "DestroyDelay": 5,
+    "HostileBuff": 1,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": ""
+}

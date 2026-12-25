@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_FOCUS",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_FOCUS_DESC",
+    "OnDamagedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/GreatPlains/GrPlSniperFocusImpact"
+    },
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffSniperFocus",
+    "BaseAmountAdjustment": 50,
+    "NumShots": 1
+}

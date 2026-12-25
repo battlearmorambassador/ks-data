@@ -1,0 +1,7 @@
+{
+    "Label": "Add Endpoint",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyConnectiveTriggersSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndAllSelectedSameType"
+    ]
+}

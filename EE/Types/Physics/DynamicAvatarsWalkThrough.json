@@ -1,0 +1,4 @@
+{
+    "CollisionAttributes": "/EE/Types/Collision/DynamicAvatarsWalkThrough",
+    "CameraCollisionBehavior": "CC_IGNORE"
+}

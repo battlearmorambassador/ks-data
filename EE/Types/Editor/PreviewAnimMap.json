@@ -1,0 +1,11 @@
+{
+    "Entries": [
+        {
+            "animName": "BoxmanA",
+            "type": "RBT_ANIMCONTROLLER",
+            "mesh": "",
+            "animController": "/EE/AnimTreeGeneric/GenericAnimTree/GenAnimTreeController",
+            "attachments": []
+        }
+    ]
+}

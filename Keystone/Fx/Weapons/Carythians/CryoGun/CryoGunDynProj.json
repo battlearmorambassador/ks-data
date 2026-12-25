@@ -1,0 +1,14 @@
+{
+    "LifeSpan": 3,
+    "FadeParameter": "UnlitAtten",
+    "RequiresTarget": 0,
+    "Material": "CryoGunDecalMat",
+    "Width": 1.6,
+    "Height": 1.6,
+    "Length": 1.5,
+    "ScaleDeviation": [
+        0.80000001,
+        1
+    ],
+    "UseDiscardAngle": 1
+}

@@ -1,0 +1,16 @@
+{
+    "Shape": "CAPSULE",
+    "Length": 0.55000001,
+    "Width": 0.15000001,
+    "Height": 0.89999998,
+    "Radius": 0.40000001,
+    "DebugColor": [
+        189,
+        176,
+        38,
+        96
+    ],
+    "PhysicsMaterial": "/EE/Types/Physics/Materials/Wood",
+    "Part": "ARM_LEFT",
+    "CriticalMultiplier": 1
+}

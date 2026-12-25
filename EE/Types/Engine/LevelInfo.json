@@ -1,0 +1,49 @@
+{
+    "PostProcessInfo": {
+        "dynamicExposure": [
+            1,
+            1
+        ],
+        "targetExposure": 0.050000001,
+        "motionBlurStrength": 0,
+        "radialBlurScale": [
+            1,
+            1
+        ],
+        "fogColor": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "distanceFogDensity": 0.15000001,
+        "postFXMaterial": "/Keystone/Materials/PostFX/Standard",
+        "colorCorrection": "/EE/Materials/PostFX/NeutralColor_v.png"
+    },
+    "PostProcessInfoAlt": {
+        "dynamicExposure": [
+            0.25,
+            2
+        ],
+        "motionBlurStrength": 0,
+        "bloom": 0.2,
+        "skyBloom": 0.2,
+        "focalBlur": 0,
+        "radialBlurScale": [
+            1,
+            1
+        ],
+        "postFXMaterial": "/Keystone/Materials/PostFX/Standard"
+    },
+    "LightingParams": {
+        "skyLightColor": [
+            0,
+            0,
+            0,
+            255
+        ],
+        "fgInterpolationPoints": 25
+    },
+    "CameraNearPlane": 0.059999999,
+    "NavGeneratorType": "/EE/Types/Navigation/RecastNavGenerator"
+}

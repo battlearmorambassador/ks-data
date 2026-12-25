@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_VEILED_RETURN_BLURB",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_VEILED_RETURN_BLURB",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaBuffs.png",
+    "Duration": 10,
+    "BuffElements": [
+        "VeiledReturnScriptBuff"
+    ],
+    "InvisibilityBuff": 1,
+    "ExtendsBuffTypes": [
+        "VeiledReturnBuff"
+    ],
+    "Card": "/Keystone/CardSet/Generic/Card/BuffVeiledReturn"
+}

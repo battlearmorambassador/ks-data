@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Nautica/Character/NauticaSwordfish"
+    ],
+    "MarketName": "/Keystone/Language/Characters/NauticaSwordfish",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/NauticaSwordfishSmall.png",
+    "IsUnique": 1,
+    "UseConvertedCurrencies": 1,
+    "GameCredits": 1730,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Nautica/Character/NauticaSwordfish"
+    ]
+}

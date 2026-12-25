@@ -1,0 +1,11 @@
+{
+    "ValidSourceObjectTypes": [
+        "/Keystone/CardSet/Revenant/Buff/HavocBag/HavocBagProjectile",
+        "/Keystone/CardSet/Bristle/Weapon/PlantHands/PlantHands"
+    ],
+    "ValidTargetObjectTypes": [
+        ""
+    ],
+    "AllowedDistance": 1,
+    "AllowedDirection": 0.94999999
+}

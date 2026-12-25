@@ -1,0 +1,30 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/PICKUP_WIND_SPIRIT_TRAP",
+    "Description": "KNOCKBACK!",
+    "AppliedDescription": "Wind Spirit",
+    "AppliedDescriptionForSource": "TrapTriggered",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/KnockBack.png",
+    "DamageDesc": "/Keystone/DamageDesc/GreatPlainsDamageDesc/TrapDamageDesc",
+    "CreditOwnerOnVictimSuicide": 1,
+    "DestroyDelay": 5,
+    "ConflictBuffs": [
+        "/Keystone/CardSet/Ray/Buff/PhaseWalk/PhaseWalkBuff"
+    ],
+    "HostileBuff": 1,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/GreatPlains/GrPlWindSpiritTrapAttach"
+    },
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Triggers/WindSpirit.lua",
+        "Function": "Initialize",
+        "_speed": 30,
+        "_distance": 30,
+        "_height": 3,
+        "_minDistanceForImpactDamage": 3,
+        "_collisionDamage": 50,
+        "_mTriggerType": "/Keystone/CardSet/Niia/Pickup/WindSpiritTrap/WindSpiritTrapTrigger"
+    }
+}

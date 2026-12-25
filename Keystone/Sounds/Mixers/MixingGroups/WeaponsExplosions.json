@@ -1,0 +1,8 @@
+{
+    "Link": "Sfx",
+    "Gain": -3,
+    "OverrideAttenuationRadii": [
+        2,
+        160
+    ]
+}

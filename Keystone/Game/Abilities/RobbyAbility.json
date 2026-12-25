@@ -1,0 +1,18 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/DefenderTurret",
+    "LocDesc": "/Keystone/Language/Abilities/DefenderTurret",
+    "LocLongDesc": "/Keystone/Language/Abilities/DefenderTurret_Desc",
+    "AppendedPhraseFilter": "RobbyTurret",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPRayTurretAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneRayTurretAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Ray/DefenderTurret.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 25,
+    "ModCard": {
+        "resource": "/Keystone/CardSet/Ray/Card/RayTurret"
+    },
+    "CooldownBlockedByPlaceableItemType": "/Keystone/CardSet/Ray/Pickup/Turrets/RayTurretItem"
+}

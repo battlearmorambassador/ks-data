@@ -1,0 +1,9 @@
+{
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "Categories/Progression",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CardChampion_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardChampion.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

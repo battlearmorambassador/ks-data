@@ -1,0 +1,18 @@
+{
+    "SharpenSH": 1,
+    "Mesh": "DesoBannerCAlt.fbx",
+    "ClothData": "DesoBannerCAltClothData",
+    "Mass": 0.15000001,
+    "TestWind": [
+        0.25,
+        3
+    ],
+    "TestWindVariance": 0.15000001,
+    "TestWindDir": [
+        0.70710677,
+        0,
+        0,
+        0.70710677
+    ],
+    "SimFPS": 20
+}

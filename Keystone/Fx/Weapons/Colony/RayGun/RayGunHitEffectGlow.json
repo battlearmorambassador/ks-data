@@ -1,0 +1,121 @@
+{
+    "DepthSortBias": 6,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/HitEffects/BulletHitEffectSmoke",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 5,
+    "Life": [
+        0.60000002,
+        1
+    ],
+    "Size": [
+        0.25,
+        0.34999999
+    ],
+    "Aspect": [
+        0.89999998,
+        1.1
+    ],
+    "GrowthRate": [
+        -0.029999999,
+        -0.02
+    ],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Shape": "SH_PLANE",
+    "Material": "/Keystone/Fx/Common/BasicGlowMat",
+    "ColorMin": [
+        255,
+        128,
+        255,
+        255
+    ],
+    "ColorMax": [
+        255,
+        128,
+        255,
+        255
+    ],
+    "ColorKeys": [
+        [
+            255,
+            234,
+            204,
+            255
+        ],
+        [
+            192,
+            192,
+            192,
+            192
+        ],
+        [
+            185,
+            105,
+            91,
+            192
+        ],
+        [
+            102,
+            54,
+            34,
+            160
+        ],
+        [
+            82,
+            18,
+            18,
+            160
+        ],
+        [
+            62,
+            0,
+            0,
+            128
+        ],
+        [
+            23,
+            0,
+            0,
+            128
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.60000002
+    ],
+    "Nozzle": "PLANE"
+}

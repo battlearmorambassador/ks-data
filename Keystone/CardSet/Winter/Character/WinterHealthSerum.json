@@ -1,0 +1,25 @@
+{
+    "Name": "/Keystone/Language/Characters/WinterHealthSerum",
+    "Description": "/Keystone/Language/Characters/WinterHealthSerumCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/AssaultClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterRedVoraCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/WinterRedVora.png",
+    "CharacterName": "/Keystone/Language/Characters/Winter",
+    "CharacterClassDesc": "/Keystone/Language/Characters/Winter_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/WinterA_Desc",
+    "Avatar": "/Keystone/CardSet/Winter/Avatar/WinterHealthSerum",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Winter/Avatar/WinterHealthSerumCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Winter/WinterRedVora.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Winter/WinterRedVora.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Winter/WinterRedVora.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Winter/WinterRedVora.png",
+    "Diorama": "/Keystone/Levels/Dioramas/Winter/WinterA.level",
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Winter/Weapon/OathKeeper/Cosmetics/OathkeeperJungleUpgrade",
+        "/Keystone/CardSet/Winter/Weapon/OathKeeper/Cosmetics/OathkeeperTigerUpgrade",
+        "/Keystone/CardSet/Winter/Weapon/TyphonAlt/Cosmetics/TyphonAltStormtrooperUpgrade",
+        "/Keystone/Weapon/Cosmetics/FragmentCharmUpgrade",
+        "/Keystone/CardSet/Winter/Charms/WinterChestCharmUpgrade",
+        "/Keystone/Weapon/Cosmetics/KeystoneApexCharmUpgrade"
+    ]
+}

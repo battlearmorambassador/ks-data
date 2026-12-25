@@ -1,0 +1,5 @@
+{
+    "Mesh": "BristleSpearSeedShoot.fbx",
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+    "ReplicationOverride": "RO_NEVER"
+}

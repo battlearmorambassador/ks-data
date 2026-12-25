@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_ICESTRIKE",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_ICESTRIKE_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/BUFF_ICESTRIKE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterBuffsCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Winter/Buff/IceStrike/IceStrikeDamageBuff",
+    "CooldownReductionAmount": 300,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdMeleeKill"
+}

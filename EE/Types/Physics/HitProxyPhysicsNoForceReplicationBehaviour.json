@@ -1,0 +1,4 @@
+{
+    "CollisionAttributes": "/EE/Types/Collision/HitProxyPhysicsNoForceReplicationCollision",
+    "CameraCollisionBehavior": "CC_CULL"
+}

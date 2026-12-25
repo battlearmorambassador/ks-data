@@ -1,0 +1,20 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_RESURRECTED",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_RESURRECTED",
+    "AppliedDescription": "/Keystone/Language/CardsGeneric/BUFF_RESURRECTED",
+    "Duration": 3,
+    "Indestructable": 1,
+    "BuffElements": [
+        "ResurrectedInvincibilityBuff",
+        "ResurrectedLookOnlyInputBuff"
+    ],
+    "IgnoreHostility": 1,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Nautica/NauticaTidesReturnSpawn",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Nautica/Abilities/TidesReturn/TidesScreenSpawner",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Nautica/Abilities/Conch/ConchSpawner3p"
+}

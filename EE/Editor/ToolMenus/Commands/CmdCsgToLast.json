@@ -1,0 +1,6 @@
+{
+    "Label": "To CSG Last",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyCsgBrushSelected"
+    ]
+}

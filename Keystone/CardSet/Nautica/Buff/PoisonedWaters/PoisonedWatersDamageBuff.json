@@ -1,0 +1,25 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_POISONED_WATERS",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_POISONED_WATERS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaPowerUps.png",
+    "Duration": 45,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Nautica/NauticaPoisonedWaters",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "OnReactivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Nautica/NauticaPoisonedWaters",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "PersistsAfterDeath": 0,
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Nautica/Abilities/PoisonWaters/PoisonWatersProj",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Nautica/Abilities/PoisonWaters/PoisonWatersProj3p",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Characters/Nautica/Abilities/PoisonWaters/PoisonWatersProj",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Characters/Nautica/Abilities/PoisonWaters/PoisonWatersProj3p",
+    "HitTypes": {
+        "DHT_DOT": 0
+    },
+    "BuffsAppliedOnDamage": [
+        "PoisonedWatersHealthBuff"
+    ]
+}

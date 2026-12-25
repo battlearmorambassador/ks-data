@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/Features/LoginRewards"
+    ],
+    "GuaranteedItemChoice": 1,
+    "MarketName": "/Keystone/Language/Progression/DailyBoosterUnlock",
+    "MarketDescription": "/Keystone/Language/Progression/DailyBoosterUnlock_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/Feature.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

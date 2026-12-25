@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/BUFF_PREDATOR_OF_THE_SEA",
+    "Description": "/Keystone/Language/CardsNautica/BUFF_PREDATOR_OF_THE_SEA",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaBuffs.png",
+    "StackMax": 100,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/PredatorOfTheSea.lua",
+        "Function": "Initialize",
+        "_cooldownReductionForKills": 2,
+        "_cooldownReductionForAssists": 2
+    }
+}

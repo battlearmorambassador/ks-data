@@ -1,0 +1,103 @@
+{
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Dirt",
+    "Shader0": "/EE/Shaders/Terrain/TerrainFill.hlsl",
+    "Shader1": "/EE/Shaders/Terrain/Terrain.hlsl",
+    "Shader2": "/EE/Shaders/DeferredTerrain.hlsl",
+    "Shader3": "/EE/Shaders/Lighting/ShadowMap.hlsl",
+    "Shader4": "/EE/Shaders/Lighting/ShadowProject.hlsl",
+    "Shader5": "/EE/Shaders/Lighting/OmniShadow.hlsl",
+    "Shader6": "/EE/Shaders/Lighting/ShadowLightMap.hlsl",
+    "Shader7": "/EE/Shaders/Lighting/OmniShadowLightMap.hlsl",
+    "Shader8": "/EE/Shaders/Lighting/TerrainProjectOnly.hlsl",
+    "Shader10": "/EE/Shaders/Depth.hlsl",
+    "Shader12": "/EE/Shaders/Lighting/MotionBlur.hlsl",
+    "NORMALS": "OCCLUSION_MAP",
+    "CUBEMAP": "NONE",
+    "LAYERS": "X4",
+    "FX": "NONE",
+    "DX11_TESSELLATION_TYPE": "SMOOTH_TESSELLATION_EXPENSIVE",
+    "DX11_TESSELLATION_DISPLACEMENT": 0,
+    "DX11_TESSELLATION_DISPLACEMENT_PER_LAYER": 0,
+    "UV_ANIMATED_SCALE": 0,
+    "UP_BLEND_BIAS": 0,
+    "HEIGHT_MAP_BLENDING": 0,
+    "EMISSIVE_MAP_RED": 0,
+    "EMISSIVE_MAP_GREEN": 0,
+    "EMISSIVE_MAP_BLUE": 0,
+    "AMBIENT_SPEC": 0,
+    "SPECULAR_MASK_DIFFUSE_MONOCHROME": 0,
+    "OVERRIDE_SPECULAR": 0,
+    "ANIMATE_SINE": 0,
+    "GRASS": 0,
+    "USE_DEFORMERS": 0,
+    "DX11_TESSELLATION_FROM_PACK_MAP": 0,
+    "X2": 0,
+    "X3": 0,
+    "UV_TILE": 0,
+    "PACK_MAP": 0,
+    "OPACITY": 0,
+    "INSTANCED": 0,
+    "SHEER_FROM_WIND": 0,
+    "PAN": 0,
+    "VS:LayerUV01": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "VS:LayerUV23": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "VS:TessellationSmoothingFactor": 1,
+    "VS:Pan": [
+        0,
+        0,
+        0
+    ],
+    "VS:DissolveDistances": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "VS:DistanceFeathering": [
+        1,
+        1,
+        1,
+        2
+    ],
+    "PS:LayerGloss": [
+        20,
+        20,
+        20,
+        20
+    ],
+    "PS:LayerShine": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:Shine": 0.1,
+    "PS:Gloss": 40,
+    "PS:DeferredGradient": 0,
+    "PS:DissolveDistances": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:MotionBlurScale": 1,
+    "TX:Layer_Blue_DiffuseMap": "",
+    "TX:Layer_Blue_OcclusionMap": "",
+    "TX:Layer_Green_DiffuseMap": "",
+    "TX:Layer_Green_OcclusionMap": "",
+    "TX:Layer_Red_DiffuseMap": "",
+    "TX:Layer_Red_OcclusionMap": "",
+    "TX:Layer_Black_DiffuseMap": "",
+    "TX:Layer_Black_OcclusionMap": "",
+    "DepthWrite": 1
+}

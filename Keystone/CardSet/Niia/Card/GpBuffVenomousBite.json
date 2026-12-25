@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_VENOMOUS_BITE",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_VENOMOUS_BITE_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_VENOMOUS_BITE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "UncommonRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaPowerUpCardArt",
+    "Buff": "/Keystone/CardSet/Niia/Buff/Poison/PoisonVenomousBite",
+    "CooldownEventsRequired": 0
+}

@@ -1,0 +1,20 @@
+{
+    "Mesh": "/Keystone/Weapons/Turrets/ColoRayGunTurret.fbx",
+    "MeshScale": 0.89999998,
+    "PhysicsBehavior": "",
+    "LandingCollisionVolume": [
+        1.2,
+        1,
+        1.2
+    ],
+    "LandingCollisionOffset": [
+        0,
+        0.5,
+        0
+    ],
+    "CollisionVolume": [
+        0.25,
+        0.25,
+        0.25
+    ]
+}

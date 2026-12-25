@@ -1,0 +1,81 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        2.5,
+        3.2
+    ],
+    "Size": [
+        1.4,
+        2.5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "Aspect": [
+        0.89999998,
+        1.1
+    ],
+    "SpawnDelay": [
+        0,
+        0.1
+    ],
+    "InitialCount": [
+        8,
+        8
+    ],
+    "Material": "/Lotus/Fx/Smoke/SmokeFlipSP",
+    "AnimateTiles": 1,
+    "AnimateRate": 2.5,
+    "ColorMin": [
+        159,
+        194,
+        223,
+        64
+    ],
+    "ColorMax": [
+        191,
+        225,
+        242,
+        72
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0020000001,
+        0.0020000001
+    ],
+    "FadeInOut": [
+        0.1,
+        0.44999999
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleDev": 0.5,
+    "NozzleBox": [
+        0.5,
+        2,
+        1
+    ],
+    "Speed": [
+        1,
+        4
+    ],
+    "Drag": 2,
+    "Mass": [
+        -0.12,
+        0.15000001
+    ],
+    "PushVector": [
+        4,
+        0,
+        3
+    ],
+    "PushMass": [
+        -0.30000001,
+        0.5
+    ]
+}

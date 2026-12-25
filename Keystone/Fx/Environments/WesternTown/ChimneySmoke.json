@@ -1,0 +1,90 @@
+{
+    "UseAmbient": 0,
+    "MaterialParams": [
+        {
+            "name": "AlphaAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 0.60000002
+        }
+    ],
+    "HasLifeSpan": 0,
+    "Life": [
+        2.8,
+        4
+    ],
+    "Size": [
+        0.40000001,
+        0.60000002
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1.2
+        },
+        {
+            "Value": 2.5
+        },
+        {
+            "Value": 3
+        }
+    ],
+    "DistanceScale": 0.2,
+    "GrowthRate": [
+        0.2,
+        0.30000001
+    ],
+    "SpewCount": [
+        6,
+        6
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "ColorMin": [
+        170,
+        160,
+        143,
+        92
+    ],
+    "ColorMax": [
+        178,
+        162,
+        141,
+        155
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.30000001
+    ],
+    "LightingOffset": [
+        0,
+        0,
+        0
+    ],
+    "NozzleDev": 0.2,
+    "NozzleBox": [
+        1,
+        1,
+        0
+    ],
+    "NozzleSize": 0.15000001,
+    "Speed": [
+        0.40000001,
+        1.2
+    ],
+    "Drag": 0.5,
+    "Mass": [
+        -0.1,
+        -0.059999999
+    ],
+    "PushVector": [
+        0,
+        0,
+        1
+    ],
+    "PushMass": [
+        0.5,
+        1
+    ]
+}

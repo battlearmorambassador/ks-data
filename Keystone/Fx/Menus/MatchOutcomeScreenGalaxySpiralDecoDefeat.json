@@ -1,0 +1,20 @@
+{
+    "Mesh": "MenuGalaxySpiral.fbx",
+    "MeshScale": 0.60000002,
+    "OverrideMaterial": [
+        "MatchOutcomeGalaxySpiralCMat"
+    ],
+    "MaterialParams": [
+        {
+            "name": "TintColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                1,
+                0,
+                0,
+                1
+            ]
+        }
+    ]
+}

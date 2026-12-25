@@ -1,0 +1,33 @@
+{
+    "Mesh": "/Keystone/CardSet/Imara/Weapon/VisionBlade/VisionBlade.fbx",
+    "AttackData": {
+        "Amount": 28,
+        "ProcChance": 0,
+        "HitType": "DHT_PROJECTILE"
+    },
+    "HitEffect": "/Keystone/Fx/HitEffects/VisionBladesProjectileHitEffect",
+    "WhizzBySound": "/Keystone/Sounds/Weapons/Impacts/Throwing/WhizzBy/ThrowingDaggerWhizzBy",
+    "WhizzByRadius": 2,
+    "EmbedAttack": {
+        "Type": "DT_IMPACT",
+        "ProcChance": 0
+    },
+    "EmbedTime": [
+        0.5,
+        0.5
+    ],
+    "KinematicMovement": 1,
+    "KinematicVelocityAccel": 0.15000001,
+    "KinematicInitialSpeed": 60,
+    "KinematicMaxSpeed": 60,
+    "KinematicNoiseRate": 0.000099999997,
+    "KinematicGravityMultiplier": 0.44999999,
+    "KinematicBulletRaycast": 0,
+    "ProjectileReplication": "SYNCED_AUTONOMOUS",
+    "BaseRotation": [
+        0.70710677,
+        0,
+        0,
+        0.70710677
+    ]
+}

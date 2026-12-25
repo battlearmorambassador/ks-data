@@ -1,0 +1,41 @@
+{
+    "Phrases": {
+        "ON_CHAMPION_SELECT": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "OnChampionSelectC/BbOnChampionSelectCRay01010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectC/BbOnChampionSelectCRay01020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectC/BbOnChampionSelectCRay01030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectC/BbOnChampionSelectCRay01040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectC/BbOnChampionSelectCRay01050_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectC/BbOnChampionSelectCRay01070_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ]
+        }
+    }
+}

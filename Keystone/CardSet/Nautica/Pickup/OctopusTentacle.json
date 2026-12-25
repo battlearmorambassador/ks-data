@@ -1,0 +1,5 @@
+{
+    "Mesh": "KrakenTentacle/KrakenTentacle_skel.fbx",
+    "ReplicationOverride": "RO_ALWAYS",
+    "DeathAnimation": "KrakenTentacle/Animations/KrakenTentacleDespawnA_anim.fbx"
+}

@@ -1,0 +1,84 @@
+{
+    "MaterialParams": [
+        {
+            "name": "HighColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.62,
+                0.28999999,
+                0.80000001,
+                1
+            ]
+        },
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        }
+    ],
+    "IgnoreParentRotation": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.75,
+        1
+    ],
+    "Size": [
+        0.5,
+        1
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "EmissionTime": [
+        8.8000002,
+        8.8000002
+    ],
+    "SpewCount": [
+        6,
+        6
+    ],
+    "Material": "/Keystone/Fx/Characters/Bristle/BristleSplashMatA",
+    "ColorKeys": [
+        [
+            17,
+            18,
+            17,
+            180
+        ],
+        [
+            52,
+            39,
+            9,
+            45
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        1
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 0.30000001,
+    "NozzleBox": [
+        0.30000001,
+        0.30000001,
+        0
+    ],
+    "Speed": [
+        0.2,
+        1
+    ],
+    "Drag": 1,
+    "Mass": [
+        -0.2,
+        -0.1
+    ]
+}

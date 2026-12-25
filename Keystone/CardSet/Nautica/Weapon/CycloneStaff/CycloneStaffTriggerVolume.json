@@ -1,0 +1,15 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "IgnoreParentRotation": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "IsCenterBaseOriented": 1,
+    "Dimensions": [
+        2.5,
+        2.5,
+        3.5
+    ],
+    "HostileBuff": "CycloneStaffVictimBaseBuff",
+    "RemoveBuffOnExit": 0,
+    "StartTimerAfterExit": 1,
+    "BuffTimerAfterExit": 1
+}

@@ -1,0 +1,7 @@
+{
+    "CardSetName": "/Keystone/Language/Factions/Carythian",
+    "Description": "/Keystone/Language/Factions/CarythianDesc",
+    "Graphic": "/Keystone/Menus/Graphics/Icons/Factions/WinterIcon.png",
+    "UIIcon": "<CARYTHIAN>",
+    "IsChampionCardSet": 1
+}

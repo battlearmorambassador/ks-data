@@ -1,0 +1,7 @@
+{
+    "Label": "Stun On Screen NPCs",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "StunOnly": 1
+}

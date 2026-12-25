@@ -1,0 +1,128 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "ReceivesShadows": 1,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "CameraDependantHybridShadows": 0,
+    "Mesh": "KyrosCloth_skel.fbx",
+    "DebugVis": "CV_COLLISION",
+    "SourceMesh": "KyrosCloth_skel.fbx",
+    "DefaultBoneConfig": {
+        "distContraint": 0.5
+    },
+    "ControlData": "KyrosSkeletalClothData",
+    "Collision": "/Keystone/Powersuits/All/DefaultPowerSuitSimCollision",
+    "AddedCollision": "KyrosSimCollision",
+    "Attribs": {
+        "dampeningRange": [
+            0.179739,
+            0.29738599
+        ],
+        "collidingDampeningRange": [
+            0,
+            0.022876
+        ],
+        "massRange": [
+            0.32352901,
+            0.56111097
+        ],
+        "distConstraintRange": [
+            0,
+            2
+        ],
+        "worldVelocityAtten": [
+            1.5,
+            1.5,
+            1.5
+        ],
+        "worldVelocitySmooth": 0,
+        "shearingStiffness": 0.80000001,
+        "windAffected": 0,
+        "wind": [
+            1,
+            0,
+            1
+        ],
+        "windStrength": [
+            0,
+            0
+        ],
+        "windVolume": "/EE/Types/GraphicsRes/DefaultFlowVolumeB",
+        "windVolumeStrength": [
+            0.75,
+            0.75,
+            0.75
+        ],
+        "windVolumeScale": [
+            4,
+            4,
+            4
+        ],
+        "windVolumeOffsetRate": [
+            0.1,
+            0.1,
+            0.1
+        ],
+        "windVelocityScale": 2,
+        "windVelocityRateScale": 2,
+        "noiseSpeed": 2,
+        "localSmoothing": 0,
+        "addFloorPlaneCollision": 0,
+        "collisionExemptions": [
+            "Arm1Left",
+            "Arm2Left"
+        ],
+        "reduceStretchExponent": 1,
+        "orientationBasis": "X_Z"
+    },
+    "RigidFollowers": [
+        {
+            "parentBone": "GAME_C1_FACEMASKHOSEATTCH",
+            "localBone": "GAME_C1_CLOTH34",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "type": ""
+        },
+        {
+            "parentBone": "GAME_C1_FACEMASKHOSEATTCH",
+            "localBone": "GAME_C1_CLOTH17",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "type": ""
+        },
+        {
+            "parentBone": "GAME_C1_FACEMASKHOSEATTCH",
+            "localBone": "GAME_C1_CLOTH51",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "type": ""
+        }
+    ]
+}

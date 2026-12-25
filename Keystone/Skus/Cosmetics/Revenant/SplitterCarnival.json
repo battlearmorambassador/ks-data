@@ -1,0 +1,20 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterCarnivalUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/SplitterCarnivalSkin",
+    "MarketDescription": "/Keystone/Language/Market/SplitterCarnivalSkin",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/DentistA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/DentistASmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 290,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Revenant/Character/RevenantHavocBag"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterCarnivalUpgrade",
+        "SplitterCarnival"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_RAPID_RELOAD",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_RAPID_RELOAD",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantPowerUps.png",
+    "Duration": 30,
+    "PersistsAfterDeath": 0,
+    "WeaponReloadSpeedModifier": 0.25
+}

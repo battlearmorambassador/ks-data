@@ -1,0 +1,6 @@
+{
+    "Label": "&Connect to PhysX VRD",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

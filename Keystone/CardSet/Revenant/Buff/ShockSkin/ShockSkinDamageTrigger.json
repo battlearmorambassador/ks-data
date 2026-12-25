@@ -1,0 +1,23 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "Spherical": 1,
+    "Radius": 2,
+    "DebugColor": [
+        233,
+        30,
+        30,
+        255
+    ],
+    "AttackData": {
+        "Type": "DT_ENERGY",
+        "Amount": 20
+    },
+    "DamageOnEnter": 1,
+    "AvatarOnEnterEffectAttachment": {
+        "Type": "/Keystone/Fx/Decks/Desolation/Powerups/ShockSkinVolumeAttach"
+    },
+    "OnHitSound": "/Keystone/Sounds/Mods/Desolation/DesoShockSkinHitEffect",
+    "DamageOverTimeInterval": 0.5,
+    "DamageSource": "ATTACHED_PARENT",
+    "DamageAttachedParent": 0
+}

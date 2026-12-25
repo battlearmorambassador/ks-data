@@ -1,0 +1,7 @@
+{
+    "Weapon": "/Keystone/CardSet/Nautica/Weapon/Trident/Trident",
+    "UpgradeSkinOverride": "TridentRiptideSkin",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/TridentA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/TridentASmall.png",
+    "MarketName": "/Keystone/Language/Market/NauticaTridentRiptideSkin"
+}

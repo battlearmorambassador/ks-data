@@ -1,0 +1,4 @@
+{
+    "Label": "Pathfinding Probe",
+    "BaseType": "/EE/Types/Navigation/PathfindingProbe"
+}

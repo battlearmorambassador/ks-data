@@ -1,0 +1,148 @@
+{
+    "ShadowLightmaps": 1,
+    "Mesh": "/Keystone/Characters/Male/RaySpace/RaySpace_skel.fbx",
+    "MeshScale": 1.12,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                -0.5,
+                0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_SPINE5",
+            "Type": "/Keystone/Fx/Characters/Ray/RayHelmetAtmosphereDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_TORSOLTUBEATTCH",
+            "Type": "/Keystone/Characters/Male/RaySpace/Cloth/RaySpaceLRTubeSkeletalCloth",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_HELMTUBEATTCH",
+            "Type": "/Keystone/Characters/Male/RaySpace/Cloth/RaySpaceURTubeSkeletalCloth",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_HELMTUBEATTCH",
+            "Type": "/Keystone/Characters/Male/RaySpace/Cloth/RaySpaceLTubeSkeletalCloth",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "Icon": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayPhaseWalk.png",
+    "MaxHealth": 275,
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/Ray",
+    "AnimControllerType": "/Keystone/AnimTree/RayBaseAnimTreeController",
+    "CameraControllerType": "RayCamera",
+    "DamageControllerType": "RayDamageController",
+    "InventoryControllerType": "RayInventoryController",
+    "UseLegacyCameraCorrection": 1,
+    "MaxShield": 300,
+    "MaxArmor": 300,
+    "MaxParry": 100,
+    "BurnCardHeal": 0.36500001,
+    "Abilities": [
+        "/Keystone/Game/Abilities/DimensionShiftAbility",
+        "/Keystone/Game/Abilities/RobbyAbility",
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard01Ability",
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard02Ability",
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard03Ability"
+    ],
+    "CharacterSelectSpawnAnimation": "/Keystone/Animations/Diorama/Ray/CharacterSelectSpawn_anim.fbx",
+    "CharacterSelectIdleAnimation": "/Keystone/Animations/Diorama/Ray/CharacterSelectSpawnIdle_anim.fbx",
+    "CharacterSelectedAnimation": "/Keystone/Animations/Diorama/Ray/CharacterSelect_anim.fbx",
+    "CharacterSelectedIdleAnimation": "/Keystone/Animations/Diorama/Ray/CharacterSelectIdle_anim.fbx",
+    "AvatarName": "RayBase Bot",
+    "PrimaryPlacementType": "TURRET"
+}

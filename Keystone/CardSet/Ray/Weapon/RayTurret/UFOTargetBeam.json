@@ -1,0 +1,22 @@
+{
+    "AutoSimChildren": [],
+    "Material": "/Keystone/Fx/Abilities/Ray/UFOTargetingBeam",
+    "Tint": [
+        0,
+        226,
+        255,
+        255
+    ],
+    "TexturePanRateV": 0,
+    "TextureScaleV": 1,
+    "NumPlanes": 1,
+    "Radius": 0.30000001,
+    "RadiusTaper": 0,
+    "SectionLength": 500,
+    "MaxLength": 500,
+    "RetractRate": 0.001,
+    "RetractDelay": 2,
+    "FollowPlayerAutoChild": {
+        "Type": "/Keystone/Sounds/Weapons/Colony/RayTurret/ColnyRayTurretTargetBeamLoopSeq"
+    }
+}

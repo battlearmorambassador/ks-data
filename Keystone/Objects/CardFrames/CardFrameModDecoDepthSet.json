@@ -1,0 +1,8 @@
+{
+    "OverrideMaterial": [
+        "DepthSetMat",
+        "DepthSetMat",
+        "DepthSetMat",
+        "DepthSetMat"
+    ]
+}

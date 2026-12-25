@@ -1,0 +1,48 @@
+{
+    "Phrases": {
+        "ON_DAMAGED_INITIAL": {
+            "speakChance": 0.75
+        },
+        "ON_CHAMPION_SELECT": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectANiia00100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectANiia00110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectANiia00120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectANiia00130_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectANiia00140_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectANiia00150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectA/BbOnChampionSelectANiia00160_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ]
+        }
+    }
+}

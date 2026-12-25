@@ -1,0 +1,93 @@
+{
+    "OverrideMaterial": [
+        ""
+    ],
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1
+        },
+        {
+            "name": "DetailPanX_DetailPanY_DetailUvScale_DetailAtten",
+            "type": "Float4",
+            "slot": -1,
+            "value": 0,
+            "value1": 0,
+            "value2": 0.5,
+            "value3": 1.5
+        },
+        {
+            "name": "",
+            "type": "Float",
+            "slot": -1,
+            "value": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "FreezeParticles": 1,
+    "Life": [
+        0.60000002,
+        1.6
+    ],
+    "Size": [
+        0.30000001,
+        0.30000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "InitialCount": [
+        2,
+        2
+    ],
+    "Material": "/Keystone/Fx/Common/EnergyBasic",
+    "RandomStartFrame": 1,
+    "ColorMin": [
+        28,
+        73,
+        103,
+        60
+    ],
+    "ColorMax": [
+        38,
+        82,
+        133,
+        85
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.5
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleBox": [
+        12,
+        0,
+        12
+    ],
+    "Speed": [
+        1,
+        1
+    ],
+    "Mass": [
+        -0.1,
+        -0.029999999
+    ],
+    "FlowVelocity": [
+        5,
+        5,
+        5
+    ],
+    "FlowOffsetRate": [
+        0,
+        0,
+        0.1
+    ]
+}

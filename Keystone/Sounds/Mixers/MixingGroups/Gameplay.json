@@ -1,0 +1,9 @@
+{
+    "Link": "Sfx",
+    "Gain": -3,
+    "DistanceFxAtten": 2,
+    "DistanceFxAttenNear": 2,
+    "DistanceFxAttenMid": 2,
+    "DistanceFxAttenFar": 2,
+    "AllowHeadOcclusion": 0
+}

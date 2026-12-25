@@ -1,0 +1,31 @@
+{
+    "ShadowLightmaps": 1,
+    "Mesh": "/Keystone/Characters/Male/Dread/Dread_skel.fbx",
+    "MeshScale": 1.1799999,
+    "AnimateMaster": 1,
+    "UseParentAnimState": 1,
+    "Icon": "/Keystone/Menus/Graphics/ChampionPortraits/Revenant/RevenantMeatbag.png",
+    "MaxHealth": 250,
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Revenant/Revenant",
+    "AnimControllerType": "/Keystone/AnimTree/RevenantBaseAnimTreeController",
+    "DamageControllerType": "RevenantDamage",
+    "InventoryControllerType": "RevenantInventoryController",
+    "UseLegacyCameraCorrection": 1,
+    "CanSeeEdgeHighlightThroughEffects": 1,
+    "MaxShield": 100,
+    "MaxArmor": 100,
+    "MaxParry": 100,
+    "Abilities": [
+        "/Keystone/Game/Abilities/WrackAndRuinAbility",
+        "/Keystone/Game/Abilities/SmokeGrenadeAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability"
+    ],
+    "CharacterSelectSpawnAnimation": "/Keystone/Animations/Diorama/Revenant/CharacterSelectSpawn_anim.fbx",
+    "CharacterSelectIdleAnimation": "/Keystone/Animations/Diorama/Revenant/CharacterSelectSpawnIdle_anim.fbx",
+    "CharacterSelectedAnimation": "/Keystone/Animations/Diorama/Revenant/CharacterSelect_anim.fbx",
+    "CharacterSelectedIdleAnimation": "/Keystone/Animations/Diorama/Revenant/CharacterSelectIdle_anim.fbx",
+    "AvatarName": "RevenantBase Bot",
+    "PrimaryPlacementType": "MINION"
+}

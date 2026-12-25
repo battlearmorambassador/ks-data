@@ -1,0 +1,20 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/HealStation",
+    "LocLongDesc": "/Keystone/Language/Abilities/HealStation_Desc",
+    "AppendedPhraseFilter": "HealStation",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPRayTurretAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneRayTurretAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Ray/HealStation.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "CastSound": {
+        "SoundResource": ""
+    },
+    "ModCard": {
+        "resource": "/Keystone/CardSet/Ray/Card/RayHealStation"
+    },
+    "CooldownBlockedByPlaceableItemType": "/Keystone/CardSet/Ray/Pickup/Turrets/HealStationItem"
+}

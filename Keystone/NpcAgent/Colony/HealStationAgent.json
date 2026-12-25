@@ -1,0 +1,38 @@
+{
+    "AvatarTypes": {
+        "STANDARD": "/Keystone/CardSet/Ray/Pickup/Turrets/HealStationPlaced",
+        "EXIMUS": "",
+        "RARE": ""
+    },
+    "NewAdditionalInventory": [
+        {
+            "item": "/Keystone/CardSet/Ray/Weapon/RayTurret/RayHealBeamStation",
+            "forceEquip": 1,
+            "hand": "MAIN_HAND"
+        }
+    ],
+    "BehaviorDatabase": [
+        "/EE/Types/Npc/ConstantShootBehavior"
+    ],
+    "ConstantShootBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "MinReloadRange": 4,
+        "CheckWeaponRange": 1,
+        "MaxRunningTime": 0,
+        "SuppressionTargetDistDiff": 0,
+        "FireModifiers": [],
+        "TargetTriggerTypes": [],
+        "TriggerSearchInterval": 1,
+        "TriggerSearchRadius": 100,
+        "RestrictTriggersByZone": 0
+    },
+    "VerticalFov": 90,
+    "IdleVerticalFov": 90
+}

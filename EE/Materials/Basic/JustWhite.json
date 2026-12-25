@@ -1,0 +1,15 @@
+{
+    "EMISSIVE": "EMISSIVE_MAP",
+    "VS:EmissiveUVScaleBias": [
+        1,
+        1,
+        0,
+        0
+    ],
+    "PS:Gloss": 2,
+    "PS:Shine": 0,
+    "PS:EmissiveMapAtten": 1,
+    "TX:DiffuseMap": "White_d.png",
+    "TX:NormalMap": "/EE/Materials/Defaults/Textures/Default_n.png",
+    "TX:EmissiveMap": "White_e.png"
+}

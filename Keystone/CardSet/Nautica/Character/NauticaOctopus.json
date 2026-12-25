@@ -1,0 +1,18 @@
+{
+    "Name": "/Keystone/Language/Characters/NauticaOctopus",
+    "Description": "/Keystone/Language/Characters/NauticaOctopusCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/SupportClass_Tag",
+    "Rarity": "CommonRarity",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaOctopusCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/NauticaOctopus.png",
+    "Avatar": "/Keystone/CardSet/Nautica/Avatar/NauticaOctopus",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Nautica/Avatar/NauticaOctopusCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Nautica/NauticaOctopus.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Nautica/NauticaOctopus.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Nautica/NauticaOctopus.png",
+    "BoardPieceMesh": "",
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Nautica/Weapon/Trident/Cosmetics/TridentDevilUpgrade",
+        "/Keystone/CardSet/Nautica/Weapon/Trident/Cosmetics/TridentRiptideUpgrade"
+    ]
+}

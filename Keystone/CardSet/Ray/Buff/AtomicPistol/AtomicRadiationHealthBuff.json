@@ -1,0 +1,9 @@
+{
+    "Description": "RADIATION!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericDebuffs.png",
+    "DamageDesc": "/Keystone/DamageDesc/ColonyDamageDesc/RayGunSlowFireDamageDesc",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Radiation1P",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Radiation3P",
+    "HealthPerSecond": -5,
+    "TimerTickRate": 0.5
+}

@@ -1,0 +1,18 @@
+{
+    "BankDefaults": {
+        "Positional": 0,
+        "Pathed": 0,
+        "MixingGroup": "/Keystone/Sounds/Mixers/MixingGroups/HEMeleeSurfaceLocal",
+        "Gain": [
+            -3,
+            -3
+        ],
+        "AttenuationRadii": [
+            2,
+            25
+        ],
+        "DopplerScale": 0,
+        "Upmix": "/Keystone/Sounds/Mixers/Upmixes/PlayerHitEffects2D"
+    },
+    "NoRepeatUntilLoop": 1
+}

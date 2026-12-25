@@ -1,0 +1,605 @@
+{
+    "PickUpMesh": "SiegeRail.fbx",
+    "FIRST_PERSON_ATTACHMENT": {
+        "MAIN_HAND": {
+            "BoneName": "GAME_R1_WEAPON1",
+            "Type": "SiegeRailAttachmentEx"
+        }
+    },
+    "THIRD_PERSON_ATTACHMENT": {
+        "MAIN_HAND": {
+            "BoneName": "GAME_R1_WEAPON1",
+            "Type": "SiegeRailAttachmentEx3P"
+        }
+    },
+    "SubGripType": "SIEGE_RAIL",
+    "IsDroppable": 0,
+    "LocalizeTag": "/Keystone/Language/CardsCarythia/PICKUP_SIEGE_RAIL",
+    "LocalizeDescTag": "/Keystone/Language/CardsCarythia/PICKUP_SIEGERAIL_DESC",
+    "AimLocalPosition": [
+        -0.07,
+        0.068999998,
+        0.1
+    ],
+    "GripPositionOffset": [
+        1,
+        0,
+        0
+    ],
+    "Behaviors": [
+        {
+            "fire:Type": "/EE/Types/Game/WeaponTraceFireBehavior",
+            "fire:WeaponTraceFireBehavior": {
+                "DrawAttack": 0,
+                "DrawAttackTime": 5,
+                "AiUsageInfo": {
+                    "preferences": {
+                        "setAimTarget": 1,
+                        "setAimSource": 1,
+                        "ignoreNonVisible": 0,
+                        "shootAtCover": 1,
+                        "controlReload": 1,
+                        "allowFireWhileBlocking": 0,
+                        "reloadThreshold": 0,
+                        "controlAim": 0,
+                        "continuousAim": 1,
+                        "minimumAimMask": 0.89999998,
+                        "ShootOnStaggerProbability": 0.1,
+                        "StaggerTimeOut": 1,
+                        "minAngleToTurn": 0,
+                        "onlyFireWithinRangeMultiplier": 0,
+                        "aimAtPart": "TORSO",
+                        "firingPreferences": {
+                            "firingType": "FT_NORMAL",
+                            "burstTime": [
+                                0,
+                                0
+                            ],
+                            "burstPauseTime": [
+                                0,
+                                0
+                            ],
+                            "chargeTime": [
+                                0,
+                                0
+                            ],
+                            "fireRate": [
+                                0,
+                                0
+                            ]
+                        }
+                    },
+                    "aimError": [
+                        4,
+                        10
+                    ],
+                    "aimGraph": "",
+                    "desiredAttackState": "AS_SHORT_RANGE",
+                    "attackWeight": 1,
+                    "desiredAttackRange": [
+                        5,
+                        25
+                    ]
+                },
+                "IgnoreFireIterations": 0,
+                "IsSilenced": 0,
+                "DamageHandlerType": "",
+                "HIP_FIRE_ACCURACY:Type": "/EE/Types/Game/WeaponAccuracyInfo",
+                "HIP_FIRE_ACCURACY:WeaponAccuracyInfo": {
+                    "Spread": {
+                        "SHOOTING": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "MOVEMENT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "ROTATION": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "CHARGE_AMOUNT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "recoveryRate": 1,
+                        "recoveryDelay": 1,
+                        "viewMovementSpreadMinInput": 0.2,
+                        "viewRotationSpreadMinSpeed": 1
+                    }
+                },
+                "AIMED_ACCURACY:Type": "/EE/Types/Game/WeaponAccuracyInfo",
+                "AIMED_ACCURACY:WeaponAccuracyInfo": {
+                    "Spread": {
+                        "SHOOTING": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "MOVEMENT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "ROTATION": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "CHARGE_AMOUNT": {
+                            "range": [
+                                0,
+                                0
+                            ],
+                            "type": "ST_LINEAR",
+                            "rate": 0
+                        },
+                        "recoveryRate": 1,
+                        "recoveryDelay": 1,
+                        "viewMovementSpreadMinInput": 0.2,
+                        "viewRotationSpreadMinSpeed": 1
+                    }
+                },
+                "HIP_CAMERA_RECOIL": {
+                    "EnableRotation": 1,
+                    "TeleportLateralKicks": 0,
+                    "TeleportLateralKickRange": [
+                        -10,
+                        10
+                    ],
+                    "KickRotationX": [
+                        0,
+                        0
+                    ],
+                    "KickRotationY": [
+                        0,
+                        0
+                    ],
+                    "KickRotationZ": [
+                        0,
+                        0
+                    ],
+                    "RotationViewKickOverrides": [],
+                    "AutoRecovery": 0,
+                    "RotationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:RotationCentreAccel": 200,
+                    "Pre-recovery:RotationCentreAccelScaled": 0.25,
+                    "Pre-recovery:RotationFrictionByAxis": [
+                        2,
+                        2,
+                        2
+                    ],
+                    "Recovery:RotationCentreAccelRecovery": 700,
+                    "Recovery:RotationCentreAccelScaledRecovery": 0.25,
+                    "Recovery:RotationCentreFriction": 50,
+                    "EnableTranslation": 1,
+                    "KickTranslationX": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationY": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationZ": [
+                        0,
+                        0
+                    ],
+                    "TranslationViewKickOverrides": [],
+                    "TranslationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:TranslationCentreAccel": 200,
+                    "Pre-recovery:TranslationCentreAccelScaled": 0.25,
+                    "Pre-recovery:TranslationFriction": 2,
+                    "Recovery:TranslationCentreAccelRecovery": 700,
+                    "Recovery:TranslationCentreFriction": 50,
+                    "JerkPerShot": 0,
+                    "FOVJerk": 0
+                },
+                "AIMED_CAMERA_RECOIL": {
+                    "EnableRotation": 1,
+                    "TeleportLateralKicks": 0,
+                    "TeleportLateralKickRange": [
+                        -10,
+                        10
+                    ],
+                    "KickRotationX": [
+                        0,
+                        0
+                    ],
+                    "KickRotationY": [
+                        0,
+                        0
+                    ],
+                    "KickRotationZ": [
+                        0,
+                        0
+                    ],
+                    "RotationViewKickOverrides": [],
+                    "AutoRecovery": 0,
+                    "RotationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:RotationCentreAccel": 200,
+                    "Pre-recovery:RotationCentreAccelScaled": 0.25,
+                    "Pre-recovery:RotationFrictionByAxis": [
+                        2,
+                        2,
+                        2
+                    ],
+                    "Recovery:RotationCentreAccelRecovery": 700,
+                    "Recovery:RotationCentreAccelScaledRecovery": 0.25,
+                    "Recovery:RotationCentreFriction": 50,
+                    "EnableTranslation": 1,
+                    "KickTranslationX": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationY": [
+                        0,
+                        0
+                    ],
+                    "KickTranslationZ": [
+                        0,
+                        0
+                    ],
+                    "TranslationViewKickOverrides": [],
+                    "TranslationRecoveryDelay": 0.15000001,
+                    "Pre-recovery:TranslationCentreAccel": 200,
+                    "Pre-recovery:TranslationCentreAccelScaled": 0.25,
+                    "Pre-recovery:TranslationFriction": 2,
+                    "Recovery:TranslationCentreAccelRecovery": 700,
+                    "Recovery:TranslationCentreFriction": 50,
+                    "JerkPerShot": 0,
+                    "FOVJerk": 0
+                },
+                "SpreadCalculation": "ADDITIVE_SPREAD_CALCULATION",
+                "fireIterations": 1,
+                "UniformRandomness": 0.40000001,
+                "ammoRequirement": 1,
+                "ScaleAmmoRequirement": 0,
+                "RoundUpAmmoConsumption": 0,
+                "AmmoConsumptionDivisor": 0,
+                "ammoType": "/Keystone/Weapons/KeystoneAmmoPowerWeapon",
+                "aimMode": "AIM_MODE_IRON_SIGHTS",
+                "AllowCSGPuncture": 0,
+                "traceDistance": 1000,
+                "PvpTraceDistance": 1000,
+                "punctureHitEffect": "",
+                "tracePunctureDepth": 5,
+                "tracePunctureCount": 1,
+                "ForceCameraAimForLocalPlayer": 1,
+                "UseVisibilityRaycast": 0,
+                "CollectorTargetTag": "",
+                "CollectorWeaponType": "",
+                "CollectorScanTargetType": "",
+                "WhizSound": "/Keystone/Sounds/Weapons/Carythian/SiegeRail/CarythSiegeRailProjBy",
+                "WhizRadius": [
+                    3,
+                    50
+                ],
+                "WhizDeviation": 1,
+                "WhizChance": 1,
+                "IgnoreTeamOnRaycast": 1,
+                "IgnoreEnemyTeamOnRaycast": 0,
+                "TraceRadius": 0,
+                "PvpTraceRadius": 0,
+                "SweepThroughAvatars": 0,
+                "EstimateCentralEndpoint": 0,
+                "MinEstimatedEndpointDistance": 1,
+                "TraceFireEffectScript": {
+                    "Script": "/Keystone/Scripts/WeaponTraceFire/WeaponTraceFireRail.lua",
+                    "Function": "TraceFire",
+                    "_hitEffect": "/Keystone/Fx/Weapons/Carythians/SiegeRail/SiegeRailHitPoint",
+                    "_beamType": "/Keystone/Fx/Weapons/Carythians/SiegeRail/SiegeRailBeam",
+                    "_duration": 2,
+                    "_beamRadius": 0.14,
+                    "_beamRadiusMult": 0.25,
+                    "_beamRadiusRev": 0,
+                    "_beamLengthToTravel": 0,
+                    "_UnlitAttenFadeMult": 12,
+                    "_DoSecondTexFX": 0,
+                    "_SecondTexXYZ": [
+                        0,
+                        0,
+                        1
+                    ],
+                    "_SecondTexAttenStart": 1,
+                    "_SecondTexAttenEnd": 0,
+                    "_ThirdPersonOnly": 0,
+                    "_startPosOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "_startPosOffsetAim": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "_DoWorldPosFade": 0,
+                    "_velocityOffsetScale": 0
+                },
+                "TraceFireEffectOffset": [
+                    0,
+                    0.039999999,
+                    0.30000001
+                ],
+                "TraceFireAttachmentEntityType": ""
+            },
+            "impact:Type": "/EE/Types/Game/WeaponRadialImpactBehavior",
+            "impact:WeaponRadialImpactBehavior": {
+                "AttackData": {
+                    "Type": "DT_IMPACT",
+                    "Amount": 200,
+                    "ProcChance": 0,
+                    "ForcedProcs": [],
+                    "ForcedDeathProcs": [],
+                    "HitType": "DHT_NONE",
+                    "ProcExtraTime": 0
+                },
+                "PvpForcedProcs": [],
+                "PvpForcedDeathProcs": [],
+                "DamageUpgradeTypes": [
+                    "WEAPON_DAMAGE_AMOUNT"
+                ],
+                "damageFallOff": [
+                    0,
+                    0
+                ],
+                "damageFallOffMinDamage": 10,
+                "PlayerDamageMultiplier": 1,
+                "PvpDamageMultiplier": 1,
+                "PlayerScaleDamageMultiplierByMissionLevel": 0,
+                "UltimatePointsAmount": 0,
+                "GrantUltimatePoints": "DAMAGE_AND_HEAL",
+                "XPAmount": 0,
+                "GrantXP": "DAMAGE_AND_HEAL",
+                "instantImpulse": 250,
+                "additionalForce": [
+                    0,
+                    0,
+                    0
+                ],
+                "impulseFallOff": [
+                    10,
+                    1000
+                ],
+                "minImpulseFallOff": 1,
+                "applyPushVelocity": 0,
+                "pushMagnitude": [
+                    0.5,
+                    1
+                ],
+                "pushMagnitudeFallOff": [
+                    10,
+                    100
+                ],
+                "OverridePushAngle": 0,
+                "PushAngle": [
+                    0,
+                    90
+                ],
+                "hitEffect": "SiegeRailHitFX",
+                "hitEffectAlt": "",
+                "HealingAmount": 0,
+                "HealingTypes": [],
+                "HealingHealthTypes": [
+                    "HealthBiological",
+                    "HealthArmor",
+                    "HealthShield"
+                ],
+                "AltEffectHands": [],
+                "ragdollChance": 0,
+                "criticalHitChance": 0,
+                "criticalHitDamageMultiplier": 1,
+                "ConsumeAmmoWhenDamageDealt": 0,
+                "AmmoConsumedWhenHitVulnerableTarget": 0,
+                "AmmoConsumedWhenHitInvulnerableTarget": 0,
+                "UseDeltaModifierOnAmmoConsumed": 1,
+                "HealOwnerWhenDamageDealt": 0,
+                "HealOwnerWhenHitVulnerableTarget": 0,
+                "BuffsToApply": [],
+                "cameraImpactStrength": [
+                    0,
+                    0
+                ],
+                "cameraImpactDisplaceTime": [
+                    0,
+                    0
+                ],
+                "cameraImpactRecoveryTime": [
+                    0,
+                    0
+                ],
+                "cameraImpactOffset": [
+                    0,
+                    0
+                ],
+                "fpCameraImpactStrength": [
+                    2,
+                    2
+                ],
+                "fpCameraImpactDisplaceTime": [
+                    0.02,
+                    0.02
+                ],
+                "fpCameraImpactRecoveryTime": [
+                    0.15000001,
+                    0.15000001
+                ],
+                "fpCameraImpactOffset": [
+                    0.15000001,
+                    0.15000001
+                ],
+                "UseNextShotDamageBonus": 1,
+                "damageRadius": 0.5,
+                "ignoreSource": 0,
+                "damageRadiusFallOffStart": 0.0099999998
+            },
+            "state:Type": "/Keystone/Game/KeystoneChargedStateBehavior",
+            "state:KeystoneChargedStateBehavior": {
+                "DamageDesc": "/Keystone/DamageDesc/CarythianDamageDesc/SiegeRailDamageDesc",
+                "reloadTime": 1.4,
+                "ModeSwitchTime": 1,
+                "fireRate": 50,
+                "autoReloadEmptyTime": 0.2,
+                "AmmoTakenPerReload": -1,
+                "DoPreFire": 0,
+                "EnableReloadEmpty": 0,
+                "AnimWeaponType": "WEAPONTYPE_NORMAL",
+                "CanFireWhileRunning": 0,
+                "UseReloadTimeBetweenShots": 0,
+                "WaitForFireAnimEvent": 0,
+                "OnlyGiveAmmoOnReloadCompleteEvent": 1,
+                "IsAlternateFire": 0,
+                "LocTag": "",
+                "BehaviorTag": "",
+                "TrackProjectiles": 0,
+                "MaxNumProjectiles": 0,
+                "PvpMaxNumProjectiles": 0,
+                "CooldownMaxTime": 0,
+                "OverheatMaxHeat": 0,
+                "OverheatTime": 0,
+                "OverheatHeatGainedOnFire": 0,
+                "OverheatCooldownModifier": 1,
+                "AmmoOverheatSound": "",
+                "OverheatSoundResetThreshold": 10,
+                "AllowReloadWhileRunning": 0,
+                "AllowModeSwitchWhileRunning": 0,
+                "AllowReloadResume": 0,
+                "ReloadType": "ONCE",
+                "ReloadLoopingStartTime": 0.5,
+                "ReloadLoopingLoopTime": 0.5,
+                "ReloadLoopingEndTime": 0.5,
+                "ClipIsBattery": 0,
+                "BatteryRegenDelay": 1,
+                "BatteryRegenTime": 0.2,
+                "BatteryAimingRegenModifier": 1,
+                "BatteryOverheatOnEmpty": 0,
+                "AmmoRegeneratedAnimEvent": "",
+                "SpawnExternalEntityOnAmmoChange": 0,
+                "CanAim": 1,
+                "RefillAmmoWhenNotUsed": 1,
+                "SpawnExternalEntityType": "",
+                "ClipSizeAffectsChargeTime": 0,
+                "ChargeTime": 0.5,
+                "MinChargeRatio": 1,
+                "UseClipSizeAsDamageMultiplier": 0,
+                "DamageMultiplier": 1,
+                "AutoFireWhenChargeCompleted": 1,
+                "FullChargeTimeLimit": -1,
+                "FireWhenFullChargeTimeExceeded": 1,
+                "OverheatOnFullChargeTimeLimitExceeded": 0,
+                "QueueFiring": 1,
+                "InterruptCancelsCharge": 1,
+                "CancellingChargeSkipsRefireWait": 1,
+                "ChargeModifier": "WEAPON_CHARGE_RATE",
+                "ReloadCancelsCharge": 1,
+                "SprintCancelsCharge": 1,
+                "MinDamageMultiplier": 1,
+                "MaxDamageMultiplier": 0,
+                "ChargedStateEffectScript": {
+                    "Script": ""
+                },
+                "ChargingBuffs": []
+            }
+        }
+    ],
+    "AmmoCapacity": 5,
+    "PVPAmmoCapacity": 3,
+    "AmmoClipSize": 4,
+    "InfiniteClipsForNpcs": 0,
+    "UIReticuleAim": 0,
+    "ReticleClipName": "ChargeReticle",
+    "ReticleSlots": [],
+    "ReticleAttachedBoneName": "GAME_C1_CHARGERHANDLE",
+    "ReticleAttachedOffset": [
+        0,
+        0.048500001,
+        0.059999999
+    ],
+    "ReticleAttachedScale": 0.050000001,
+    "FireAimTime": 2,
+    "MaxInventoryAmmo": 0,
+    "AltFireClipSize": 0,
+    "AimDownSightsTime": 0.17,
+    "WeaponLagOverride": {
+        "Enable": 1,
+        "ObjectLag": {
+            "bones": [
+                "GAME_L1_CLAV1",
+                "GAME_R1_CLAV1"
+            ],
+            "aimMode": "HIP_ONLY",
+            "positionStrength": [
+                0.0020000001,
+                0,
+                0
+            ],
+            "rotationStrength": [
+                0.0099999998,
+                0,
+                0
+            ],
+            "offsetRotationStrength": [
+                0.1,
+                0,
+                0
+            ],
+            "offsetRotationCapX": [
+                -3,
+                3
+            ],
+            "offsetRotationCapY": [
+                -3,
+                3
+            ],
+            "offsetRotationCapZ": [
+                -10,
+                10
+            ]
+        }
+    },
+    "HolsterCategory": "ARM_MOUNTED",
+    "HolsterPosOffset": [
+        -0.1,
+        0.050000001,
+        -0.1
+    ],
+    "HolsterRotOffset": [
+        -0.172987,
+        -0.015134,
+        -0.085832,
+        0.98106003
+    ],
+    "FPWeaponSubTree": "/Keystone/AnimTree/KeystoneFPSiegeRailSubTree.animtree",
+    "ThirdPersonWeaponSubTree": "/Keystone/AnimTree/Keystone3PTyphonSubTree.animtree",
+    "DeathType": "MEDIUM",
+    "Custom Third Person Animations": {
+        "WS_FIRE": "/Lotus/Animations/Tenno/Movement/Winter/Rifle/FireSiegeRail_anim.fbx"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "DecayTime": 0.1,
+    "EarlyDecayTime": 0.89999998,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DLoop",
+            "gainAdjust": -6
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "SPECULARMAP_IS_METALMAP": 0,
+    "PS:SpecularColor": [
+        0.75,
+        0.75,
+        0.75,
+        1
+    ],
+    "PS:Roughness": 0.69999999,
+    "TX:DiffuseMap": "/Keystone/Menus/Graphics/CardArt/AtomicPistol_d.png",
+    "TX:NormalMap": "CardFrontAndBackCleanB_n.png",
+    "TX:RoughnessMap": "CardFrontAndBack_r.png",
+    "TX:SpecularMap": "CardFrontAndBackCleanB_s.png"
+}

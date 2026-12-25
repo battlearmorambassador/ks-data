@@ -1,0 +1,16 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Nautica/Character/NauticaOctopus"
+    ],
+    "MarketName": "/Keystone/Language/Characters/NauticaOctopus",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/NauticaOctopusSmall.png",
+    "IsUnique": 1,
+    "UseConvertedCurrencies": 1,
+    "GameCredits": 960,
+    "DevClusterOnly": 1,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Nautica/Character/NauticaOctopus"
+    ]
+}

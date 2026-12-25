@@ -1,0 +1,54 @@
+{
+    "Events": [
+        {
+            "Time": 0,
+            "Event": "ShowMelee",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.19,
+            "Event": "SFXMeleeWhoosh",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.33361799,
+            "Event": "StartRaycast",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.74743998,
+            "Event": "EndRaycast",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.12,
+            "Event": "HatchetAttackEffect",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.1,
+            "Event": "SFXChampionFoleyMeleeSwing",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.33000001,
+            "Event": "StartMeleeSweep",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.74743998,
+            "Event": "EndMeleeSweep",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ],
+    "TrimStart": 2,
+    "TrimEnd": 5
+}

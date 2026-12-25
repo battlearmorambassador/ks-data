@@ -1,0 +1,12 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "Mesh": "ModPlatformGodrays.fbx",
+    "OverrideMaterial": [
+        "ModPlatformRedGodrays"
+    ],
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/ModCardUpdates.lua",
+        "Function": "OnDamage"
+    }
+}

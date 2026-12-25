@@ -1,0 +1,6 @@
+{
+    "Mesh": "TridentBeamStart.fbx",
+    "OverrideMaterial": [
+        "TridentBeamStartCMatDam"
+    ]
+}

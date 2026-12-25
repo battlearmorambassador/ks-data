@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Niia/Character/NiiaVisionWard"
+    ],
+    "MarketName": "/Keystone/Language/Characters/NiiaVisionWard",
+    "MarketDescription": "/Keystone/Language/Market/MarketChampionNiiaVisionWard_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/NiiaVisionSmall.png",
+    "IsUnique": 1,
+    "GameCredits": 2300,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Niia/Character/NiiaVisionWard"
+    ]
+}

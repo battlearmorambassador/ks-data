@@ -1,0 +1,68 @@
+{
+    "AttackTime": 0.2,
+    "DecayTime": 1,
+    "EarlyDecayTime": 4.8000002,
+    "MinimumGainForDucking": -10,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers3D",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FoleyCharacterLocal",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FoleyCharacter",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayer",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayerLocal",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/WeaponsFoley3D",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers2D",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3D",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DMech",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersAmbient2D",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DTurret",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DPunch",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/PowersAmbient3D",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/GameplayLocal",
+            "gainAdjust": -15
+        }
+    ]
+}

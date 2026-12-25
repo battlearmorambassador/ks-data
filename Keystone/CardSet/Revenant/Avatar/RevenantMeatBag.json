@@ -1,0 +1,111 @@
+{
+    "MeshScale": 1.25,
+    "OverrideMaterial": [
+        "/Keystone/Characters/Male/Dread/DreadMeatbag/DreadAccessoriesMeatbag",
+        "/Keystone/Characters/Male/Dread/DreadMeatbag/DreadBackpackMeatbag",
+        "/Keystone/Characters/Male/Dread/DreadMeatbag/DreadHeadMeatbag",
+        "",
+        "/Keystone/Characters/Male/Dread/DreadMeatbag/DreadPantsMeatbag",
+        "/Keystone/Characters/Male/Dread/DreadMeatbag/DreadTorsoMeatbag",
+        "/Keystone/Characters/Male/Dread/DreadWires"
+    ],
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneRevenantWalk",
+    "EyeOffset": [
+        0,
+        1.4299999,
+        0
+    ],
+    "CrouchOffset": [
+        0,
+        0.80000001,
+        0
+    ],
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Revenant/RevenantMeatBag",
+    "AnimControllerType": "/Keystone/AnimTree/RevenantAnimTreeController",
+    "CameraControllerType": "RevenantCamera",
+    "FacialMorphHeadAttachmentType": "RevenantHeadMorphsDeco",
+    "DefaultFacialMorph": "FM_RAGE",
+    "Alert Morph Name": "Morphs.Alert",
+    "Rage Morph Name": "Morphs.AngryBrow",
+    "Fear Morph Name": "Morphs.Fear",
+    "Dead Morph Name": "Morphs.Dead",
+    "Smug Morph Name": "Morphs.Smug",
+    "Pain Morph Name": "Morphs.Pain",
+    "SoundEvents": [
+        {
+            "EventName": "SFXDesoRackAndRuinAbility",
+            "Sound": "/Keystone/Sounds/Powers/Desolation/DesoRevWrackAndRuinUltAbility",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXDesoRackAndRuinLaugh",
+            "Sound": "/Keystone/Sounds/Dialog/Barks/Battle/Revenant/RevWrackAndRuinLaugh",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        }
+    ],
+    "ParticleEvents": [
+        {
+            "EventName": "HatchetAttackEffect",
+            "ParticleSys": "/Keystone/Fx/Weapons/Desolation/Hatchet/DesoHatchetMeleeASpawn",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_C1_ROOT",
+            "LocalPosition": [
+                0.60000002,
+                1.4,
+                1
+            ],
+            "LocalRotation": [
+                0.19305401,
+                0.88274598,
+                -0.40089801,
+                0.15089799
+            ],
+            "Context": "PEC_ALL"
+        },
+        {
+            "EventName": "HatchetAttackEffectThird",
+            "ParticleSys": "/Keystone/Fx/Weapons/Desolation/Hatchet/DesoHatchetMeleeAThirdSpawn",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_C1_ROOT",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_ALL"
+        }
+    ],
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FirstPersonArms/DreadFirstPerson/FPDreadMeat"
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/RevenantFPAnimTreeController",
+    "CanSeeEdgeHighlightThroughEffects": 0,
+    "MaxShield": 300,
+    "MaxArmor": 300,
+    "Abilities": [
+        "/Keystone/Game/Abilities/MeatBagAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/RevenantSprintMobilityAbility"
+    ],
+    "AvatarName": "Revenant MeatBag",
+    "BeginUltimateEffect": "/Keystone/Fx/Abilities/Revenant/WrackAndRuinCast",
+    "ActivateUltimateEffect": "/Keystone/Fx/Abilities/Revenant/WrackAndRuinBurst"
+}

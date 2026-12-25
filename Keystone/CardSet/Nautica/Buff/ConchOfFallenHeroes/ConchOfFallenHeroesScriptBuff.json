@@ -1,0 +1,16 @@
+{
+    "Duration": 0,
+    "BuffRange": 8,
+    "PreActivationDetectionType": "DetectFriendlyDeadAvatars",
+    "DisplayInUI": 0,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Nautica/NauticaConch",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "PersistsAfterDeath": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/ConchOfFallenHeroes.lua",
+        "Function": "Initialize",
+        "_resurrectionBuff": "ConchOfFallenHeroesRespawnBuff"
+    }
+}

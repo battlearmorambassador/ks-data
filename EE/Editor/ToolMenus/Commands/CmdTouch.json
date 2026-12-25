@@ -1,0 +1,8 @@
+{
+    "Label": "&Touch",
+    "IsDebugOnly": 1,
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSomethingSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyFilesSelected"
+    ]
+}

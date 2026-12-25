@@ -1,0 +1,48 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 0,
+    "Life": [
+        0.25,
+        0.31999999
+    ],
+    "Size": [
+        0.60000002,
+        0.80000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 12
+        }
+    ],
+    "InitialCount": [
+        2,
+        2
+    ],
+    "Material": "/Keystone/Fx/Common/ShockwaveAFlowMapped",
+    "ColorMin": [
+        28,
+        124,
+        150,
+        255
+    ],
+    "ColorMax": [
+        34,
+        135,
+        162,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0099999998,
+        0.0099999998
+    ],
+    "FadeInOut": [
+        0.1,
+        0.2
+    ]
+}

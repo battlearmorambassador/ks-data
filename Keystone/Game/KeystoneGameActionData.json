@@ -1,0 +1,24 @@
+{
+    "VAULT_OVER": [],
+    "HIT_SWITCH": [
+        "USE"
+    ],
+    "CUSTOM": [
+        "USE"
+    ],
+    "PICKUP": [
+        "PICKUP"
+    ],
+    "DISARM": [
+        "DISARM"
+    ],
+    "PLANT": [
+        "PLANT"
+    ],
+    "EMPLACEMENT": [
+        "PRE_ATTACK"
+    ],
+    "CONSOLE_USE": [
+        "USE"
+    ]
+}

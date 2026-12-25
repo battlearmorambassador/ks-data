@@ -1,0 +1,90 @@
+{
+    "DrawPostUI": 1,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "UltraBoostReadyFlare",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.2,
+        0.40000001
+    ],
+    "Size": [
+        0.0070000002,
+        0.0080000004
+    ],
+    "SpawnDelay": [
+        0,
+        0.1
+    ],
+    "InitialCount": [
+        32,
+        32
+    ],
+    "Material": "/Keystone/Materials/FX/FlareBlueishParticle",
+    "ColorMin": [
+        205,
+        193,
+        98,
+        255
+    ],
+    "ColorMax": [
+        215,
+        193,
+        50,
+        255
+    ],
+    "FadeInOut": [
+        0.40000001,
+        0.5
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleMeshScale": [
+        0,
+        0,
+        0
+    ],
+    "NozzleDev": 1,
+    "NozzleBox": [
+        0.039999999,
+        0.025,
+        0
+    ],
+    "NozzleSize": 0.02,
+    "SpreadRate": 0.0099999998,
+    "SpreadTriBurnTime": 0.1,
+    "SpreadSinglePoint": 0,
+    "Speed": [
+        0.0099999998,
+        0.02
+    ],
+    "Drag": 1
+}

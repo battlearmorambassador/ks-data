@@ -1,0 +1,11 @@
+{
+    "AttackTime": 0.2,
+    "DecayTime": 0.2,
+    "EarlyDecayTime": 2,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Music/MusicSubmix",
+            "gainAdjust": -6
+        }
+    ]
+}

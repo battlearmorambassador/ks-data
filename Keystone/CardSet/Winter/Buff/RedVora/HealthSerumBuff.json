@@ -1,0 +1,11 @@
+{
+    "Name": "Health Serum",
+    "Description": "/Keystone/Language/Abilities/HealthSerum",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Winter/HealthSerum.png",
+    "Duration": 5,
+    "BuffElements": [
+        "HealthSerumHealthBuff"
+    ],
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": ""
+}

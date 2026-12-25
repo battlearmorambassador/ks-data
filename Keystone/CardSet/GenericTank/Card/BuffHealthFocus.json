@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_HEALTHFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_HEALTHFOCUS_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/BUFF_HEALTHFOCUS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/GenericTank/GenericTank",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Class/TankClassCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/GenericTank/Buff/HealthFocus/HealthFocusBaseBuff",
+    "CooldownEventsRequired": 0
+}

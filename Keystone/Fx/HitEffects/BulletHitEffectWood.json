@@ -1,0 +1,134 @@
+{
+    "UseLightProbes": 1,
+    "IrradianceVolumeGain": 4,
+    "SharpenSH": 1,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "BulletHitEffectSparksMinimal",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "BulletHitEffectDirtRocks",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.44999999,
+        0.60000002
+    ],
+    "Size": [
+        0.5,
+        0.60000002
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 1.6
+        },
+        {
+            "Value": 2.3
+        }
+    ],
+    "Aspect": [
+        0.40000001,
+        1
+    ],
+    "GrowthRate": [
+        0.25,
+        0.5
+    ],
+    "InitialCount": [
+        8,
+        16
+    ],
+    "Material": "DirtSprayMat",
+    "ColorMin": [
+        148,
+        148,
+        148,
+        255
+    ],
+    "ColorMax": [
+        147,
+        147,
+        147,
+        255
+    ],
+    "RandOrientation": 1,
+    "Pivot": [
+        0,
+        -0.80000001,
+        0
+    ],
+    "RandOrient": [
+        -0.5,
+        0.5
+    ],
+    "FadeInOut": [
+        0,
+        0.40000001
+    ],
+    "NozzleDev": 0.85256398,
+    "Speed": [
+        0.2,
+        0.5
+    ],
+    "Drag": 2
+}

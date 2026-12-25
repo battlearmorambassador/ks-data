@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/MULTITRAP",
+    "Description": "/Keystone/Language/CardsGreatPlains/MULTITRAP_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/MULTITRAP_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "RareRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaBuffCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Niia/Buff/Multitrap/AdditionalTrapBuff",
+    "CooldownEventsRequired": 0
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Keep position of first object selected",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

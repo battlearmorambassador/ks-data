@@ -1,0 +1,11 @@
+{
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyCoverPointOrLevelInfoOrZoneAttribsSelected"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdAutoGenerateCover",
+        "/EE/Editor/ToolMenus/Commands/CmdAutoAnnotateCover",
+        ""
+    ],
+    "Expand": 1
+}

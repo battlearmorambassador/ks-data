@@ -1,0 +1,5 @@
+{
+    "StaticBehavior": "Static",
+    "KinematicBehavior": "Kinematic",
+    "DynamicBehavior": "Dynamic"
+}

@@ -1,0 +1,5 @@
+{
+    "IsFirstPersonAvatar": 1,
+    "UseFPAnimControllerForFinishers": 1,
+    "MotionControllerType": "KeystoneMotionController"
+}

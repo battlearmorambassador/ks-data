@@ -1,0 +1,71 @@
+{
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader3": "/EE/Shaders/Lighting/ShadowMap.hlsl",
+    "Shader4": "/EE/Shaders/Lighting/ShadowProject.hlsl",
+    "Shader5": "/EE/Shaders/Lighting/OmniShadow.hlsl",
+    "Shader6": "/EE/Shaders/Lighting/ShadowLightMap.hlsl",
+    "Shader7": "/EE/Shaders/Lighting/OmniShadowLightMap.hlsl",
+    "Shader8": "/EE/Shaders/Lighting/ProjectOnly.hlsl",
+    "Shader9": "/EE/Shaders/PostFX/EdgeHighlightNormal.hlsl",
+    "Shader10": "/EE/Shaders/Depth.hlsl",
+    "Shader11": "/EE/Shaders/PostFX/LocalReflection.hlsl",
+    "Shader12": "/EE/Shaders/Lighting/MotionBlur.hlsl",
+    "FX": "NONE",
+    "DX11_TESSELLATION_TYPE": "SMOOTH_TESSELLATION_EXPENSIVE",
+    "LAYERS": "NONE",
+    "NORMALS": "NORMAL_MAP",
+    "GRASS": 1,
+    "USE_DEFORMERS": 0,
+    "DX11_TESSELLATION_FROM_PACK_MAP": 0,
+    "X2": 0,
+    "X3": 0,
+    "UV_TILE": 0,
+    "PACK_MAP": 0,
+    "OPACITY": 0,
+    "INSTANCED": 1,
+    "SHEER_FROM_WIND": 0,
+    "DX11_TESSELLATION_DISPLACEMENT": 0,
+    "PAN": 0,
+    "LOCAL_REFLECTION": 0,
+    "LOCAL_REFLECTION_USE_SPECULAR": 0,
+    "LOCAL_REFLECTION_USE_PACKMAP": 0,
+    "LOCAL_REFLECTION_WATER": 0,
+    "LOCAL_REFLECTION_USE_NORMAL_MAP": 0,
+    "LOCAL_REFLECTION_BLENDED_PBR": 0,
+    "SOFT_CLIP": 0,
+    "HEIGHT_MAP_BLENDING": 0,
+    "VS:RandomTextureCount": 0,
+    "VS:DissolveDistances": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "VS:DistanceFeathering": [
+        1,
+        1,
+        1,
+        2
+    ],
+    "VS:TessellationSmoothingFactor": 1,
+    "VS:Pan": [
+        0,
+        0,
+        0
+    ],
+    "PS:LocalReflectionParams": [
+        0.111,
+        0.88999999,
+        5,
+        1
+    ],
+    "PS:LocalReflectionNoiseFrequency": 5,
+    "PS:LocalReflectionNoiseSpread": 0.0049999999,
+    "PS:LocalReflectionBlendControl": [
+        0.050000001,
+        0.029999999
+    ],
+    "PS:MotionBlurScale": 1,
+    "TX:GrassMask": "",
+    "DepthWrite": 1
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Write To Keystone Database",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndKeystoneDatabaseType"
+    ]
+}

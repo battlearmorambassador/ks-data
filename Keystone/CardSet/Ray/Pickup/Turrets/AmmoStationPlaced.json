@@ -1,0 +1,273 @@
+{
+    "Mesh": "/Keystone/Objects/Colony/Props/Placeables/ColoStationBase_skel.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Objects/Colony/Props/Placeables/ColoRayGunTurretYellow"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/CardSet/Ray/Pickup/AmmoStation/AmmoStationRadiusIndicator",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.1,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Objects/Colony/Props/Placeables/ColoAmmoAttachment",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Mods/Colony/ColnyHealStationDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.89999998,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayTurret/AmmoStationLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.89999998,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayTurret/AmmoStationSpots",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ServerChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/CreatorPlacementDestroyAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystoneRepairContextAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/Buffs/Colony/AmmoStation.lua",
+        "Function": "Initialize",
+        "_ammoAssaultRifle": 20,
+        "_ammoShotgun": 3,
+        "_ammoSniperRifle": 2,
+        "_ammoPistol": 4,
+        "_ammoSmg": 2,
+        "_ammoWideRifle": 40,
+        "_ammoBow": 2,
+        "_ammoArmMounted": 1,
+        "_ammoLeftForearmMounted": 5,
+        "_ammoOther": 1,
+        "_treatAmmoAsPercentage": 0,
+        "_useClipSize": 0,
+        "_ammoFrequency": 4,
+        "_radius": 4,
+        "_maxAmmoGiven": 0,
+        "_targetTeam": "FriendlyTeam",
+        "_retargetTime": 0.5,
+        "_maxTargets": 1,
+        "_noTargetSelfDestruct": 0,
+        "_targetableTypes": [
+            "/Keystone/Game/KeystoneAvatar"
+        ],
+        "_unavailableAmmoTypes": [
+            "/Keystone/Weapons/KeystoneAmmoSuperWeapon"
+        ],
+        "_radiusIndicator": "/Keystone/CardSet/Ray/Pickup/AmmoStation/AmmoStationRadiusIndicator",
+        "_activateEffect": "/Keystone/Fx/Gameplay/Syphon/SyphonBurstA",
+        "_activeLoopEffect": "/Keystone/Fx/Weapons/Colony/RayTurret/AmmoStationCharacterAttachProj",
+        "_deactivateEffect": "/Keystone/Fx/Decks/Desolation/PedestalDestructionSparks",
+        "_beamEffect": "/Keystone/Fx/Weapons/Colony/RayTurret/AmmoStationBeam",
+        "_endPointEffect": "",
+        "_attachSymbol": "",
+        "_attachPosition": [
+            0,
+            1,
+            0
+        ],
+        "_ammoPickupSound": "/Keystone/Sounds/Gameplay/Pickups/Generic/GenericAmmoPickup"
+    },
+    "LocTag": "/Keystone/Language/CardsColony/PLACEMENT_AMMO_STATION",
+    "MaxHealth": 100,
+    "AnimControllerType": "/Keystone/AnimTree/Turrets/HealStationAnimTreeController",
+    "DamageControllerType": "/Keystone/CardSet/Ray/Avatar/SummonedStationDamageController",
+    "InventoryControllerType": "/Keystone/Game/KeystoneTurretInventoryController",
+    "MaxArmor": 150,
+    "BuffWhitelist": [
+        "/Keystone/Game/KeystoneFrozenBuff",
+        "/Keystone/CardSet/Ray/Buff/BallisticUpgrade/BallisticUpgradeDamageBuff",
+        "/Keystone/CardSet/Generic/Buff/Reinforce/ReinforcePlaceableArmourBuff",
+        "/Keystone/CardSet/Ray/Buff/HealChain/HealChainTurretBuff",
+        "/Keystone/CardSet/Ray/Buff/MaintenanceMicroBots/MaintenanceMicroBostPlaceableShieldBuff",
+        "/Keystone/CardSet/Generic/Buff/Placeables/PlacementDisruptionScriptBuff",
+        "/Keystone/CardSet/Generic/Buff/Placeables/PermanentPlacementDisruptionScriptBuff",
+        "/Keystone/CardSet/Nautica/Buff/Swordfish/SwordfishVictimBuff"
+    ],
+    "InWorldInfoType": "/Keystone/Game/Avatars/Other/TurretInWorldInfo",
+    "AvatarName": "/Keystone/Language/CardsColony/PLACEMENT_AMMO_STATION"
+}

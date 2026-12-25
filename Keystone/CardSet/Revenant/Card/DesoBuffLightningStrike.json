@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_LIGHTNING_STRIKE",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_LIGHTNING_STRIKE_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/BUFF_LIGHTNING_STRIKE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "Rarity": "LegendaryRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantPowerUpsCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/LightningStrike/LightningStrikeBaseBuff"
+}

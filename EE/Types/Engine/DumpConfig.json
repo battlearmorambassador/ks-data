@@ -1,0 +1,12 @@
+{
+    "Interval": 1.001,
+    "FileName": "Dump.csv",
+    "DumpTypes": [
+        {
+            "type": "/Keystone/Game/KeystoneAvatar",
+            "props": [
+                "Position"
+            ]
+        }
+    ]
+}

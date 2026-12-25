@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/PICKUP_DEFILER_ALT",
+    "Description": "/Keystone/Language/CardsDesolation/PICKUP_DEFILER_ALT_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/PICKUP_DEFILER_ALT_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/ShrapnelBlasterCardArt",
+    "DrawCostA": 40,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/Items/DesoGiveItemBuffDefilerAlt"
+}

@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_STEADY_HAND",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_STEADY_HAND",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantPowerUps.png",
+    "Duration": 30,
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "Card": "/Keystone/CardSet/Generic/Card/PowerUpSteadyHand",
+    "Hostile": 0,
+    "SpreadMultiplier": 0.5
+}

@@ -1,0 +1,71 @@
+{
+    "OverrideMaterial": [
+        ""
+    ],
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        2,
+        3
+    ],
+    "Size": [
+        0.029999999,
+        0.1
+    ],
+    "SpewCount": [
+        256,
+        512
+    ],
+    "MaxParticlesInSystem": 1024,
+    "Material": "/Keystone/Fx/Common/AlphaRadialGradientPMat",
+    "ColorMin": [
+        255,
+        255,
+        255,
+        64
+    ],
+    "ColorMax": [
+        255,
+        255,
+        255,
+        128
+    ],
+    "FadeInOut": [
+        0.1,
+        0.69999999
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        40,
+        8,
+        40
+    ],
+    "Speed": [
+        -4,
+        4
+    ],
+    "Drag": 0.5,
+    "Mass": [
+        0.1,
+        0.1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocity": [
+        5,
+        5,
+        5
+    ],
+    "FlowOffsetRate": [
+        0,
+        0,
+        0.1
+    ]
+}

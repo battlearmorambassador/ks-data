@@ -1,0 +1,7 @@
+{
+    "Label": "Batch Move From Clipboard...",
+    "Qualifications": [],
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewLocked"
+    ]
+}

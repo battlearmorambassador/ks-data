@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_IMPROVED_WALLS",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_IMPROVED_WALLS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "Duration": 30,
+    "PersistsAfterDeath": 0,
+    "BlackboardModifiers": [
+        {
+            "symbol": "WallStrengthMultiplier",
+            "modifier": 2
+        }
+    ]
+}

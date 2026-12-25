@@ -1,0 +1,26 @@
+{
+    "GuaranteedItems": [
+        "FoundersCItems",
+        "FoundersBItems",
+        "FoundersAItems"
+    ],
+    "MarketName": "Adventurer",
+    "MarketDescription": "Adventurer Founders Pack",
+    "FoundersLevelConferred": 3,
+    "MarketCategory": "/Keystone/Skus/Categories/Founders",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/FounderTier3.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Bundles/FounderTier3Small.png",
+    "Purchasable": 1,
+    "BetaKeys": 8,
+    "RequisiteFoundersLevel": 0,
+    "Price[USD]": 9999,
+    "Price[GBP]": 7599,
+    "Price[EUR]": 9299,
+    "Price[RUB]": 1599,
+    "Price[BRL]": 16999,
+    "Price[JPY]": 9980,
+    "Price[KRW]": 108000,
+    "Price[CAD]": 10999,
+    "ShouldDisplayItems": 0,
+    "ExternalWeb": "gamelogin?redirect=founders"
+}

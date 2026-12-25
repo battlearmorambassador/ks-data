@@ -1,0 +1,6 @@
+{
+    "Label": "Remove All Links to Deleted Instances",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

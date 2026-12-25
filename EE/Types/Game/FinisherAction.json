@@ -1,0 +1,24 @@
+{
+    "PhysicsBehavior": "",
+    "Dimensions": [
+        0,
+        0,
+        0
+    ],
+    "ActionText": "/Game/FinisherAction",
+    "OverrideEyePosition": 0,
+    "HudIndicatorOffset": [
+        0,
+        1.3,
+        -0.40000001
+    ],
+    "ButtonA": "/EE/Interface/Widgets/Button/HudButtonA",
+    "ButtonB": "/EE/Interface/Widgets/Button/HudButtonB",
+    "ButtonX": "/EE/Interface/Widgets/Button/HudButtonX",
+    "ButtonY": "/EE/Interface/Widgets/Button/HudButtonY",
+    "ButtonCross": "/EE/Interface/Widgets/Button/HudButtonCross",
+    "ButtonCircle": "/EE/Interface/Widgets/Button/HudButtonCircle",
+    "ButtonSquare": "/EE/Interface/Widgets/Button/HudButtonSquare",
+    "ButtonTriangle": "/EE/Interface/Widgets/Button/HudButtonTriangle",
+    "ButtonPressImage": "/EE/Interface/Graphics/PlatformKeys/ButtonGlow"
+}

@@ -1,0 +1,7 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_VEILED_RETURN",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_VEILED_RETURN",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericBuffs.png",
+    "StackMax": 100,
+    "DurationMax": 0
+}

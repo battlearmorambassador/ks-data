@@ -1,0 +1,10 @@
+{
+    "ReceivesLighting": 1,
+    "ReceivesShadows": 1,
+    "Mesh": "ImaraBusts.fbx",
+    "MeshScale": 0.12,
+    "PhysicsBehavior": "",
+    "ReplicationOverride": "RO_NEVER",
+    "RemoveOnDestroy": 1,
+    "NavMeshInfluence": "NMI_NONE"
+}

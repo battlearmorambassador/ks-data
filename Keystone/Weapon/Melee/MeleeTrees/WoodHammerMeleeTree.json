@@ -1,0 +1,17 @@
+{
+    "UnequippedAttackSets": {
+        "CC_GROUND": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick",
+        "CC_GROUND_BRANCH_A": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick",
+        "CC_GROUND_HEAVY": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick",
+        "CC_SLIDING": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick",
+        "CC_AIR": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick",
+        "CC_WALLRUN": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick",
+        "CC_DOWNED_ENEMY": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick"
+    },
+    "EquippedAttackSets": {
+        "CC_GROUND": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick",
+        "CC_GROUND_BRANCH_A": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick",
+        "CC_GROUND_HEAVY": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick",
+        "CC_AIR": "/Keystone/Weapon/Melee/AttackSets/WoodHammerQuick"
+    }
+}

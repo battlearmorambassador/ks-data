@@ -1,0 +1,50 @@
+{
+    "FIRST_PERSON_ATTACHMENT": {
+        "MAIN_HAND": {
+            "BoneName": "GAME_R1_WEAPON",
+            "Type": "/Keystone/CardSet/Bristle/Weapon/FistsOfTheForest/FistsOfTheForestAttachment"
+        },
+        "OFF_HAND": {
+            "BoneName": "GAME_L1_WEAPON1"
+        }
+    },
+    "PickUpText": "/Keystone/Language/Weapons/DefaultWeaponPickUp",
+    "IsDroppable": 0,
+    "PlacementType": "SapShieldPlacement",
+    "PlacedTypeRes": "SapShieldPrimaryPillar",
+    "First Person Placement Style": "PLACE_CAMERA_AIM_ENDPOINT",
+    "Third Person Placement Style": "PLACE_WEAPON_AIM_ENDPOINT",
+    "ForwardOffset": 2,
+    "RotationalOffset": [
+        90,
+        0,
+        0
+    ],
+    "MaxDistance": 10,
+    "CollisionSweepStartOffset": [
+        0,
+        0.30000001,
+        0
+    ],
+    "ValidMaterialOverride": "/Keystone/Fx/Characters/Bristle/Abilities/BarkWallPlacementMeshMat",
+    "InvalidMaterialOverride": "/Keystone/Fx/Characters/Bristle/Abilities/BarkWallPlacementMeshMatInvalid",
+    "InvalidEntityTypes": [],
+    "ValidEntityTypes": [],
+    "PushThroughEntityTypes": [
+        "/Keystone/Game/KeystoneAvatar",
+        "/EE/Types/Engine/HitProxy"
+    ],
+    "PlacementScript": {
+        "Script": "/Keystone/Scripts/TurretScripts/GenericSpawn.lua",
+        "Function": "Initialize",
+        "_destroyActionType": "/Keystone/Game/KeystonePlacementDestroyAction",
+        "_keystoneDamageTriggerType": "/Keystone/Game/KeystoneDamageTrigger",
+        "_keystoneTriggerVolumeType": "/Keystone/Game/KeystoneTriggerVolume",
+        "_keystoneSpawnerType": "/Keystone/Game/KeystoneSpawnerBeacon",
+        "_isTeamSpawner": 1,
+        "_isSetTeam": 1,
+        "_destroyOnCharacterSwitch": 1,
+        "_destroyOnCharacterDeath": 0,
+        "_placementItemSound": ""
+    }
+}

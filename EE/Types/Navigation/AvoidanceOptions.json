@@ -1,0 +1,7 @@
+{
+    "MaxDistance": 3,
+    "ConeOfView": 30,
+    "showExclusionPlanes": 1,
+    "showVelocityObstacles": 1,
+    "showDestinationInVelocitySpace": 1
+}

@@ -1,0 +1,68 @@
+{
+    "AvatarTypes": {
+        "STANDARD": "/Keystone/CardSet/Niia/Avatar/NiiaHuntersTrap",
+        "EXIMUS": "/Keystone/CardSet/Niia/Avatar/NiiaHuntersTrap",
+        "RARE": "/Keystone/CardSet/Niia/Avatar/NiiaHuntersTrap"
+    },
+    "BehaviorDatabase": [
+        "/EE/Types/Npc/SimpleMeleeAttackBehavior",
+        "/EE/Types/Npc/WaitBehavior"
+    ],
+    "SimpleMeleeAttackBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "AttackRange": [
+            0,
+            2
+        ],
+        "AlternateAttackRange": [
+            0,
+            2
+        ],
+        "UseMeleeFov": 0,
+        "MeleeFov": 45,
+        "AllowMeleeingFromBehind": 0,
+        "TimeSinceRendered": 0,
+        "MeleeFromBehindFOV": 90,
+        "RequiresClearNavTrace": 0,
+        "InputCode": "MELEE",
+        "AlternateAttackInputCode": "MELEE",
+        "InTimer": 0.25,
+        "Timer": 5,
+        "TimeBetweenAttacksRange": [
+            0.1,
+            0.1
+        ],
+        "ShouldModifyPosture": 1,
+        "UsePredictedPosition": 0,
+        "MeleeAttackTime": 0.5,
+        "AttackEvenIfTargetLeavesRange": 1,
+        "TurnToFaceTarget": 1
+    },
+    "WaitBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "TimeOut": 5,
+        "CoverOnly": 0,
+        "AimPosture": 0,
+        "MinimalEnemyDistance": 0,
+        "TrackTarget": 0,
+        "Peek": 0,
+        "FailOnDamaged": 0,
+        "PreventShooting": 0,
+        "StopMovingOnEnter": 0
+    },
+    "TargetEvaluatorType": "Controllers/RangedTargetEvaluator"
+}

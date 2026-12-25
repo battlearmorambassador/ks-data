@@ -1,0 +1,39 @@
+{
+    "Mesh": "WaterRingChargeBubble.fbx",
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/WeaponAttachments/WaterRing.lua",
+        "Function": "RingBubbleDecoUpdate",
+        "_unChargedColor": [
+            0,
+            52,
+            78,
+            255
+        ],
+        "_chargedColor": [
+            141,
+            0,
+            0,
+            255
+        ],
+        "_DoColor": 0,
+        "_unchargedUA": 2,
+        "_chargedUA": 1,
+        "_startScale": 0.1,
+        "_endScale": 1,
+        "_Delay": 0,
+        "_Timelength": 1
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "TestRotateSpeed": [
+        0,
+        0,
+        0
+    ],
+    "ReplicaPositionNoise": [
+        0,
+        0.5,
+        0,
+        0.1
+    ]
+}

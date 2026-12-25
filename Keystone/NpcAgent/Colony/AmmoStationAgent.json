@@ -1,0 +1,148 @@
+{
+    "AvatarTypes": {
+        "STANDARD": "/Keystone/CardSet/Ray/Pickup/Turrets/AmmoStationPlaced",
+        "EXIMUS": "",
+        "RARE": ""
+    },
+    "BehaviorDatabase": [
+        "/EE/Types/Npc/DecoratedShootBehavior"
+    ],
+    "DecoratedShootBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "MinReloadRange": 4,
+        "CheckWeaponRange": 1,
+        "MaxRunningTime": 0,
+        "SuppressionTargetDistDiff": 2.5,
+        "FireModifiers": [],
+        "TargetTriggerTypes": [],
+        "TriggerSearchInterval": 1,
+        "TriggerSearchRadius": 100,
+        "RestrictTriggersByZone": 0,
+        "AllowSuppressingFire": 1,
+        "EvaluateRange": [
+            0,
+            100
+        ],
+        "MaintainAim": 0,
+        "LookAtTarget": 0,
+        "LookHorizRate": 40,
+        "LookVertRate": 20,
+        "LookTargetOffset": [
+            0,
+            0,
+            0
+        ],
+        "MinAngleToTurnWaitingState": 0,
+        "MinAngleToTurnShootingState": 0,
+        "DecorativeReloads": 1,
+        "DesiredTimeBetweenReloads": [
+            3,
+            6
+        ],
+        "AlwaysEmptyClip": 1,
+        "ShootTime": [
+            2.5,
+            6
+        ],
+        "WaitTime": [
+            0.5,
+            1.5
+        ],
+        "TargetNotVisibleTimeoutRange": [
+            6,
+            8
+        ],
+        "Decorations": [
+            "/EE/Types/Npc/CrouchDuringShootBehavior",
+            "/EE/Types/Npc/StrafeDuringShootBehavior",
+            "/EE/Types/Npc/WaitDuringShootBehavior"
+        ],
+        "CrouchDuringShootBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "RunDuringWait": 1,
+            "RunDuringReload": 0,
+            "RunDuringShoot": 1,
+            "InitialWaitTime": 0,
+            "ForceAlwaysCrouch": 0,
+            "DuringShootProbability": 0.40000001,
+            "DuringShootOutOfRangeProb": 0.25,
+            "DuringReloadProbability": 0.80000001,
+            "DuringReloadOutOfRangeProb": 0,
+            "LookToEnemy": 1,
+            "CheckWeaponRange": 1
+        },
+        "StrafeDuringShootBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "RunDuringWait": 1,
+            "RunDuringReload": 1,
+            "RunDuringShoot": 0,
+            "InitialWaitTime": 0,
+            "OneShotStrafe": 1,
+            "MovementRange": [
+                1.25,
+                3
+            ],
+            "MoveAction:Type": "/EE/Types/Npc/LocomotionFollowPath",
+            "MoveAction:Enabled": 1,
+            "MoveAction:OnStartScript": {
+                "Script": ""
+            },
+            "MoveAction:OnDamagedScript": {
+                "Script": ""
+            },
+            "MoveAction:TrackEntity": 0,
+            "MoveAction:TrackingRate": 0.5,
+            "MoveAction:FaceTarget": 0,
+            "MoveAction:SucceedEarly": 0,
+            "MoveAction:SuccessRadius": 0.5,
+            "MoveAction:SucceedImmediately": 0,
+            "MoveAction:SucceedOnAbort": 0,
+            "CloakPercentage": 0,
+            "MinStrafeInterval": 1.5,
+            "CheckWeaponRange": 1,
+            "MaxStrafeDistance": 10,
+            "MovementSpeedModifier": [
+                0.80000001,
+                1.2
+            ]
+        },
+        "WaitDuringShootBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "RunDuringWait": 1,
+            "RunDuringReload": 1,
+            "RunDuringShoot": 1,
+            "InitialWaitTime": 0,
+            "LookToEnemy": 1
+        }
+    },
+    "VerticalFov": 90,
+    "IdleVerticalFov": 90
+}

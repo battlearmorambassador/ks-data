@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsColony/REPAIR_EFFICIENCY",
+    "Description": "/Keystone/Language/CardsColony/REPAIR_EFFICIENCY",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Ray/RayBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Ray/Card/RepairEfficiency",
+    "BaseAmountAdjustment": 10,
+    "BaseAmountAdjustmentApplyToHeal": 1,
+    "RemoveDamageBonusOnHeal": 1,
+    "ApplyToFriendlyVictims": 1,
+    "ApplyToRanged": 0
+}

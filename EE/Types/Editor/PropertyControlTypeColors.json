@@ -1,0 +1,12 @@
+{
+    "typeColors": [
+        {
+            "type": "/EE/Materials/Defaults/PBR",
+            "colors": "PBRPropertyControlColors"
+        },
+        {
+            "type": "/EE/Materials/Defaults/TerrainPBR",
+            "colors": "TerrainPBRPropertyControlColors"
+        }
+    ]
+}

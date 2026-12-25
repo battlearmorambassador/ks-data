@@ -1,0 +1,16 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "UseLightProbes": 0,
+    "UseAmbient": 0,
+    "Mesh": "/EE/Editor/Darkitect/Objects/MaterialPlane.fbx",
+    "OverrideMaterial": [
+        "HudCardsMat"
+    ],
+    "DrawPostUI3D": 1,
+    "ScreenSpace": 1,
+    "PhysicsBehavior": "",
+    "DrawOnTop": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "RemoveOnDestroy": 1
+}

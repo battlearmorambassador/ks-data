@@ -1,0 +1,8 @@
+{
+    "Label": "&Lighting",
+    "KeyBinding": "KEY_3",
+    "KeyBindingLabel": 3,
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

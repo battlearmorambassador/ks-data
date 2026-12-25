@@ -1,0 +1,11 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "CameraDependantHybridShadows": 0,
+    "UseLightProbes": 0,
+    "Mesh": "/EE/Editor/Darkitect/Objects/MaterialSphere.fbx",
+    "MeshScale": 0.60000002,
+    "OverrideMaterial": [
+        "/EE/Materials/DefaultProbe"
+    ],
+    "IgnoreParentScale": 1
+}

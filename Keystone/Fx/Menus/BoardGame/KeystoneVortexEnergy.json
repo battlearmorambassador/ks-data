@@ -1,0 +1,58 @@
+{
+    "MaterialParams": [
+        {
+            "name": "Hardness",
+            "type": "Float",
+            "slot": -1,
+            "value": 5
+        }
+    ],
+    "UseParentDissolve": 0,
+    "UseParentVisibility": 0,
+    "IgnoreParentRotation": 1,
+    "IgnoreParentScale": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 8,
+    "Life": [
+        0.5,
+        0.80000001
+    ],
+    "Size": [
+        0.40000001,
+        0.5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "SpewCount": [
+        15,
+        15
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "ColorMin": [
+        81,
+        134,
+        140,
+        128
+    ],
+    "ColorMax": [
+        88,
+        147,
+        137,
+        140
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.64999998
+    ],
+    "DrawRelative": 1,
+    "UseRootForParent": 0
+}

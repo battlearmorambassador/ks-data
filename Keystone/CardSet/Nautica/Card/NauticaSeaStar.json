@@ -1,0 +1,7 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/ABILITY_SEA_STAR",
+    "Description": "/Keystone/Language/CardsNautica/ABILITY_SEA_STAR_DESC",
+    "CardType": "Placeable",
+    "IsResurrectionCard": 1,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/Item/GiveItemBuffNauticaSeaStar"
+}

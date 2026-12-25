@@ -1,0 +1,20 @@
+{
+    "Params": {
+        "Stages": [
+            {
+                "enabled": 1,
+                "mix": 1,
+                "type": "DSP_EQ",
+                "eq": {
+                    "lg": 0.40000001,
+                    "mg": 1,
+                    "hg": 1,
+                    "eqLowMid": [
+                        1000,
+                        8000
+                    ]
+                }
+            }
+        ]
+    }
+}

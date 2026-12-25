@@ -1,0 +1,7 @@
+{
+    "CapsuleHeight": 1.7,
+    "MaxSpeed": 9,
+    "Acceleration": 0,
+    "JumpHeight": 3.5,
+    "AdditionalGravity": 1
+}

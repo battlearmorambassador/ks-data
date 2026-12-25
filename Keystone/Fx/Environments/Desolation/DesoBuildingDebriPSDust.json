@@ -1,0 +1,71 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        3,
+        8
+    ],
+    "Size": [
+        1,
+        2
+    ],
+    "DistanceScale": 1,
+    "GrowthRate": [
+        1,
+        2
+    ],
+    "EmissionTime": [
+        3,
+        3
+    ],
+    "SpewCount": [
+        3,
+        3
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "ColorKeys": [
+        [
+            43,
+            43,
+            11,
+            64
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.003,
+        0.001
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        16,
+        8,
+        0
+    ],
+    "Speed": [
+        2,
+        3
+    ],
+    "Mass": [
+        -0.1,
+        0
+    ],
+    "PushVector": [
+        0,
+        2,
+        0
+    ],
+    "PushMass": [
+        0.5,
+        1
+    ]
+}

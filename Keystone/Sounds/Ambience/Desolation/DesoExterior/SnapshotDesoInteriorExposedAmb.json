@@ -1,0 +1,11 @@
+{
+    "AttackTime": 5,
+    "DecayTime": 10,
+    "EarlyDecayTime": 2,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Ambience/Desolation/DesoAmbientThunder",
+            "gainAdjust": -12
+        }
+    ]
+}

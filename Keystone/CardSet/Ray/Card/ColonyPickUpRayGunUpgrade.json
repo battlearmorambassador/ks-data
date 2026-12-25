@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PICKUP_PULSE_RIFLE_UPGRADE",
+    "Description": "/Keystone/Language/CardsColony/PICKUP_PULSE_RIFLE_UPGRADE_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/PICKUP_PULSE_RIFLE_UPGRADE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "Rarity": "UncommonRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/DisruptorPistolCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Ray/Buff/Items/ColonyGiveItemBuffRayGunUpgrade",
+    "CooldownEventsRequired": 0
+}

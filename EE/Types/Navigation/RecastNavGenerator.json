@@ -1,0 +1,14 @@
+{
+    "RecastGenerationProperties": {
+        "CellSize": 0.30250001,
+        "CellHeight": 0.1,
+        "WalkableSlopeAngle": 44,
+        "WalkableClimb": 6,
+        "WalkableHeight": 14,
+        "WalkableRadius": 2,
+        "MaxSimplificationError": 1.3,
+        "MaxEdgeLen": 50,
+        "DistUnderNav": 10
+    },
+    "DebugMaterial": "/EE/Editor/Darkitect/Materials/WriteSelectionVtxClr"
+}

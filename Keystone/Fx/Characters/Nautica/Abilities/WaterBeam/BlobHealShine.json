@@ -1,0 +1,74 @@
+{
+    "DepthSortBias": 10,
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 16
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.40000001
+    ],
+    "Size": [
+        0.30000001,
+        0.30000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "EmissionTime": [
+        0.67000002,
+        0.67000002
+    ],
+    "SpewCount": [
+        8,
+        8
+    ],
+    "Material": "/Keystone/Fx/Characters/Nautica/NauticaSplashPMatLarge",
+    "ColorMin": [
+        137,
+        137,
+        137,
+        255
+    ],
+    "ColorKeys": [
+        [
+            192,
+            255,
+            252,
+            255
+        ],
+        [
+            82,
+            223,
+            255,
+            230
+        ],
+        [
+            0,
+            5,
+            86,
+            64
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.30000001,
+        0.5
+    ],
+    "DrawRelative": 1,
+    "Nozzle": "SPHERE"
+}

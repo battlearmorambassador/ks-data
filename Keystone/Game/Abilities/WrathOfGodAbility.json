@@ -1,0 +1,23 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/WrathOfGod",
+    "LocDesc": "/Keystone/Language/Abilities/WrathOfGod_Desc",
+    "AbilityType": "UltimateAbility",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/PowersChampion/StoneCrack.png",
+    "Inputs": [
+        "ACTIVATE_ABILITY_3"
+    ],
+    "ShouldReplicate": 1,
+    "BuffType": [
+        "/Keystone/CardSet/Winter/Buff/WrathOfGod/WrathOfGodBuff"
+    ],
+    "TeamBuff": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Abilities/ActivateUltimate.lua",
+        "Function": "ActivateAbility",
+        "_animations": [],
+        "_buff": "",
+        "_minionType": "",
+        "_minionsCount": 0
+    },
+    "ScriptDuration": 0
+}

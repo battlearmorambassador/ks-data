@@ -1,0 +1,23 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/POWERUP_ICEDAMMO",
+    "Description": "/Keystone/Language/CardsCarythia/POWERUP_ICEDAMMO",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterPowerUps.png",
+    "DamageDesc": "/Keystone/DamageDesc/CarythianDamageDesc/IcedAmmoDamageDesc",
+    "Duration": 20,
+    "WeaponBuff": 1,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Carythian/CarythCryoShotsAbility"
+    },
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Decks/Carythia/Powerups/CryoShotsAttach",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Decks/Carythia/Powerups/CryoShotsAttachTP",
+    "Card": "/Keystone/CardSet/Winter/Card/CaryPowerUpIcedAmmo",
+    "HitTypes": {
+        "DHT_DOT": 0
+    },
+    "ApplyToMelee": 0,
+    "BuffsAppliedOnDamage": [
+        "IcedAmmoDoTVictimHealthBuff"
+    ]
+}

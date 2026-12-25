@@ -1,0 +1,30 @@
+{
+    "Name": "/Keystone/Language/Characters/RayPulseTurret",
+    "Description": "/Keystone/Language/Characters/RayPulseTurretCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/ControlClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayCombatEngineerCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/RayCombatEngineer.png",
+    "CharacterName": "/Keystone/Language/Characters/Ray",
+    "CharacterClassDesc": "/Keystone/Language/Characters/TurretRay_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/RayC_Desc",
+    "Avatar": "/Keystone/CardSet/Ray/Avatar/RayPulseTurret",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Ray/Avatar/RayPulseTurretCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayCombatEngineer.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayCombatEngineer.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Ray/RayCombatEngineer.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Ray/RayCombatEngineer.png",
+    "UsableCardSets": [
+        "/Keystone/CardSet/Ray/Ray",
+        "/Keystone/CardSet/GenericControl/GenericControl"
+    ],
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunSodaUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunPeppermintUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunAlphaSkinUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
+        "/Keystone/CardSet/Ray/Charms/RayUFOCharmUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
+        "/Keystone/Weapon/Cosmetics/FragmentCharmUpgrade",
+        "/Keystone/Weapon/Cosmetics/KeystoneApexCharmUpgrade"
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/SetRandomRotation.lua",
+        "Function": "RandomRot",
+        "_RandomRotationLow": [
+            0,
+            -30,
+            0
+        ],
+        "_RandomRotationHigh": [
+            0,
+            30,
+            0
+        ]
+    },
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "ParticleAttachmentType": [
+        "DesoDustCloudPSChild"
+    ],
+    "Life": [
+        4,
+        4
+    ],
+    "GrowthRate": [
+        1,
+        2
+    ],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Material": "/Keystone/Fx/Common/BasicGlowMat",
+    "ColorMin": [
+        0,
+        0,
+        0,
+        255
+    ],
+    "ColorMax": [
+        0,
+        0,
+        0,
+        255
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        4,
+        0.2,
+        4
+    ],
+    "NozzleSize": 8,
+    "Speed": [
+        5,
+        8
+    ],
+    "Drag": 0.30000001,
+    "Mass": [
+        0,
+        0.1
+    ]
+}

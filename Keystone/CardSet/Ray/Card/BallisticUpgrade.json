@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsColony/BUFF_BALLISTIC_UPGRADE",
+    "Description": "/Keystone/Language/CardsColony/BUFF_BALLISTIC_UPGRADE_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/BUFF_BALLISTIC_UPGRADE_BLURB",
+    "FlavorText": "Increases damage output of turrets",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayBuffsCardArt",
+    "DrawCostA": 45,
+    "Buff": "/Keystone/CardSet/Ray/Buff/BallisticUpgrade/BallisticUpgradeScriptBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdDevicePlaced"
+}

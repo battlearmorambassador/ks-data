@@ -1,0 +1,7 @@
+{
+    "Label": "Adjust Event Deltas...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyAnimationOrCinematicSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndExactSelectionCountOne"
+    ]
+}

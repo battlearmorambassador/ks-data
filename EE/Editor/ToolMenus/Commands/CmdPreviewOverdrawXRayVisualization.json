@@ -1,0 +1,5 @@
+{
+    "Label": "Overdraw X-Ray",
+    "RadioGroup": "PreviewWindowVisualization",
+    "Visualization": "OVERDRAW_XRAY"
+}

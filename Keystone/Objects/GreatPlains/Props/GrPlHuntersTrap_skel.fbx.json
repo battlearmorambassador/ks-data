@@ -1,0 +1,13 @@
+{
+    "Materials": [
+        "GrPlHuntersTrap"
+    ],
+    "RayCollision": "COLLISION_SHAPES",
+    "Memoryless": 1,
+    "UseSurfaceArea": 1,
+    "SeamDistance": 0.015,
+    "NormalWeight": 0.1,
+    "TangentWeight": 0.1,
+    "BinormalWeight": 0.1,
+    "UV1Weight": 1
+}

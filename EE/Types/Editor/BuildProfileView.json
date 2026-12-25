@@ -1,0 +1,6 @@
+{
+    "MainClass": "BuildProfileMainWindowClass",
+    "ToolbarIcons": "/EE/Editor/Toolbars/ToolbarIcons",
+    "ToolbarFont": "/EE/Editor/Fonts/BrowserTabs",
+    "ContextMenu": "/EE/Editor/ToolMenus/Menus/BuildProfileContext"
+}

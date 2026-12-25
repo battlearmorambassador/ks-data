@@ -1,0 +1,6 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere10.fbx",
+    "OverrideMaterial": [
+        "GlowFogDecoMat"
+    ]
+}

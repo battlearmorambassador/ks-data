@@ -1,0 +1,109 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/HitEffects/MeleeHitEffectSparks",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/HitEffects/BulletHitEffectSmoke",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        1.5
+    ],
+    "Size": [
+        0.02,
+        0.039999999
+    ],
+    "InitialCount": [
+        24,
+        32
+    ],
+    "Shape": "SH_SPIN_SPRITE",
+    "Material": "/Keystone/Fx/HitEffects/WoodChipsMat",
+    "ColorMin": [
+        186,
+        186,
+        186,
+        255
+    ],
+    "ColorMax": [
+        215,
+        215,
+        215,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.1,
+        0.2
+    ],
+    "FadeInOut": [
+        0.30000001,
+        0.30000001
+    ],
+    "NozzleDev": 0.85256398,
+    "Speed": [
+        4,
+        12
+    ],
+    "Drag": 3,
+    "Mass": [
+        1,
+        1
+    ]
+}

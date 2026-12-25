@@ -1,0 +1,14 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "Mesh": "/Keystone/Objects/Desolation/Props/PlaceableMenacingCoverA.fbx",
+    "OverrideMaterial": [
+        ""
+    ],
+    "PhysicsBehavior": "",
+    "CollisionVolume": [
+        0.80000001,
+        3.7,
+        3.3
+    ],
+    "VerticalOffset": 0.2
+}

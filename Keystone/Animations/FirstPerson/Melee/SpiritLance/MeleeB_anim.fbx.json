@@ -1,0 +1,29 @@
+{
+    "Events": [
+        {
+            "Time": 0,
+            "Event": "ShowMelee",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0,
+            "Event": "StartRaycast",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 1,
+            "Event": "EndRaycast",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.22,
+            "Event": "StartMeleeSweep",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ],
+    "FrameReduction": "FR_GENTLE"
+}

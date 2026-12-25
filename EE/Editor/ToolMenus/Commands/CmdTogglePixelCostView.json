@@ -1,0 +1,8 @@
+{
+    "Label": "Pixel Cost View",
+    "KeyBinding": "CTRL+ALT+KEY_C",
+    "KeyBindingLabel": "Ctrl+Alt+C",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

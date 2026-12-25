@@ -1,0 +1,6 @@
+{
+    "Label": "Check Decorations",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

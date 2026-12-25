@@ -1,0 +1,6 @@
+{
+    "Label": "Make Sell Sheets...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlySellSheetItemsSelected"
+    ]
+}

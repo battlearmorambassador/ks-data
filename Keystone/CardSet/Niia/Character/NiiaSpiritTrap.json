@@ -1,0 +1,22 @@
+{
+    "Name": "/Keystone/Language/Characters/NiiaSpiritTrap",
+    "Description": "/Keystone/Language/Characters/NiiaSpiritTrapCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/ControlClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaSpiritCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/NiiaSpirit.png",
+    "CharacterName": "/Keystone/Language/Characters/Niia",
+    "CharacterClassDesc": "/Keystone/Language/Characters/WraithB_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/WraithB_Desc",
+    "Avatar": "/Keystone/CardSet/Niia/Avatar/NiiaSpiritTrap",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Niia/Avatar/NiiaSpiritTrapCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Niia/NiiaSpirit.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Niia/NiiaSpirit.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Niia/NiiaSpirit.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Niia/NiiaSpirit.png",
+    "Diorama": "/Keystone/Levels/Dioramas/Niia/NiiaA.level",
+    "BoardPieceMesh": "",
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowArcticFeatherUpgrade",
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowWoodlandUpgrade"
+    ]
+}

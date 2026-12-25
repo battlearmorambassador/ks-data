@@ -1,0 +1,10 @@
+{
+    "Link": "Weapons3DSubMaster",
+    "Gain": -17,
+    "MaxInstancesPlaying": 15,
+    "UseOverrideAttenuationRadii": 1,
+    "OverrideAttenuationRadii": [
+        1,
+        50
+    ]
+}

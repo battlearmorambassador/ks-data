@@ -1,0 +1,7 @@
+{
+    "ForcePlayerSpawn": 0,
+    "HudMovie": "/Keystone/Menus/HUD2.swf",
+    "RegisterKillSuicideTime": 10,
+    "TeamScoreMultiplierMedals": 1,
+    "TeamScoreMultiplierObjectiveDamage": 0
+}

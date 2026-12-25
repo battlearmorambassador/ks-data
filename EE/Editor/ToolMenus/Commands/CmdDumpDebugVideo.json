@@ -1,0 +1,6 @@
+{
+    "Label": "Dump Debug Video",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

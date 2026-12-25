@@ -1,0 +1,401 @@
+{
+    "Phrases": {
+        "GOOD_LUCK_ARCHITECT": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00090Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0
+        },
+        "CHOOSE_YOUR_DECK": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00100Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0
+        },
+        "SELECTED_DECK": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00110Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Desolation"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00120Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "GreatPlains"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.34999999,
+            "useGlobalThrottle": 0
+        },
+        "CHOOSE_YOUR_TARGET": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00130Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.5,
+            "useGlobalThrottle": 0
+        },
+        "PLACE_YOUR_KEYSTONE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00140Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0
+        },
+        "TIME_RUNNING_OUT": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00220Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0
+        },
+        "HURRY_ARCHITECT": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00230Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0
+        },
+        "WELCOME_CHAMPION": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00150Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0
+        },
+        "PASS_YOUR_CARDS": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00160Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0
+        },
+        "YOUR_TURN": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00170Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00171Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.30000001,
+            "useGlobalThrottle": 0
+        },
+        "OPPONENTS_TURN": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00180Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0
+        },
+        "BEING_ATTACKED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00190Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0
+        },
+        "POWER_POOL_DAMAGED": {
+            "useGlobalThrottle": 0
+        },
+        "MOD_DAMAGED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00200Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0
+        },
+        "MOD_DESTROYED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardGame/DCardGame00210Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0
+        },
+        "THE_QUILT_IS_WEAVING": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.5,
+            "useGlobalThrottle": 0
+        },
+        "ARENA_CREATED": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.30000001,
+            "useGlobalThrottle": 0
+        },
+        "PROTECT_YOUR_CARDS": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.15000001,
+            "useGlobalThrottle": 0
+        },
+        "CARDS_BEING_PROTECTED": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.15000001,
+            "useGlobalThrottle": 0
+        },
+        "PROTECTED": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.15000001,
+            "useGlobalThrottle": 0
+        },
+        "BAN_OPPONENTS_CARDS": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.15000001,
+            "useGlobalThrottle": 0
+        },
+        "CARDS_BEING_BANNED": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.15000001,
+            "useGlobalThrottle": 0
+        },
+        "BANNED": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.15000001,
+            "useGlobalThrottle": 0
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "Enabled": 0,
+    "Dimensions": [
+        0.2,
+        1,
+        0.2
+    ],
+    "AttackData": {
+        "Type": "DT_FIRE",
+        "Amount": 2,
+        "HitType": "DHT_DOT"
+    },
+    "DamageOnEnter": 1,
+    "DamageOverTimeInterval": 0.44
+}

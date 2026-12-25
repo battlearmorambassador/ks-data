@@ -1,0 +1,110 @@
+{
+    "Mesh": "/Keystone/CardSet/Ray/Weapon/RayGun/RayGunProjectile.fbx",
+    "LocalPosition": [
+        0,
+        0,
+        1.6
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/EnergyRifleFlare",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0.5
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/CrpHeavyRifleTrail",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "ReplicationOverride": "RO_ALWAYS",
+    "AttackData": {
+        "Amount": 22,
+        "ProcChance": 0
+    },
+    "CriticalMultiplier": 1.2,
+    "ExplosiveAttack": {
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_FIRE",
+        "DT_ELECTRICITY",
+        "DT_EXPLOSION",
+        "DT_PHYSICAL"
+    ],
+    "HitEffect": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunBaseHitEffect",
+    "MaxLife": 1,
+    "MaxLifeVariance": 0.1,
+    "WhizzBySound": "/Keystone/Sounds/Weapons/Impacts/Ballistic/Whizzby/LaserWhizzby",
+    "WhizzByRadius": 5,
+    "EmbedAttack": {
+        "Type": "DT_FIRE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "EmbedDeathAttack": {
+        "Amount": 90
+    },
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 130,
+    "KinematicMaxSpeed": 130,
+    "KinematicBulletRaycast": 0,
+    "ProjectileReplication": "SYNCED_AUTONOMOUS",
+    "ApplyColorCustomization": 1
+}

@@ -1,0 +1,7 @@
+{
+    "Duration": 5,
+    "DisplayInUI": 0,
+    "StackMax": 100,
+    "HealthPerSecond": 1,
+    "TimerTickRate": 0.25
+}

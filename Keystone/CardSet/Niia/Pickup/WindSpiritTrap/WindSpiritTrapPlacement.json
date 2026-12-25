@@ -1,0 +1,15 @@
+{
+    "Mesh": "/Keystone/Objects/GreatPlains/Props/GrPlSpiritTrap_skel.fbx",
+    "MeshScale": 1.5,
+    "PhysicsBehavior": "",
+    "LandingCollisionVolume": [
+        0.5,
+        1,
+        0.5
+    ],
+    "LandingCollisionOffset": [
+        0,
+        0.5,
+        0
+    ]
+}

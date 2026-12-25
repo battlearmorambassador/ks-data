@@ -1,0 +1,12 @@
+{
+    "ReplayCaptureFPS": 30,
+    "ReplayCaptureTime": 12,
+    "VictimEffect": "/Keystone/Fx/Common/HostileVisionInverted",
+    "CameraSplineTension": 0.5,
+    "DeathCameraMasterVolumeGain": -5,
+    "m3PCamOffset": [
+        0.5,
+        2.25,
+        2.5
+    ]
+}

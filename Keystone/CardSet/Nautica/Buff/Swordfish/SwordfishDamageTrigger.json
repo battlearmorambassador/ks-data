@@ -1,0 +1,20 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "Dimensions": [
+        1,
+        1,
+        5
+    ],
+    "AttackData": {
+        "Amount": 40,
+        "HitType": "DHT_SCRIPT"
+    },
+    "DamageOnEnter": 1,
+    "IgnoreThrowerUntilExit": 1,
+    "RaycastRequired": 1,
+    "OnHitSound": "/Keystone/Sounds/Mods/Bristle/BristleDebrisPileTriggerActivate",
+    "DamageSource": "PLAYER_AVATAR",
+    "DamageDesc": "/Keystone/DamageDesc/Nautica/SwordfishDamageDesc",
+    "DamageAttachedParent": 0,
+    "Duration": 13.78677
+}

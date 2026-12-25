@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/BUFF_SAP_SHIELD",
+    "Description": "/Keystone/Language/CardsBristle/BUFF_SAP_SHIELD",
+    "AppliedDescription": "SLOWED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/SpeedReduction.png",
+    "HostileBuff": 1,
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/Abilities/SapShieldSlowed1P",
+    "SpeedModifier": -4
+}

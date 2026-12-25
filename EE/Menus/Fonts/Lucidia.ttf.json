@@ -1,0 +1,10 @@
+{
+    "LanguageTTF": [
+        {
+            "Language": "en",
+            "TTF": "Lucidia.ttf",
+            "FaceName": "Lucidia",
+            "MaxPointSize": 0
+        }
+    ]
+}

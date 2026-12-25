@@ -1,0 +1,14 @@
+{
+    "ReticleParts": [
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/CircleReticule.png",
+            "width": 40,
+            "height": 40,
+            "offset": 0,
+            "direction": 0,
+            "rotation": 0,
+            "accuracyGraphicScale": 6,
+            "accuracyOffsetScale": 0
+        }
+    ]
+}

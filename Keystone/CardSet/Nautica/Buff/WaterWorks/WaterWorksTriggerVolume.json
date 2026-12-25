@@ -1,0 +1,18 @@
+{
+    "LocalRotation": [
+        1,
+        0,
+        0,
+        0
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "ReplicationOverride": "RO_ALWAYS",
+    "IsCenterBaseOriented": 1,
+    "Dimensions": [
+        6,
+        2,
+        6
+    ],
+    "FriendlyBuff": "WaterWorksHealBuff",
+    "TriggerUsesOnlyApplyToEnemy": 0
+}

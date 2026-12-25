@@ -1,0 +1,11 @@
+{
+    "Link": "Weapons3DSubMaster",
+    "Gain": -7,
+    "UseOverrideAttenuationRadii": 1,
+    "OverrideAttenuationRadii": [
+        2,
+        260
+    ],
+    "AllowDistanceFx": 0,
+    "AllowHeadOcclusion": 0
+}

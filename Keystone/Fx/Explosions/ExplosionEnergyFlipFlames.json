@@ -1,0 +1,16 @@
+{
+    "COLOR_MAPPING": 1,
+    "SOFTEN_ALPHA": 1,
+    "COLOR_MAPPING_FADE": 1,
+    "SOFTEN_ALL": 1,
+    "VS:tileX": 8,
+    "VS:tileY": 4,
+    "PS:yValue": 0,
+    "PS:Hardness": 4,
+    "PS:DepthBias": 0,
+    "PS:AlphaScale": 1,
+    "TX:DiffuseMap": "/Keystone/Fx/Common/EnergyFlipA_d.png",
+    "TX:ColorMap": "ExplosionColorMapGrad_d.png",
+    "AlphaTest": 1,
+    "AlphaTestValue": 1
+}

@@ -1,0 +1,42 @@
+{
+    "DepthSortBias": -30,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1.2,
+        1.5
+    ],
+    "Size": [
+        1.3,
+        2.2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Material": "/Keystone/Fx/Decks/Carythia/CarythiaFlamesFlipA",
+    "AnimateTiles": 1,
+    "AnimatePower": [
+        1.5,
+        2
+    ],
+    "FadeInOut": [
+        0,
+        1
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleDev": 1,
+    "Drag": 2,
+    "Mass": [
+        -0.2,
+        -0.2
+    ]
+}

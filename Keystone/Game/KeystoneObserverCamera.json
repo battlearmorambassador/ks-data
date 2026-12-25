@@ -1,0 +1,78 @@
+{
+    "FallBobDepth": 0.5,
+    "UseAvatarCameraChannel": 1,
+    "ViewOffset": [
+        15,
+        5,
+        5
+    ],
+    "AimViewOffset": [
+        15,
+        5,
+        -0.69999999
+    ],
+    "DualWieldingAimViewOffset": [
+        15,
+        15,
+        -0.69999999
+    ],
+    "RunViewOffset": [
+        0.34999999,
+        15,
+        -1.5
+    ],
+    "TightViewOffset": [
+        0.30000001,
+        15,
+        -1
+    ],
+    "CrouchCoverHeightOffset": 15,
+    "CoverLeftViewOffset": [
+        15,
+        15,
+        0
+    ],
+    "CoverRightViewOffset": [
+        15,
+        15,
+        0
+    ],
+    "CoverAimLeftViewOffset": [
+        15,
+        15,
+        0
+    ],
+    "CoverAimRightViewOffset": [
+        0,
+        15,
+        0
+    ],
+    "CrouchCoverAimLeftViewOffset": [
+        0,
+        15,
+        0
+    ],
+    "CrouchCoverAimRightViewOffset": [
+        0,
+        15,
+        0
+    ],
+    "CoverAimDiscLeftViewOffset": [
+        0,
+        15,
+        0
+    ],
+    "CoverAimDiscRightViewOffset": [
+        0,
+        15,
+        0
+    ],
+    "DodgeRotation": [
+        0,
+        15,
+        0
+    ],
+    "TransitionToCameraSpotTime": 0,
+    "PostProcessConvergeSpeed": 100,
+    "ColorCorrectionConvergeSpeed": 100
+}

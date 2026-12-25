@@ -1,0 +1,8 @@
+{
+    "Label": "Trap Divide-by-Zero",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Group": "Math",
+    "Name": "TrapDivideByZero"
+}

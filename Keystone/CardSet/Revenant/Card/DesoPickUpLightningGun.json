@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/PICKUP_LIGHTNING_GUN",
+    "Description": "/Keystone/Language/CardsDesolation/PICKUP_LIGHTNING_GUN_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/PICKUP_LIGHTNING_GUN_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/HavocCardArt",
+    "DrawCostA": 45,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/Items/DesoGiveItemBuffLightningGun"
+}

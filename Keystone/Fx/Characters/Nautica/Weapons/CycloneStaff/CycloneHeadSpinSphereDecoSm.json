@@ -1,0 +1,49 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere1mRadius.fbx",
+    "MeshScale": 0.30000001,
+    "OverrideMaterial": [
+        "CycloneHeadSpinCMat"
+    ],
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/NauticaEffects.lua",
+        "Function": "cycloneHeadEasingScale",
+        "_Delay": 0,
+        "_TimeLength": 0.60000002,
+        "_HeightMin": 0.1,
+        "_HeightMax": 1,
+        "_SpreadMin": 0.1,
+        "_SpreadMax": 0.5,
+        "_PeakTimeRatio": 0.60000002,
+        "_DissolveIn": 0,
+        "_AllyTint": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "_EnemyTint": [
+            255,
+            255,
+            255,
+            255
+        ]
+    },
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.60000002,
+            "Multiplier": 5,
+            "FadeRange": [
+                0.1,
+                0.30000001
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

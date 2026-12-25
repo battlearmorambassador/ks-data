@@ -1,0 +1,13 @@
+{
+    "DamageDesc": "/Keystone/DamageDesc/Nautica/SwordfishDamageDesc",
+    "Duration": 1,
+    "DisplayInUI": 0,
+    "HostileBuff": 1,
+    "StackMax": 99,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "Health": -120,
+    "DamageType": "DT_IMPACT",
+    "HitType": "DHT_PROJECTILE",
+    "MaxKills": 0
+}

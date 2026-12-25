@@ -1,0 +1,15 @@
+{
+    "MarketName": "/Keystone/Language/Market/GamePieceUpgrade",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceNauticaGold.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/NauticaGoldSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceNiiaGold",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+    "RequisiteGamePieceLevel": 2,
+    "GameCredits": 600,
+    "AutoConsume": 1
+}

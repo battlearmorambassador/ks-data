@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_CHARGEDHATCHET",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_CHARGEDHATCHET",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantPowerUps.png",
+    "Duration": 20,
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffBroadheadArrows",
+    "DamageMultiplier": 2,
+    "ApplyToRanged": 0
+}

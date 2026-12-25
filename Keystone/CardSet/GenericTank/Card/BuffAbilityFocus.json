@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_ABILITYFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_ABILITYFOCUS_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/BUFF_ABILITYFOCUS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/GenericTank/GenericTank",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Class/TankClassCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/GenericTank/Buff/AbilityFocus/AbilityFocusBaseBuff",
+    "CooldownEventsRequired": 0
+}

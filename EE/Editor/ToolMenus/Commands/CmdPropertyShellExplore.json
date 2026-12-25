@@ -1,0 +1,7 @@
+{
+    "Label": "&Explore",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndPropertySelected",
+        "/EE/Editor/ToolMenus/Conditions/CndPropertyOnlyFilesSelected"
+    ]
+}

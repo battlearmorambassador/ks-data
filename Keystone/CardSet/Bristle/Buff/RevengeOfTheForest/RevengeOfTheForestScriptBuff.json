@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_REVENGE_OF_THE_FOREST",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_REVENGE_OF_THE_FOREST",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "Duration": 30,
+    "PersistsAfterDeath": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Bristle/RevengeOfTheForest.lua",
+        "Function": "Initialize",
+        "_debris": "RevengeOfTheForestDebrisDeco",
+        "_improvedLeachPilesType": "/Keystone/CardSet/Bristle/Buff/DebrisBoost/DebrisBoostBuff",
+        "_improvedLeachPilesDurationMultiplier": 1.2
+    }
+}

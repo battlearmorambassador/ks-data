@@ -1,0 +1,15 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "ReplicateCreator": 1,
+    "Spherical": 1,
+    "Radius": 4,
+    "Action": "DISARM",
+    "ActionPriority": "CA_PRIORITY_HIGH",
+    "ActionText": "/Keystone/Language/Menus/HUD_GiftDisarm",
+    "ActionSound": "/Keystone/Sounds/UI/HUD/HUDDestroyPlaceable",
+    "Script": {
+        "Script": "/Keystone/Scripts/Actions/DisarmGift.lua",
+        "Function": "Initialize",
+        "_GiftPickupType": "KeystoneGiftPickup"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "ValidRespawnPointTypes": [
+        "/Keystone/Game/KeystoneSpawn",
+        "/Keystone/Game/KeystoneProtectedSpawn"
+    ],
+    "FriendWeight": 3,
+    "MinFriendDistance": 0.89999998,
+    "MaxFriendDistance": 70,
+    "EnemyDistanceWeight": -10,
+    "MinEnemyDistance": 7.5,
+    "MaxEnemyDistance": 35,
+    "EnemyLookDistanceWeight": -10,
+    "MinEnemyLookDistance": 25,
+    "MaxEnemyLookDistance": 100,
+    "MinEnemyLookAngle": 90,
+    "EnemyRaycastLOS": 1
+}

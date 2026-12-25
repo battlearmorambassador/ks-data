@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_EXTENDED_CLIP",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_EXTENDED_CLIP_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/BUFF_EXTENDED_CLIP_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterBuffsCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Generic/Buff/ExtendedClip/ExtendedClipBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

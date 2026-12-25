@@ -1,0 +1,87 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1,
+        3
+    ],
+    "Size": [
+        0.1,
+        0.30000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.30000001
+        }
+    ],
+    "SpawnDelay": [
+        0,
+        0.2
+    ],
+    "InitialCount": [
+        128,
+        128
+    ],
+    "Material": "/Keystone/Fx/Common/BasicGlowMat",
+    "ColorKeys": [
+        [
+            255,
+            121,
+            74,
+            255
+        ],
+        [
+            20,
+            49,
+            136,
+            255
+        ],
+        [
+            0,
+            3,
+            46,
+            0
+        ],
+        [
+            0,
+            4,
+            29,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        0.003,
+        0.0049999999
+    ],
+    "Nozzle": "DISC",
+    "NozzleDev": 0.30000001,
+    "NozzleBox": [
+        10,
+        10,
+        0
+    ],
+    "Speed": [
+        40,
+        60
+    ],
+    "Drag": 3,
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume"
+}

@@ -1,0 +1,21 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/Ghost",
+    "IsDeadType": 1,
+    "EyeOffset": [
+        0,
+        1.75,
+        0
+    ],
+    "InputFilter": "/Keystone/Input/KeystoneDeadInputFilter",
+    "CameraControllerType": "KeystoneDeadCamera",
+    "InventoryControllerType": "KeystoneDeadInventoryController",
+    "RaycastProxy": {
+        "LocalPosition": [
+            0,
+            0,
+            0
+        ],
+        "Type": ""
+    },
+    "UseLegacyCameraCorrection": 1
+}

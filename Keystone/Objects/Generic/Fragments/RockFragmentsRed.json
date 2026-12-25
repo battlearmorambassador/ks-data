@@ -1,0 +1,46 @@
+{
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Metal",
+    "DETAILMAPPING": "DETAIL_MAP",
+    "EMISSIVE_FX": "EMISSIVE_MASK",
+    "EMISSIVE_MAP": 1,
+    "EMISSIVE_FRESNEL": 1,
+    "TINT_MASK_AFFECTS_SPECULAR": 0,
+    "PS:SpecularColor": [
+        0,
+        0,
+        0,
+        1
+    ],
+    "PS:Roughness": 1,
+    "PS:EmissiveTintColor": [
+        0.97000003,
+        0.000055,
+        0.000055,
+        1
+    ],
+    "PS:EmissiveMapAtten": 1,
+    "PS:EmissiveFresnelPow": 8,
+    "PS:EmissivePan": [
+        0.1,
+        0.02,
+        4
+    ],
+    "PS:DetailMapParams": [
+        10,
+        10,
+        4,
+        4
+    ],
+    "PS:DetailMapDiffuse": 1,
+    "PS:DetailMapNormalRange": 20,
+    "PS:DetailMapDiffuseRange": 100,
+    "PS:DetailMapRoughness": 0,
+    "PS:DetailMapStrength": 1.8369,
+    "TX:DiffuseMap": "RockFragments_d.png",
+    "TX:NormalMap": "RockFragments_n.png",
+    "TX:RoughnessMap": "RockFragments_r.png",
+    "TX:SpecularMap": "RockFragments_s.png",
+    "TX:EmissiveMap": "RockFragments_e.png",
+    "TX:DetailAlt": "RockFragmentsDetailRock_n.png",
+    "AlphaTest": 1
+}

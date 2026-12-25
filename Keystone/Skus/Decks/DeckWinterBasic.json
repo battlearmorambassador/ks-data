@@ -1,0 +1,11 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Game/Deck/WinterBasicDeck"
+    ],
+    "MarketName": "/Keystone/Language/DeckInfo/DECK_WINTER_STARTER_NAME",
+    "MarketDescription": "/Keystone/Language/DeckInfo/DECK_WINTER_STARTER_DESC",
+    "MarketCategory": "/Keystone/Skus/Categories/Decks",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/PreConstructedDecks/StarterWinterSmall.png",
+    "DisplayDeco": "/Keystone/CardSet/Winter/Avatar/WinterBase",
+    "GameCredits": 850
+}

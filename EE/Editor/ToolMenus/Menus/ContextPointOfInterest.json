@@ -1,0 +1,10 @@
+{
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyPOISelected"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdAddPOIWaypoint",
+        ""
+    ],
+    "Expand": 1
+}

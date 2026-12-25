@@ -1,0 +1,15 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/WinterCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/WinterCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/WinterCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/WinterCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/WinterCardsRareOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/LegendaryWinterCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/LegendaryWinterCardPack_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterWinter.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

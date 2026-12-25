@@ -1,0 +1,6 @@
+{
+    "Label": "Check Triggers",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

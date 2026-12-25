@@ -1,0 +1,6 @@
+{
+    "Material": "SummonCastProjMat",
+    "LifeSpan": 4,
+    "Fadeup": 0.5,
+    "UseAttachRoot": 0
+}

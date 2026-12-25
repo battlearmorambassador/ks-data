@@ -1,0 +1,53 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.5
+    ],
+    "Size": [
+        1,
+        1.6
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "SpewCount": [
+        12,
+        12
+    ],
+    "Material": "/Keystone/Fx/Common/EnergyBasic",
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            255,
+            122,
+            104,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.30000001
+    ]
+}

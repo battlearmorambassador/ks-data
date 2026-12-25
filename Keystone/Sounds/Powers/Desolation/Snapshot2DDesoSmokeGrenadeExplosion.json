@@ -1,0 +1,20 @@
+{
+    "AttackTime": 1,
+    "DecayTime": 0.5,
+    "EarlyDecayTime": 7,
+    "MinimumGainForDucking": -12,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons3DSubMaster",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DSubMaster",
+            "gainAdjust": -3
+        }
+    ]
+}

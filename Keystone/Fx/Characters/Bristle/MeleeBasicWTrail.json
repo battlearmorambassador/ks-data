@@ -1,0 +1,18 @@
+{
+    "ReplicateCreator": 1,
+    "Active": 1,
+    "EdgeTime": 0.60000002,
+    "Subdivision": 8,
+    "EaseInRate": 0.15000001,
+    "Material": "Weapons/LogClubTrailMat",
+    "Tint": [
+        150,
+        162,
+        140,
+        222
+    ],
+    "Lifespan": [
+        0.34999999,
+        0.34999999
+    ]
+}

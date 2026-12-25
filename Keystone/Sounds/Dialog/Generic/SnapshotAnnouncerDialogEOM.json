@@ -1,0 +1,27 @@
+{
+    "AttackTime": 0.050000001,
+    "DecayTime": 0.5,
+    "EarlyDecayTime": 0.80000001,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/DialogBattleBarksLocal",
+            "gainAdjust": -9
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/DialogBattleBarks",
+            "gainAdjust": -24
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Sfx",
+            "gainAdjust": -5
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Music/MusicSubmix",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/UIMainMenu",
+            "gainAdjust": -4
+        }
+    ]
+}

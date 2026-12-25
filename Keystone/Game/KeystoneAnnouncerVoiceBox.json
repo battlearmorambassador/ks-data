@@ -1,0 +1,1965 @@
+{
+    "Phrases": {
+        "START_MATCH": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03890Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03900Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "KeystoneCPGameRules"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03890Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03900Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "KeystoneNodeModeGameRules"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03890Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03900Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "KeystoneSOGameRules"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03890Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03900Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "KeystoneModeGameRules"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "POINT_CAPTURED": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "POINT_CHALLENGED": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Capture/DCapture00040Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "GAME_OVER": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/Victory/DVictory03920Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/Victory/DVictory03970Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/Victory/DVictory03990Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric00360Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric00370Annoucner_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric00380Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric00390Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03420Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamRed"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03430Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamBlue"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "GAINED_LEAD": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.55000001,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "TIED_LEAD": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "TIME_REMAINING": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00070Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "FiveMin"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00080Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "OneMin"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00090Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "ThirtySec"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/TimeRunningOutWinning/DTimeRunningOutWinning04080Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/TimeRunningOutWinning/DTimeRunningOutWinning04090Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/TimeRunningOutWinning/DTimeRunningOutWinning04100Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/TimeRunningOutWinning/DTimeRunningOutWinning04110Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/TimeRunningOutWinning/DTimeRunningOutWinning04120Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "FifteenSec_Winning"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/TimeRunningOutLosing/DTimeRunningOutLosing04130Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/TimeRunningOutLosing/DTimeRunningOutLosing04140Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/TimeRunningOutLosing/DTimeRunningOutLosing04150Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/TimeRunningOutLosing/DTimeRunningOutLosing04160Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/TimeRunningOutLosing/DTimeRunningOutLosing04170Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "FifteenSec_Losing"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00100Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TenSec"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "TWENTY_FIVE_KILLS_TO_WIN": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "TEN_KILLS_TO_WIN": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FIVE_KILLS_TO_WIN": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "ONE_KILL_TO_WIN": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "KEYSTONE_VULNERABLE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentUnderAttack/DFragmentUnderAttack04340Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentUnderAttack/DFragmentUnderAttack04350Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentUnderAttack/DFragmentUnderAttack04360Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/AttackingOpponentFragment/DAttackingOpponentFragment04490Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/AttackingOpponentFragment/DAttackingOpponentFragment04500Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/AttackingOpponentFragment/DAttackingOpponentFragment04510Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamRed"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamBlue"
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 1,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "KEYSTONE_UNDER_ATTACK": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed00550Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamRed"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03310Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamBlue"
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 1.25,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "KEYSTONE_ENVIRONMENT_DAMAGE": {
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "KEYSTONE_CRACKING": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "KEYSTONE_ASSISTANCE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/AttackingOpponentFragment/DAttackingOpponentFragment04430Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/AttackingOpponentFragment/DAttackingOpponentFragment04440Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentUnderAttack/DFragmentUnderAttack04200Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentUnderAttack/DFragmentUnderAttack04210Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "KEYSTONE_FAILING": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "KEYSTONE_NEARLY_DESTROYED": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentUnderAttack/DFragmentUnderAttack04240Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentUnderAttack/DFragmentUnderAttack04250Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/EnemyAbouttoWin/DEnemyIsAbouttoWin04510Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/EnemyAbouttoWin/DEnemyIsAbouttoWin04520Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/EnemyAbouttoWin/DEnemyIsAbouttoWin04530Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/EnemyAbouttoWin/DEnemyIsAbouttoWin04540Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/EnemyAbouttoWin/DEnemyIsAbouttoWin04550Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/AttackingOpponentFragment/DAttackingOpponentFragment04470Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/AttackingOpponentFragment/DAttackingOpponentFragment04480Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "KEYSTONE_DESTROYED": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DestroyedEnemyFragment/DDestroyedEnemyFragment04490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DestroyedEnemyFragment/DDestroyedEnemyFragment04500_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/YourFragmentDestroyed/DYourFragmentDestroyed04340Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/YourFragmentDestroyed/DYourFragmentDestroyed04350Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/YourFragmentDestroyed/DYourFragmentDestroyed04360Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00350Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamBlue"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00350Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamRed"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "KEYSTONE_DEFENDED": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Source"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04260Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04280Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04290Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04300Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04310Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04320Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04360Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04400Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04410Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04420Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04430Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04440Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04450Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04460Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04470Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamBlue"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamRed"
+                }
+            ],
+            "speakInterval": [
+                1,
+                5
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FRAGMENT_VULNERABLE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01210Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01220Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01230Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01250Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Source"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01130Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01140Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01150Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01160Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01210Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01220Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01230Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01250Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamBlue"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamRed"
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 2,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FRAGMENT_UNDER_ATTACK": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00400Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric03830Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric03840Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric03850Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00410Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric03860Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric03870Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric03880Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03780Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03770Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamBlue"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03730Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03720Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamRed"
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FRAGMENT_ENVIRONMENT_DAMAGE": {
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FRAGMENT_CRACKING": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FRAGMENT_ASSISTANCE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/AttackingOpponentFragment/DAttackingOpponentFragment04350Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentUnderAttack/DFragmentUnderAttack04150Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FRAGMENT_FAILING": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/AttackingOpponentFragment/DAttackingOpponentFragment04360Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentUnderAttack/DFragmentUnderAttack04160Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FRAGMENT_NEARLY_DESTROYED": {
+            "speakInterval": [
+                1,
+                3
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FRAGMENT_DESTROYED": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.41999999,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FRAGMENT_DEFENDED": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04410Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04420Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04450Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04460Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Source"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04250Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04260Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04270Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04280Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04300Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04310Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FailedCaptureEnemyObjective/DFailedCaptureEnemyObj04320Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04410Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04420Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04450Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/DefendedObjectiveFromEnemy/DDefendedObjFromEnemy04460Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamBlue"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamRed"
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 0.75,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FRAGMENTS_REMAINING": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentsRemaining/DFragmentsRemaining04370Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentsRemaining/DFragmentsRemaining04380Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly_2"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentsRemaining/DFragmentsRemaining04390Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentsRemaining/DFragmentsRemaining04400Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly_1"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentsRemaining/DFragmentsRemaining04410Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile_2"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FragmentsRemaining/DFragmentsRemaining04440Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile_1"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.41999999,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "NEUTRAL_FRAGMENT_VULNERABLE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03890Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03900Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 0.44999999,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "NEUTRAL_FRAGMENT_UNDER_ATTACK": {
+            "speakInterval": [
+                0,
+                0
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "NEUTRAL_FRAGMENT_CRACKING": {
+            "speakInterval": [
+                1,
+                5
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "NEUTRAL_FRAGMENT_ASSISTANCE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric04060Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "NEUTRAL_FRAGMENT_FAILING": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric04070Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "NEUTRAL_FRAGMENT_NEARLY_DESTROYED": {
+            "speakInterval": [
+                1,
+                3
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "NEUTRAL_FRAGMENT_DESTROYED": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/CaptureNeutralObjective/DCaptureNeutralObj04010Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/CaptureNeutralObjective/DCaptureNeutralObj04020Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/CaptureNeutralObjective/DCaptureNeutralObj04030Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/CaptureNeutralObjective/DCaptureNeutralObj04040Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/CaptureNeutralObjective/DCaptureNeutralObj04050Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Source"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01040Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01060Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01070Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01080Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric01100Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/CaptureNeutralObjective/DCaptureNeutralObj04010Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/CaptureNeutralObjective/DCaptureNeutralObj04020Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/CaptureNeutralObjective/DCaptureNeutralObj04030Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/CaptureNeutralObjective/DCaptureNeutralObj04040Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/CaptureNeutralObjective/DCaptureNeutralObj04050Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03660Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03670Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03680Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03690Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03700Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03710Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamBlue"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03580Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03590Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03600Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03610Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03620Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03630Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03640Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamRed"
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 1,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "SUICIDE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00010Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 1.1,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "DOUBLE_KILL": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00150Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.64999998,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "TRIPLE_KILL": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00160Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.64999998,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "KILLING_SPREE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00170Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "MELEE_SPREE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00180Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "MELEE_MASSACRE": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00190Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "SHARPSHOOTER": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0,
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "ABOLISHED": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "JUSTICE": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.44999999,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "PAYBACK": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.62,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "SUDDEN_DEATH": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Overtime/DOvertime04050Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Overtime/DOvertime04040Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "PORTAL_ESCAPE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00360Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00370Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00380Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00390Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "ON_CONSECUTIVE_ATTACK": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "ANNOUNCER"
+        },
+        "OVERTIME": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "FINISH_UP": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FinishUp/DFinishUp04060Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FinishUp/DFinishUp04070Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FinishUp/DFinishUp04080Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FinishUp/DFinishUp04090Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FinishUp/DFinishUp04100Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FinishUp/DFinishUp04110Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/FinishUp/DFinishUp04120Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        },
+        "PACK_OPENING": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Common"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardOpening/DCardOpen00580Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Rare"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardOpening/DCardOpen00610Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Legendary"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/CardOpening/DCardOpen00640Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Fabled"
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 1.75,
+            "useGlobalThrottle": 0,
+            "listeners": "ANNOUNCER"
+        }
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                6,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Objects/Temporary/TerritorySphere",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "SetChildrenVisibility": 1,
+    "Dimensions": [
+        4,
+        4,
+        4
+    ],
+    "TeamMaterial[0]": "/EE/Materials/Basic/DarkBeige",
+    "TeamMaterial[1]": "/EE/Materials/Basic/Red",
+    "TeamMaterial[2]": "/EE/Materials/Basic/EmissiveCyan"
+}

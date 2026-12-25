@@ -1,0 +1,12 @@
+{
+    "CardList": "/Keystone/Skus/ItemLists/FantasticSuperHeroesCardList",
+    "RarityRelativeProbability[UncommonRarity]": 77,
+    "RarityRelativeProbability[RareRarity]": 20,
+    "RarityRelativeProbability[LegendaryRarity]": 3,
+    "RarityRelativeProbabilities": [
+        0,
+        77,
+        20,
+        3
+    ]
+}

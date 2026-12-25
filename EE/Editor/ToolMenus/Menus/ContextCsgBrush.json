@@ -1,0 +1,22 @@
+{
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyCsgBrushSelected"
+    ],
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyCsgSheetSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyCsgResultSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyCsgMultiSheetSelected"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdCsgToFirst",
+        "/EE/Editor/ToolMenus/Commands/CmdCsgToLast",
+        "/EE/Editor/ToolMenus/Commands/CmdCsgSwapOrder",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdCsgOperationSubtract",
+        "/EE/Editor/ToolMenus/Commands/CmdCsgOperationAdd",
+        "/EE/Editor/ToolMenus/Commands/CmdCsgOperationSemiSolid",
+        "/EE/Editor/ToolMenus/Commands/CmdCsgOperationCutting",
+        ""
+    ],
+    "Expand": 1
+}

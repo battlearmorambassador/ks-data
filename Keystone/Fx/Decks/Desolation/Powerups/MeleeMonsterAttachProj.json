@@ -1,0 +1,6 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "MeleeMonsterProjMat",
+    "UseAttachRoot": 0,
+    "CloneOnParentAnimStateSiblings": 0
+}

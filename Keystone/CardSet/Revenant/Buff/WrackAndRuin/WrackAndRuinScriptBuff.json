@@ -1,0 +1,21 @@
+{
+    "Duration": 20,
+    "PersistsAfterDeath": 0,
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Game/Abilities/WrackAndRuin.lua",
+        "Function": "Initialize",
+        "_range": -1,
+        "_decorationType": "/EE/Types/Engine/Decoration",
+        "_beamType": "",
+        "_lightType": "",
+        "_activeAnim": "",
+        "_activeFPAnim": "",
+        "_defaultHitCooldown": 1.5,
+        "_damageType": "DT_IMPACT",
+        "_damage": 20,
+        "_tornadoType": "/Keystone/Fx/Abilities/Revenant/TornadoA_skelDeco",
+        "_decoAttachTypes": [],
+        "_postFxAttach": ""
+    }
+}

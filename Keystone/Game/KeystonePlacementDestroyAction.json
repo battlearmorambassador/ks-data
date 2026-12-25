@@ -1,0 +1,13 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "Spherical": 1,
+    "Radius": 2,
+    "Action": "PICKUP",
+    "ActionPriority": "CA_PRIORITY_MEDIUM",
+    "ActionText": "/Keystone/Language/Menus/HUD_HoldToDestroy",
+    "ActionSound": "/Keystone/Sounds/UI/HUD/HUDDestroyPlaceable",
+    "IsExclusive": 0,
+    "DestroyOnUse": 1,
+    "EnablePrePress": 0,
+    "CreatorOnly": 1
+}

@@ -1,0 +1,76 @@
+{
+    "HasLifeSpan": 0,
+    "FreezeParticles": 1,
+    "Life": [
+        8,
+        16
+    ],
+    "Size": [
+        0.059999999,
+        0.2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.30000001
+        }
+    ],
+    "DistanceScale": 0.2,
+    "SpawnDelay": [
+        0,
+        5
+    ],
+    "InitialCount": [
+        32,
+        40
+    ],
+    "RegenCount": [
+        32,
+        40
+    ],
+    "Material": "/Keystone/Fx/Environments/GreatPlains/DandylionPuffPMat",
+    "ColorMin": [
+        93,
+        88,
+        84,
+        64
+    ],
+    "ColorMax": [
+        180,
+        175,
+        157,
+        80
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.5
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        5,
+        3,
+        3
+    ],
+    "PushMass": [
+        -0.1,
+        -0.1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowOffsetRate": [
+        0.1,
+        0,
+        0
+    ]
+}

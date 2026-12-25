@@ -1,0 +1,30 @@
+{
+    "Blend": "BLEND_ADD",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/Keystone/Fx/Shaders/SpotGlow.hlsl",
+    "FRESNEL": 0,
+    "INVERT_FRESNEL": 0,
+    "USE_DIFFUSE": 0,
+    "VS:timeScalar": 1,
+    "VS:impactPoint": [
+        0,
+        0,
+        0
+    ],
+    "PS:UnlitAtten": 1,
+    "PS:TintColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:SecondTintColor": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:radius": 1,
+    "PS:frequency": 6,
+    "PS:lineScale": 1
+}

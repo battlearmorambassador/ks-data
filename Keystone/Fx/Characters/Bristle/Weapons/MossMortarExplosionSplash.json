@@ -1,0 +1,89 @@
+{
+    "DepthSortBias": -60,
+    "MaterialParams": [
+        {
+            "name": "HighColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.62,
+                0.28999999,
+                0.80000001,
+                1
+            ]
+        },
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.44999999,
+        0.62
+    ],
+    "Size": [
+        1.3,
+        1.8
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "DistanceScale": 0.2,
+    "InitialCount": [
+        8,
+        8
+    ],
+    "Material": "/Keystone/Fx/Characters/Bristle/BristleSplashMatA",
+    "ColorMin": [
+        184,
+        64,
+        232,
+        120
+    ],
+    "ColorMax": [
+        195,
+        84,
+        240,
+        200
+    ],
+    "ColorKeys": [
+        [
+            39,
+            82,
+            36,
+            222
+        ],
+        [
+            99,
+            150,
+            55,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        1
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 1,
+    "NozzleBox": [
+        1,
+        1,
+        0
+    ],
+    "Speed": [
+        2,
+        16
+    ],
+    "Drag": 3
+}

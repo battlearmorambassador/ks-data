@@ -1,0 +1,20 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Nautica/Weapon/Trident/Cosmetics/TridentRiptideUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/NauticaTridentRiptideSkin",
+    "MarketDescription": "/Keystone/Language/Market/NauticaTridentRiptideSkin",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/TridentA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/TridentASmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 290,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Nautica/Character/NauticaSeaStar"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Nautica/Weapon/Trident/Cosmetics/TridentRiptideUpgrade",
+        "TridentRiptide"
+    ]
+}

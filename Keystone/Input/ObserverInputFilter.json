@@ -1,0 +1,13 @@
+{
+    "TILT_YAW": 0,
+    "MENU_MOUSE_Z": 1,
+    "TOGGLE_CHAT_WINDOW_ALT": 1,
+    "TOGGLE_CHAT_WINDOW_GLOBAL": 1,
+    "SHOW_SPECTATOR_MENU": 1,
+    "VIEW_MISSION_PROGRESS": 1,
+    "INV_SLOT_0": 1,
+    "RELOAD": 0,
+    "POWER_HELD": 1,
+    "PUSH_TO_TALK": 1,
+    "StrictBinding": 1
+}

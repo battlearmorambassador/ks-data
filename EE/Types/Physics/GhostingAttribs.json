@@ -1,0 +1,18 @@
+{
+    "CapsuleRadius": 0.25,
+    "CapsuleHeight": 0.75,
+    "CapsuleCrouchRadius": 0.25,
+    "CapsuleCrouchHeight": 0.75,
+    "StepHeight": 0,
+    "MaxSpeed": 25,
+    "WalkSpeed": 15,
+    "JogSpeed": 25,
+    "CoverWalkSpeed": 5,
+    "CrouchCoverWalkSpeed": 5,
+    "LedgeJumpSpeed": 5,
+    "Flyer": 1,
+    "Ghost": 1,
+    "Acceleration": 5,
+    "AirAcceleration": 5,
+    "AirAccelDrag": 0
+}

@@ -1,0 +1,21 @@
+{
+    "Label": "Check Level..",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdCheckStaticDecals",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckSaveFlags",
+        "/EE/Editor/ToolMenus/Commands/LevelChecking/CmdCheckForNameConflicts",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckZoneAttribs",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckDecorations",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckMovers",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckTriggers",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckBlockingVolumes",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckInstanceRes",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckResourceScopes",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckSpawnPoints",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckCSG",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckLightingProperties",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckNavMesh",
+        "/EE/Editor/ToolMenus/Commands/CmdCheckLevelPortals"
+    ],
+    "Expand": 1
+}

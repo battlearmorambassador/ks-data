@@ -1,0 +1,7 @@
+{
+    "Link": "/Keystone/Sounds/Mixers/MixingGroups/AmbientForegroundClose",
+    "Gain": -3,
+    "MaxInstancesPlaying": 15,
+    "Evict": 1,
+    "AllowDistanceFx": 0
+}

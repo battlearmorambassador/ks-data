@@ -1,0 +1,23 @@
+{
+    "ShowProgressOnFirstCount": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/KillStreakMelee.lua",
+        "Function": "MatchAttackEvent",
+        "_weaponTypeRequired": "/Keystone/Game/KeystoneMeleeWeapon"
+    },
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "DamageSourceObjects": [
+        "/Keystone/Game/KeystoneMeleeWeapon"
+    ],
+    "GameTag": "KILL_STREAK_MELEE_THREE",
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/MeleeSpree.png",
+    "SimpleCheck": 1,
+    "TagsToHide": [
+        "KILL",
+        "MELEE_KILL"
+    ]
+}

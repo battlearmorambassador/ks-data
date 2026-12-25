@@ -1,0 +1,14 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "ReplicateCreator": 1,
+    "Spherical": 1,
+    "Radius": 4,
+    "Action": "PLANT",
+    "ActionPriority": "CA_PRIORITY_HIGH",
+    "ActionText": "/Keystone/Language/Menus/HUD_GiftActivate",
+    "ActionSound": "/Keystone/Sounds/UI/HUD/HUDDestroyPlaceable",
+    "Script": {
+        "Script": "/Keystone/Scripts/Actions/ActivateGift.lua",
+        "Function": "Initialize"
+    }
+}

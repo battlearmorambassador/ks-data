@@ -1,0 +1,14 @@
+{
+    "Label": "Check Resource Scopes",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ],
+    "AllowedScopes": [
+        "/EE",
+        "/Temp"
+    ],
+    "PrototypeScopes": [
+        "/Sandbox",
+        "/Prototype"
+    ]
+}

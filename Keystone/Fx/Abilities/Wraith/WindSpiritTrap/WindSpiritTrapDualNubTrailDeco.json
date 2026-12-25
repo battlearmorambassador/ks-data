@@ -1,0 +1,41 @@
+{
+    "Mesh": "/Keystone/Fx/Abilities/Wraith/SpiritTrap/SpiritTrapDualNubTrail.fbx",
+    "OverrideMaterial": [
+        "WindSpiritTrapDualNubTrailCMat"
+    ],
+    "MaterialParams": [
+        {
+            "name": "vScales",
+            "type": "Float4",
+            "slot": -1,
+            "value": 1.2,
+            "value1": 1,
+            "value2": 1.2,
+            "value3": 1
+        }
+    ],
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        20,
+        0,
+        0
+    ],
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 8,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 2,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

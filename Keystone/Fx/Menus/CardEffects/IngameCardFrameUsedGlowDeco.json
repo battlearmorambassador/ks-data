@@ -1,0 +1,45 @@
+{
+    "PhysicsSleep": 0,
+    "UseAmbient": 0,
+    "Mesh": "CardFrameFillGlow.fbx",
+    "MeshScale": 0.94999999,
+    "OverrideMaterial": [
+        "IngameCardReadyCMat"
+    ],
+    "MaterialParams": [
+        {
+            "name": "TintColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.018999999,
+                0.17,
+                1,
+                0
+            ]
+        }
+    ],
+    "UseParentVisibility": 0,
+    "DeadParentInheritanceRule": "INHERIT",
+    "AttachmentDeformerType": "NONE",
+    "PhysicsBehavior": "/EE/Types/Physics/Trigger",
+    "IgnoreParentScale": 1,
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.60000002,
+            "Multiplier": 5,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

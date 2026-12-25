@@ -1,0 +1,14 @@
+{
+    "Mesh": "MainMenu/MenuGlowEdgeLines.fbx",
+    "MeshScale": 0.20999999,
+    "OverrideMaterial": [
+        "MenuCylinderAMat"
+    ],
+    "UseParentVisibility": 0,
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        -1,
+        0,
+        0
+    ]
+}

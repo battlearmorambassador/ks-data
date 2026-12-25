@@ -1,0 +1,6 @@
+{
+    "Mesh": "TornadoEnergy_skel.fbx",
+    "DepthSortBias": -20,
+    "UseParentAnimState": 1,
+    "ReplicationOverride": "RO_NEVER"
+}

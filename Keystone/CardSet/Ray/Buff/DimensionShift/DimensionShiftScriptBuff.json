@@ -1,0 +1,9 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Colony/DimensionShift.lua",
+        "Function": "Initialize",
+        "_avatarDecoType": "",
+        "_modDecorationType": "",
+        "_modRepairAvatarDecoType": ""
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "Blurb": "/Keystone/Language/Characters/CharacterCardDesc",
+    "CardType": "Character",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CardChampion_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardChampion.png",
+    "CharacterClassDesc": "/Keystone/Language/Characters/PlaceholderClassName",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/PlaceholderDeck_d.png"
+}

@@ -1,0 +1,11 @@
+{
+    "UseAmbient": 0,
+    "Mesh": "SwarmBombSwarmMesh.fbx",
+    "TestRotate": 1,
+    "TestRotateMode": "TRM_AUTONOMOUS",
+    "TestRotateSpeed": [
+        5,
+        8,
+        8
+    ]
+}

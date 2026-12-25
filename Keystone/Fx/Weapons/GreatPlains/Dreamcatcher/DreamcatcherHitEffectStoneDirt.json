@@ -1,0 +1,99 @@
+{
+    "UseLightProbes": 1,
+    "IrradianceVolumeGain": 4,
+    "SharpenSH": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.60000002,
+        0.60000002
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 1.6
+        },
+        {
+            "Value": 1.8
+        },
+        {
+            "Value": 2.2
+        }
+    ],
+    "Aspect": [
+        0.40000001,
+        1
+    ],
+    "GrowthRate": [
+        0.25,
+        0.5
+    ],
+    "InitialCount": [
+        6,
+        12
+    ],
+    "Material": "/Keystone/Fx/HitEffects/DirtSprayMat",
+    "ColorMin": [
+        148,
+        148,
+        148,
+        120
+    ],
+    "ColorMax": [
+        147,
+        147,
+        147,
+        255
+    ],
+    "ColorKeys": [
+        [
+            150,
+            150,
+            150,
+            255
+        ],
+        [
+            150,
+            150,
+            150,
+            64
+        ],
+        [
+            150,
+            150,
+            150,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Pivot": [
+        0,
+        -0.80000001,
+        0
+    ],
+    "RandOrient": [
+        -0.2,
+        0.2
+    ],
+    "FadeInOut": [
+        0,
+        0.40000001
+    ],
+    "LightingOffset": [
+        0,
+        0,
+        0.5
+    ],
+    "NozzleDev": 0.85256398,
+    "Speed": [
+        0.40000001,
+        1
+    ],
+    "Drag": 2,
+    "Mass": [
+        0.1,
+        0.2
+    ]
+}

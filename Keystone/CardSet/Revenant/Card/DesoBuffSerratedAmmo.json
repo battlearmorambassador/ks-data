@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_SERRATED_AMMO",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_SERRATED_AMMO_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/BUFF_SERRATED_AMMO_BLURB",
+    "FlavorText": "+15% dmg to starter weapon",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantBuffsCardArt",
+    "DrawCostA": 45,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/SerratedAmmo/SerratedAmmoDamageBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

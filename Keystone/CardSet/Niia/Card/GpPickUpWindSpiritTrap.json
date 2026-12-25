@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/PICKUP_WIND_SPIRIT_TRAP",
+    "Description": "/Keystone/Language/CardsGreatPlains/PICKUP_WIND_SPIRIT_TRAP_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/PICKUP_WIND_SPIRIT_TRAP_BLURB",
+    "FlavorText": "Thrown Trap (Proximity Grenade)",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Placeable",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/SpiritTrapCardArt",
+    "DrawCostA": 5,
+    "Buff": "/Keystone/CardSet/Niia/Buff/Items/GpGiveItemBuffWindSpiritTrap",
+    "CooldownEventsRequired": 0
+}

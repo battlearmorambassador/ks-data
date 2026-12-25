@@ -1,0 +1,18 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/VolumeEffect.lua",
+        "Function": "Initialize",
+        "_effect": "/Keystone/Fx/Decks/Desolation/Objects/DesoDarkTenticleEyeFlamesPSTmp"
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "Spherical": 1,
+    "ReplicateDimensions": 1,
+    "AttackData": {
+        "Amount": 1000
+    },
+    "DamageOnEnter": 1,
+    "DamageSource": "PLAYER_AVATAR",
+    "DamageAttachedParent": 0
+}

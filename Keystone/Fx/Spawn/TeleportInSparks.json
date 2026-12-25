@@ -1,0 +1,82 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 3
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.60000002,
+        1.5
+    ],
+    "Size": [
+        0.0049999999,
+        0.0080000004
+    ],
+    "Aspect": [
+        0.80000001,
+        2
+    ],
+    "DistanceScale": 1,
+    "InitialCount": [
+        256,
+        256
+    ],
+    "Shape": "SH_LINE",
+    "Material": "/Keystone/Fx/HitEffects/HitSparksMat",
+    "ColorMin": [
+        89,
+        178,
+        180,
+        255
+    ],
+    "FadeInOut": [
+        0.1,
+        0.44999999
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 0.30000001,
+    "NozzleBox": [
+        1,
+        1,
+        0.30000001
+    ],
+    "Speed": [
+        2,
+        6
+    ],
+    "Drag": 2,
+    "Mass": [
+        0,
+        0.40000001
+    ],
+    "PushMass": [
+        1,
+        1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocity": [
+        6,
+        4,
+        6
+    ],
+    "FlowVelocityEndLife": [
+        8,
+        8,
+        8
+    ],
+    "FlowScale": [
+        0.40000001,
+        0.40000001,
+        0.40000001
+    ],
+    "FlowOffsetRate": [
+        0,
+        0.2,
+        0
+    ]
+}

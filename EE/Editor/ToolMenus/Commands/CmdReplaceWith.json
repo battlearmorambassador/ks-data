@@ -1,0 +1,9 @@
+{
+    "Label": "Replace all with..",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled",
+        "/EE/Editor/ToolMenus/Conditions/CndInstanceSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndStaticInstance",
+        "/EE/Editor/ToolMenus/Conditions/CndSelectedIsEditable"
+    ]
+}

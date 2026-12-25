@@ -1,0 +1,101 @@
+{
+    "Mesh": "/Keystone/Objects/GreatPlains/Props/GrPlSpiritTrap_skel.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Weapons/GreatPlains/SpiritTrap/SpiritTrapProjectileLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidableRaycastable",
+    "ReplicationOverride": "RO_ALWAYS",
+    "AttackData": {
+        "Type": "DT_IMPACT",
+        "Amount": 5,
+        "ProcChance": 0
+    },
+    "ExplosiveAttack": {
+        "Amount": 150
+    },
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootPermissions": [
+        "IS_SAME_FACTION",
+        "IS_OTHER_FACTION"
+    ],
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "DamageRadius": 4,
+    "DamageRadiusFalloffStart": 2,
+    "MinExplosionDamage": 20,
+    "HitEffect": "/Lotus/Types/Weapons/PlasmaGrenadeHitEffect",
+    "DieEffect": "/Lotus/Fx/Weapons/Grenades/PlasmaGrenadeBurst",
+    "DieEffectOffset": [
+        0,
+        0,
+        0
+    ],
+    "IgnoreCollisionsWithSameType": 1,
+    "Toughness": 10000,
+    "SetLifeOnImpact": 1,
+    "VerticalImpulse": 500,
+    "HorizontalImpulse": 1000,
+    "Health": 10,
+    "AngleSpeed": [
+        10,
+        10
+    ],
+    "EmbedAttack": {
+        "Type": "DT_FIRE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "EmbedDeathAttack": {
+        "Amount": 90
+    },
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 40,
+    "KinematicMaxSpeed": 40,
+    "KinematicGravity": 1,
+    "KinematicGravityMultiplier": 2,
+    "KinematicRestitution": 0,
+    "KinematicRestitutionParallel": 0,
+    "KinematicBulletRaycast": 0,
+    "ProjectileReplication": "REPLICATED",
+    "OnProjectileStoppedScript": {
+        "Script": "SpiritTrap.lua",
+        "Function": "Initialize",
+        "_explosionRadius": 4,
+        "_destroyDamage": 50,
+        "_destroyEffect": "",
+        "_hostileBuff": "",
+        "_hitTrapType": ""
+    },
+    "SilentProjectile": 1
+}

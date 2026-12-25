@@ -1,0 +1,6 @@
+{
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_SHELTER_DESC",
+    "DamageMultiplier": 0.75,
+    "ApplyWhenSiphoning": 1,
+    "ApplyWhenOwnerIsVictim": 1
+}

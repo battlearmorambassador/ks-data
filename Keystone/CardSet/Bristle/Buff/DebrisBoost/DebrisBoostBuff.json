@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/BUFF_DEBRISBOOST",
+    "Description": "/Keystone/Language/CardsBristle/BUFF_DEBRISBOOST",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristleBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Bristle/Card/BristleBuffDebrisBoost",
+    "DamageType": "DT_CORROSIVE"
+}

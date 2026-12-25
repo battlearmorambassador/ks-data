@@ -1,0 +1,226 @@
+{
+    "PhysicsSleep": 0,
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "Mesh": "/Keystone/CardSet/Bristle/Weapon/SpearSeed/SpearSeed_skel.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystonePlacementDestroyAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                -0.80000001,
+                0.5
+            ],
+            "LocalRotation": [
+                0,
+                1,
+                0,
+                0
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SeedlingDirectionIndicatorDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Mods/Bristle/BristleSeedlingLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Mods/Bristle/BristleSeedlingDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ServerChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystoneRepairContextAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidableRaycastable",
+    "ExplicitMass": 1,
+    "InterpolateKinematicMovement": 1,
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/TurretScripts/RaidBeacon.lua",
+        "Function": "Initialize",
+        "_applyToAttachedEffects": 1,
+        "_friendlyEntitiesToHide": [],
+        "_enemyEntitiesToHide": [],
+        "_beaconType": "SeedlingSpawnerPlaced"
+    },
+    "ReplicaRunScriptInstance": 1,
+    "SoundEvents": [
+        {
+            "EventName": "SFXBristleSeedlingBounceSpin",
+            "Sound": "/Keystone/Sounds/Mods/Bristle/BristleSeedlingBounceSpin",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        }
+    ],
+    "ParticleEvents": [
+        {
+            "EventName": "SeedlingLandedEffect",
+            "ParticleSys": "/Keystone/Fx/Characters/Bristle/PowerUps/SeedlingLand",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "Context": "PEC_ALL"
+        }
+    ],
+    "AnimationEvents": [
+        {
+            "EventName": "",
+            "Animation": "",
+            "BlendIndex": 0,
+            "Rate": 1,
+            "Loop": 0,
+            "Queue": 0,
+            "Transition": 0,
+            "FreezeAtEnd": 1,
+            "PreserveDelta": 0,
+            "ChildrenOnly": 0
+        }
+    ],
+    "SequencedAnimations": [
+        "/Keystone/CardSet/Bristle/Weapon/SpearSeed/SpearSeedIdle",
+        ""
+    ],
+    "Health": 30,
+    "AlwaysShowHealth": 1,
+    "DestroyDamageIgnoreSource": 0,
+    "DestroyDamageRadius": 10,
+    "MaxHealth": 30,
+    "PlayerSpawnType": "/Keystone/Game/KeystoneSpawn",
+    "SpawnSound": "/Keystone/Sounds/Mods/Bristle/BristleSeedlingSpawn",
+    "DestroyAfterSpawn": 1,
+    "SpawnEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/SeedlingRespawn"
+}

@@ -1,0 +1,16 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/Champions/StarterPackWinter",
+        "/Keystone/Skus/Champions/StarterPackRay",
+        "/Keystone/Skus/Champions/StarterPackRevenant",
+        "/Keystone/Skus/Champions/StarterPackBristle"
+    ],
+    "GuaranteedItemChoice": 1,
+    "MarketName": "/Keystone/Language/Progression/GenericChoice",
+    "MarketDescription": "/Keystone/Language/Progression/GenericChoice_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/StarterDeck.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

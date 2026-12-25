@@ -1,0 +1,9 @@
+{
+    "PhysicsBehavior": "KeystoneNoPlacementPhysicsBehavior",
+    "DebugColor": [
+        255,
+        0,
+        0,
+        255
+    ]
+}

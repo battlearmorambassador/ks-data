@@ -1,0 +1,29 @@
+{
+    "GuaranteedItems": [
+        "FoundersEItems",
+        "FoundersDItems",
+        "FoundersCItems",
+        "FoundersBItems",
+        "FoundersAItems"
+    ],
+    "MarketName": "Immortal",
+    "MarketDescription": "Immortal Founders Pack",
+    "FoundersLevelConferred": 5,
+    "MarketCategory": "/Keystone/Skus/Categories/Founders",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/FounderTier5.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Bundles/FounderTier5Small.png",
+    "Purchasable": 1,
+    "BetaKeys": 25,
+    "FoundersKeysA": 5,
+    "RequisiteFoundersLevel": 0,
+    "Price[USD]": 100000,
+    "Price[GBP]": 75999,
+    "Price[EUR]": 90999,
+    "Price[RUB]": 16719,
+    "Price[BRL]": 166999,
+    "Price[JPY]": 102480,
+    "Price[KRW]": 1080000,
+    "Price[CAD]": 109999,
+    "ShouldDisplayItems": 0,
+    "ExternalWeb": "gamelogin?redirect=founders"
+}

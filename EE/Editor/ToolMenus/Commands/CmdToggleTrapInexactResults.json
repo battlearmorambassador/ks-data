@@ -1,0 +1,8 @@
+{
+    "Label": "Trap Inexact Results",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Group": "Math",
+    "Name": "TrapInexactResults"
+}

@@ -1,0 +1,17 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Weapon/Cosmetics/FragmentCharmUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/FragmentCharm",
+    "MarketDescription": "/Keystone/Language/Market/FragmentCharm",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Charms/GenericCharmA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Charms/GenericCharmASmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 690,
+    "StoreRestriction": [
+        "/Keystone/Weapon/Cosmetics/FragmentCharmUpgrade",
+        "FragmentCharm"
+    ]
+}

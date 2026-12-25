@@ -1,0 +1,17 @@
+{
+    "XDrive": {
+        "DriveType": "DT_NONE"
+    },
+    "YDrive": {
+        "DriveType": "DT_NONE"
+    },
+    "ZDrive": {
+        "DriveType": "DT_NONE"
+    },
+    "S1S2DriveDesc": {
+        "DriveType": "DT_NONE"
+    },
+    "ProjectionDistance": 0.0099999998,
+    "ProjectionAngle": 5,
+    "SolverIterations": 8
+}

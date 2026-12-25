@@ -1,0 +1,7 @@
+{
+    "Mesh": "DemonBowArrow.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyCMatVResurge"
+    ],
+    "UseParentVisibility": 0
+}

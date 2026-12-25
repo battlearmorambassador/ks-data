@@ -1,0 +1,6 @@
+{
+    "Label": "Check Heap",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

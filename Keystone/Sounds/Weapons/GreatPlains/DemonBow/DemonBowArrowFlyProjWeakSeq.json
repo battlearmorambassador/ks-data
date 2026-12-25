@@ -1,0 +1,46 @@
+{
+    "Channels": [
+        {
+            "LoopCount": 1,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "DemonBowArrowFlyProjWeak",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        0.11,
+                        0.11
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        },
+        {
+            "LoopCount": 1,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "DemonBowArrowProj",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        0.11,
+                        0.11
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        }
+    ]
+}

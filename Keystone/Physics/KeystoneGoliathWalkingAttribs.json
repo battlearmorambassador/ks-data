@@ -1,0 +1,8 @@
+{
+    "MaxSpeed": 7,
+    "JogSpeed": 7,
+    "CoverWalkSpeed": 4,
+    "CrouchCoverWalkSpeed": 4,
+    "JumpHeight": 0.80000001,
+    "AdditionalGravity": 1
+}

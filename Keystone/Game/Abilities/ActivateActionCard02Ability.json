@@ -1,0 +1,17 @@
+{
+    "AbilityType": "ActionAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPCardAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneAbilitySubTree.animtree",
+    "Inputs": [
+        "ACTIVATE_ABILITY_1"
+    ],
+    "ActivateOnKeyDown": 0,
+    "DeactivateOnKeyUp": 0,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/UI/HUD/HUDCardActivated"
+    },
+    "DisableWeaponOnActivate": 0,
+    "ActionCardIndex": 1,
+    "BurnSound": "/Keystone/Sounds/UI/HUD/HUDBurnCard",
+    "ReplicateBurnSound": 1
+}

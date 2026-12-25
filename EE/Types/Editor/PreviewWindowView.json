@@ -1,0 +1,11 @@
+{
+    "WindowClass": "PreviewWindowClass",
+    "ClipClass": "PreviewClipClass",
+    "SwapChainClass": "PreviewSwapChainClass",
+    "PackageToolBar": "/EE/Editor/ToolMenus/Menus/PreviewWindowPackageToolbar",
+    "DefaultToolBar": "/EE/Editor/ToolMenus/Menus/PreviewWindowDefaultToolbar",
+    "DeactivatedMaterial": "/EE/Editor/PreviewWindow/NoThumbnailLoaded",
+    "PreviewFont": "/EE/Editor/PreviewWindow/PreviewFont",
+    "PhGeneralType": "PhGeneral",
+    "StatusTextWindowType": "StatusTextWindowImpl"
+}

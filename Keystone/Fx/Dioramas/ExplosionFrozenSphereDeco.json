@@ -1,0 +1,12 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere10.fbx",
+    "MeshScale": 0.22,
+    "OverrideMaterial": [
+        "ExplosionFrozenSphereDecoMat"
+    ],
+    "DepthSortBias": 10,
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "DistortionMaterial": "/Keystone/Fx/Weapons/Riptide/RiptideExplosionDecoDistortMat",
+    "ReplicationOverride": "RO_NEVER"
+}

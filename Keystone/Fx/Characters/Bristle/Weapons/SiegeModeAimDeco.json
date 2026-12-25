@@ -1,0 +1,44 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere1mRadius.fbx",
+    "MeshScale": 2,
+    "OverrideMaterial": [
+        "BristleAimReticuleMat"
+    ],
+    "DepthSortBias": -10,
+    "DistortionMaterial": "/Keystone/Fx/Weapons/Riptide/RiptideExplosionDecoDistortMat",
+    "ReplicationOverride": "RO_NEVER",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 2,
+            "Multiplier": 2,
+            "FadeRange": [
+                0.5,
+                0.5
+            ],
+            "BaseValue": 1,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 1,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "UnlitAttenn",
+            "TimeLength": 2,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.5,
+                0.5
+            ],
+            "BaseValue": 1,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 1,
+            "IsRepeating": 1,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

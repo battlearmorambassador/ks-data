@@ -1,0 +1,13 @@
+{
+    "NodeRes": "/Keystone/Game/ProgressionNodeDecos/KeystoneProgressionBoardNodeDeckChoiceLarge",
+    "ActivatedEffect": "/Keystone/Fx/Menus/BoardGame/ActivatedNodeEffect",
+    "NSF_OFF": [
+        "/Keystone/Menus/Graphics/Background/NodeSmall"
+    ],
+    "NSF_ON": [
+        "/Keystone/Menus/Graphics/Background/NodeSmallActive"
+    ],
+    "NSF_COMPLETED": [
+        "/Keystone/Menus/Graphics/Background/NodeSmallOff"
+    ]
+}

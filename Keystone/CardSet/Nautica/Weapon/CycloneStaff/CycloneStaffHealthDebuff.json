@@ -1,0 +1,19 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/PICKUP_CYCLONESTAFF",
+    "Description": "/Keystone/Language/CardsNautica/PICKUP_CYCLONESTAFF",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/SpeedReduction.png",
+    "DamageDesc": "/Keystone/DamageDesc/Nautica/CycloneStaffDamageDesc",
+    "HostileBuff": 1,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Weapons/Nautica/CycloneStaff/NauticaCycloneStaffImpact",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Decaying1P",
+    "HealthPerSecond": -10,
+    "HealthPerKillApplyToNpc": 0,
+    "LifestealBuff": "/Keystone/CardSet/Generic/Buff/Lifesteal",
+    "DamageType": "DT_CORROSIVE",
+    "TimerTickRate": 0.5
+}

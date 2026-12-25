@@ -1,0 +1,180 @@
+{
+    "Rotation": [
+        0,
+        0.70710677,
+        0,
+        0.70710677
+    ],
+    "Mesh": "/Keystone/CardSet/Niia/Weapon/GroundingTotem/GroundTotem_skel.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Wraith/GroundingTotem/GrndTotemPlacedSpawner",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ServerChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystonePlacementDestroyAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "GroundingTotemTrigger",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/GreatPlains/GrPlGroundingTotemDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystoneRepairContextAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ReplicationOverride": "RO_ALWAYS",
+    "AmbientAnimation": "/Keystone/CardSet/Niia/Weapon/GroundingTotem/GroundingTotemIdle_anim.fbx",
+    "AmbientAnimationRate": 2,
+    "Health": 200,
+    "MasterCreateOnDestroy": {
+        "Type": "/Keystone/Fx/Abilities/Wraith/GroundingTotem/GrndTotDestroy",
+        "FadeOutOnDestruction": 1
+    },
+    "PlayOnDestroy": "/Keystone/Sounds/Powers/GreatPlains/GrPlGroundingTotemExplosion",
+    "DestroyDamageIgnoreSource": 0,
+    "DestroyDamageRadius": 10,
+    "MaxHealth": 100,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/GreatPlains/GroundingTotemPlaced.lua",
+        "Function": "Initialize",
+        "_gravityBuffRes": "/Keystone/CardSet/Niia/Buff/GroundingTotem/GroundingTotemBuff",
+        "_buffRadius": 12
+    },
+    "InWorldInfoType": "/Keystone/CardSet/Winter/Pickup/Iceflow/IceflowPlacedInfo",
+    "NeutralTeamOverrideMaterial": "/Keystone/CardSet/Niia/Weapon/GroundingTotem/GroundingTotemEnemy",
+    "TeamOverrideMaterial": "/Keystone/CardSet/Niia/Weapon/GroundingTotem/GroundingTotem",
+    "OpposingTeamOverrideMaterial": "/Keystone/CardSet/Niia/Weapon/GroundingTotem/GroundingTotemEnemy"
+}

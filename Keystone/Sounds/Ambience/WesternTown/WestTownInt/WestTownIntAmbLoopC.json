@@ -1,0 +1,74 @@
+{
+    "BankDefaults": {
+        "Pathed": 0,
+        "Reverberant": 0,
+        "ReverbAtten": 0,
+        "MixingGroup": "/Keystone/Sounds/Mixers/MixingGroups/Ambience/WesternTown/WestTownAmbientBackgroundInt",
+        "MixEffect": "SnapshotWesternTownInteriorAmb",
+        "Gain": [
+            6,
+            6
+        ],
+        "SoundShape": "BOX",
+        "BoxScale": [
+            8,
+            7,
+            7
+        ],
+        "AttenuationRadii": [
+            1,
+            10
+        ],
+        "VolumetricRadii": [
+            1,
+            5
+        ],
+        "Upmix": "/Keystone/Sounds/Mixers/Upmixes/Ambience"
+    },
+    "Samples": [
+        {
+            "Sample": "WestTownIntAmbLoopC.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "LOOPING",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0.94999999
+            ],
+            "ApplyGainEnvelope": 1,
+            "AttackTime": [
+                0.1,
+                0.1
+            ],
+            "SustainTime": [
+                600,
+                600
+            ],
+            "DecayTime": [
+                0.30000001,
+                0.30000001
+            ],
+            "DistanceIndex": -1
+        }
+    ]
+}

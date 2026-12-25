@@ -1,0 +1,6 @@
+{
+    "Label": "Create Material...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyTexturesSelected"
+    ]
+}

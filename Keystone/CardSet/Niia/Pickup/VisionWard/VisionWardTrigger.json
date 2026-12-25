@@ -1,0 +1,146 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Wraith/VisionWard/VisWardRadiusDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                1,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Wraith/VisionWard/VisWardEyesPS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/GreatPlains/GrPlVisionWardDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/GreatPlains/GrPlVisionWardLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "Enabled": 0,
+    "Spherical": 1,
+    "Radius": 5,
+    "Script": {
+        "Script": "/Keystone/Game/Abilities/VisionWard.lua",
+        "Function": "Initialize",
+        "_markerInfoType": "VisionWardMarkerInfo",
+        "_markerFxType": "/Keystone/Fx/Abilities/Wraith/Haunt/HauntTargetAttachFXSpawner",
+        "_markerInfoOffset": [
+            0,
+            2.5,
+            0
+        ],
+        "_lingeringHauntBuffType": "/Keystone/CardSet/Niia/Buff/HauntDuration/BuffHauntDuration",
+        "_enemyEnteredSound": "/Keystone/Sounds/Powers/GreatPlains/GrPlVisionWardTrigger",
+        "_enemyEnteredCoolDown": 1,
+        "_lingeringBuffLength": 2,
+        "_Timelength": 1
+    },
+    "ScriptRequiresUpdate": 1,
+    "HostileBuff": "/Keystone/CardSet/Niia/Buff/Haunt/VisionWardHauntDebuff",
+    "ArmingDelay": 0.050000001,
+    "DestroyParentOnDeath": 1,
+    "RemoveBuffOnExit": 0,
+    "StartTimerAfterExit": 1,
+    "BuffTimerAfterExit": 1
+}

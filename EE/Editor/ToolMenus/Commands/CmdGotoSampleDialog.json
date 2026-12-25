@@ -1,0 +1,8 @@
+{
+    "Label": "Find Sample In Dialog Tool",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlySamplesSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndCanGotoDialog"
+    ],
+    "Arguments": "-corpus /ST/Language/Dialog.corpus"
+}

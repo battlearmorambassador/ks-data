@@ -1,0 +1,7 @@
+{
+    "OverrideMaterial": [
+        "/Keystone/Characters/BodyParts/BasePewterMat",
+        "/Keystone/Characters/Male/Kyros/KyrosPoseMatPewter",
+        "/Keystone/Characters/Male/Kyros/KyrosPoseMatSilver"
+    ]
+}

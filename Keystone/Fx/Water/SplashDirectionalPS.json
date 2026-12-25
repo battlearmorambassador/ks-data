@@ -1,0 +1,48 @@
+{
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "DissolveOverride": "RiverFoam_d.png",
+    "HasLifeSpan": 0,
+    "Life": [
+        0.40000001,
+        0.69999999
+    ],
+    "Size": [
+        0.5,
+        0.80000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "SpewCount": [
+        12,
+        12
+    ],
+    "Shape": "SH_MESH",
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0060000001,
+        0.0060000001
+    ],
+    "FadeInOut": [
+        0,
+        0.1
+    ],
+    "ParticleMeshes": [
+        "SplashDirectional.fbx"
+    ],
+    "MeshUsesColor": 1,
+    "MeshUsesDissolve": 1,
+    "Mass": [
+        0.1,
+        0.30000001
+    ]
+}

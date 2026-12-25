@@ -1,0 +1,62 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.40000001,
+        0.40000001
+    ],
+    "Size": [
+        0.30000001,
+        0.30000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.30000001
+        }
+    ],
+    "Aspect": [
+        1,
+        1.5
+    ],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Material": "BlobWhirlPMat",
+    "ColorMin": [
+        137,
+        137,
+        137,
+        255
+    ],
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            221,
+            78,
+            55,
+            255
+        ],
+        [
+            59,
+            6,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.5,
+        0.5
+    ],
+    "DrawRelative": 1,
+    "Nozzle": "SPHERE"
+}

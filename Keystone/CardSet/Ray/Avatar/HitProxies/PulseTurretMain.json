@@ -1,0 +1,16 @@
+{
+    "Shape": "CAPSULE",
+    "Length": 0.69999999,
+    "Width": 0.69999999,
+    "Height": 1.1,
+    "Radius": 0.54000002,
+    "DebugColor": [
+        255,
+        2,
+        2,
+        96
+    ],
+    "CanBeAutoTargeted": 1,
+    "PhysicsMaterial": "/EE/Types/Physics/Materials/Metal",
+    "CriticalMultiplier": 1
+}

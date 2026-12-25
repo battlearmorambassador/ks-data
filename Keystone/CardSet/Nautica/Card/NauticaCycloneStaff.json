@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/PICKUP_CYCLONESTAFF",
+    "Description": "/Keystone/Language/CardsNautica/PICKUP_CYCLONESTAFF_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/PICKUP_CYCLONESTAFF_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/CycloneStaffCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/Item/NauticaGiveItemBuffCycloneStaff",
+    "CooldownEventsRequired": 0
+}

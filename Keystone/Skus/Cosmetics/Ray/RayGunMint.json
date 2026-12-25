@@ -1,0 +1,20 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunPeppermintUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/RayGunPeppermintSkin",
+    "MarketDescription": "/Keystone/Language/Market/RayGunPeppermintSkin",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/RayGunB.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/RayGunBSmall.png",
+    "Purchasable": 1,
+    "GameCredits": 290,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "/Keystone/CardSet/Ray/Character/RayProtoTurret"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunPeppermintUpgrade",
+        "RayGunMint"
+    ]
+}

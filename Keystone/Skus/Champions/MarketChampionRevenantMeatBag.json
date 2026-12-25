@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Revenant/Character/RevenantMeatBag"
+    ],
+    "MarketName": "/Keystone/Language/Characters/RevenantMeatBag",
+    "MarketDescription": "/Keystone/Language/Market/MarketChampionRevenantMeatBag_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/RevenantMeatbagSmall.png",
+    "IsUnique": 1,
+    "GameCredits": 1700,
+    "DevClusterOnly": 1,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Revenant/Character/RevenantMeatBag"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "BankDefaults": {
+        "MixingGroup": "/Keystone/Sounds/Mixers/MixingGroups/HEBulletSurface",
+        "Gain": [
+            -3,
+            3
+        ],
+        "Pitch": [
+            0.89999998,
+            1.1
+        ],
+        "AttenuationRadii": [
+            2,
+            30
+        ],
+        "DopplerScale": 0
+    },
+    "NoRepeatUntilLoop": 1
+}

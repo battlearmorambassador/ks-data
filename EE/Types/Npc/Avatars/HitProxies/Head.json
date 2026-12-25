@@ -1,0 +1,11 @@
+{
+    "Shape": "SPHERE",
+    "Length": 0.30000001,
+    "Width": 0.30000001,
+    "Height": 0.30000001,
+    "Radius": 0.12,
+    "CanBeAutoTargeted": 1,
+    "Part": "HEAD",
+    "CriticalChance": 1,
+    "CriticalMultiplier": 10
+}

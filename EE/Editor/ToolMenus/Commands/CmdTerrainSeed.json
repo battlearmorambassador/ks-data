@@ -1,0 +1,7 @@
+{
+    "Label": "Seed Terrain from Height Map",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyTerrainsSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

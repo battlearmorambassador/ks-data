@@ -1,0 +1,9 @@
+{
+    "ROUGHNESS_MAP": 1,
+    "SPECULAR_MAP": 1,
+    "SKIN_BRDF": 0,
+    "TX:DiffuseMap": "RaySilver_d.png",
+    "TX:NormalMap": "RaySilver_n.png",
+    "TX:RoughnessMap": "RaySilver_r.png",
+    "TX:SpecularMap": "RaySilver_s.png"
+}

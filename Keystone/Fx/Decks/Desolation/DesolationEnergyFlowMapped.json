@@ -1,0 +1,11 @@
+{
+    "EXTRA_EFFECT": "DISTORT_WITH_AGE",
+    "COLOR_SPECIAL": "COLOR_MAPPING",
+    "PS:FlowScale": [
+        0.40000001,
+        1
+    ],
+    "PS:yValue": 0,
+    "TX:DiffuseMap": "/Keystone/Fx/Common/CircleGradient_d.png",
+    "TX:ColorMap": "DesolationColorMap_d.png"
+}

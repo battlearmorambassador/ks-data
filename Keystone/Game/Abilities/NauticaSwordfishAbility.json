@@ -1,0 +1,20 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/Swordfish",
+    "LocLongDesc": "/Keystone/Language/Abilities/Swordfish_Desc",
+    "AppendedPhraseFilter": "SwordfishAbility",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPSwordFishAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneSwordFishAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Nautica/Swordfish.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "BuffType": [
+        "/Keystone/CardSet/Nautica/Buff/Swordfish/SwordfishScriptBuff"
+    ],
+    "AddBuffsOnAnimEvent": 1,
+    "CastSound": {
+        "SoundResource": ""
+    }
+}

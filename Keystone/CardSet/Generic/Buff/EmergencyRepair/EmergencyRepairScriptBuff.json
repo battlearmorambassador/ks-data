@@ -1,0 +1,15 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_EMERGENCY_REPAIR",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_EMERGENCY_REPAIR",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Ray/RayPowerUps.png",
+    "Duration": 10,
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "Card": "/Keystone/CardSet/Ray/Card/BuffEmergencyRepair",
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/EmergencyRepair.lua",
+        "Function": "OnActivate",
+        "_hpPerSec": 75
+    }
+}

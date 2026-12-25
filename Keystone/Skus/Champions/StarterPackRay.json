@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Ray/Character/RayPulseTurret"
+    ],
+    "MarketName": "/Keystone/Language/Progression/RayStarterPack",
+    "MarketDescription": "/Keystone/Language/Progression/RayStarterPack_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterRay.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack",
+    "SubstituteProgressionItem": "/Keystone/Skus/CardPacks/MarketCardPackFive",
+    "UseConvertedCurrencies": 0,
+    "AutoConsume": 1
+}

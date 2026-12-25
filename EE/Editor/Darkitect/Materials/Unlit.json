@@ -1,0 +1,9 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "Shaders/UnlitAmbient.hlsl",
+    "PS:UnlitAtten": 1,
+    "TX:DiffuseMap": "/EE/Materials/Defaults/Textures/Default_d.png",
+    "CastShadow": 0,
+    "Emissive": 1
+}

@@ -1,0 +1,74 @@
+{
+    "DepthSortBias": 60,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        5,
+        8
+    ],
+    "Size": [
+        40,
+        45
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.5
+        },
+        {
+            "Value": 1.5
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "Aspect": [
+        0.5,
+        1.5
+    ],
+    "EmissionTime": [
+        3,
+        3
+    ],
+    "SpewCount": [
+        2,
+        2
+    ],
+    "Material": "/Keystone/Fx/Decks/Carythia/Ult/CaryBomberPortalPMatRing",
+    "ColorKeys": [
+        [
+            74,
+            123,
+            255,
+            255
+        ],
+        [
+            20,
+            49,
+            136,
+            255
+        ],
+        [
+            0,
+            3,
+            46,
+            0
+        ],
+        [
+            0,
+            4,
+            29,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        0.003,
+        0.0049999999
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        0.1,
+        0.1,
+        0
+    ]
+}

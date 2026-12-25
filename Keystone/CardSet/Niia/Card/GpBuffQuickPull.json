@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_QUICK_PULL",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_QUICK_PULL_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_QUICK_PULL_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaBuffCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Niia/Buff/QuickPull/QuickPullBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdAssistSupport"
+}

@@ -1,0 +1,7 @@
+{
+    "Label": "Reset All A&gents",
+    "KeyBindingLabel": "KEY_R",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

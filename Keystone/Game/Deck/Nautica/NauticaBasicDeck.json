@@ -1,0 +1,21 @@
+{
+    "Cards": [
+        "/Keystone/CardSet/Nautica/Card/NauticaBuffAbsorb",
+        "/Keystone/CardSet/Nautica/Card/NauticaPowerUpOceansBoon",
+        "/Keystone/CardSet/Nautica/Card/NauticaPowerUpDropInTheOcean",
+        "/Keystone/CardSet/Nautica/Card/NauticaTidesReturn",
+        "/Keystone/CardSet/Nautica/Card/NauticaPickUpTrident",
+        "/Keystone/CardSet/Nautica/Card/NauticaPowerUpWaterWorks",
+        "/Keystone/CardSet/Nautica/Card/NauticaBuffAbsorb",
+        "/Keystone/CardSet/Nautica/Card/NauticaPowerUpOceansBoon",
+        "/Keystone/CardSet/Nautica/Card/NauticaPowerUpDropInTheOcean",
+        "/Keystone/CardSet/Nautica/Card/NauticaTidesReturn",
+        "/Keystone/CardSet/Nautica/Card/NauticaPickUpTrident",
+        "/Keystone/CardSet/Nautica/Card/NauticaPowerUpWaterWorks"
+    ],
+    "DeckName": "/Keystone/Language/DeckInfo/DECK_NAUTICA_STATER_NAME",
+    "MarketDescription": "/Keystone/Language/DeckInfo/DECK_NAUTICA_STARTER_DESC",
+    "Character": "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+    "Locked": 1,
+    "DeckType": "DECK_PROGRESSION"
+}

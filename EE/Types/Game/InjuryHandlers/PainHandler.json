@@ -1,0 +1,10 @@
+{
+    "TimeBetweenInjuries": [
+        0.1,
+        0.1
+    ],
+    "ProcInjuryType": "PAIN",
+    "EvaluatorTypes": [
+        "PainEvaluator"
+    ]
+}

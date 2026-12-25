@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_PROTECTION",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_PROTECTION_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_PROTECTION_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "RareRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaBuffCardArt",
+    "DrawCostA": 20,
+    "Buff": "/Keystone/CardSet/Niia/Buff/SniperProtection/SniperProtectionBuff"
+}

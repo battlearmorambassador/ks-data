@@ -1,0 +1,27 @@
+{
+    "AttackTime": 3,
+    "DecayTime": 3,
+    "EarlyDecayTime": 1,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Sfx",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/UIGameplay",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/UIGameplayFPS",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/DialogBattleBarks",
+            "gainAdjust": -48
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/DialogBattleBarksLocal",
+            "gainAdjust": -48
+        }
+    ]
+}

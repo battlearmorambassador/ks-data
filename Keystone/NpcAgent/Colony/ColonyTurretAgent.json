@@ -1,0 +1,26 @@
+{
+    "AvatarTypes": {
+        "STANDARD": "/Keystone/CardSet/Ray/Avatar/ColonyTurretAvatar",
+        "EXIMUS": "",
+        "RARE": ""
+    },
+    "NewAdditionalInventory": [
+        {
+            "item": "/Keystone/CardSet/Ray/Weapon/RayTurret/ColonyTurret",
+            "forceEquip": 1,
+            "hand": "MAIN_HAND"
+        }
+    ],
+    "KeystoneTurretShootBehavior": {
+        "DelayForAim": 0,
+        "LookHorizRate": 0,
+        "LookVertRate": 0,
+        "LookTargetOffset": [
+            0,
+            -0.1,
+            0
+        ]
+    },
+    "ViewDistance": 50,
+    "ViewIdleDistance": 50
+}

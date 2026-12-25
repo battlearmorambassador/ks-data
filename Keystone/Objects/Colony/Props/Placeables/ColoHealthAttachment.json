@@ -1,0 +1,19 @@
+{
+    "Mesh": "ColoHealthAttachment.fbx",
+    "OverrideMaterial": [
+        ""
+    ],
+    "PhysicsBehavior": "",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        30,
+        0,
+        0
+    ],
+    "ReplicaPositionNoise": [
+        0,
+        0,
+        0,
+        0.1
+    ]
+}

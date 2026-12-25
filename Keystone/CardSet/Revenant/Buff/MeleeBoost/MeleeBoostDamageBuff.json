@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_MELEEBOOST",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_MELEEBOOST",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffBroadheadArrows",
+    "BaseAmountAdjustment": 10,
+    "ApplyToRanged": 0
+}

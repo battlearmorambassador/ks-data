@@ -1,0 +1,13 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "AlwaysInRange": 1,
+    "DisplayRange": [
+        0,
+        0
+    ],
+    "Icon": "/Keystone/Menus/Graphics/Icons/Generic/HauntIcon.png",
+    "IconScale": 2,
+    "IconBackerScale": 2,
+    "MarkerType": "MMMT_ENEMY",
+    "ShowDistance": 0
+}

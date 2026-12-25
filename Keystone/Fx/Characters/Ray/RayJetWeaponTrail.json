@@ -1,0 +1,23 @@
+{
+    "MaterialParams": [
+        {
+            "name": "LowColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0,
+                0,
+                0,
+                0
+            ]
+        }
+    ],
+    "UseParentVisibility": 0,
+    "Active": 1,
+    "EdgeTime": 0.44999999,
+    "Length": 0.25,
+    "Subdivision": 8,
+    "EaseInRate": 0,
+    "Material": "RayJetWeaponTrailMat",
+    "TextureScale": 0.1
+}

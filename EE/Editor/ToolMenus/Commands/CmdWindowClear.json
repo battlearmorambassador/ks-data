@@ -1,0 +1,9 @@
+{
+    "Label": "&Delete",
+    "KeyBinding": "CTRL+KEY_DELETE",
+    "KeyBindingLabel": "Ctrl+Del",
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewLocked",
+        "/EE/Editor/ToolMenus/Conditions/CndWindowIsReadOnly"
+    ]
+}

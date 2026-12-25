@@ -1,0 +1,132 @@
+{
+    "Elements": [
+        {
+            "bone": "GAME_C1_PELVIS1",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "boneB": "GAME_C1_SPINE3",
+            "offsetB": [
+                0,
+                0,
+                0
+            ],
+            "radius": 0.1,
+            "tag": "Torso"
+        },
+        {
+            "bone": "GAME_R1_LEG1",
+            "offset": [
+                0.1,
+                0,
+                0.025
+            ],
+            "boneB": "GAME_R1_LEG2",
+            "offsetB": [
+                0,
+                0,
+                0
+            ],
+            "radius": 0.059999999,
+            "tag": "RightLeg"
+        },
+        {
+            "bone": "GAME_L1_LEG1",
+            "offset": [
+                -0.1,
+                0,
+                -0.025
+            ],
+            "boneB": "GAME_L1_LEG2",
+            "offsetB": [
+                0,
+                0,
+                0
+            ],
+            "radius": 0.059999999,
+            "tag": "LeftLeg"
+        },
+        {
+            "bone": "GAME_L1_BUTT",
+            "offset": [
+                -0.059999999,
+                0.039999999,
+                0.016000001
+            ],
+            "boneB": "GAME_R1_BUTT",
+            "offsetB": [
+                0.059999999,
+                -0.039999999,
+                -0.016000001
+            ],
+            "radius": 0.1,
+            "tag": "Butt"
+        },
+        {
+            "bone": "GAME_L1_LEG1",
+            "offset": [
+                -0.1,
+                0,
+                0.025
+            ],
+            "boneB": "GAME_L1_LEG2",
+            "offsetB": [
+                0,
+                0,
+                0
+            ],
+            "radius": 0.1,
+            "tag": "LeftFrontOfLeg"
+        },
+        {
+            "bone": "GAME_R1_LEG1",
+            "offset": [
+                0.1,
+                0,
+                -0.025
+            ],
+            "boneB": "GAME_R1_LEG2",
+            "offsetB": [
+                0,
+                0,
+                0
+            ],
+            "radius": 0.1,
+            "tag": "RightFrontOfLeg"
+        },
+        {
+            "bone": "GAME_L1_LEG1",
+            "offset": [
+                -0.1,
+                -0.02,
+                0
+            ],
+            "boneB": "GAME_L1_LEG2",
+            "offsetB": [
+                0,
+                0,
+                0
+            ],
+            "radius": 0.059999999,
+            "tag": "LeftSideOfLeg"
+        },
+        {
+            "bone": "GAME_R1_LEG1",
+            "offset": [
+                0.1,
+                0.02,
+                0
+            ],
+            "boneB": "GAME_R1_LEG2",
+            "offsetB": [
+                0,
+                0,
+                0
+            ],
+            "radius": 0.059999999,
+            "tag": "RightSideOfLeg"
+        }
+    ]
+}

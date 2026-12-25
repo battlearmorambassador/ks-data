@@ -1,0 +1,17 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/Ghost",
+    "IsDeadType": 1,
+    "InputFilter": "/Keystone/Input/ObserverInputFilter",
+    "CameraControllerType": "KeystoneObserverCamera",
+    "RaycastProxy": {
+        "Type": "",
+        "Attach": 0,
+        "DestroyWithOwner": 0
+    },
+    "CollisionProxy": {
+        "Attach": 0
+    },
+    "ShowMiniMapMarker": 0,
+    "CutawayMaterialTransparent": "/EE/Materials/HiddenShadowing",
+    "CutawayMaterialHidden": "/EE/Materials/HiddenShadowi"
+}

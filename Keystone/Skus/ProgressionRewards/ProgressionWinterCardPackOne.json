@@ -1,0 +1,12 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Winter/Card/BuffBottomlessClip",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonMarksman",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonMarksman",
+        "/Keystone/CardSet/Winter/Card/CaryBuffDeathShots",
+        "/Keystone/CardSet/Winter/Card/CaryBuffDeathShots"
+    ],
+    "MarketName": "/Keystone/Language/Progression/WinterCardPackOne",
+    "MarketDescription": "/Keystone/Language/Progression/WinterCardPackOne_Desc",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterWinter.png"
+}

@@ -1,0 +1,51 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "InitialCount": [
+        2,
+        3
+    ],
+    "Material": "/Keystone/Fx/Explosions/ExplosionFlipFlames",
+    "AnimateTiles": 1,
+    "AnimatePower": [
+        1.5,
+        2
+    ],
+    "AnimateRate": 0.89999998,
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            189,
+            98,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.5
+    ],
+    "NozzleDev": 0.85256398,
+    "Speed": [
+        0.1,
+        0.1
+    ]
+}

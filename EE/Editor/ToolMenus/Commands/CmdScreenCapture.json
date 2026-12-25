@@ -1,0 +1,6 @@
+{
+    "Label": "Capture &Screenshot",
+    "KeyBinding": "KEY_F6",
+    "KeyBindingLabel": "F6",
+    "Sound": "/EE/Sounds/ScreenCapture"
+}

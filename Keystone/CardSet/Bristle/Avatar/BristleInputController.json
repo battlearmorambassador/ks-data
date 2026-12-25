@@ -1,0 +1,56 @@
+{
+    "DemuxInputs": [
+        {
+            "InputCode": "USE",
+            "TapInputCodes": [
+                "RELOAD",
+                "DROP_ITEM"
+            ],
+            "HoldInputCodes": [
+                "PICKUP"
+            ],
+            "RequiredHoldTime": 0.2,
+            "ExecuteTapOnDown": 1,
+            "ContextActionIgnoresReloadTapOnDown": 1,
+            "RunStopsInput": 0,
+            "NotifyHud": 0,
+            "RequireInputDirection": 0
+        },
+        {
+            "InputCode": "MELEE",
+            "TapInputCodes": [
+                "MELEE_SWING"
+            ],
+            "HoldInputCodes": [
+                "MELEE_PARRY"
+            ],
+            "RequiredHoldTime": 1,
+            "ExecuteTapOnDown": 1,
+            "ContextActionIgnoresReloadTapOnDown": 0,
+            "RunStopsInput": 0,
+            "NotifyHud": 0,
+            "RequireInputDirection": 0
+        },
+        {
+            "InputCode": "NEXT_INV",
+            "TapInputCodes": [
+                "TOGGLE_SECONDARY_FIRE"
+            ],
+            "HoldInputCodes": [
+                "NEXT_INV_ALT"
+            ],
+            "RequiredHoldTime": 0.40000001,
+            "ExecuteTapOnDown": 0,
+            "ContextActionIgnoresReloadTapOnDown": 0,
+            "RunStopsInput": 0,
+            "NotifyHud": 0,
+            "RequireInputDirection": 0
+        }
+    ],
+    "InputMapping": [
+        {
+            "FromCode": "MELEE",
+            "ToCode": "PRE_ATTACK"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "ReplicationOverride": "RO_NEVER",
+    "Dimensions": [
+        1,
+        1,
+        5
+    ],
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/SwordfishTrigger.lua",
+        "Function": "Initialize"
+    },
+    "DestroyParentOnDeath": 1,
+    "RemoveBuffOnExit": 0
+}

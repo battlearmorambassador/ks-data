@@ -1,0 +1,8 @@
+{
+    "Mesh": "/Keystone/Menus/Graphics/Background/NodeSpaceSquare.fbx",
+    "MeshScale": 0.07,
+    "OverrideMaterial": [
+        "/Keystone/Menus/Graphics/Icons/NodeCategories/Choice",
+        "/Keystone/Menus/Graphics/Background/NodeSpaceExteriorOrange"
+    ]
+}

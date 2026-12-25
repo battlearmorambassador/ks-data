@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_BATTLE_SCARRED",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_BATTLE_SCARRED",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantBuffs.png",
+    "BuffElements": [
+        "BattleScarredHealthBuff"
+    ],
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Revenant/Card/DesoBuffBattleScarred"
+}

@@ -1,0 +1,11 @@
+{
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Nautica/NauticaSeaStarVoicebox",
+    "Abilities": [
+        "/Keystone/Game/Abilities/NauticaSeaStarAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/NauticaSprintMobilityAbility"
+    ],
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnInCharacterSelect"
+}

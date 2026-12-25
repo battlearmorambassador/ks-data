@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/PICKUP_CRYO_GUN",
+    "Description": "/Keystone/Language/CardsCarythia/PICKUP_CRYO_GUN_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/PICKUP_CRYO_GUN_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/CryoGunCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Winter/Buff/Items/CaryGiveItemBuffCryoGun"
+}

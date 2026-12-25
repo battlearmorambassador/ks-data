@@ -1,0 +1,12 @@
+{
+    "MarketName": "/Keystone/Language/Market/MarketDoublePreviousGameXP",
+    "MarketDescription": "/Keystone/Language/Market/MarketDoublePreviousGameXP_Desc",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/NodeProgression/NodeProgressionSingleSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/GreatPlains/Props/Vegetation/GrPlGrassCardSingleAlt.fbx",
+    "MultipleOfLastGameXPToAdd": 1,
+    "GameCredits": 100,
+    "ShouldDisplayItems": 0,
+    "AutoConsume": 1
+}

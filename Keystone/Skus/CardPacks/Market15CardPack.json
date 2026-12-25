@@ -1,0 +1,26 @@
+{
+    "GuaranteedItems": [
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive",
+        "MarketCardPackFive"
+    ],
+    "MarketName": "/Keystone/Language/Market/Market15CardPack",
+    "MarketDescription": "/Keystone/Language/Market/Market15CardPack_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/CardPacks",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/CardPacks/PackFifteenSmall.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/CardPacks/KeystoneCardPackDeco",
+    "GameCredits": 3375
+}

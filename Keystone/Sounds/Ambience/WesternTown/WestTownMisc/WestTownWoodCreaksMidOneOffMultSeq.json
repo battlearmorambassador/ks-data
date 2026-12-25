@@ -1,0 +1,46 @@
+{
+    "Channels": [
+        {
+            "LoopCount": 0,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "WestTownWoodCreaksMidLongOneOff",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        2,
+                        15
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        },
+        {
+            "LoopCount": 0,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "WestTownWoodCreaksMidOneOff",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        2,
+                        15
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        }
+    ]
+}

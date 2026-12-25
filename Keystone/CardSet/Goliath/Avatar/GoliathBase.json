@@ -1,0 +1,49 @@
+{
+    "ShadowLightmaps": 1,
+    "Mesh": "/Keystone/Characters/Female/Wraith01/WraithFemaleHead_skel.fbx",
+    "MeshScale": 0.64999998,
+    "AnimateMaster": 1,
+    "UseParentAnimState": 1,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0.69999999,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Objects/Temporary/TempGoliathBody",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "AnimControllerType": "/Keystone/AnimTree/GoliathAnimTreeController",
+    "InventoryControllerType": "GoliathInventoryController",
+    "UseLegacyCameraCorrection": 1,
+    "MaxShield": 100,
+    "MaxArmor": 100,
+    "MaxParry": 100,
+    "Abilities": [
+        "/Keystone/Game/Abilities/SpiritDashAbility"
+    ],
+    "AvatarName": "GoliathBase Bot",
+    "PrimaryPlacementType": "TRAP"
+}

@@ -1,0 +1,65 @@
+{
+    "DisplayName": "/Keystone/Language/Menus/GameMode_NodeMode",
+    "MenuTitleName": "/Keystone/Language/Menus/GameMode_NodeMode",
+    "SpawnPolicy": "KeystoneTDMSpawnPolicy",
+    "RoundOverDelay": 20,
+    "RoundDuration": 900,
+    "SuddenDeathEnabled": 1,
+    "ScoreLimit": 225,
+    "MaxCapturePoints": 0,
+    "TimeRemainingEvents": [
+        {
+            "timeRemaining": 300,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "FiveMin",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "",
+            "siphonSpeedMultiplier": 2
+        },
+        {
+            "timeRemaining": 60,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "OneMin",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "One Minute Remaining!",
+            "siphonSpeedMultiplier": 2
+        },
+        {
+            "timeRemaining": 30,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "ThirtySec",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "Thirty Seconds Remaining!",
+            "siphonSpeedMultiplier": 2
+        },
+        {
+            "timeRemaining": 15,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "FifteenSec",
+            "winningFilter": "FifteenSec_Winning",
+            "losingFilter": "FifteenSec_Losing",
+            "message": "Time Is Running Out!",
+            "siphonSpeedMultiplier": 2
+        },
+        {
+            "timeRemaining": 0,
+            "announcerPhrase": "INVALID_PHRASE",
+            "filter": "",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "Sudden Death!",
+            "siphonSpeedMultiplier": 4
+        }
+    ],
+    "KeystoneNodeMode": 1,
+    "OpenHands": 1,
+    "ModCountForVulnerability": 0,
+    "TeamScoreMultiplierMedals": 0,
+    "TeamScoreMultiplierObjectiveDamage": 1,
+    "AllowObjectiveMovement": 1,
+    "KeystoneGameType": "NODE_MODE",
+    "Description": "/Keystone/Language/Menus/GameMode_NodeModeDescription"
+}

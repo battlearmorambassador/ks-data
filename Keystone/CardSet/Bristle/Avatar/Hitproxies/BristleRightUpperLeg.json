@@ -1,0 +1,12 @@
+{
+    "Height": 0.5,
+    "Radius": 0.40000001,
+    "DebugColor": [
+        255,
+        251,
+        2,
+        96
+    ],
+    "PhysicsMaterial": "/EE/Types/Physics/Materials/Wood",
+    "Part": "LEG_RIGHT"
+}

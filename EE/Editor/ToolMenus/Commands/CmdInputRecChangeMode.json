@@ -1,0 +1,8 @@
+{
+    "IsValidForRecording": 0,
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndInputRecorderEnabled",
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Mode": "STOP"
+}

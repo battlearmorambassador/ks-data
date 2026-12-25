@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/PICKUP_HEATER",
+    "Description": "/Keystone/Language/CardsCarythia/PICKUP_HEATER_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/PICKUP_HEATER_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/HeaterCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Winter/Buff/Items/CaryGiveItemBuffHeater"
+}

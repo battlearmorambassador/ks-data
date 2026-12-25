@@ -1,0 +1,11 @@
+{
+    "Blend": "BLEND_MULTIPLY",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/EE/Shaders/Particles/EnviroMapped.hlsl",
+    "PS:EnviroAtten": 5,
+    "PS:EnviroBias": 0,
+    "TX:DiffuseMap": "CutInHalfBlood_d.png",
+    "TX:NormalMap": "CutInHalfBlood_n.png",
+    "TX:EnvironmentMap": "/EE/Materials/Particles/Sparkle_cube0.png",
+    "CastShadow": 0
+}

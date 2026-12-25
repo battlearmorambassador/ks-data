@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_BETTER_BAG",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_BETTER_BAG_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/BUFF_BETTER_BAG_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "Rarity": "RareRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantBuffsCardArt",
+    "DrawCostA": 40,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/BetterBag/BetterBagBuff"
+}

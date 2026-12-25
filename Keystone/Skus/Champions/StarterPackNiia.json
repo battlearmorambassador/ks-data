@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap"
+    ],
+    "MarketName": "/Keystone/Language/Progression/NewAccountNodeOne",
+    "MarketDescription": "/Keystone/Language/Progression/NewAccountNodeOne_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterNiia.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack",
+    "SubstituteProgressionItem": "/Keystone/Skus/CardPacks/MarketCardPackFive",
+    "UseConvertedCurrencies": 0,
+    "AutoConsume": 1
+}

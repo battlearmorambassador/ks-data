@@ -1,0 +1,87 @@
+{
+    "DeadParentInheritanceRule": "COPY",
+    "AttachmentDeformerType": "CULL",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                1,
+                0
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Wraith/WindSpiritTrap/WindSpiritTrapRangeIndicatorDecal",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "IgnoreParentScale": 1,
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/NiiaEffects.lua",
+        "Function": "OffsetWindTrapTrigger",
+        "_Timelength": 1,
+        "_Delay": 0,
+        "_StartValue": 0,
+        "_EndValue": 1,
+        "_AttachmentScaleMultiplier": 1,
+        "_SpewCountBase": 1,
+        "_SetRadius": 1,
+        "_SetScale": 0,
+        "_SetColor": 1,
+        "_HideIfEnemy": 0,
+        "_HideTotemEffectsForAllies": 0,
+        "_IsTrueAttachment": 1,
+        "_trapTrigger": "WindSpiritTrapTrigger",
+        "_trapOffset": 0.25,
+        "_trapBone": "GAME_C1_ROOT",
+        "_DecalFadeTime": 0.60000002,
+        "_TrapDuration": 5,
+        "_attachUs": [],
+        "_HideTotemEffectsForAlliesAttachment": "",
+        "_DoSelfEmissiveTint": 1,
+        "_DoScaleLerp": 1,
+        "_totemMaxScale": 5
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "ReplicateCreator": 1,
+    "Enabled": 0,
+    "IsCenterBaseOriented": 1,
+    "Dimensions": [
+        0.5,
+        1,
+        3
+    ],
+    "ReplicateDimensions": 1,
+    "RearmDelay": 0.5,
+    "RequiresEnabledParent": 1,
+    "HostileBuff": "/Keystone/CardSet/Niia/Buff/WindSpiritTrap/WindSpiritTrapVictimBuff",
+    "TriggerEffectType": "/Keystone/Fx/Abilities/Wraith/WindSpiritTrap/WindSpiritTrapExBaseDeco",
+    "ArmingDelay": 1.5,
+    "DestroyDelay": 0.5,
+    "TriggerUsesOnlyApplyToPlayers": 1,
+    "DestroyParentOnDeath": 1,
+    "RemoveBuffOnExit": 0,
+    "PushAcceleration": 0,
+    "PushDeceleration": 0,
+    "PushMaxVelocity": 0,
+    "PushVelocityMultiplier": 0
+}

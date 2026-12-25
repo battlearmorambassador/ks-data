@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/CardPacks/CreepyMonsterCardPack",
+        "/Keystone/Skus/CardPacks/SuperScienceCardPack",
+        "/Keystone/Skus/CardPacks/ThrillingWesternCardPack"
+    ],
+    "GuaranteedItemChoice": 2,
+    "MarketName": "/Keystone/Language/Progression/ProgressionCollectionTheme2Choice",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionCollectionTheme2Choice_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CardPack_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

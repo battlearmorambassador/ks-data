@@ -1,0 +1,314 @@
+{
+    "AnimTree": "Carythian3PAnimTree.animtree",
+    "Actions": [
+        {
+            "Action": "RELOAD",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_RELOAD",
+                    "Value": "RELOAD"
+                }
+            ],
+            "Query": [
+                {
+                    "Variable": "IV_RELOAD",
+                    "Value": "RELOAD"
+                }
+            ]
+        },
+        {
+            "Action": "RELOAD_EMPTY",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_RELOAD",
+                    "Value": "RELOAD_EMPTY"
+                }
+            ],
+            "Query": [
+                {
+                    "Variable": "IV_RELOAD",
+                    "Value": "RELOAD_EMPTY"
+                }
+            ]
+        },
+        {
+            "Action": "RELOAD_START",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_RELOAD",
+                    "Value": "RELOAD_START"
+                }
+            ],
+            "Query": [
+                {
+                    "Variable": "IV_RELOAD",
+                    "Value": "RELOAD_START"
+                }
+            ]
+        },
+        {
+            "Action": "FIRE",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_FIRE",
+                    "Value": 1
+                }
+            ],
+            "Query": [
+                {
+                    "Variable": "IV_FIRE",
+                    "Value": 1
+                }
+            ]
+        },
+        {
+            "Action": "FIRE_ALTERNATE",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_FIRE",
+                    "Value": 2
+                }
+            ],
+            "Query": []
+        },
+        {
+            "Action": "THROW_GRENADE",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_GRENADE",
+                    "Value": 1
+                }
+            ],
+            "Query": [
+                {
+                    "Variable": "IV_GRENADE",
+                    "Value": 1
+                }
+            ]
+        },
+        {
+            "Action": "Jump",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_ACTION",
+                    "Value": 3
+                }
+            ],
+            "Query": [
+                {
+                    "Variable": "IV_ACTION",
+                    "Value": 3
+                }
+            ]
+        },
+        {
+            "Action": "FreeFall",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_ACTION",
+                    "Value": 4
+                }
+            ],
+            "Query": [
+                {
+                    "Variable": "IV_ACTION",
+                    "Value": 4
+                }
+            ]
+        },
+        {
+            "Action": "Land",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_ACTION",
+                    "Value": 0
+                }
+            ],
+            "Query": []
+        },
+        {
+            "Action": "IDLE",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_ACTION",
+                    "Value": 0
+                }
+            ],
+            "Query": []
+        },
+        {
+            "Action": "DoubleJump",
+            "SetToBegin": [
+                {
+                    "Variable": "IV_ACTION",
+                    "Value": 5
+                }
+            ],
+            "Query": [
+                {
+                    "Variable": "IV_ACTION",
+                    "Value": 5
+                }
+            ]
+        }
+    ],
+    "InitialVariableValues": [
+        {
+            "Variable": "IV_PLAY_SUBTREE",
+            "Value": 12
+        }
+    ],
+    "SoundEvents": [
+        {
+            "EventName": "SFXChampionBodyfall",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionBodyfall",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionJumpFoley",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/Movement/GrPlJump",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXCarythRedVoraEngage",
+            "Sound": "/Keystone/Sounds/Powers/Carythian/CarythKryosRedVoraEngage",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_REMOTE_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXCarythWrathOfGodCast",
+            "Sound": "/Keystone/Sounds/Powers/Carythian/CarythWrathOfGodCastLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXCarythWrathOfGodCastBeam",
+            "Sound": "/Keystone/Sounds/Powers/Carythian/CarythWrathOfGodCastBeamLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXCarythWrathOfGodCast",
+            "Sound": "/Keystone/Sounds/Powers/Carythian/CarythWrathOfGodCast",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_REMOTE_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXCarythWrathOfGodCastBeam",
+            "Sound": "/Keystone/Sounds/Powers/Carythian/CarythWrathOfGodCastBeam",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_REMOTE_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionSelectLand",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/Landings/Dirt/CaryLandDirt",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionSelectLandFoley",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyJumpLanding",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        }
+    ],
+    "VoiceBoxEvents": [
+        {
+            "EventName": "ChampionUltimateBark",
+            "Phrase": "ON_CAST_ABILITY",
+            "Filter": "UltimateAbility"
+        }
+    ],
+    "SurfaceSensitiveEffects": [
+        {
+            "AnimEventSymbols": [
+                "StepL"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Footsteps/CaryFootstepWalk",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Footsteps/CaryFootstepCrouch"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "StepR"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Footsteps/CaryFootstepWalk",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Footsteps/CaryFootstepCrouch"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 1,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "LandSoft"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Landings/CaryFootstepLand",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        },
+        {
+            "AnimEventSymbols": [
+                "LandHeavy"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Landings/CaryFootstepLand",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        }
+    ],
+    "SurfaceEffectOverride": [
+        "/Keystone/Sounds/Characters/Carythian/Foley/Footsteps/CaryStepEnemyStepContainer"
+    ],
+    "CinematicID": "KirkDropSuit"
+}

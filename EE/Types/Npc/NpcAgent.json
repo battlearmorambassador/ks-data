@@ -1,0 +1,124 @@
+{
+    "UseTeamTargeter": 0,
+    "AggroController:Type": "AggroControllerImpl",
+    "AggroController:UseDynamicDifficulty": 1,
+    "AggroController:ForceAgentAggro": 0,
+    "AggroController:ForcedAgentAggroRange": [
+        0,
+        1
+    ],
+    "AggroController:Entries": [
+        "AggroEntryVisible"
+    ],
+    "AggroController:AggroEntryVisible": {
+        "Enabled": 1,
+        "Range": [
+            0.0099999998,
+            1
+        ],
+        "IncreaseTimeLength": 5,
+        "DecayTimeLength": 1
+    },
+    "CustomRunToCoverBehavior": "RunToAttackCoverBehavior",
+    "CustomUseContextActionBehavior": "ScriptedUseContextActionBehavior",
+    "LocomotionController:Type": "LocomotionControllerImpl",
+    "LocomotionController:OverrideSweepRadius": -1,
+    "LocomotionController:MoveFailureTime": 0.40000001,
+    "LocomotionController:MoveFailureThreshold": 0.89999998,
+    "LocomotionController:LockedInPlaceTimeout": 5,
+    "LocomotionController:RepathMaxTriesReport": 10,
+    "LocomotionController:RunStopDist": 0.5,
+    "LocomotionController:WalkStopDist": 0.30000001,
+    "LocomotionController:MinimumMoveDistance": 0.1,
+    "LocomotionController:ForceLookTarget": 0,
+    "LocomotionController:InitialAngleDiffForTurn": 0,
+    "LocomotionController:MinWalkWhenTurningAngle": 360,
+    "LocomotionController:RunMaxAngle": 50,
+    "LocomotionController:MinimumRunDistance": 2,
+    "LocomotionController:ShortDistanceSpeedMultiplier": 1.5,
+    "LocomotionController:MaximumHeightDifferenceForAlternateCover": 0,
+    "LocomotionController:MaximumAngleForAlternateCover": 0,
+    "LocomotionController:UseEndPoseForCoverWarp": 0,
+    "LocomotionController:FlyerPerlinNoise": 0,
+    "LocomotionController:NoiseAmplitudeRot": 0,
+    "LocomotionController:NoiseAmplitudePitch": 0,
+    "LocomotionController:NoiseAmplitudeVel": 0,
+    "LocomotionController:NoiseFrequency": 0.5,
+    "LocomotionController:TransitionDistance": 2,
+    "LocomotionController:CoverWalkTransitionDistance": 0.5,
+    "LocomotionController:AlternateCoverPoseTransitionDistance": 0,
+    "LocomotionController:CanUseBendTransition": 0,
+    "LocomotionController:TraceOffset": [
+        0,
+        0.5,
+        0
+    ],
+    "LocomotionController:TraceScoreCurve": {
+        "m": -1,
+        "k": 2,
+        "b": 1,
+        "c": 0.99000001,
+        "logistic": 0
+    },
+    "LocomotionController:TraceFwdBias": 2,
+    "LocomotionController:WaterRestriction": "WS_OUT_WATER",
+    "LocomotionController:StripContextActionsIfFlyer": 1,
+    "LocomotionController:OffPathTolerance": 0.5,
+    "LocomotionController:HoverHeightCorrection": 1,
+    "LocomotionController:DesiredHeightTolerance": 0.25,
+    "LocomotionController:HeightRecoverFactor": 3,
+    "LocomotionController:HeightRecoverSpeed": 3,
+    "LocomotionController:TryRecoverToNav": 0,
+    "LocomotionController:LimitToNav": 0,
+    "LocomotionController:DoUpdate": 1,
+    "ShootingController:Type": "ShootingControllerImpl",
+    "ShootingController:DefaultFiringPrefs": {
+        "setAimTarget": 1,
+        "setAimSource": 1,
+        "ignoreNonVisible": 0,
+        "shootAtCover": 1,
+        "controlReload": 1,
+        "allowFireWhileBlocking": 0,
+        "reloadThreshold": 0,
+        "controlAim": 0,
+        "continuousAim": 0,
+        "minimumAimMask": 0.89999998,
+        "ShootOnStaggerProbability": 0.1,
+        "StaggerTimeOut": 1,
+        "minAngleToTurn": 0,
+        "onlyFireWithinRangeMultiplier": 0,
+        "aimAtPart": "TORSO",
+        "firingPreferences": {
+            "firingType": "FT_NORMAL",
+            "burstTime": [
+                0,
+                0
+            ],
+            "burstPauseTime": [
+                0,
+                0
+            ],
+            "chargeTime": [
+                0,
+                0
+            ],
+            "fireRate": [
+                0,
+                0
+            ]
+        }
+    },
+    "ShootingController:AcceptableLOFDist": 1,
+    "ShootingController:ColinearityMinDistFromTarget": 3,
+    "AccuracyModsType": "NpcAccuracyMods",
+    "ViewDistance": 150,
+    "ReactionControllerType": "ReactionControllerImpl",
+    "VoiceboxMasterUsageRange": [
+        5,
+        20
+    ],
+    "NpcTargeterType": "GenericNpcTargeter",
+    "CoverEvaluatorType": "GenericCoverEvaluator",
+    "TargetEvaluatorType": "UtilityTargetEvaluator",
+    "LogicControllerType": "NpcLogicController"
+}

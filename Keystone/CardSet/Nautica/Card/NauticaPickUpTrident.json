@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/PICKUP_TRIDENT",
+    "Description": "/Keystone/Language/CardsNautica/PICKUP_TRIDENT_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/PICKUP_TRIDENT_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaTridentCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/Item/NauticaGiveItemBuffTrident",
+    "CooldownEventsRequired": 0
+}

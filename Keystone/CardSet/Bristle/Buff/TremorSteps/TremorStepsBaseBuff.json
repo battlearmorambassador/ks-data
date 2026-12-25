@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_TREMOR_STEPS",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_TREMOR_STEPS",
+    "AppliedDescription": "SLOWED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/SpeedReduction.png",
+    "BuffElements": [
+        "TremorStepsShakeBuff",
+        "TremorStepsSpeedDebuff"
+    ],
+    "HostileBuff": 1,
+    "ExtendsBuffTypes": [
+        ""
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "DeadParentInheritanceRule": "NONE",
+    "LiveParentInheritanceRule": "NONE",
+    "PhysicsBehavior": "/EE/Types/Physics/HitProxyPhysicsNoForceReplicationBehaviour",
+    "RespondToDamageImpulse": 1
+}

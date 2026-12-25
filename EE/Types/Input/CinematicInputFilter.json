@@ -1,0 +1,13 @@
+{
+    "MOVE_X": 1,
+    "MOVE_Y": 1,
+    "MOVE_Z": 1,
+    "LOOK_X": 1,
+    "LOOK_Y": 1,
+    "ATTACK": 1,
+    "PRE_ATTACK": 1,
+    "UBER_ATTACK": 1,
+    "MENU_CANCEL": 1,
+    "JUST_X": 1,
+    "JUST_CIRCLE": 1
+}

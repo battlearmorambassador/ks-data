@@ -1,0 +1,10 @@
+{
+    "Mesh": "/Keystone/Objects/Colony/Props/Placeables/ColoSiphonCan_skel.fbx",
+    "MeshScale": 0.75,
+    "PhysicsBehavior": "",
+    "CollisionVolume": [
+        0.25,
+        0.25,
+        0.25
+    ]
+}

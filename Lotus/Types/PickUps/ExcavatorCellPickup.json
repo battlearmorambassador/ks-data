@@ -1,0 +1,7 @@
+{
+    "Mesh": "/Lotus/Objects/Guild/Props/CrpPowerCell.fbx",
+    "AutoSimChildren": [],
+    "ServerChildren": [],
+    "AutoKill": 1,
+    "EmptyPickUpAmmoDestroyTime": 15
+}

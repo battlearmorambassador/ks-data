@@ -1,0 +1,175 @@
+{
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/NonBreakingGlass",
+    "Shader0": "/EE/Shaders/IceFill.hlsl",
+    "Shader1": "/EE/Shaders/Ice.hlsl",
+    "Shader3": "/EE/Shaders/Lighting/ShadowMap.hlsl",
+    "Shader4": "/EE/Shaders/Lighting/ShadowProject.hlsl",
+    "Shader5": "/EE/Shaders/Lighting/OmniShadow.hlsl",
+    "Shader6": "/EE/Shaders/Lighting/ShadowLightMap.hlsl",
+    "Shader7": "/EE/Shaders/Lighting/OmniShadowLightMap.hlsl",
+    "Shader8": "/EE/Shaders/Lighting/ProjectOnly.hlsl",
+    "Shader9": "/EE/Shaders/PostFX/EdgeHighlightNormal.hlsl",
+    "Shader10": "/EE/Shaders/Depth.hlsl",
+    "Shader11": "/EE/Shaders/PostFX/LocalReflection.hlsl",
+    "Shader12": "/EE/Shaders/Lighting/MotionBlur.hlsl",
+    "CUBE_MAPPING": "ZONE_MAP",
+    "BLENDING": "NONE",
+    "EXTRA_MAP": "NONE",
+    "DX11_TESSELLATION_TYPE": "SMOOTH_TESSELLATION_EXPENSIVE",
+    "FX": "NONE",
+    "LAYERS": "NONE",
+    "NORMALS": "NORMAL_MAP",
+    "HEIGHT_MELT": 0,
+    "WORLD_POS_FADE": 0,
+    "DISPLACEMENT_MAP": 0,
+    "TINT_CUBE_MAP": 0,
+    "DETAIL_MAP": 1,
+    "PLAYER_COLOR": 0,
+    "AMBIENT_SPEC": 0,
+    "SPECULARMAP_IS_METALMAP": 0,
+    "ENERGY_CONSERVING_SPECULAR": 0,
+    "DX11_TESSELLATION_DISPLACEMENT": 0,
+    "SKIN_BRDF": 0,
+    "GRASS": 0,
+    "USE_DEFORMERS": 0,
+    "DX11_TESSELLATION_FROM_PACK_MAP": 0,
+    "X2": 0,
+    "X3": 0,
+    "UV_TILE": 0,
+    "PACK_MAP": 0,
+    "OPACITY": 0,
+    "INSTANCED": 0,
+    "SHEER_FROM_WIND": 0,
+    "PAN": 0,
+    "LOCAL_REFLECTION": 0,
+    "LOCAL_REFLECTION_USE_SPECULAR": 0,
+    "LOCAL_REFLECTION_USE_PACKMAP": 0,
+    "LOCAL_REFLECTION_WATER": 0,
+    "LOCAL_REFLECTION_USE_NORMAL_MAP": 0,
+    "LOCAL_REFLECTION_BLENDED_PBR": 0,
+    "SOFT_CLIP": 0,
+    "HEIGHT_MAP_BLENDING": 0,
+    "VS:UVOffsets": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "VS:TessellationSmoothingFactor": 1,
+    "VS:DissolveDistances": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "VS:DistanceFeathering": [
+        1,
+        1,
+        1,
+        2
+    ],
+    "VS:Pan": [
+        0,
+        0,
+        0
+    ],
+    "PS:DiffuseColor": [
+        0.12,
+        0.0016,
+        0.0016,
+        1
+    ],
+    "PS:SpecularColor": [
+        0,
+        0,
+        0,
+        1
+    ],
+    "PS:Roughness": 1,
+    "PS:AmbientTintColor": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:CoreParams": [
+        0,
+        0.5,
+        2
+    ],
+    "PS:CoreParallaxDepth": 0.40000001,
+    "PS:CorePans": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:CoreTwoDistort": 0,
+    "PS:CoreTintColor": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:CoreGlowColor": [
+        0.38,
+        0,
+        0,
+        0
+    ],
+    "PS:PackOneTintColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:PackTwoTintColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:TuneCurvature": 0.75,
+    "PS:UvScale": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:DetailMapParams": [
+        5,
+        5,
+        1,
+        1
+    ],
+    "PS:DetailMapDiffuse": 0,
+    "PS:DetailMapNormalRange": 300,
+    "PS:DetailMapDiffuseRange": 100,
+    "PS:DetailMapRoughness": 0,
+    "PS:DetailMapStrength": 1,
+    "PS:LightingAtten": 0,
+    "PS:Curvature": 1,
+    "PS:Sheen": 0.34999999,
+    "PS:SheepWrap": 0.34999999,
+    "PS:Diffusion": 0,
+    "PS:LocalReflectionParams": [
+        0.80000001,
+        1.89,
+        1.5,
+        1.5
+    ],
+    "PS:LocalReflectionNoiseFrequency": 5,
+    "PS:LocalReflectionNoiseSpread": 0.00136719,
+    "PS:LocalReflectionBlendControl": [
+        1,
+        1
+    ],
+    "PS:MotionBlurScale": 1,
+    "TX:PackMap": "GamePieceCrystalGemPack",
+    "TX:NormalMap": "/Keystone/Materials/NormalsFlatBlank_n.png",
+    "TX:CoreMap": "GamePieceCrystalGemCoreMap_d.png",
+    "TX:CoreTwoMap": "GamePieceCrystalGemCoreMapTwo_d.png",
+    "TX:IceRamp": "",
+    "TX:DetailAlt": "GamePieceDetail_n.png",
+    "DepthWrite": 1
+}

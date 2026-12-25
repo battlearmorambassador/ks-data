@@ -1,0 +1,8 @@
+{
+    "PositionalReverbAtten": 0.80000001,
+    "PositionalReverbSpill": 0,
+    "FrontLeftAngle": 90,
+    "FrontRightAngle": -90,
+    "FrontLeftEnabled": 1,
+    "DestinationChannelCount": 1
+}

@@ -1,0 +1,13 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "ReplicationOverride": "RO_NEVER",
+    "Dimensions": [
+        500,
+        500,
+        500
+    ],
+    "PostProcess": {
+        "colorCorrection": "/EE/Materials/PostFX/Sepia_v.png",
+        "colorCorrectionConverge": 5
+    }
+}

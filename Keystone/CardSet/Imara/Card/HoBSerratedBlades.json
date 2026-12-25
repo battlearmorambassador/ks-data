@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsHouseOfBlades/BUFF_SERRATED_BLADES",
+    "Description": "/Keystone/Language/CardsHouseOfBlades/BUFF_SERRATED_BLADES_DESC",
+    "Blurb": "/Keystone/Language/CardsHouseOfBlades/BUFF_SERRATED_BLADES_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Imara/Imara",
+    "Rarity": "RareRarity",
+    "CardType": "Buff",
+    "Buff": "/Keystone/CardSet/Imara/Buff/SerratedBlades/SerratedBladesBuff"
+}

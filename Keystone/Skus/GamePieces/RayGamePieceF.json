@@ -1,0 +1,15 @@
+{
+    "MarketName": "/Keystone/Language/Market/RayRuby",
+    "MarketDescription": "/Keystone/Language/Market/RayRuby_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceRayRuby.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/RayRubySmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceRayGold",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+    "RequisiteGamePieceLevel": 5,
+    "GameCredits": 800,
+    "AutoConsume": 1
+}

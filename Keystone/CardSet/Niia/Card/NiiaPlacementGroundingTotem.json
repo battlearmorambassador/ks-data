@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/PICKUP_GROUNDING_TOTEM",
+    "Description": "/Keystone/Language/CardsGreatPlains/PICKUP_GROUNDING_TOTEM_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/PICKUP_GROUNDING_TOTEM_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "RareRarity",
+    "CardType": "Placeable",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/GroundingTotemCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Niia/Item/GiveItemBuffGroundingTotem",
+    "CooldownEventsRequired": 0
+}

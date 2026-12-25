@@ -1,0 +1,14 @@
+{
+    "Shape": "SPHERE",
+    "Length": 0.80000001,
+    "Width": 0.60000002,
+    "Height": 0.40000001,
+    "Radius": 0.2,
+    "DebugColor": [
+        255,
+        0,
+        0,
+        96
+    ],
+    "CanBeAutoTargeted": 1
+}

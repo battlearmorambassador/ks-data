@@ -1,0 +1,8 @@
+{
+    "Label": "&Messages",
+    "KeyBinding": "KEY_0",
+    "KeyBindingLabel": 0,
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

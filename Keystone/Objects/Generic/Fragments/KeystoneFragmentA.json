@@ -1,0 +1,13 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "Mesh": "KeystoneFragmentOffset.fbx",
+    "IgnoreParentRotation": 1,
+    "IgnoreParentScale": 1,
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        12,
+        0,
+        0
+    ]
+}

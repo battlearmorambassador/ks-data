@@ -1,0 +1,16 @@
+{
+    "Material": "BloodProjectorMaterialB",
+    "Width": 0.2,
+    "Height": 0.2,
+    "WidthScale": [
+        0.5,
+        1
+    ],
+    "HeightScale": [
+        0.5,
+        1
+    ],
+    "RandomSpin": 1,
+    "NearPlane": -0.050000001,
+    "FarPlane": 0.2
+}

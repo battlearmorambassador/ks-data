@@ -1,0 +1,9 @@
+{
+    "NavSeedTypes": [
+        "/EE/Types/Engine/PlayerSpawn",
+        "/Keystone/Game/KeystoneSpawn",
+        "/Keystone/Game/KeystoneProtectedSpawn",
+        "/EE/Types/Npc/NpcSpawnPoint",
+        "RecastNavHint"
+    ]
+}

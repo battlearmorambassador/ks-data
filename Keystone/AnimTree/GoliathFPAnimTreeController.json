@@ -1,0 +1,37 @@
+{
+    "AnimTree": "GoliathFPAnimTree.animtree",
+    "SoundEvents": [
+        {
+            "EventName": "SFXChampionBodyfall",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionBodyfall",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionClamberFoley",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionMantleFoley",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionJumpFoley",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/Movement/GrPlJump",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "ChampionSiphonCast",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionSiphonCastLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        }
+    ]
+}

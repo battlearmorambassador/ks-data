@@ -1,0 +1,65 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.60000002,
+        1
+    ],
+    "Size": [
+        20,
+        20
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.5
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "Aspect": [
+        0.30000001,
+        3
+    ],
+    "GrowthRate": [
+        0.2,
+        0.5
+    ],
+    "InitialCount": [
+        3,
+        3
+    ],
+    "Shape": "SH_SPIN_SPRITE",
+    "Material": "WrathOfGodPortalShinePMat",
+    "ColorKeys": [
+        [
+            255,
+            93,
+            93,
+            255
+        ],
+        [
+            67,
+            0,
+            0,
+            255
+        ],
+        [
+            5,
+            13,
+            30,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        0.003,
+        0.0049999999
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        0.1,
+        0.1,
+        0
+    ]
+}

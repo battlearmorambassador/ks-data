@@ -1,0 +1,9 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere10Invert.fbx",
+    "OverrideMaterial": [
+        "SmokeGrenadeSmokeDecoMat"
+    ],
+    "DepthSortBias": -50,
+    "ReplicationOverride": "RO_NEVER",
+    "StartHidden": 1
+}

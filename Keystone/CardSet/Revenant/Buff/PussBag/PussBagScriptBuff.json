@@ -1,0 +1,15 @@
+{
+    "Duration": 0,
+    "DisplayInUI": 0,
+    "Indestructable": 1,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Desolation/ThrowBag.lua",
+        "Function": "Initialize",
+        "_damageDesc": "",
+        "_projectileType": "PussBagProjectile",
+        "_handBone": "GAME_L1_ARM3",
+        "_angleBetweenProjectiles": 12
+    }
+}

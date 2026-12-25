@@ -1,0 +1,18 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/PICKUP_GROUNDING_TOTEM",
+    "Description": "/Keystone/Language/CardsGreatPlains/PICKUP_GROUNDING_TOTEM",
+    "AppliedDescriptionForSource": "Trap Triggered",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericDebuffs.png",
+    "BuffElements": [
+        "/Keystone/CardSet/Winter/Buff/SeismicPick/SeismicPickSpeedBuff",
+        "GroundingTotemScriptBuff",
+        "GroundingTotemSpeedBuff"
+    ],
+    "ConflictBuffs": [
+        "/Keystone/CardSet/Niia/Buff/WindSpiritTrap/WindSpiritTrapVictimBuff"
+    ],
+    "HostileBuff": 1,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "Card": "/Keystone/CardSet/Niia/Card/NiiaPlacementGroundingTotem"
+}

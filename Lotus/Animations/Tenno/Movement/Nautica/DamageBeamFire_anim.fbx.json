@@ -1,0 +1,13 @@
+{
+    "Attribs": {
+        "AdditiveReferenceAnim": "ModeSwitch_anim.fbx"
+    },
+    "Events": [
+        {
+            "Time": 0,
+            "Event": "DamageBlobFX",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ]
+}

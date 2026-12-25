@@ -1,0 +1,6 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/ABILITY_VINECAGE",
+    "Description": "/Keystone/Language/CardsNautica/ABILITY_VINECAGE_DESC",
+    "CardType": "Placeable",
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Item/GiveItemBristleVineCage"
+}

@@ -1,0 +1,61 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1.5
+        }
+    ],
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "IgnoreParentRotation": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 0,
+    "Life": [
+        0.69999999,
+        1
+    ],
+    "Size": [
+        18,
+        20
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "SpewCount": [
+        3,
+        3
+    ],
+    "Shape": "SH_PLANE",
+    "Material": "/Keystone/Fx/Common/ShockwaveMatA",
+    "ColorMin": [
+        39,
+        82,
+        36,
+        255
+    ],
+    "ColorMax": [
+        21,
+        90,
+        17,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0099999998,
+        0.0099999998
+    ],
+    "FadeInOut": [
+        0.2,
+        0.40000001
+    ],
+    "DrawRelative": 1
+}

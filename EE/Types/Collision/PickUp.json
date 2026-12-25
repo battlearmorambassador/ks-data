@@ -1,0 +1,7 @@
+{
+    "Responsiveness": "NONRESPONSIVE",
+    "AvatarsWalkThrough": 1,
+    "RagdollsGoThrough": 1,
+    "IgnoreCamera": 1,
+    "KinematicTriggerWithCollision": 0
+}

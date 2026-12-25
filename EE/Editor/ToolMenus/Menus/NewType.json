@@ -1,0 +1,14 @@
+{
+    "Label": "New Type",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdNewEffect",
+        "/EE/Editor/ToolMenus/Commands/CmdNewEntity",
+        "/EE/Editor/ToolMenus/Commands/CmdNewMaterial",
+        "/EE/Editor/ToolMenus/Commands/CmdNewSound",
+        "/EE/Editor/ToolMenus/Commands/CmdNewAnimTree",
+        "/EE/Editor/ToolMenus/Commands/CmdNewAnimationFsm",
+        "/EE/Editor/ToolMenus/Commands/CmdNewAPEX",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdNewType"
+    ]
+}

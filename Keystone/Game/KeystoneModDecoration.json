@@ -1,0 +1,40 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "ReceivesShadows": 1,
+    "ShadowLightmaps": 1,
+    "Health": 750,
+    "MaxHealth": 750,
+    "AssistDamagePercent": 50,
+    "InWorldInfoType": "",
+    "DisplayMarkerType": "ModDecoMarkerInfo",
+    "MarkerTargetTeam": "FriendlyTeam",
+    "MarkerPulsesWhenDamaged": 1,
+    "DamagePulseColor": [
+        246,
+        209,
+        44,
+        255
+    ],
+    "MarkerTypeIcons": [
+        "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/ModIcon.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/ModIcon.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/SiphonIcon.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/RepairIconFill.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/KeystoneIcon.png"
+    ],
+    "RepairMarkerColor": [
+        250,
+        210,
+        72,
+        255
+    ],
+    "NeutralizedSound": "/Keystone/Sounds/Mods/Generic/ModNeutralize",
+    "ModTextRes": "KeystoneModText",
+    "ModHealthRes": "KeystoneModHealth",
+    "UltimatePointsRemaining": 750,
+    "MinimumMaxDamageDistance": 3
+}

@@ -1,0 +1,61 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 5
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.5,
+        0.5
+    ],
+    "Size": [
+        0.5,
+        0.5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 0.1
+        }
+    ],
+    "RibbonSegmentLength": 0.1,
+    "EmissionTime": [
+        1.5,
+        1.5
+    ],
+    "SpewCount": [
+        128,
+        128
+    ],
+    "Shape": "SH_RIBBON",
+    "Material": "SpiritTrapExSpiritPMat",
+    "RibbonTextureScale": 1,
+    "ColorKeys": [
+        [
+            61,
+            255,
+            205,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "FadeInOut": [
+        0,
+        0.5
+    ]
+}

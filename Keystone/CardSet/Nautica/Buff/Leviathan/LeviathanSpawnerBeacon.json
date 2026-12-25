@@ -1,0 +1,9 @@
+{
+    "PhysicsSleep": 0,
+    "Mesh": "/Keystone/Objects/Temporary/ObjectiveSphereTiny.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Materials/PaleBlue"
+    ],
+    "PlayerSpawnType": "/Keystone/Game/KeystoneSpawn",
+    "SpawnSound": "/Keystone/Sounds/Powers/Carythian/CarythRaidBeaconPlayerSpawn"
+}

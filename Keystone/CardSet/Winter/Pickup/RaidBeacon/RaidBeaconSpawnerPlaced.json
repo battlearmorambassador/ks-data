@@ -1,0 +1,176 @@
+{
+    "PhysicsSleep": 0,
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "Mesh": "/Keystone/Objects/Carythian/Props/CaryRaidBeacon_skel.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Kryos/RaidBeaconBeamDecoA",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/Carythian/CarythRaidBeaconDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/Carythian/CarythRaidBeaconLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                -0.80000001,
+                0.5
+            ],
+            "LocalRotation": [
+                0,
+                1,
+                0,
+                0
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "RaidBeaconDirectionIndicatorDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ServerChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystoneRepairContextAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidableRaycastable",
+    "ExplicitMass": 1,
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/TurretScripts/RaidBeacon.lua",
+        "Function": "Initialize",
+        "_applyToAttachedEffects": 1,
+        "_friendlyEntitiesToHide": [],
+        "_enemyEntitiesToHide": [],
+        "_beaconType": "RaidBeaconSpawnerPlaced"
+    },
+    "ReplicaRunScriptInstance": 1,
+    "AmbientAnimation": "/Keystone/Animations/Props/RaidBeacon/RaidBeaconIdle_anim.fbx",
+    "AmbientAnimationRate": 2,
+    "TriggeredAnimation": "/Keystone/Animations/Props/RaidBeacon/RaidBeaconSpawn_anim.fbx",
+    "Health": 30,
+    "AlwaysShowHealth": 1,
+    "DestroyDamageIgnoreSource": 0,
+    "DestroyDamageRadius": 10,
+    "MaxHealth": 30,
+    "PlayerSpawnType": "/Keystone/Game/KeystoneSpawn",
+    "SpawnSound": "/Keystone/Sounds/Powers/Carythian/CarythRaidBeaconPlayerSpawn"
+}

@@ -1,0 +1,12 @@
+{
+    "Height": 0.5,
+    "Radius": 0.25,
+    "VelocityScaleModifier": 1.5,
+    "DebugColor": [
+        160,
+        156,
+        49,
+        96
+    ],
+    "Part": "LEG_RIGHT"
+}

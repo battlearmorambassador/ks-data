@@ -1,0 +1,93 @@
+{
+    "Name": "/Keystone/Language/Characters/BristleBarkWall",
+    "Description": "/Keystone/Language/Characters/BristleBarkWallCard_Desc",
+    "Rarity": "CommonRarity",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristleBarkWallCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/BristleBarkWall.png",
+    "CharacterClassDesc": "/Keystone/Language/Characters/BristleBarkWall_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/BristleA_Desc",
+    "Avatar": "/Keystone/CardSet/Bristle/Avatar/BristleBarkwall",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Bristle/Avatar/BristleBarkwallCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Bristle/BristleBarkWall.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Bristle/BristleBarkWall.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Bristle/BristleBarkWall.png",
+    "GamePieceColors": [
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePiecePewter",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePiecePewter",
+            "Color": [
+                186,
+                178,
+                158,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceBronze",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceBronze",
+            "Color": [
+                143,
+                111,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceSilver",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceSilver",
+            "Color": [
+                196,
+                208,
+                204,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceGold",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceGold",
+            "Color": [
+                236,
+                176,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePiecePlatinum",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePiecePlatinum",
+            "Color": [
+                168,
+                166,
+                184,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceEmerald",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "",
+            "Color": [
+                40,
+                148,
+                32,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceRuby",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceRuby",
+            "Color": [
+                186,
+                38,
+                38,
+                0
+            ]
+        }
+    ]
+}

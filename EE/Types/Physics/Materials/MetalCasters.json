@@ -1,0 +1,6 @@
+{
+    "Density": 10,
+    "FrictionCombineMode": "Minimum",
+    "StaticFriction": 0.25,
+    "DynamicFriction": 0.25
+}

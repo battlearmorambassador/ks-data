@@ -1,0 +1,218 @@
+{
+    "AnimTree": "CarythianFPAnimTree.animtree",
+    "SoundEvents": [
+        {
+            "EventName": "SFXChampionBodyfall",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionBodyfall",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionClamberFoley",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionMantleFoley",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionJumpFoley",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/Movement/GrPlJump",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXCarythRedVoraEngage",
+            "Sound": "/Keystone/Sounds/Powers/Carythian/CarythKryosRedVoraEngageLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXCarythWrathOfGodCast",
+            "Sound": "/Keystone/Sounds/Powers/Carythian/CarythWrathOfGodCastLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXCarythWrathOfGodCastBeam",
+            "Sound": "/Keystone/Sounds/Powers/Carythian/CarythWrathOfGodCastBeamLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "ChampionSiphonCast",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionSiphonCastLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXCarythWrathOfGodPortalOpen",
+            "Sound": "/Keystone/Sounds/Powers/Carythian/CarythWrathOfGodPortalOpenLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXCarythFoleyMeleeSwing",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyMeleeSwing",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyJumpLanding",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyJumpLanding",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyJumpLift",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyJumpLift",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyWeaponEquip",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyWeaponEquip",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyStep",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyStep",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyRun",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyRun",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyCardEquip",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyCardEquip",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXWinterWhiteNoiseFoley",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyWhiteNoise",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXWinterFoleyCryogunIdle",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyCryogunIdle",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyWeaponAim",
+            "Sound": "/Keystone/Sounds/Characters/Carythian/Foley/CarythFoleyWeaponAim",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        }
+    ],
+    "SurfaceSensitiveEffects": [
+        {
+            "AnimEventSymbols": [
+                "FPStepL"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Footsteps/CaryFootstepWalk",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Footsteps/CaryFootstepCrouch"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPStepR"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Footsteps/CaryFootstepWalk",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Footsteps/CaryFootstepCrouch"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 1,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPLandSoft"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Landings/CaryFootstepLand",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        },
+        {
+            "AnimEventSymbols": [
+                "FPLandHeavy",
+                ""
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Carythian/Foley/Landings/CaryFootstepLandHeavy",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        }
+    ]
+}

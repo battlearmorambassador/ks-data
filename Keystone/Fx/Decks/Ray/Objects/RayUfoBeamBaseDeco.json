@@ -1,0 +1,7 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere10Invert.fbx",
+    "MeshScale": 0.2,
+    "OverrideMaterial": [
+        "RayUfoBeamBaseMat"
+    ]
+}

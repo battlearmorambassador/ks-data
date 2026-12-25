@@ -1,0 +1,16 @@
+{
+    "AttackTime": 0.2,
+    "DecayTime": 0.2,
+    "EarlyDecayTime": 1.55,
+    "MinimumGainForDucking": -12,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Powers2D",
+            "gainAdjust": -5
+        }
+    ]
+}

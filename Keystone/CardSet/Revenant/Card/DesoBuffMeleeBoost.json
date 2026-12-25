@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_MELEEBOOST",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_MELEEBOOST_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/BUFF_MELEEBOOST_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "Rarity": "UncommonRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantBuffsCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/MeleeBoost/MeleeBoostDamageBuff",
+    "CooldownReductionAmount": 300,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdMeleeKill"
+}

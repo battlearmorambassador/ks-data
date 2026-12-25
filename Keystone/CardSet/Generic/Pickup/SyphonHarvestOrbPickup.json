@@ -1,0 +1,50 @@
+{
+    "Mesh": "/Keystone/Fx/Pickups/SyphonOrb.fbx",
+    "MeshScale": 0.039999999,
+    "OverrideMaterial": [
+        "/Keystone/Fx/Decks/Desolation/Powerups/BodyHarvestPickupMat"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/UI/Pickups/SiphonOrbPickupLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+    "ReplicateCreator": 1,
+    "PickUpItemType": "/Keystone/CardSet/Generic/Item/SyphonHarvestOrbBuffItem",
+    "PickUpActionType": "SyphonHarvestPickUpAction",
+    "ExplodeEffect": "/Keystone/Fx/Decks/Desolation/Powerups/BodyHarvestPickupEffect",
+    "RecurrentAppearEffect": "",
+    "CreatorOverrideMaterial": "/Keystone/Fx/Decks/Desolation/Powerups/BodyHarvestPickupMat",
+    "TeamOverrideMaterial": "/EE/Materials/Hidden",
+    "OpposingTeamOverrideMaterial": "/EE/Materials/Hidden",
+    "CreatorFxType": "/Keystone/Fx/Common/AllyVisionInverted",
+    "DropTimer": 20,
+    "DestroyOnCreatorDeath": 1
+}

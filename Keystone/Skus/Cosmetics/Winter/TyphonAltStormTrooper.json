@@ -1,0 +1,20 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Winter/Weapon/TyphonAlt/Cosmetics/TyphonAltStormtrooperUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/TyphonAltStormSkin",
+    "MarketDescription": "/Keystone/Language/Market/TyphonAltStormSkin",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/MariditeTyphonA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/MariditeTyphonASmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 290,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Winter/Character/WinterHealthSerum"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Winter/Weapon/TyphonAlt/Cosmetics/TyphonAltStormtrooperUpgrade",
+        "TyphonAltStormTrooper"
+    ]
+}

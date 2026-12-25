@@ -1,0 +1,6 @@
+{
+    "WeaponBuff": 1,
+    "StackMax": 100,
+    "BaseAmountAdjustment": 5,
+    "BuffAppliedNotification": "+5 Damage"
+}

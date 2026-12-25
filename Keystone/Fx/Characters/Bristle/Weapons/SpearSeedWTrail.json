@@ -1,0 +1,19 @@
+{
+    "UseParentVisibility": 0,
+    "ReplicateCreator": 1,
+    "Active": 1,
+    "EdgeTime": 2,
+    "Length": 0.1,
+    "EaseInRate": 0.15000001,
+    "Material": "LogClubTrailMat",
+    "Tint": [
+        94,
+        185,
+        17,
+        222
+    ],
+    "Lifespan": [
+        0.34999999,
+        0.34999999
+    ]
+}

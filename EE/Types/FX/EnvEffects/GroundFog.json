@@ -1,0 +1,56 @@
+{
+    "CullDistance": 80,
+    "PhysicsBehavior": "/EE/Types/Physics/Query",
+    "HasLifeSpan": 0,
+    "FreezeParticles": 1,
+    "Life": [
+        45.792,
+        45.792
+    ],
+    "Size": [
+        3,
+        4
+    ],
+    "Aspect": [
+        2,
+        3
+    ],
+    "InitialCount": [
+        90,
+        90
+    ],
+    "AnimateTiles": 1,
+    "AnimateRate": 0.1,
+    "ColorMin": [
+        157,
+        170,
+        166,
+        45
+    ],
+    "ColorMax": [
+        104,
+        119,
+        114,
+        60
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.02,
+        0.02
+    ],
+    "Orbit": 1,
+    "OrbitOffset": 0.12,
+    "FadeInOut": [
+        0,
+        1
+    ],
+    "ParticleMeshes": [
+        ""
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        20,
+        4,
+        50
+    ]
+}

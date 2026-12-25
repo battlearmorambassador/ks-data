@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_VEXING_HAUNT",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_VEXING_HAUNT_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_VEXING_HAUNT_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaBuffCardArt",
+    "Buff": "/Keystone/CardSet/Niia/Buff/VexingHaunt/VexingHauntBuff",
+    "CooldownEventsRequired": 0
+}

@@ -1,0 +1,167 @@
+{
+    "AnimTree": "RevenantFPAnimTree.animtree",
+    "SoundEvents": [
+        {
+            "EventName": "SFXChampionBodyfall",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionBodyfall",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionClamberFoley",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionMantleFoley",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionJumpFoley",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/Movement/GrPlJump",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXDesoRackAndRuinAbility",
+            "Sound": "/Keystone/Sounds/Powers/Desolation/DesoRevWrackAndRuinUltAbilityLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "ChampionSiphonCast",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionSiphonCastLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXDesoRackAndRuinAbilityImpact",
+            "Sound": "/Keystone/Sounds/Powers/Desolation/DesoRevWrackAndRuinUltAbilityImpactLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyStep",
+            "Sound": "/Keystone/Sounds/Characters/Desolation/Foley/DesoFoleyStep",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyRun",
+            "Sound": "/Keystone/Sounds/Characters/Desolation/Foley/DesoFoleyStep",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyJumpLanding",
+            "Sound": "/Keystone/Sounds/Characters/Desolation/Foley/DesoFoleyJumpLanding",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyMeleeSwing",
+            "Sound": "/Keystone/Sounds/Characters/Desolation/Foley/DesoFoleyMeleeSwing",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyMeleeRetract",
+            "Sound": "/Keystone/Sounds/Characters/Desolation/Foley/DesoFoleyMeleeRetract",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyJumpLift",
+            "Sound": "/Keystone/Sounds/Characters/Desolation/Foley/DesoFoleyJumpLift",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyWeaponAim",
+            "Sound": "/Keystone/Sounds/Characters/Desolation/Foley/DesoFoleyWeaponAim",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        }
+    ],
+    "SurfaceSensitiveEffects": [
+        {
+            "AnimEventSymbols": [
+                "FPStepL"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Desolation/Foley/Footsteps/DesoFootstepWalk",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPStepR"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Desolation/Foley/Footsteps/DesoFootstepWalk",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 1,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPLandSoft"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Desolation/Foley/Landings/DesoFootstepLand",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        },
+        {
+            "AnimEventSymbols": [
+                "FPLandHeavy"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Desolation/Foley/Landings/DesoFootstepLand",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        }
+    ]
+}

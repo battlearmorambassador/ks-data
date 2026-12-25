@@ -1,0 +1,7 @@
+{
+    "Label": "Resources",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdShowAllResources",
+        "/EE/Editor/ToolMenus/Commands/CmdShowLoadedResources"
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "Params": {
+        "Stages": [
+            {
+                "enabled": 1,
+                "mix": 0.40000001,
+                "type": "DSP_PITCH",
+                "pitch": {
+                    "paramFinePitch": 0.55007899,
+                    "paramCoarsePitch": 0.551669,
+                    "paramFeedback": 0,
+                    "paramFeedbackPhase": 1,
+                    "paramDelay": 0.075342499
+                }
+            },
+            {
+                "enabled": 1,
+                "mix": 0.34999999,
+                "type": "DSP_RING_MOD",
+                "ringMod": {
+                    "intensity": 0.81717002,
+                    "amplitude": 150.36885
+                }
+            },
+            {
+                "enabled": 1,
+                "mix": 0.89999998,
+                "type": "DSP_DELAY",
+                "delay": {
+                    "delayTime": 0.084249102,
+                    "feedback": 0.31666699
+                }
+            },
+            {
+                "enabled": 1,
+                "mix": 1,
+                "type": "DSP_EQ",
+                "eq": {
+                    "lg": 0.25,
+                    "mg": 1,
+                    "hg": 0.88888901,
+                    "eqLowMid": [
+                        374.01031,
+                        5000
+                    ]
+                }
+            }
+        ]
+    },
+    "Gain": [
+        1.45,
+        1.45
+    ]
+}

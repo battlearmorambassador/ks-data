@@ -1,0 +1,7 @@
+{
+    "Label": "Create Aux Colors...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndInstanceSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

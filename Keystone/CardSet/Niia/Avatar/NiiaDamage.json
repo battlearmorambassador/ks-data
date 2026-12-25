@@ -1,0 +1,326 @@
+{
+    "HitProxies": [
+        {
+            "LocalPosition": [
+                -0.029999999,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HEAD1",
+            "Type": "HitProxies/WraithHeadNoCritMultiplier",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.1,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_SPINE2",
+            "Type": "HitProxies/WraithTorsoUpper",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.690346,
+                -0.153046,
+                0.153046,
+                0.69034499
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_SPINE1",
+            "Type": "HitProxies/WraithTorsoLower",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.13,
+                0,
+                0.0099999998
+            ],
+            "LocalRotation": [
+                -0.032159999,
+                -0.029469,
+                0.73657602,
+                0.67494702
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_ARM1",
+            "Type": "HitProxies/WraithRightUpperArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.17,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0.67558998,
+                0.73727697
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_ARM2",
+            "Type": "HitProxies/WraithRightLowerArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.13,
+                0.0099999998,
+                0
+            ],
+            "LocalRotation": [
+                0.477714,
+                0.52133399,
+                -0.477714,
+                0.52133399
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_ARM1",
+            "Type": "HitProxies/WraithLeftUpperArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.1,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.52133399,
+                0.477714,
+                -0.52133399,
+                0.477714
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_ARM2",
+            "Type": "HitProxies/WraithLeftLowerArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.23,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0.70710677,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_LEG1",
+            "Type": "HitProxies/WraithRightUpperLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.28,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0.70710677,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_LEG2",
+            "Type": "HitProxies/WraithRightLowerLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.23,
+                0.02,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_LEG1",
+            "Type": "HitProxies/WraithLeftUpperLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.28,
+                -0.02,
+                0
+            ],
+            "LocalRotation": [
+                0.50865,
+                0.491198,
+                -0.50865,
+                0.491198
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_LEG2",
+            "Type": "HitProxies/WraithLeftLowerLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "RagdollScene": "NiiaRagdoll",
+    "MaxVelocityRadiusSpeed": 3,
+    "MaxVelocityRadiusScale": 2
+}

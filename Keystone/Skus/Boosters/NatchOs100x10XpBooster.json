@@ -1,0 +1,24 @@
+{
+    "MarketName": "/Keystone/Language/Progression/NatchOs100Xfor10Matches",
+    "MarketDescription": "/Keystone/Language/Progression/RidgeOs100Xfor10Matches_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/NatchOs100Xfor10Matches",
+    "ProgressionDescription": "/Keystone/Language/Progression/RidgeOs100Xfor10Matches_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GameBoardItems/ChipsB.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GameBoardItems/ChipsBSmall.png",
+    "BoostMatchCount": 10,
+    "BoostXPMultiplierPercent": 100,
+    "BoostDeco": "/Keystone/Objects/Generic/Props/ChipBagNatchOsDeco",
+    "BoostDecoPosition": [
+        1.274798,
+        0.000132827,
+        -0.14583451
+    ],
+    "BoostDecoRotation": [
+        25,
+        0,
+        0
+    ],
+    "GameCredits": 310,
+    "ShouldDisplayItems": 0
+}

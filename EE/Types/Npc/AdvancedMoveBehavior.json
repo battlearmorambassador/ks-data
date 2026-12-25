@@ -1,0 +1,12 @@
+{
+    "MoveAction:Type": "LocomotionFollowPath",
+    "MoveAction:TrackEntity": 0,
+    "MoveAction:TrackingRate": 0.5,
+    "MoveAction:FaceTarget": 0,
+    "MoveAction:SucceedEarly": 0,
+    "MoveAction:SuccessRadius": 0.5,
+    "MoveAction:SucceedImmediately": 0,
+    "MoveAction:SucceedOnAbort": 0,
+    "UseContextActionBehavior:GlobalActionCooldown": 0,
+    "UseContextActionBehavior:ValidActionTypes": []
+}

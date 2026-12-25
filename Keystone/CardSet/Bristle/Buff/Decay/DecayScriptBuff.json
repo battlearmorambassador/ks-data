@@ -1,0 +1,27 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_DECAY",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_DECAY",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "Duration": 30,
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleDecayDeactivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleDecayActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "PersistsAfterDeath": 0,
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/DecayAttachFP",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/DecayAttachTP",
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Bristle/Decay.lua",
+        "Function": "Initialize",
+        "_decayDecoWithTrigger": "DecayDeco",
+        "_verticalDecoDisplacement": 0,
+        "_delayBetweenTriggerRemovals": 0.15000001,
+        "_improvedLeachPilesType": "/Keystone/CardSet/Bristle/Buff/DebrisBoost/DebrisBoostBuff",
+        "_improvedLeachPilesDurationMultiplier": 1.2
+    }
+}

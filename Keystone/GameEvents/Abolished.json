@@ -1,0 +1,15 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/Abolished.lua",
+        "Function": "MatchAttackEvent",
+        "_requiredMaxTime": 3,
+        "_requiredMinTeamSize": 4
+    },
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "Team Sweep",
+    "XPReward": 50,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Abolish.png"
+}

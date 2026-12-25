@@ -1,0 +1,6 @@
+{
+    "Label": "CreateAgent [Name] [Team] [Faction]",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

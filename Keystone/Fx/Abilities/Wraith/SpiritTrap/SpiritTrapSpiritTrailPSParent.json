@@ -1,0 +1,95 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "ParticleAttachmentType": [
+        "SpiritTrapSpiritTrailPS"
+    ],
+    "Life": [
+        1.5,
+        1.5
+    ],
+    "Size": [
+        3,
+        3
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.30000001
+        }
+    ],
+    "SpawnDelay": [
+        0,
+        0.1
+    ],
+    "InitialCount": [
+        5,
+        5
+    ],
+    "Material": "/Keystone/Fx/Common/CurvedBasicGlowMat",
+    "ColorMin": [
+        0,
+        255,
+        191,
+        255
+    ],
+    "ColorMax": [
+        0,
+        106,
+        255,
+        120
+    ],
+    "ColorKeys": [
+        [
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "Pivot": [
+        0,
+        5,
+        0
+    ],
+    "FadeInOut": [
+        0.1,
+        0.30000001
+    ],
+    "Nozzle": "MESH",
+    "NozzleMesh": "/Keystone/Fx/Common/Icosphere10Half.fbx",
+    "NozzleMeshScale": [
+        0,
+        0,
+        0
+    ],
+    "Speed": [
+        2,
+        5
+    ],
+    "WindAffected": 1,
+    "WindDragIncrease": 1,
+    "WindAlphaDispersion": 0,
+    "WindSizeGrowth": 0,
+    "FlowVolumeLocal": 1
+}

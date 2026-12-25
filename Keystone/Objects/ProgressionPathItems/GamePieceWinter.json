@@ -1,0 +1,7 @@
+{
+    "Mesh": "/Keystone/Characters/Male/Kyros/KyrosBoardGamePiece.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Characters/BodyParts/BasePewterMat",
+        "/Keystone/Characters/Male/Kyros/KyrosPoseMatPewter"
+    ]
+}

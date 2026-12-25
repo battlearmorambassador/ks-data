@@ -1,0 +1,6 @@
+{
+    "DistortionEffect": 1,
+    "Material": "InvisibilityProjMat",
+    "UseAttachRoot": 0,
+    "CloneOnParentAnimStateSiblings": 0
+}

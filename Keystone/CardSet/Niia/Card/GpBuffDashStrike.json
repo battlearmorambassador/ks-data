@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_DASHSTRIKE",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_DASHSTRIKE_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_DASHSTRIKE_BLURB",
+    "FlavorText": "+Auto Melee Attack when Spirit Dash ends near an enemy.",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Buff",
+    "Buff": "/Keystone/CardSet/Niia/Buff/DashStrike/DashStrikeBuff"
+}

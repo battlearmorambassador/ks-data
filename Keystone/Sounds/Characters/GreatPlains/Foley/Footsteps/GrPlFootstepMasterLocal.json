@@ -1,0 +1,11 @@
+{
+    "BankDefaults": {
+        "Positional": 0,
+        "Pathed": 0,
+        "MixingGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayerLocal",
+        "DopplerScale": 0,
+        "Upmix": "/Keystone/Sounds/Mixers/Upmixes/Foley2D"
+    },
+    "NoRepeatUntilLoop": 1,
+    "MaxInstancesPlaying": 3
+}

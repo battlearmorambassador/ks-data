@@ -1,0 +1,7 @@
+{
+    "ColorSpace": "CS_LINEAR",
+    "TargetType": "TT_DEPTH_MINMAX_CPU",
+    "TargetSize": "TS_EXPLICIT",
+    "TargetWidth": 1,
+    "TargetHeight": 1
+}

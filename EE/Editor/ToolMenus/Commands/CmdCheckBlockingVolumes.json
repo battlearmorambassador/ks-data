@@ -1,0 +1,7 @@
+{
+    "Label": "Check Blocking Volumes",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ],
+    "MaxYAngle": 0.1
+}

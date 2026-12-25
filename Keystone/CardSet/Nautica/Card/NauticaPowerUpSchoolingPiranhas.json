@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_SCHOOLING_PIRANHAS",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_SCHOOLING_PIRANHAS_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/POWERUP_SCHOOLING_PIRANHAS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaPowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Nautica/Buff/SchoolingPiranhas/SchoolingPiranhasScriptBuff",
+    "CooldownEventsRequired": 0
+}

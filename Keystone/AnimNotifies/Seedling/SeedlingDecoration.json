@@ -1,0 +1,5 @@
+{
+    "Mesh": "/Keystone/CardSet/Bristle/Weapon/SpearSeed/SpearSeed_skel.fbx",
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+    "ReplicationOverride": "RO_NEVER"
+}

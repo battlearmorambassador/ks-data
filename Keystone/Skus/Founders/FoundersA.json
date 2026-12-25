@@ -1,0 +1,23 @@
+{
+    "GuaranteedItems": [
+        "FoundersAItems"
+    ],
+    "MarketName": "Traveler",
+    "MarketDescription": "Traveler Founders Pack",
+    "FoundersLevelConferred": 1,
+    "MarketCategory": "/Keystone/Skus/Categories/Founders",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/FounderTier1.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Bundles/FounderTier1Small.png",
+    "Purchasable": 1,
+    "RequisiteFoundersLevel": 0,
+    "Price[USD]": 1999,
+    "Price[GBP]": 1499,
+    "Price[EUR]": 1999,
+    "Price[RUB]": 419,
+    "Price[BRL]": 3699,
+    "Price[JPY]": 1980,
+    "Price[KRW]": 21000,
+    "Price[CAD]": 2199,
+    "ShouldDisplayItems": 0,
+    "ExternalWeb": "gamelogin?redirect=founders"
+}

@@ -1,0 +1,8 @@
+{
+    "Label": "New Effect...",
+    "Types": [
+        "/EE/Types/Effects/ParticleSys",
+        "/EE/Types/Effects/Spawner",
+        "/EE/Types/Game/ParticleSysWeapon"
+    ]
+}

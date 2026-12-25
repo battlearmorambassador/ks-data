@@ -1,0 +1,29 @@
+{
+    "CullDistance": 25,
+    "RootMotion": 1,
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/LightEffects.lua",
+        "Function": "BrightnessFade",
+        "_OriginalValue": 4,
+        "_NewValue": 2,
+        "_TimeLength": 0.5,
+        "_Peak": 0.5,
+        "_PeakValue": 1,
+        "_ValleyValue": 0,
+        "_TargetLight": [],
+        "_Delay": 0
+    },
+    "Color": [
+        66,
+        224,
+        224,
+        255
+    ],
+    "Brightness": 6,
+    "Radius": 3,
+    "EffectRate": 0.5,
+    "EffectSecondary": 0.2,
+    "FlashDuration": 0,
+    "HasLifeSpan": 1,
+    "LifeSpan": 0.60000002
+}

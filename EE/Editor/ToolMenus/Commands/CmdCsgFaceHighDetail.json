@@ -1,0 +1,5 @@
+{
+    "Label": "High detail hint",
+    "Flag": 65536,
+    "MutualExclusiveFlag": 131072
+}

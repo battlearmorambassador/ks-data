@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_BALLISTICFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_BALLISTICFOCUS_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/BUFF_BALLISTICFOCUS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/GenericAssault/GenericAssault",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Class/AssaultClassCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/GenericAssault/Buff/BallisticFocus/BallisticFocusBaseBuff",
+    "CooldownEventsRequired": 0
+}

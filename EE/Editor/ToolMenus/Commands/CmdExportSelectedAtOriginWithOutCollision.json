@@ -1,0 +1,5 @@
+{
+    "Label": "Export Selected at Origin, without collision...",
+    "ExportAtOrigin": 1,
+    "Collision": 0
+}

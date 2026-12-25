@@ -1,0 +1,9 @@
+{
+    "Label": "Detach Duplicated Preview Window",
+    "Icon": "/EE/Editor/Toolbars/Detach.ico",
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewLocked",
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewDetached",
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewChild"
+    ]
+}

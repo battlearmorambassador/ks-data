@@ -1,0 +1,9 @@
+{
+    "Script": {
+        "Script": ""
+    },
+    "DamageType": "DT_INVALID",
+    "GameTag": "MULTI_KILL_FIVE",
+    "XPReward": 20,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Kill.png"
+}

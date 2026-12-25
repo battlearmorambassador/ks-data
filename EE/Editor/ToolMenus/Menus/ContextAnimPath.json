@@ -1,0 +1,13 @@
+{
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyAnimPathsSelected"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdAnimPathAddKey",
+        "/EE/Editor/ToolMenus/Commands/CmdAnimPathSelectFirstKey",
+        "/EE/Editor/ToolMenus/Commands/CmdAnimPathSelectLastKey",
+        "/EE/Editor/ToolMenus/Commands/CmdAnimPathSelectItAndKeys",
+        ""
+    ],
+    "Expand": 1
+}

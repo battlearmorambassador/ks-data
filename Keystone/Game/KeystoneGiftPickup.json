@@ -1,0 +1,25 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere1mRadius.fbx",
+    "OverrideMaterial": [
+        "/EE/Materials/Hidden"
+    ],
+    "UseParentVisibility": 0,
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "ReplicationOverride": "RO_ALWAYS",
+    "ReplicateCreator": 1,
+    "DisplayMarkerType": "KeystoneGiftMarker",
+    "CarrierVisibilityEffectType": "/Keystone/Fx/Abilities/Wraith/Haunt/HauntTargetHighlightProj",
+    "VisibleDecoType": "KeystoneGiftDeco",
+    "DropActionType": "KeystoneGiftDropAction",
+    "PickUpActionType": "KeystoneGiftPickupAction",
+    "ArmActionType": "KeystoneGiftActivateAction",
+    "DisarmActionType": "KeystoneGiftDisarmAction",
+    "GiftFallRate": 2,
+    "IgnoredTypesWhenFalling": [
+        "/EE/Types/Engine/BaseAvatar",
+        "/EE/Types/Physics/Ragdoll",
+        "KeystoneGiftPickup",
+        "/EE/Types/Engine/HitProxy",
+        "KeystoneDecoration"
+    ]
+}

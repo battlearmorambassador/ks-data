@@ -1,0 +1,15 @@
+{
+    "MarketName": "/Keystone/Language/Market/BristleRuby",
+    "MarketDescription": "/Keystone/Language/Market/BristleRuby_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceBristleRuby.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/BristleRubySmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceNiia",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+    "RequisiteGamePieceLevel": 5,
+    "GameCredits": 900,
+    "AutoConsume": 1
+}

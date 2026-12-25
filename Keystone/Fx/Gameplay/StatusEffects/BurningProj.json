@@ -1,0 +1,36 @@
+{
+    "UseParentVisibility": 0,
+    "Material": "BurningProjMat",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.40000001,
+            "Multiplier": 1,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "IsDissolve": 0,
+            "DestroyWhenComplete": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ],
+    "TriggeredFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 1,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "IsDissolve": 0,
+            "DestroyWhenComplete": 1,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

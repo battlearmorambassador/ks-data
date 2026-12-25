@@ -1,0 +1,6 @@
+{
+    "Mesh": "MainMenu/MenuSpiralThick.fbx",
+    "OverrideMaterial": [
+        "MenuSpiralThinAMat"
+    ]
+}

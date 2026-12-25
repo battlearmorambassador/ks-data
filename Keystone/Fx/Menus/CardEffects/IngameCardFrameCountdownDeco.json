@@ -1,0 +1,9 @@
+{
+    "Mesh": "CardFrameFillGlow.fbx",
+    "MeshScale": 0.89999998,
+    "OverrideMaterial": [
+        "IngameCardCountdownCMat"
+    ],
+    "UseParentVisibility": 0,
+    "IgnoreParentScale": 1
+}

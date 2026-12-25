@@ -1,0 +1,19 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/SeaStar",
+    "LocLongDesc": "/Keystone/Language/Abilities/SeaStar_Desc",
+    "AppendedPhraseFilter": "SeaStarAbility",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPNauticaSeaStarAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneNauticaSeaStarAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Nautica/SeaStar.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "CastSound": {
+        "SoundResource": ""
+    },
+    "ModCard": {
+        "resource": "/Keystone/CardSet/Nautica/Card/NauticaSeaStar"
+    }
+}

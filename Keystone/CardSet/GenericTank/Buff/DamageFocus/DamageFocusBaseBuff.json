@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_DAMAGEFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_DAMAGEFOCUS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Class/TankBuffs.png",
+    "BuffElements": [
+        "DamageFocusSpeedDeBuff",
+        "DamageFocusDamageBuff"
+    ],
+    "StackMax": 100
+}

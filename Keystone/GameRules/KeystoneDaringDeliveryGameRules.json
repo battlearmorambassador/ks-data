@@ -1,0 +1,33 @@
+{
+    "DisplayName": "/Keystone/Language/Menus/GameMode_DaringDelivery",
+    "MenuTitleName": "/Keystone/Language/Menus/GameMode_DaringDelivery",
+    "Script": {
+        "Script": "/Keystone/Scripts/DaringDeliveryGameRules.lua",
+        "_GiftPickupType": "/Keystone/Game/KeystoneGiftPickup"
+    },
+    "SpawnPolicy": "KeystoneCapturePointSpawnPolicy",
+    "RoundOverDelay": 20,
+    "RoundDuration": 900,
+    "ScoreLimit": 3,
+    "MaxCapturePoints": 0,
+    "TimeRemainingEvents": [
+        {
+            "timeRemaining": 300,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "FiveMin",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "",
+            "siphonSpeedMultiplier": 1
+        }
+    ],
+    "IdleKickTime": 90,
+    "ImmunitySpawnKickTime": 60,
+    "OpenHands": 1,
+    "ModCountForVulnerability": 0,
+    "TeamScoreMultiplierMedals": 0,
+    "TeamScoreMultiplierObjectiveDamage": 1,
+    "AllowObjectiveMovement": 1,
+    "KeystoneGameType": "DELIVERY_MODE",
+    "Description": "/Keystone/Language/Menus/GameMode_KeystoneDescription"
+}

@@ -1,0 +1,37 @@
+{
+    "TeamInfo": [
+        {
+            "Faction": "UNASSIGNED",
+            "AvatarTypes": [
+                "/Keystone/Game/KeystoneAvatarLobby"
+            ],
+            "AgentTypes": [],
+            "MaxPlayers": 32
+        },
+        {
+            "Faction": "TEAM1",
+            "AvatarTypes": [
+                "/Keystone/Game/KeystoneAvatarLobby"
+            ],
+            "AgentTypes": [],
+            "MaxPlayers": 5
+        },
+        {
+            "Faction": "TEAM2",
+            "AvatarTypes": [
+                "/Keystone/Game/KeystoneAvatarLobby"
+            ],
+            "AgentTypes": [],
+            "MaxPlayers": 5
+        },
+        {
+            "Faction": "TEAM3",
+            "AvatarTypes": [
+                "/Keystone/Game/KeystoneObserverAvatar"
+            ],
+            "AgentTypes": [],
+            "MaxPlayers": 5
+        }
+    ],
+    "MaxTurns": 3
+}

@@ -1,0 +1,5 @@
+{
+    "Mesh": "/Keystone/Characters/Male/Revenant/Revenant03/RevenantMale03Head_skel.fbx",
+    "UseParentAnimState": 1,
+    "NavMeshInfluence": "NMI_NONE"
+}

@@ -1,0 +1,76 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 8
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.16,
+        0.23
+    ],
+    "Size": [
+        0.1,
+        0.1
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 2
+        },
+        {
+            "Value": 2.3
+        }
+    ],
+    "Aspect": [
+        8,
+        16
+    ],
+    "InitialCount": [
+        5,
+        8
+    ],
+    "Material": "/Keystone/Fx/Explosions/ExplosionFlipFlames",
+    "AnimateTiles": 1,
+    "AnimatePower": [
+        1.5,
+        2
+    ],
+    "AnimateRate": 0.89999998,
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            189,
+            98,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.5
+    ],
+    "NozzleDev": 0.85256398,
+    "Speed": [
+        0.1,
+        0.1
+    ]
+}

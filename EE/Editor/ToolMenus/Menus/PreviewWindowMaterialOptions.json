@@ -1,0 +1,9 @@
+{
+    "Label": "Material Options",
+    "Icon": "/EE/Editor/Toolbars/ThumbnailSize.ico",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdPreviewSetShapeSphere",
+        "/EE/Editor/ToolMenus/Commands/CmdPreviewSetShapePlane",
+        "/EE/Editor/ToolMenus/Commands/CmdPreviewSetShapeCube"
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "ProgressionSku1CM1FSHReward"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionDuoPack_CM_FSH",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionDuoPack_CM_FSH_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CardPack_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardChampion.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

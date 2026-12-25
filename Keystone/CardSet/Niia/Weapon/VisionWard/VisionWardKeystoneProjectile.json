@@ -1,0 +1,107 @@
+{
+    "Mesh": "/Keystone/Objects/GreatPlains/Props/GrPlVisionWard.fbx",
+    "MeshScale": 0.5,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Wraith/VisionWard/VisWardTrail",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "ReplicateCreator": 1,
+    "AttackData": {
+        "Type": "DT_IMPACT",
+        "Amount": 0,
+        "ProcChance": 0
+    },
+    "ExplosiveAttack": {
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_FIRE",
+        "DT_ELECTRICITY",
+        "DT_EXPLOSION",
+        "DT_PHYSICAL"
+    ],
+    "DamageRadius": 8,
+    "DamageRadiusFalloffStart": 4,
+    "DieEffectOffset": [
+        0,
+        0,
+        0
+    ],
+    "Toughness": 20,
+    "MaxLife": -1,
+    "SetLifeOnImpact": 1,
+    "VerticalImpulse": 500,
+    "HorizontalImpulse": 1000,
+    "Health": 20,
+    "AngleSpeed": [
+        10,
+        10
+    ],
+    "StopOnAvatars": 0,
+    "Embed": 1,
+    "EmbedAttack": {
+        "Type": "DT_FIRE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "OwnEmbedEffect": 1,
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 25,
+    "KinematicMaxSpeed": 25,
+    "KinematicGravity": 1,
+    "KinematicRestitution": 0,
+    "KinematicRestitutionParallel": 0,
+    "KinematicBulletRaycast": 0,
+    "ProjectileReplication": "SYNCED_AUTONOMOUS",
+    "FaceVelocity": 1,
+    "BaseRotation": [
+        -0.70710677,
+        0,
+        0,
+        0.70710677
+    ],
+    "OnProjectileStoppedScript": {
+        "Script": "/Keystone/Scripts/Abilities/VisionWardProjectileStopped.lua",
+        "Function": "CreateTrigger",
+        "_createEntityType": "/Keystone/CardSet/Niia/Pickup/VisionWard/VisionWardTrigger",
+        "_increaseRadiusBuff": "/Keystone/CardSet/Niia/Buff/TrapRange/TrapRangeScriptBuff",
+        "_radiusIncreament": 1
+    }
+}

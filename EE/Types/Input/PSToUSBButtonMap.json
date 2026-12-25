@@ -1,0 +1,66 @@
+{
+    "Up": {
+        "key": "EN_JOY_POV0",
+        "povAxis": "PAT_POS_Y"
+    },
+    "Down": {
+        "key": "EN_JOY_POV0",
+        "povAxis": "PAT_NEG_Y"
+    },
+    "Left": {
+        "key": "EN_JOY_POV0",
+        "povAxis": "PAT_NEG_X"
+    },
+    "Right": {
+        "key": "EN_JOY_POV0",
+        "povAxis": "PAT_POS_X"
+    },
+    "LeftAnalogX": {
+        "key": "EN_JOY_X"
+    },
+    "LeftAnalogY": {
+        "key": "EN_JOY_Y"
+    },
+    "RightAnalogX": {
+        "key": "EN_JOY_Z"
+    },
+    "RightAnalogY": {
+        "key": "EN_JOY_RZ"
+    },
+    "LeftThumb": {
+        "key": "EN_JOY_B10"
+    },
+    "RightThumb": {
+        "key": "EN_JOY_B11"
+    },
+    "Start": {
+        "key": "EN_JOY_B8"
+    },
+    "Select": {
+        "key": "EN_JOY_B9"
+    },
+    "L1": {
+        "key": "EN_JOY_B6"
+    },
+    "L2": {
+        "key": "EN_JOY_B4"
+    },
+    "R1": {
+        "key": "EN_JOY_B7"
+    },
+    "R2": {
+        "key": "EN_JOY_B5"
+    },
+    "ButtonTop": {
+        "key": "EN_JOY_B0"
+    },
+    "ButtonRight": {
+        "key": "EN_JOY_B1"
+    },
+    "ButtonBottom": {
+        "key": "EN_JOY_B2"
+    },
+    "ButtonLeft": {
+        "key": "EN_JOY_B3"
+    }
+}

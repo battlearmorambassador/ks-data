@@ -1,0 +1,182 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                -10,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Desolation/KeystoneBeamDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.25,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SlipperyVolumeSphereSmall",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Objects/Generic/Fragments/KeystoneFragmentB",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Objects/Generic/Fragments/KeystoneFragmentC",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "SetChildrenVisibility": 1,
+    "Tag": "NEXUS",
+    "TestRotateSpeed": [
+        -8,
+        0,
+        0
+    ],
+    "Health": 750,
+    "MaxHealth": 750,
+    "MarkerAttachPosition": [
+        0,
+        1,
+        0
+    ],
+    "ScoreEffectParams": [
+        {
+            "name": "EmissiveMapAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        },
+        {
+            "name": "EmissiveClip_EmissiveClipSharpen",
+            "type": "Float4",
+            "slot": -1,
+            "value": -1,
+            "value1": 0,
+            "value2": -1,
+            "value3": -1
+        }
+    ],
+    "AnnouncerPhrases": [
+        {
+            "phrase": "NEUTRAL_FRAGMENT_DESTROYED",
+            "finalPhrase": "INVALID_PHRASE",
+            "value": 0
+        },
+        {
+            "phrase": "NEUTRAL_FRAGMENT_NEARLY_DESTROYED",
+            "finalPhrase": "INVALID_PHRASE",
+            "value": 25
+        },
+        {
+            "phrase": "NEUTRAL_FRAGMENT_FAILING",
+            "finalPhrase": "INVALID_PHRASE",
+            "value": 15
+        },
+        {
+            "phrase": "NEUTRAL_FRAGMENT_ASSISTANCE",
+            "finalPhrase": "INVALID_PHRASE",
+            "value": 50
+        },
+        {
+            "phrase": "NEUTRAL_FRAGMENT_CRACKING",
+            "finalPhrase": "INVALID_PHRASE",
+            "value": 75
+        }
+    ],
+    "TeamOverride": 0,
+    "ActiveStateScript": {
+        "_fragmentRaiseSound": "/Keystone/Sounds/Gameplay/Fragments/FragmentActivation"
+    }
+}

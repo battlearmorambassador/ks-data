@@ -1,0 +1,11 @@
+{
+    "VoiceBox": "",
+    "Abilities": [
+        "/Keystone/Game/Abilities/RevenantSprintMobilityAbility",
+        "/Keystone/Game/Abilities/HavocBagAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability"
+    ],
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnInCharacterSelect"
+}

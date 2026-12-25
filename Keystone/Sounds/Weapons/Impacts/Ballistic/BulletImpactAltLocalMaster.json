@@ -1,0 +1,18 @@
+{
+    "BankDefaults": {
+        "Positional": 0,
+        "Pathed": 0,
+        "MixingGroup": "/Keystone/Sounds/Mixers/MixingGroups/HEBulletSurfaceLocal",
+        "Gain": [
+            -9,
+            -3
+        ],
+        "Pitch": [
+            0.89999998,
+            1.1
+        ],
+        "DopplerScale": 0,
+        "Upmix": "/Keystone/Sounds/Mixers/Upmixes/PlayerHitEffects2D"
+    },
+    "NoRepeatUntilLoop": 1
+}

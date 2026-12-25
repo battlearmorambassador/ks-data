@@ -1,0 +1,7 @@
+{
+    "Mesh": "/Keystone/Characters/Female/Wraith01/WraithBoardGamePiece.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Characters/BodyParts/BasePewterMat",
+        "/Keystone/Characters/BodyParts/BaseWraithTealMat"
+    ]
+}

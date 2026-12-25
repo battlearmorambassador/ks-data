@@ -1,0 +1,32 @@
+{
+    "Attribs": {
+        "Rate": 1.3
+    },
+    "Events": [
+        {
+            "Time": 0,
+            "Event": "HolsterItem",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.050000001,
+            "Event": "GrabItem",
+            "Param": 1,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.94999999,
+            "Event": "EquipEnd",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.050000001,
+            "Event": "RemoveFromBack",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ],
+    "TrimStart": 7
+}

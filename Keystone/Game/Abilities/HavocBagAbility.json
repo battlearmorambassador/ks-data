@@ -1,0 +1,22 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/HavocBag",
+    "LocDesc": "/Keystone/Language/Abilities/HavocBag",
+    "LocLongDesc": "/Keystone/Language/Abilities/HavocBag_Desc",
+    "AppendedPhraseFilter": "HavocBag",
+    "UniqueStatOnActivate": "BagsUsed",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPSmokeGrenadeAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneSmokeGrenadeAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Revenant/HavocGrenade.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "BuffType": [
+        "/Keystone/CardSet/Revenant/Buff/HavocBag/HavocBagScriptBuff"
+    ],
+    "AddBuffsOnAnimEvent": 1,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Desolation/DesoSmokeGrenadeThrow"
+    }
+}

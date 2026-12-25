@@ -1,0 +1,16 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_DEADLY_CURRENTS",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_DEADLY_CURRENTS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaBuffs.png",
+    "StackMax": 100,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Nautica/NauticaDeadlyCurrents",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/DeadlyCurrents.lua",
+        "Function": "Initialize",
+        "_buffToApplyDuringAbilityCooldown": "DeadlyCurrentsDamageBuff"
+    }
+}

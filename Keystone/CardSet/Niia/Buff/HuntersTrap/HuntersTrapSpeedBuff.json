@@ -1,0 +1,21 @@
+{
+    "Name": "Hunters Trap",
+    "Description": "SLOWED!",
+    "AppliedDescription": "Slowed",
+    "AppliedDescriptionForSource": "Trap Triggered",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/SpeedReduction.png",
+    "Duration": 5,
+    "BuffElements": [
+        "HuntersTrapDisableMobilityAbilities"
+    ],
+    "HostileBuff": 1,
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/GreatPlains/GrPlHuntersTrapDisable"
+    },
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/GreatPlains/GrPlHuntersTrapAttach"
+    },
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "SetSpeed": 1.5
+}

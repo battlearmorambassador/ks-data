@@ -1,0 +1,6 @@
+{
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "HealthPerSecond": 4,
+    "TimerTickRate": 0.2
+}

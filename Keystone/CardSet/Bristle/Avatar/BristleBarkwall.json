@@ -1,0 +1,25 @@
+{
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Bristle/BristleBarkwallVoicebox",
+    "AnimControllerType": "/Keystone/AnimTree/BristleAnimTreeController",
+    "InputControllerType": "BristleInputController",
+    "CollisionProxy": {
+        "Type": "/EE/Types/Physics/FullBodyCollision"
+    },
+    "SoundEvents": [
+        {
+            "EventName": "SFXChampionSelectLand",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Land/Dirt/BristleLandDirtChampSelectLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        }
+    ],
+    "Abilities": [
+        "/Keystone/CardSet/Bristle/Abilities/BristleActivateActionCard01Ability",
+        "/Keystone/CardSet/Bristle/Abilities/BristleActivateActionCard02Ability",
+        "/Keystone/CardSet/Bristle/Abilities/BristleActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/BarkwallAbility",
+        "/Keystone/Game/Abilities/BristleRegenAbility"
+    ]
+}

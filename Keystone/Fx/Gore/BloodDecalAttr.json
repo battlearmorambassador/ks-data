@@ -1,0 +1,13 @@
+{
+    "Technique": "USE_PROJECTOR",
+    "Projector": "BloodDecalAProjector",
+    "Material": "BloodDecalMatA",
+    "CullDistance": 30,
+    "Size": [
+        1,
+        1
+    ],
+    "TileX": 2,
+    "TileY": 2,
+    "MaxCount": 75
+}

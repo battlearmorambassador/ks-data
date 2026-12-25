@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_CRYO_SHOTS",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_CRYO_SHOTS_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/BUFF_CRYO_SHOTS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterPowerUpsCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Winter/Buff/CryoShots/CryoShotsDamageBuff",
+    "CooldownEventsRequired": 0
+}

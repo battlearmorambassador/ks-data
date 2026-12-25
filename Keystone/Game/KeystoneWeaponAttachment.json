@@ -1,0 +1,11 @@
+{
+    "AimedSoundCheckEnable": 1,
+    "AimedSoundDistance": [
+        0,
+        35
+    ],
+    "AimedSoundDirectionGain": [
+        0,
+        5
+    ]
+}

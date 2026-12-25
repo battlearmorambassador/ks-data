@@ -1,0 +1,71 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/Keystone/Fx/Shaders/CardsProcedurals.hlsl",
+    "TILE_OP": "TILE_LINEAR_BURN",
+    "TILE_UV": "TILE_SCREEN_PIXELS",
+    "RARITY": "RARITY_COMMON",
+    "AA_EDGES": 0,
+    "TILE": 1,
+    "HOLOGRAM": 1,
+    "VS:SphericalNormals": 0.30000001,
+    "VS:CubeMapEyePos": [
+        3,
+        3,
+        5
+    ],
+    "PS:Atten": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:Bias": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:NormalStrengths": [
+        3,
+        3
+    ],
+    "PS:CubeMapColor": [
+        3,
+        1.88,
+        0.044,
+        0.61000001
+    ],
+    "PS:LegendaryTintColor": [
+        0.88,
+        0.37,
+        0.00069999998,
+        1
+    ],
+    "PS:FabledTintColor": [
+        0.56,
+        0.027000001,
+        0.93000001,
+        1
+    ],
+    "PS:TileStrength": 1,
+    "PS:TileSize": [
+        256,
+        256
+    ],
+    "PS:TileOffset": [
+        0,
+        0
+    ],
+    "PS:HologramUvScale": 3,
+    "PS:HologramSpeed": 3,
+    "PS:HologramAtten": 0.5,
+    "TX:DiffuseMap": "/EE/Materials/Basic/White_d.png",
+    "TX:CubeMap": "/EE/Materials/Defaults/Textures/HDRDefaultCube_pcube0.png",
+    "TX:NormalMap": "/Keystone/Fx/Common/Bump_n.png",
+    "TX:TileMap": "/Keystone/Menus/Graphics/Background/PaperTexture.png",
+    "TX:HologramMap": "/Keystone/Fx/Common/SmoothBillow_d.png",
+    "CastShadow": 0,
+    "DepthTest": 0,
+    "DoubleSided": 1
+}

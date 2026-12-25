@@ -1,0 +1,6 @@
+{
+    "Label": "Debug - Convert all Apex assets into new format",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

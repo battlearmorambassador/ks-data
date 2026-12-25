@@ -1,0 +1,6 @@
+{
+    "Label": "&Materials",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdFindAndReplaceMaterial"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "Responsiveness": "NONRESPONSIVE",
+    "AvatarsWalkThrough": 1,
+    "RagdollsGoThrough": 1,
+    "IgnoreCamera": 1,
+    "KinematicTriggerWithCollision": 0,
+    "TriggerFilteringHelper": "TF_AVATARS_NO_RAGDOLLS"
+}

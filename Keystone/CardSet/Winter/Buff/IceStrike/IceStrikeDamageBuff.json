@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_ICESTRIKE",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_ICESTRIKE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffBroadheadArrows",
+    "BaseAmountAdjustment": 10,
+    "ApplyToRanged": 0
+}

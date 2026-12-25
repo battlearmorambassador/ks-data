@@ -1,0 +1,27 @@
+{
+    "DisableMode": "DM_FINISH_EVENT",
+    "AllowReplay": 1,
+    "Channels": [
+        {
+            "LoopCount": 1,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "BulletShellDropShotgun",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        0.60000002,
+                        0.69999999
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        }
+    ]
+}

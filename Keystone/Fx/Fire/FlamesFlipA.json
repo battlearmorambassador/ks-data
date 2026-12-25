@@ -1,0 +1,15 @@
+{
+    "COLOR_MAP_CHANNEL": "CM_USE_RED",
+    "BLEND": 1,
+    "COLOR_MAPPING": 1,
+    "SOFTEN_ALPHA": 1,
+    "SOFTEN_ALL": 1,
+    "VS:tileX": 8,
+    "VS:tileY": 4,
+    "PS:yValue": 0,
+    "PS:Hardness": 1,
+    "PS:DepthBias": 0.25,
+    "PS:AlphaScale": 1,
+    "TX:DiffuseMap": "FlamesFlipA_d.png",
+    "TX:ColorMap": "/Keystone/Fx/Explosions/ExplosionColorMapGrad_d.png"
+}

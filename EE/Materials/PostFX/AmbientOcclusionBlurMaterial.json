@@ -1,0 +1,13 @@
+{
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/EE/Shaders/PostFX/BilateralBlurSeperable.hlsl",
+    "VS:ViewportRatio": [
+        0,
+        0
+    ],
+    "PS:InvTextureSize": [
+        0,
+        0
+    ],
+    "TX:SampleBuffer": ""
+}

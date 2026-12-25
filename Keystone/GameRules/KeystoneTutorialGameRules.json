@@ -1,0 +1,9 @@
+{
+    "HudMovie": "/Keystone/Menus/HUD2.swf",
+    "SpawnPolicy": "KeystoneTDMSpawnPolicy",
+    "RoundOverDelay": 5,
+    "CountdownDefault": 3,
+    "RoundDuration": 600,
+    "KeystoneNodeMode": 1,
+    "AllowObjectiveMovement": 1
+}

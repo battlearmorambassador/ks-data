@@ -1,0 +1,20 @@
+{
+    "Mesh": "/Keystone/Objects/Colony/Props/Placeables/ColoHealthAttachment.fbx",
+    "MeshScale": 3,
+    "OverrideMaterial": [
+        ""
+    ],
+    "PhysicsBehavior": "",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        30,
+        0,
+        0
+    ],
+    "ReplicaPositionNoise": [
+        0,
+        0,
+        0,
+        0.1
+    ]
+}

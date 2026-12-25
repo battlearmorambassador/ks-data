@@ -1,0 +1,27 @@
+{
+    "AnimationScene": "StartCards_cin.fbx",
+    "AnimationName": "CardPackRig",
+    "AnimateMaster": 0,
+    "CinematicEvents": [
+        {
+            "AnimationName": "",
+            "Sounds": [],
+            "Effects": [],
+            "Signals": [],
+            "MatParams": []
+        }
+    ],
+    "Scenes": [
+        "StartCards_cin.fbx",
+        "OpenCards_cin.fbx"
+    ],
+    "PlayOnlyOnce": 0,
+    "Skipable": 0,
+    "SyncSkip": 0,
+    "StopAction": "SA_NONE",
+    "ForceGameFOV": 0,
+    "BlendOutAvatarsAnimation": 0,
+    "ClearBank": 0,
+    "AutoAdjustRootMotion": 0,
+    "AllowPlayingWithAvatarsDead": 1
+}

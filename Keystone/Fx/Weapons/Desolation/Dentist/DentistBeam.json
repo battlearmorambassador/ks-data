@@ -1,0 +1,24 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "/Keystone/Fx/Weapons/GreatPlains/Specter/SpecterBeamMat",
+    "Tint": [
+        216,
+        230,
+        95,
+        255
+    ],
+    "TextureScaleV": 0.050000001,
+    "EyeAligned": 0,
+    "Radius": 0,
+    "RadiusTaper": 0,
+    "SectionLength": 1,
+    "SectionRotationMax": 90,
+    "MaxSections": 512,
+    "WaveTaperDistance": 1,
+    "MaxLength": 500,
+    "GrowthRate": 500,
+    "Lifespan": [
+        0.34,
+        0.34
+    ]
+}

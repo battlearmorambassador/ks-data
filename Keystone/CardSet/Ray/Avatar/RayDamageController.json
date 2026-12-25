@@ -1,0 +1,325 @@
+{
+    "HitProxies": [
+        {
+            "LocalPosition": [
+                -0.018999999,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HEAD1",
+            "Type": "HitProxies/RayHeadNoCritMultiplier",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.1,
+                0.050000001,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_SPINE2",
+            "Type": "HitProxies/RayTorso",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.27059799,
+                0.65328097,
+                -0.27059799,
+                0.65328097
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_SPINE1",
+            "Type": "HitProxies/RayTorsoLower",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.13,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                -0.1,
+                -0.1,
+                0.69999999,
+                0.69999999
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_ARM1",
+            "Type": "HitProxies/RayRightUpperArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.15000001,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0.70710677,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_ARM2",
+            "Type": "HitProxies/RayRightLowerArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.13,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.565,
+                0.42500001,
+                -0.42500001,
+                0.565
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_ARM1",
+            "Type": "HitProxies/RayLeftUpperArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.15000001,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_ARM2",
+            "Type": "HitProxies/RayLeftLowerArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.25,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_LEG1",
+            "Type": "HitProxies/RayRightUpperLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.25,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_LEG2",
+            "Type": "HitProxies/RayRightLowerLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.25,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_LEG1",
+            "Type": "HitProxies/RayLeftUpperLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.25,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_LEG2",
+            "Type": "HitProxies/RayLeftLowerLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "MaxVelocityRadiusSpeed": 3,
+    "MaxVelocityRadiusScale": 2
+}

@@ -1,0 +1,18 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_OCEANS_BOON",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_OCEANS_BOON",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaPowerUps.png",
+    "Duration": 15,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Nautica/NauticaOceansBoonActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Nautica/Abilities/OceansBoon/OBHandGlobes",
+    "BlackboardModifiers": [
+        {
+            "symbol": "HealingMultiplier",
+            "modifier": 1
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "CardSetName": "/Keystone/Language/Factions/Desolation",
+    "Description": "/Keystone/Language/Factions/DesolationDesc",
+    "Graphic": "/Keystone/Menus/Graphics/Icons/Factions/RevenantIcon.png",
+    "UIIcon": "<DESOLATION>",
+    "IsChampionCardSet": 1
+}

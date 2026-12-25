@@ -1,0 +1,91 @@
+{
+    "IgnoreParentScale": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.80000001,
+        1
+    ],
+    "Size": [
+        0.2,
+        0.40000001
+    ],
+    "GrowthRate": [
+        0.40000001,
+        0.60000002
+    ],
+    "SpewCount": [
+        12,
+        12
+    ],
+    "Material": "BlownFlamesPMat",
+    "AnimateTiles": 1,
+    "ColorKeys": [
+        [
+            183,
+            139,
+            53,
+            255
+        ],
+        [
+            255,
+            213,
+            138,
+            255
+        ],
+        [
+            39,
+            16,
+            0,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.80000001
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        0.1,
+        0.1,
+        0
+    ],
+    "Drag": 3,
+    "PushVector": [
+        0,
+        2,
+        0
+    ],
+    "PushMass": [
+        0.30000001,
+        1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocity": [
+        8,
+        0,
+        8
+    ],
+    "FlowVelocityEndLife": [
+        1,
+        0,
+        1
+    ],
+    "FlowScale": [
+        0.1,
+        1,
+        0.1
+    ],
+    "FlowOffsetRate": [
+        1,
+        0,
+        0.30000001
+    ]
+}

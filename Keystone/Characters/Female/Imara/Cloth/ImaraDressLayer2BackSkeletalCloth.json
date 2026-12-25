@@ -1,0 +1,78 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "ReceivesShadows": 1,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "CameraDependantHybridShadows": 0,
+    "Mesh": "ImaraDressLayer2Back_skel.fbx",
+    "SourceMesh": "ImaraDressLayer2Back_skel.fbx",
+    "DefaultBoneConfig": {
+        "distContraint": 0.5
+    },
+    "ControlData": "ImaraDressLayer2BackSkeletalClothData",
+    "Collision": "ImaraSimCollision",
+    "AddedCollision": "ImaraAddedSimCollision",
+    "Attribs": {
+        "dampeningRange": [
+            0,
+            0.090131
+        ],
+        "collidingDampeningRange": [
+            0.104575,
+            0.156863
+        ],
+        "massRange": [
+            0.248366,
+            0.359478
+        ],
+        "distConstraintRange": [
+            0,
+            1.078431
+        ],
+        "worldVelocityAtten": [
+            1.5,
+            1.5,
+            1.5
+        ],
+        "worldVelocitySmooth": 0,
+        "shearingStiffness": 0.31830999,
+        "wind": [
+            1,
+            0,
+            1
+        ],
+        "windStrength": [
+            2,
+            2
+        ],
+        "windVolume": "/EE/Types/GraphicsRes/DefaultFlowVolumeB",
+        "windVolumeStrength": [
+            0.75,
+            0.75,
+            0.75
+        ],
+        "windVolumeScale": [
+            4,
+            4,
+            4
+        ],
+        "windVolumeOffsetRate": [
+            0.1,
+            0.1,
+            0.1
+        ],
+        "windVelocityScale": 2,
+        "windVelocityRateScale": 2,
+        "noiseSpeed": 2,
+        "localSmoothing": 0,
+        "usePeerCollision": 0,
+        "dividingPlane": [
+            0,
+            0,
+            0,
+            1
+        ],
+        "reduceStretchExponent": 1,
+        "orientationBasis": "X_Y"
+    }
+}

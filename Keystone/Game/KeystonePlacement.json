@@ -1,0 +1,9 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+    "InterpolateKinematicMovement": 1,
+    "CollisionVolume": [
+        1,
+        1,
+        1
+    ]
+}

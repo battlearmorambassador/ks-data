@@ -1,0 +1,50 @@
+{
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.80000001,
+        1.4
+    ],
+    "Size": [
+        0.60000002,
+        0.80000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "DistanceScale": 1,
+    "BurstCount": [
+        1,
+        2
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokePuffA",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        89,
+        87,
+        79,
+        123
+    ],
+    "ColorMax": [
+        40,
+        34,
+        29,
+        170
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.44999999
+    ],
+    "NozzleDev": 0.85256398,
+    "Speed": [
+        0.2,
+        1
+    ],
+    "Drag": 5
+}

@@ -1,0 +1,9 @@
+{
+    "Mesh": "CardFrameFillGlow.fbx",
+    "MeshScale": 0.94999999,
+    "OverrideMaterial": [
+        "IngameCardReadyCMat"
+    ],
+    "UseParentVisibility": 0,
+    "IgnoreParentScale": 1
+}

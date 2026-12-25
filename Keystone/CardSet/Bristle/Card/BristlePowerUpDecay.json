@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_DECAY",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_DECAY_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/POWERUP_DECAY_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristlePowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Decay/DecayScriptBuff",
+    "CooldownEventsRequired": 0
+}

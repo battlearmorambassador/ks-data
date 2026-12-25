@@ -1,0 +1,6 @@
+{
+    "Label": "Create Group",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

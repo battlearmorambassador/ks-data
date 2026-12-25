@@ -1,0 +1,19 @@
+{
+    "Cards": [
+        "/Keystone/CardSet/Winter/Card/CaryPickUpTyphon",
+        "/Keystone/CardSet/Generic/Card/BuffExtendedClip",
+        "/Keystone/CardSet/Winter/Card/BuffBottomlessClip",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonAlt",
+        "/Keystone/CardSet/Winter/Card/CaryBuffCoolingWinds",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpMariditeMortar",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpTyphon",
+        "/Keystone/CardSet/Generic/Card/BuffExtendedClip",
+        "/Keystone/CardSet/Winter/Card/BuffBottomlessClip",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonAlt",
+        "/Keystone/CardSet/Winter/Card/CaryBuffCoolingWinds",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpMariditeMortar"
+    ],
+    "DeckName": "WinterHealthSerumAIDeck",
+    "Character": "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+    "Locked": 1
+}

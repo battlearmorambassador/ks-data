@@ -1,0 +1,6 @@
+{
+    "Label": "Refresh File-System",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

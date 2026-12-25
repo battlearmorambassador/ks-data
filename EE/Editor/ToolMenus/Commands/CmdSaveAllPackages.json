@@ -1,0 +1,7 @@
+{
+    "Label": "&Save All Packages",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndAnyPackageDirty",
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

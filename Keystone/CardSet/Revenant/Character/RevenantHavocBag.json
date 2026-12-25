@@ -1,0 +1,141 @@
+{
+    "Name": "/Keystone/Language/Characters/RevenantHavocBag",
+    "Description": "/Keystone/Language/Characters/RevenantHavocBagCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/AssaultClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantHavocBagCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/RevenantHavocGrenade.png",
+    "CharacterName": "/Keystone/Language/Characters/Revenant",
+    "CharacterClassDesc": "/Keystone/Language/Characters/RevenantHavocBag_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/RevenantA_Desc",
+    "Avatar": "/Keystone/CardSet/Revenant/Avatar/RevenantHavocBag",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Revenant/Avatar/RevenantHavocBagCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Revenant/RevenantHavocGrenade.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Revenant/RevenantHavocGrenade.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Special/Placeholder.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Revenant/RevenantHavocGrenade.png",
+    "GamePieceAutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Characters/Male/Dread/DreadGamePiece/DreadGamePiecePoseA",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Characters/Male/Dread/DreadGamePiece/DreadGamePieceGun",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.43000001,
+                2.05,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Game/KeystoneCharacterGamePieceTextAttachment",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Light/PrivateCardLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterCarnivalUpgrade",
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterGoldenUpgrade",
+        "/Keystone/CardSet/Revenant/Charms/DreadBulbCharmUpgrade",
+        "/Keystone/Weapon/Cosmetics/FragmentCharmUpgrade",
+        "/Keystone/Weapon/Cosmetics/KeystoneApexCharmUpgrade"
+    ]
+}

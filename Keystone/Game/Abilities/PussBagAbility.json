@@ -1,0 +1,22 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/PussBag",
+    "LocDesc": "/Keystone/Language/Abilities/PussBag",
+    "LocLongDesc": "/Keystone/Language/Abilities/PussBag_Desc",
+    "AppendedPhraseFilter": "PussBag",
+    "UniqueStatOnActivate": "BagsUsed",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneSmokeGrenadeAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Revenant/SmogBomb.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "BuffType": [
+        "/Keystone/CardSet/Revenant/Buff/PussBag/PussBagScriptBuff"
+    ],
+    "AddBuffsOnAnimEvent": 1,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Desolation/DesoSmokeGrenadeThrow"
+    }
+}

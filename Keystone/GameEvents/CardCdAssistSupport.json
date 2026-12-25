@@ -1,0 +1,16 @@
+{
+    "HideChallenge": 1,
+    "UltimateReward": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/AssistSupport.lua",
+        "Function": "MatchAttackEvent",
+        "_isCooldownEvent": 1
+    },
+    "Injury": "ANY",
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "CD_ASSIST_SUPPORT",
+    "Title": "Support Assist"
+}

@@ -1,0 +1,63 @@
+{
+    "DrawY": 160,
+    "TextHeight": 80,
+    "NumLinesToDraw": 6,
+    "Macros": [
+        {
+            "MacroText": "PLR",
+            "ReplacementText": "gRegion:GetPlayerAvatar()"
+        },
+        {
+            "MacroText": "PLAYER",
+            "ReplacementText": "gRegion:GetPlayerAvatar()"
+        },
+        {
+            "MacroText": "INV",
+            "ReplacementText": "InventoryControl()"
+        },
+        {
+            "MacroText": "DMG",
+            "ReplacementText": "DamageControl()"
+        },
+        {
+            "MacroText": "AIM",
+            "ReplacementText": "GetAimEndPointEntity()"
+        },
+        {
+            "MacroText": "PLAYERINV",
+            "ReplacementText": "gRegion:GetPlayerAvatar():InventoryControl()"
+        },
+        {
+            "MacroText": "PLAYERDMG",
+            "ReplacementText": "gRegion:GetPlayerAvatar():DamageControl()"
+        },
+        {
+            "MacroText": "PLAYERAIM",
+            "ReplacementText": "if IsNull(gRegion:GetPlayerAvatar():InventoryControl():GetAimEndPointEntity()) then return 0 end gRegion:GetPlayerAvatar():InventoryControl():GetAimEndPointEntity()"
+        },
+        {
+            "MacroText": "CREATE",
+            "ReplacementText": "gRegion:CreateEntity"
+        },
+        {
+            "MacroText": "FIND",
+            "ReplacementText": "gRegion:FindNearest"
+        },
+        {
+            "MacroText": "FINDALL",
+            "ReplacementText": "gRegion:FindAll"
+        },
+        {
+            "MacroText": "GR",
+            "ReplacementText": "gRegion:GetGameRules()"
+        },
+        {
+            "MacroText": "PLAYERS",
+            "ReplacementText": "gRegion:GetHumanPlayerAvatars()"
+        },
+        {
+            "MacroText": "PLRS",
+            "ReplacementText": "gRegion:GetHumanPlayerAvatars()"
+        }
+    ]
+}

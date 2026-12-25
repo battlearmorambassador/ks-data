@@ -1,0 +1,18 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_VEILED_RETURN_BLURB",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_VEILED_RETURN_BLURB",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaBuffs.png",
+    "StackMax": 100,
+    "Script": {
+        "Script": "/Keystone/Game/Abilities/Invisibility.lua",
+        "Function": "OnActivate",
+        "_firstPersonOverrideMat": "/Keystone/Fx/ArchitectPowers/Invisibility/InvisibilityMat",
+        "_thirdPersonOverrideMat": "/Keystone/Fx/ArchitectPowers/Invisibility/InvisibilityMatThirdPerson",
+        "_buffToRemoveOnWeaponFire": "VeiledReturnBuff",
+        "_projType": "/Keystone/Fx/ArchitectPowers/Invisibility/InvisibilityProj",
+        "_burstEffect": "/Keystone/Fx/ArchitectPowers/Invisibility/InvisibilitySpawn",
+        "_deactivateSound": "",
+        "_speedTracker": "/Keystone/Fx/ArchitectPowers/Invisibility/InvisibilityHelper",
+        "_hauntAbilityType": "/Keystone/Game/Abilities/NiiaHauntAbility"
+    }
+}

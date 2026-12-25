@@ -1,0 +1,189 @@
+{
+    "Blurb": "/Keystone/Language/Characters/TankClass_Tag",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "Rarity": "LegendaryRarity",
+    "CharacterName": "/Keystone/Language/Characters/Bristle",
+    "CharacterDescription": "/Keystone/Language/Characters/Bristle_Lore",
+    "UIIcon": "<BRISTLE>",
+    "Diorama": "/Keystone/Levels/Dioramas/Bristle/BristleA.level",
+    "BoardPieceMesh": "/Keystone/Objects/Generic/GamePieces/GamePieceBaseA_skel.fbx",
+    "GamePieceIconMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBaseEmissive",
+    "GamePieceColors": [
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePiecePewter",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "",
+            "Color": [
+                186,
+                178,
+                158,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceBronze",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "",
+            "Color": [
+                143,
+                111,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceSilver",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "",
+            "Color": [
+                196,
+                208,
+                204,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceGold",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "",
+            "Color": [
+                236,
+                176,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePiecePlatinum",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "",
+            "Color": [
+                168,
+                166,
+                184,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceEmerald",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "",
+            "Color": [
+                40,
+                148,
+                32,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePieceRuby",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "",
+            "Color": [
+                186,
+                38,
+                38,
+                0
+            ]
+        }
+    ],
+    "UsableCardSets": [
+        "/Keystone/CardSet/Bristle/Bristle",
+        "/Keystone/CardSet/GenericTank/GenericTank"
+    ],
+    "UniqueStatNames": [
+        "WallsPlaced",
+        "DamageTaken",
+        "DamageHealed"
+    ],
+    "GamePieceAutoSimChildren": [
+        {
+            "LocalPosition": [
+                0.41999999,
+                2.3,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Game/KeystoneCharacterGamePieceTextAttachment",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                -0.0099999998,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0.173648,
+                0,
+                0.98480803
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Characters/Male/Bristle/BristleGamePieces/BristleGamePiecePoseA",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Light/PrivateCardLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "DefaultDeck": "/Keystone/Game/Deck/Bristle/BristleBasicDeck"
+}

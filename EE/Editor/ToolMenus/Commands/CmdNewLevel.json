@@ -1,0 +1,6 @@
+{
+    "Label": "&New Level",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "CanLight": 0,
+    "BakeDiffuse": [
+        0,
+        0,
+        0,
+        255
+    ],
+    "NORMALS": "NONE",
+    "AMBIENT_SPEC": 0,
+    "PS:Gloss": 2,
+    "PS:Shine": 0,
+    "TX:DiffuseMap": "Black_d.png",
+    "CastShadow": 0,
+    "Emissive": 1,
+    "Color": "Black_d.png"
+}

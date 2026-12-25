@@ -1,0 +1,6 @@
+{
+    "Label": "Check ZoneAttribs",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "AttackTime": 0.5,
+    "DecayTime": 0.5,
+    "EarlyDecayTime": 1.5,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2D",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DMech",
+            "gainAdjust": -3
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DTail",
+            "gainAdjust": -3
+        }
+    ]
+}

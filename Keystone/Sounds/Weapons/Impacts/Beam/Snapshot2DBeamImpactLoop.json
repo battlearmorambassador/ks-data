@@ -1,0 +1,8 @@
+{
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons2DLoop",
+            "gainAdjust": -3
+        }
+    ]
+}

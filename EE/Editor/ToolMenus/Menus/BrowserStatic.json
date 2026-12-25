@@ -1,0 +1,21 @@
+{
+    "Label": "Menu",
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewChild"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdAddLayer",
+        "/EE/Editor/ToolMenus/Commands/CmdReferenceLayer",
+        "/EE/Editor/ToolMenus/Commands/CmdImportLayer",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdUnhideAll",
+        "/EE/Editor/ToolMenus/Commands/CmdCollapseAll",
+        "",
+        "StaticRevisionControl",
+        "",
+        "StaticTools",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdDock",
+        "/EE/Editor/ToolMenus/Commands/CmdClose"
+    ]
+}

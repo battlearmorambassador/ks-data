@@ -1,0 +1,69 @@
+{
+    "UseAmbient": 0,
+    "IrradianceVolumeGain": 3,
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.60000002
+    ],
+    "Size": [
+        0.003,
+        0.02
+    ],
+    "InitialCount": [
+        30,
+        30
+    ],
+    "Shape": "SH_LINE",
+    "Material": "/Keystone/Fx/Characters/Nautica/SplashLinePMat",
+    "ColorKeys": [
+        [
+            199,
+            238,
+            242,
+            255
+        ],
+        [
+            218,
+            233,
+            235,
+            0
+        ],
+        [
+            55,
+            74,
+            69,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.30000001
+    ],
+    "Nozzle": "MESH",
+    "NozzleMesh": "WaterPunchJetEmit.fbx",
+    "NozzleMeshScale": [
+        0.5,
+        0.5,
+        1
+    ],
+    "NozzleDev": 1,
+    "Speed": [
+        8,
+        16
+    ],
+    "Drag": 12,
+    "Mass": [
+        0,
+        1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/AirFlowVolumeY",
+    "FlowVelocityEndLife": [
+        0,
+        -20,
+        0
+    ]
+}

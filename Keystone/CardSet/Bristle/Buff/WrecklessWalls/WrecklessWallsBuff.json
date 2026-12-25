@@ -1,0 +1,17 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_WRECKLESSWALLS",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_WRECKLESSWALLS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "Duration": 30,
+    "BuffElements": [
+        "ImprovedWallsCooldownBuff",
+        "AdditionalWallBuff"
+    ],
+    "PersistsAfterDeath": 0,
+    "BlackboardModifiers": [
+        {
+            "symbol": "WallWeaknessMultiplier",
+            "modifier": 0.5
+        }
+    ]
+}

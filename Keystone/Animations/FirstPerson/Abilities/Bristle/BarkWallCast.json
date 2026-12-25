@@ -1,0 +1,21 @@
+{
+    "Attribs": {
+        "AdditiveReferenceAnim": "BarkWallStart"
+    },
+    "Events": [
+        {
+            "Time": 1,
+            "Event": "ActionCardAnimEnd",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 1,
+            "Event": "PlacementEnd",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ],
+    "TrimStart": 42,
+    "TrimEnd": 20
+}

@@ -1,0 +1,7 @@
+{
+    "Label": "Mesh Browser",
+    "BaseTypes": [
+        "/EE/Types/GraphicsRes/Mesh"
+    ],
+    "ToolBar": "/EE/Editor/ToolMenus/Menus/DomainBrowserDefaultToolbar"
+}

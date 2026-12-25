@@ -1,0 +1,6 @@
+{
+    "Label": "Check Movers",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

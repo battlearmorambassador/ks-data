@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/PICKUP_SPECTER_ALT",
+    "Description": "/Keystone/Language/CardsGreatPlains/PICKUP_SPECTER_ALT_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/PICKUP_SPECTER_ALT_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/PoisonDartCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Niia/Buff/Items/GpGiveItemBuffSpecterAlt",
+    "CooldownReductionAmount": 100,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdHeadshot"
+}

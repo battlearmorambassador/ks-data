@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/POWERUP_PENOATH",
+    "Description": "/Keystone/Language/CardsCarythia/POWERUP_PENOATH_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/POWERUP_PENOATH_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "Rarity": "RareRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterPowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Winter/Buff/PenetratorOathkeeper/PenOathKeeperBaseBuff"
+}

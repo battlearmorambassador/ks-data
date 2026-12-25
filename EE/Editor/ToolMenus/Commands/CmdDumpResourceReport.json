@@ -1,0 +1,6 @@
+{
+    "Label": "Write Resource Usage Report File",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

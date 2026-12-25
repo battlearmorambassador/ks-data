@@ -1,0 +1,48 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.69999999,
+        0.69999999
+    ],
+    "Size": [
+        0.60000002,
+        0.60000002
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "SpewCount": [
+        128,
+        128
+    ],
+    "Shape": "SH_RIBBON",
+    "Material": "BubbleRibbonPMat",
+    "ColorKeys": [
+        [
+            0,
+            89,
+            85,
+            255
+        ],
+        [
+            0,
+            7,
+            39,
+            255
+        ]
+    ],
+    "FadeInOut": [
+        0.1,
+        0.30000001
+    ],
+    "EyeFadeDist": 0.30000001
+}

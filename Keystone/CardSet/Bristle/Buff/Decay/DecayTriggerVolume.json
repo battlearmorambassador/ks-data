@@ -1,0 +1,19 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "IgnoreParentRotation": 1,
+    "Dimensions": [
+        2,
+        2,
+        2
+    ],
+    "DebugColor": [
+        29,
+        153,
+        253,
+        255
+    ],
+    "HostileBuff": "DecayHealthDebuff",
+    "RemoveBuffOnExit": 0,
+    "StartTimerAfterExit": 1,
+    "BuffTimerAfterExit": 1
+}

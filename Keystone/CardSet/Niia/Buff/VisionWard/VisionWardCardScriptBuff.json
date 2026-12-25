@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_VISION_WARD",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_VISION_WARD",
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/GreatPlains/VisionWardProjectile.lua",
+        "Function": "Initialize",
+        "_grenadeType": "/Keystone/CardSet/Niia/Weapon/VisionWard/VisionWardKeystoneProjectile",
+        "_destroyOnCharacterSwitch": 1,
+        "_destroyOnCharacterDeath": 1,
+        "_ignoreSpawnLimits": 0
+    }
+}

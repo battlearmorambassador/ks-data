@@ -1,0 +1,10 @@
+{
+    "Label": "Pin/Unpin Item",
+    "KeyBinding": "CTRL+KEY_INSERT",
+    "KeyBindingLabel": "Ctrl+Insert",
+    "Icon": "/EE/Editor/RecentlyTouched/PinIcon.ico",
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewLocked",
+        "/EE/Editor/ToolMenus/Conditions/CndPackageSelected"
+    ]
+}

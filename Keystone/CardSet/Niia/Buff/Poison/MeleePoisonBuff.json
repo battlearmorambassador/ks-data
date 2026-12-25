@@ -1,0 +1,16 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_POISONED",
+    "Description": "POISON!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/Poison.png",
+    "DamageDesc": "/Keystone/DamageDesc/GreatPlainsDamageDesc/PoisonMeleeDamageDesc",
+    "Duration": 10.5,
+    "Indestructable": 1,
+    "BuffElements": [
+        "PoisonMeleeVictimHealthBuff"
+    ],
+    "HostileBuff": 1,
+    "DurationMax": 5,
+    "ExtendsBuffTypes": [
+        "/Keystone/CardSet/Generic/Buff/Poisoned/PoisonedVictimBuff"
+    ]
+}

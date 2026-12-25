@@ -1,0 +1,54 @@
+{
+    "UseLightProbes": 1,
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.34999999,
+        0.60000002
+    ],
+    "Size": [
+        0.2,
+        0.31999999
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 5
+        }
+    ],
+    "BurstCount": [
+        1,
+        1
+    ],
+    "BurstProbability": 0.40000001,
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "AnimateRate": 0.80000001,
+    "ColorMin": [
+        195,
+        194,
+        190,
+        18
+    ],
+    "ColorMax": [
+        171,
+        164,
+        157,
+        24
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.2
+    ],
+    "EyeFadeDist": 0.40000001,
+    "NozzleDev": 0.050000001,
+    "Speed": [
+        2,
+        4
+    ],
+    "Drag": 5
+}

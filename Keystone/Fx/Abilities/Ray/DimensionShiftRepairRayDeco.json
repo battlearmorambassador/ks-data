@@ -1,0 +1,83 @@
+{
+    "Mesh": "/Keystone/Characters/Male/RaySpace/RaySpace_skel.fbx",
+    "OverrideMaterial": [
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat"
+    ],
+    "DepthSortBias": 50,
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "DistortionMaterial": "/Keystone/Fx/Weapons/Riptide/RiptideExplosionDecoDistortMat",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_WEAPON1",
+            "Type": "DimensionShiftRepairRayDecoTorch",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "AmbientAnimation": "/Keystone/Lotus/Animations/Tenno/Movement/Ray/Pistol/CrouchIdle_anim.fbx",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 10,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.2,
+                0.5
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "DistortAtten",
+            "TimeLength": 10,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.30000001,
+                0.30000001
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

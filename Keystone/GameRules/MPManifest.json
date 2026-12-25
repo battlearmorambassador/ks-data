@@ -1,0 +1,8 @@
+{
+    "Levels": [
+        "/Keystone/Levels/MainMenu.level"
+    ],
+    "Others": [
+        "/EE/Types/Framework/UIRegionMgrImpl"
+    ]
+}

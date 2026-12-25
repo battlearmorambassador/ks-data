@@ -1,0 +1,76 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere1mRadius.fbx",
+    "MeshScale": 0.60000002,
+    "OverrideMaterial": [
+        "OBHandSphereCMat"
+    ],
+    "IgnoreParentRotation": 1,
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.16,
+            "Multiplier": 0.60000002,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0.2,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 1,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.15000001,
+            "Multiplier": 2,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ],
+    "TriggeredMaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.2,
+            "Multiplier": 0.2,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0.80000001,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 1,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.2,
+            "Multiplier": 2,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "CharacterName": "/Keystone/Language/Characters/Revenant",
+    "Avatar": "/Keystone/CardSet/Revenant/Avatar/Revenant",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Revenant/Avatar/RevenantBase",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Revenant/RevenantMeatbag.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Revenant/RevenantMeatbag.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Placeholder_d.png"
+}

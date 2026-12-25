@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Ray/Character/RayHealStation"
+    ],
+    "MarketName": "/Keystone/Language/Characters/HealStationRay",
+    "MarketDescription": "/Keystone/Language/Market/MarketChampionRayHealStation_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/RayOfHopeSmall.png",
+    "IsUnique": 1,
+    "GameCredits": 1240,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Ray/Character/RayHealStation"
+    ]
+}

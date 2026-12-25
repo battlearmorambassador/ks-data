@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/GamePieces/WinterGamePieceA",
+        "/Keystone/Skus/GamePieces/BristleGamePieceA",
+        "/Keystone/Skus/GamePieces/RayGamePieceA",
+        "/Keystone/Skus/GamePieces/RevenantGamePieceA",
+        "/Keystone/Skus/GamePieces/NauticaGamePieceA"
+    ],
+    "GuaranteedItemChoice": 1,
+    "MarketName": "Bronze Game Piece",
+    "MarketDescription": "",
+    "ShouldDisplayItems": 0,
+    "AutoConsume": 1
+}

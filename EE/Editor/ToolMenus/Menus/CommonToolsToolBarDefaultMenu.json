@@ -1,0 +1,10 @@
+{
+    "Label": "Menu",
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewChild"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdDock",
+        "/EE/Editor/ToolMenus/Commands/CmdClose"
+    ]
+}

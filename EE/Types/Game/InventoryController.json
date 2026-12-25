@@ -1,0 +1,10 @@
+{
+    "UpgradeManagerType": "UpgradeManager",
+    "SupportedAmmoTypes": [
+        {
+            "type": "AmmoEx",
+            "initial": 0,
+            "maximum": 50
+        }
+    ]
+}

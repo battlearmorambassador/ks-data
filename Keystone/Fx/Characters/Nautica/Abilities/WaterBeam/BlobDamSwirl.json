@@ -1,0 +1,78 @@
+{
+    "DepthSortBias": -30,
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 4
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.30000001
+    ],
+    "Size": [
+        0.60000002,
+        0.80000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.40000001
+        },
+        {
+            "Value": 0.30000001
+        }
+    ],
+    "Aspect": [
+        1,
+        1.5
+    ],
+    "EmissionTime": [
+        0.67000002,
+        0.67000002
+    ],
+    "SpewCount": [
+        12,
+        12
+    ],
+    "Material": "BlobWhirlPMat",
+    "ColorMin": [
+        137,
+        137,
+        137,
+        255
+    ],
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            255,
+            172,
+            172,
+            255
+        ],
+        [
+            59,
+            22,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.5,
+        0.5
+    ],
+    "DrawRelative": 1,
+    "Nozzle": "SPHERE"
+}

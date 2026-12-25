@@ -1,0 +1,29 @@
+{
+    "IrradianceVolumeGain": 0.40000001,
+    "DrawPostUI3D": 1,
+    "ScreenSpace": 1,
+    "DrawOnTop": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "FrontMovie": "/Keystone/Menus/NewCardFront.swf",
+    "BackMovie": "/Keystone/Menus/CardBack.swf",
+    "FrontAttachmentOffsetOverride": [
+        0,
+        0.039999999,
+        -0.0099999998
+    ],
+    "BackAttachmentOffsetOverride": [
+        0,
+        0.039999999,
+        -0.0099999998
+    ],
+    "AttachmentScale": [
+        2,
+        2,
+        1
+    ],
+    "FactionIconOffset": [
+        16,
+        8,
+        0
+    ]
+}

@@ -1,0 +1,211 @@
+{
+    "PhysicsSleep": 0,
+    "Mesh": "/Keystone/Objects/GreatPlains/Props/GrPlHuntersTrap_skel.fbx",
+    "MeshScale": 2.75,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/GreatPlains/GrPlHuntersTrapLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/GreatPlains/GrPlHuntersTrapPlacementSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Wraith/SpiritTrap/SpiritTrapPlacedPS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ServerChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/CreatorPlacementDestroyAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "HuntersTrapTrigger",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystoneRepairContextAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidableRaycastable",
+    "ExplicitMass": 1,
+    "ReplicateCreator": 1,
+    "SoundEvents": [
+        {
+            "EventName": "SFXNiiaHuntersTrapReset",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlHuntersTrapDeploy",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        }
+    ],
+    "AmbientAnimation": "/Keystone/Animations/Traps/HuntersTrap/Set_anim.fbx",
+    "DeathAnimation": "/Keystone/Animations/Traps/HuntersTrap/Triggered_anim.fbx",
+    "TriggeredAnimationRate": 0.80000001,
+    "TriggeredAnimation": "/Keystone/Animations/Traps/HuntersTrap/ReSet_anim.fbx",
+    "PlayTriggeredAnimOnStart": 1,
+    "Health": 30,
+    "CreateOnDestroy": {
+        "Type": "/Keystone/Fx/Abilities/Wraith/HuntersTrap/HunTrapBaseDestroySpawner",
+        "FadeOutOnDestruction": 1
+    },
+    "DestroyDamageIgnoreSource": 0,
+    "MaxHealth": 30,
+    "CanBeIgnoredByFriendlyRaycasts": 0,
+    "CanTakeDamageFromCreator": 1,
+    "UniqueStatOnCreation": "TrapsPlaced"
+}

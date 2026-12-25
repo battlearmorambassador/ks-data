@@ -1,0 +1,5 @@
+{
+    "PickUpMesh": "/DS/Environments/Residential/Slums/Objects/AmmoCrate.lwo",
+    "PickUpText": "/Game/PistolAmmoPickup",
+    "ItemCategory": "IC_AMMO"
+}

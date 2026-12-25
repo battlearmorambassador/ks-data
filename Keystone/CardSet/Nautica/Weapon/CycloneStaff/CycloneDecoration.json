@@ -1,0 +1,18 @@
+{
+    "Rotation": [
+        0,
+        0,
+        0.70710677,
+        0.70710677
+    ],
+    "OverrideMaterial": [
+        "",
+        "/Keystone/Fx/Abilities/Revenant/TornadoMatAMagnetic"
+    ],
+    "ReplicationOverride": "RO_NEVER",
+    "Health": 50,
+    "AcceptedDamageTypes": [
+        "DT_ANY"
+    ],
+    "RemoveOnDestroy": 1
+}

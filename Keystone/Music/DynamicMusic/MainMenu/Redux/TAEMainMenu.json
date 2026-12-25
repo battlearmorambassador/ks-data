@@ -1,0 +1,52 @@
+{
+    "Tracks": [
+        {
+            "Music": "TAEMainMenuBass",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuBrass",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuDrums",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuMelody",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuPerc",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuStringHorn",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuSynth",
+            "Volume": 1
+        },
+        {
+            "Music": "TAEMainMenuSynthB",
+            "Volume": 1
+        }
+    ],
+    "FaderPresets": [
+        {
+            "volumes": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "transitionInTime": 0,
+            "fadeType": "CFT_LINEAR"
+        }
+    ]
+}

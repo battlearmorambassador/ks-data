@@ -1,0 +1,10 @@
+{
+    "Label": "Set Mesh",
+    "KeyBinding": "KEY_M",
+    "KeyBindingLabel": "M",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled",
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyDecorationsSelected"
+    ],
+    "MeshType": "/EE/Types/GraphicsRes/Mesh"
+}

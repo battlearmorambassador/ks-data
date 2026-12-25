@@ -1,0 +1,17 @@
+{
+    "ShadowLightmaps": 1,
+    "Mesh": "/Keystone/Characters/Male/RaySpace/RaySpace_skel.fbx",
+    "OverrideMaterial": [
+        "/EE/Materials/Basic/Black",
+        "/EE/Materials/Basic/Black",
+        "/EE/Materials/Basic/Black",
+        "/EE/Materials/Basic/Black",
+        "/EE/Materials/Basic/Black",
+        "/EE/Materials/Basic/Black",
+        "/EE/Materials/Basic/Black",
+        "/EE/Materials/Basic/Black"
+    ],
+    "AnimControllerType": "/Keystone/AnimTree/RayAnimTreeController",
+    "InventoryControllerType": "/EE/Types/Game/InventoryController",
+    "UseLegacyCameraCorrection": 1
+}

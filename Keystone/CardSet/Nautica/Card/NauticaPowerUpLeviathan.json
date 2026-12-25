@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_LEVIATHAN",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_LEVIATHAN_DESC",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "Rarity": "RareRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaPowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Nautica/Buff/Leviathan/LeviathanScriptBuff",
+    "CooldownEventsRequired": 0
+}

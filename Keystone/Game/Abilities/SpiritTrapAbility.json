@@ -1,0 +1,93 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/SpiritTrap",
+    "LocDesc": "/Keystone/Language/Abilities/SpiritTrap",
+    "LocLongDesc": "/Keystone/Language/Abilities/SpiritTrap_Desc",
+    "AppendedPhraseFilter": "SpiritTrap",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPHuntersTrapAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneHuntersTrapAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Niia/Spirit.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "BuffType": [
+        "/Keystone/CardSet/Niia/Buff/SpiritTrap/SpiritTrapBuff"
+    ],
+    "AddBuffsOnAnimEvent": 1,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/GreatPlains/GrPlSpiritTrapEquip"
+    },
+    "AuxilleryAbilityDecorations": [
+        {
+            "Decoration": {
+                "LocalPosition": [
+                    -0.050000001,
+                    -0.029999999,
+                    -0.075000003
+                ],
+                "LocalRotation": [
+                    0,
+                    -0.64278799,
+                    0,
+                    0.76604402
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "GAME_R1_WEAPON3",
+                "Type": "/Keystone/Objects/GreatPlains/Props/SpiritTrapDeco",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "FirstPerson": 0,
+            "SwapHands": 0,
+            "OffHandBone": "",
+            "OffHandOffset": [
+                0,
+                0,
+                0
+            ],
+            "OffHandRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "CreateEvent": "ShowTrap",
+            "DestroyEvent": "HideTrap",
+            "ShowEvent": "",
+            "HideEvent": "",
+            "LookAtEnabled": 0,
+            "LookAtId": 0,
+            "EnableLookAtEvent": "",
+            "DisableLookAtEvent": "",
+            "LookAtBone": "",
+            "LookAtOffset": [
+                0,
+                0,
+                0
+            ],
+            "OffHandLookAtBone": "",
+            "OffHandLookAtOffset": [
+                0,
+                0,
+                0
+            ],
+            "VisibleWhenHidden": 0,
+            "VisibleWhenGrabbed": 1,
+            "VisibleWhenOffhand": 1,
+            "VisibleWhenHolstered": 1
+        }
+    ],
+    "CooldownBlockedByPlaceableItemType": "/Keystone/CardSet/Niia/Pickup/SpiritTrap/SpiritTrapItem"
+}

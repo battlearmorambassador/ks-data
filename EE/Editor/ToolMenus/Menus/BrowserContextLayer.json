@@ -1,0 +1,15 @@
+{
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdOpenLayerForAdd",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenLayerForEdit",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenLayerForOffline",
+        "/EE/Editor/ToolMenus/Commands/CmdRevertLayer",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenLayerLevel",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdMoveLayerUp",
+        "/EE/Editor/ToolMenus/Commands/CmdMoveLayerDown",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdRenameLayer",
+        "/EE/Editor/ToolMenus/Commands/CmdDeleteLayer"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "Script": {
+        "Script": "/Keystone/Game/Abilities/SoulDrain.lua",
+        "Function": "OnActivate",
+        "_activeAnim": "",
+        "_activeFpAnim": "",
+        "_castEffect": "/Keystone/Fx/Abilities/Revenant/SoulDrainCastBurst",
+        "_defilerAttachmentType": "/Keystone/CardSet/Revenant/Weapon/Defiler/DefilerBaseAttachmentEx",
+        "_defilerAttachmentTypeThird": "/Keystone/CardSet/Revenant/Weapon/Defiler/DefilerBaseAttachmentEx3P",
+        "_muzzleFlashTypeA": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleFlash",
+        "_muzzleFlashTypeB": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleFlashMesh",
+        "_muzzleMatANormal": "/Keystone/Fx/Decks/Desolation/DesolationEnergyFlowMapped",
+        "_muzzleMatARed": "/Keystone/Fx/Decks/Desolation/DesolationEnergyFlowMappedRed",
+        "_muzzleMatBNormal": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleFlashMeshAMat",
+        "_muzzleMatBRed": "/Keystone/Fx/Weapons/Desolation/Defiler/DefilerMuzzleFlashMeshAMatRed"
+    }
+}

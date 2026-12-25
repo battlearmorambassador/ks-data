@@ -1,0 +1,7 @@
+{
+    "StackMax": 100,
+    "HealthMultiplierAppliedToMaxHealth": 0,
+    "HealthPerKill": 10,
+    "DamageType": "DT_ANY",
+    "MaxKills": 0
+}

@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/POWERUP_PRECISIONSTRIKE",
+    "Description": "/Keystone/Language/CardsCarythia/POWERUP_PRECISIONSTRIKE_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/POWERUP_PRECISIONSTRIKE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterPowerUpsCardArt",
+    "DrawCostA": 5,
+    "Buff": "/Keystone/CardSet/Winter/Buff/PrecisionStrike/PrecisionStrikeDamageBuff",
+    "CooldownEventsRequired": 0
+}

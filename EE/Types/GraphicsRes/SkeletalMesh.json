@@ -1,0 +1,5 @@
+{
+    "RayCollision": "NONE",
+    "VolumeCollision": "NONE",
+    "PhonemeToViseme": "AnnoSoftPhonemeToVisemeMapping"
+}

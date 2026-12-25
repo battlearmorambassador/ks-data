@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/PICKUP_TYPHON_UPGRADE",
+    "Description": "/Keystone/Language/CardsCarythia/PICKUP_TYPHON_UPGRADE_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/PICKUP_TYPHON_UPGRADE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "Rarity": "RareRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/TyphonMk2CardArt",
+    "DrawCostA": 50,
+    "Buff": "/Keystone/CardSet/Winter/Buff/Items/CaryGiveItemBuffTyphonUpgrade",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

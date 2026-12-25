@@ -1,0 +1,12 @@
+{
+    "Label": "&Paste Properties",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSomethingSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndAllPackagesWritableSelected"
+    ],
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewLocked",
+        "/EE/Editor/ToolMenus/Conditions/CndPackageSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndSubScopeSelected"
+    ]
+}

@@ -1,0 +1,76 @@
+{
+    "UseLightProbes": 1,
+    "DepthSortBias": -10,
+    "MaterialParams": [
+        {
+            "name": "vScalesFade",
+            "type": "Float",
+            "slot": -1,
+            "value": 1
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.40000001,
+        0.80000001
+    ],
+    "Size": [
+        0.22,
+        0.40000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 6
+        }
+    ],
+    "InitialCount": [
+        4,
+        5
+    ],
+    "Shape": "SH_MESH",
+    "Material": "SapShieldSpawnGooMat",
+    "ColorMin": [
+        254,
+        255,
+        255,
+        255
+    ],
+    "ColorMax": [
+        255,
+        255,
+        255,
+        222
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.2
+    ],
+    "ParticleMeshes": [
+        "/Keystone/Fx/Water/SplashDirectional.fbx"
+    ],
+    "MeshUsesDissolve": 1,
+    "LightingOffset": [
+        0,
+        0,
+        -2
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        0.30000001,
+        2.5,
+        0.2
+    ],
+    "Speed": [
+        -3,
+        -1
+    ],
+    "Mass": [
+        1,
+        1
+    ]
+}

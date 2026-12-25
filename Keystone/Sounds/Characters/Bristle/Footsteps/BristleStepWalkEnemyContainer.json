@@ -1,0 +1,78 @@
+{
+    "SurfaceSensitiveEffects": [
+        {
+            "AnimEventSymbols": [
+                "StepL"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "BristleStepWalkEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "RUN",
+                    "OverrideHitEffect": "BristleStepWalkEnemy"
+                },
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "BristleStepWalkEnemy"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "StepR"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "BristleStepWalkEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "RUN",
+                    "OverrideHitEffect": "BristleStepWalkEnemy"
+                },
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "BristleStepWalkEnemy"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 1,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "LandSoft"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Bristle/Land/BristleLandEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        },
+        {
+            "AnimEventSymbols": [
+                "LandHeavy"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Bristle/Land/BristleLandEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        }
+    ]
+}

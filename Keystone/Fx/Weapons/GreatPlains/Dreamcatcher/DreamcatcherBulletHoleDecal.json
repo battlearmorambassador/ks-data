@@ -1,0 +1,14 @@
+{
+    "Technique": "USE_PROJECTOR",
+    "Projector": "DreamcatcherBulletHoleProjector",
+    "Material": "/Keystone/Fx/HitEffects/BulletHole",
+    "LifeSpan": 15,
+    "Size": [
+        10,
+        10
+    ],
+    "SprayAmount": 50,
+    "SprayRange": 10,
+    "SprayDeviation": 0,
+    "MaxCount": 60
+}

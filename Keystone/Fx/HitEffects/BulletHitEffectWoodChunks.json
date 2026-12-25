@@ -1,0 +1,62 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 3
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.2,
+        0.80000001
+    ],
+    "Size": [
+        0.02,
+        0.050000001
+    ],
+    "DistanceScale": 0.30000001,
+    "InitialCount": [
+        16,
+        24
+    ],
+    "Shape": "SH_SPIN_SPRITE",
+    "Material": "WoodChipsMat",
+    "ColorMin": [
+        123,
+        110,
+        79,
+        255
+    ],
+    "ColorMax": [
+        144,
+        133,
+        107,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.2,
+        0.2
+    ],
+    "FadeInOut": [
+        0,
+        0.40000001
+    ],
+    "NozzleDev": 0.55000001,
+    "Speed": [
+        0.5,
+        6
+    ],
+    "Drag": 2,
+    "Mass": [
+        0.30000001,
+        0.69999999
+    ],
+    "PushMass": [
+        1,
+        1
+    ]
+}

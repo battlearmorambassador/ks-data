@@ -1,0 +1,20 @@
+{
+    "OverrideMaterial": [
+        "",
+        "/Keystone/Characters/Female/Niaa/NiaaDeadlyHuntress/NiaaDownDeadlyHuntress",
+        "",
+        "/Keystone/Characters/Female/Niaa/NiaaEyes",
+        "",
+        "/Keystone/Characters/Female/Niaa/NiaaDeadlyHuntress/NiaaTopDeadlyHuntress",
+        "/Keystone/Characters/Female/Niaa/NiaaDeadlyHuntress/NiaaTopDeadlyHuntress",
+        ""
+    ],
+    "Abilities": [
+        "/Keystone/Game/Abilities/NiiaHauntAbility",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard01Ability",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard02Ability",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/VisionWardAbility"
+    ],
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnInCharacterSelect"
+}

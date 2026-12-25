@@ -1,0 +1,21 @@
+{
+    "OverrideMaterial": [
+        ""
+    ],
+    "IgnoreParentRotation": 1,
+    "IgnoreParentScale": 1,
+    "Spherical": 1,
+    "Radius": 12,
+    "ReplicateDimensions": 1,
+    "AcceptType": "/EE/Types/Engine/Entity",
+    "Script": {
+        "Script": "/Keystone/Scripts/Triggers/SiphonTrigger.lua",
+        "Function": "Initialize"
+    },
+    "AcceptTypes": [
+        "KeystoneAvatar",
+        "/Keystone/CardSet/Ray/Pickup/Turrets/SiphonTurretPlacement"
+    ],
+    "MaxNumberOfSiphoners": 2,
+    "SiphonAssistDuration": 10
+}

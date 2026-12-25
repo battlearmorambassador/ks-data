@@ -1,0 +1,315 @@
+{
+    "PhysicsSleep": 0,
+    "Mesh": "/Keystone/Objects/GreatPlains/Props/GrPlWindTrap_skel.fbx",
+    "MeshScale": 1.5,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_SIDEBX",
+            "Type": "/Keystone/Fx/Abilities/Wraith/WindSpiritTrap/WindSpiritTrapDualNubTrailDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Wraith/WindSpiritTrap/WindSpiritTrapSpiralDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                1,
+                0,
+                0
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Wraith/WindSpiritTrap/WindSpiritTrapHookDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.029999999,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Wraith/WindSpiritTrap/WindSpiritTrapTubesDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ServerChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/CreatorPlacementDestroyAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "WindSpiritTrapTrigger",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystoneRepairContextAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/GreatPlains/GrPlWindSpiritTrapLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/GreatPlains/GrPlWindSpiritTrapDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidableRaycastable",
+    "ExplicitMass": 1,
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/NiiaEffects.lua",
+        "Function": "PlacementSetDecoChildrenColor",
+        "_Timelength": 1,
+        "_Delay": 0,
+        "_StartValue": 0,
+        "_EndValue": 1,
+        "_AttachmentScaleMultiplier": 1,
+        "_SpewCountBase": 1,
+        "_SetRadius": 1,
+        "_SetScale": 0,
+        "_SetColor": 1,
+        "_HideIfEnemy": 0,
+        "_HideTotemEffectsForAllies": 0,
+        "_IsTrueAttachment": 1,
+        "_trapTrigger": "",
+        "_trapOffset": 0.5,
+        "_trapBone": "GAME_C1_ROOT",
+        "_DecalFadeTime": 0.60000002,
+        "_TrapDuration": 5,
+        "_attachUs": [],
+        "_HideTotemEffectsForAlliesAttachment": "",
+        "_DoSelfEmissiveTint": 1,
+        "_DoScaleLerp": 1,
+        "_totemMaxScale": 5
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "ReplicateCreator": 1,
+    "ShouldReplicateLocalPositionRotation": 1,
+    "AmbientAnimation": "/Keystone/Animations/Traps/SpiritTrap/Idle_anim.fbx",
+    "AmbientAnimationRate": 0.80000001,
+    "TriggeredAnimation": "/Keystone/Animations/Traps/SpiritTrap/IdleClosed_anim.fbx",
+    "PlayTriggeredAnimOnStart": 1,
+    "Health": 100,
+    "DestructionDelay": 0.1,
+    "CreateOnDestroy": {
+        "Type": "/Keystone/Fx/Abilities/Wraith/SpiritTrap/SpiritTrapBaseDestroy",
+        "FadeOutOnDestruction": 1
+    },
+    "DestroyDamageIgnoreSource": 0,
+    "MaxHealth": 30,
+    "UniqueStatOnCreation": "TrapsPlaced"
+}

@@ -1,0 +1,6 @@
+{
+    "Create:DEFAULT": "/Keystone/Fx/Characters/Bristle/Weapons/SwarmBombExplosion",
+    "Sound:DEFAULT": "/Keystone/Sounds/Weapons/Bristle/SwarmBomb/BristleSwarmBombPlanted",
+    "AlwaysAddDefault": 1,
+    "SoundOcclusionAllowed": 1
+}

@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_HIGH_POWER_DENTIST_ROUNDS",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_HIGH_POWER_DENTIST_ROUNDS_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/BUFF_HIGH_POWER_DENTIST_ROUNDS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantPowerUpsCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/Mystery.png",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/HighPowerDentistRounds/DreadSavageSplitterDamageBuff",
+    "CooldownEventsRequired": 0
+}

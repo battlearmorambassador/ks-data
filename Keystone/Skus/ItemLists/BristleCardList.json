@@ -1,0 +1,30 @@
+{
+    "Cards": [
+        "/Keystone/CardSet/Bristle/Card/BristlePlacementSeedling",
+        "/Keystone/CardSet/Bristle/Card/PowerUpHardened",
+        "/Keystone/CardSet/Bristle/Card/BristleBuffLastingWalls",
+        "/Keystone/CardSet/Bristle/Card/BristleBuffDeadwood",
+        "/Keystone/CardSet/Bristle/Card/BristleBuffDebrisBoost",
+        "/Keystone/CardSet/Bristle/Card/BristlePowerUpDecay",
+        "/Keystone/CardSet/Bristle/Card/BristlePowerUpImprovedWalls",
+        "/Keystone/CardSet/Bristle/Card/BristlePowerUpRevengeOfTheForest",
+        "/Keystone/CardSet/Bristle/Card/BristlePowerUpThorny",
+        "/Keystone/CardSet/Bristle/Card/BristlePowerUpThornyWalls",
+        "/Keystone/CardSet/Bristle/Card/BristlePowerUpTremorSteps",
+        "/Keystone/CardSet/Bristle/Card/BristleTrample",
+        "/Keystone/CardSet/Bristle/Card/BristlePowerUpRegenRoot",
+        "/Keystone/CardSet/Bristle/Card/BristlePickUpLogClub",
+        "/Keystone/CardSet/GenericTank/Card/BuffAbilityFocus",
+        "/Keystone/CardSet/GenericTank/Card/BuffDamageFocus",
+        "/Keystone/CardSet/GenericTank/Card/BuffHealthFocus",
+        "/Keystone/CardSet/GenericTank/Card/BuffSpeedFocus",
+        "/Keystone/CardSet/Bristle/Card/BristleSiegeBoulder",
+        "/Keystone/CardSet/Bristle/Card/BristlePickUpPlantHands",
+        "/Keystone/CardSet/Bristle/Card/BristlePickUpWoodHammer",
+        "/Keystone/CardSet/Bristle/Card/BristlePickupRock",
+        "/Keystone/CardSet/Bristle/Card/BristlePickupSwarmBomb",
+        "/Keystone/CardSet/Bristle/Card/BristlePickupSpearSeed",
+        "/Keystone/CardSet/Bristle/Card/BristlePowerUpWrecklessWalls",
+        "/Keystone/CardSet/Bristle/Card/BristleSiegeSeed"
+    ]
+}

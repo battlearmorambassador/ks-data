@@ -1,0 +1,7 @@
+{
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardChampion.png",
+    "DrawCostA": 15,
+    "CooldownEventsRequired": 1,
+    "CooldownReductionAmount": 50,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdDamage"
+}

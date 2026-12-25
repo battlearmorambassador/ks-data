@@ -1,0 +1,17 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/ProtectiveBlades",
+    "LocDesc": "/Keystone/Language/Abilities/ProtectiveBlades_Desc",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Conjuror.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 30,
+    "BuffType": [
+        "/Keystone/CardSet/Imara/Buff/ProtectiveBlades/ProtectiveBladesBuff"
+    ],
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/HouseOfBlades/ImaraRangeAbility"
+    }
+}

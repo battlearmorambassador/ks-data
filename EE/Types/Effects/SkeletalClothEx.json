@@ -1,0 +1,14 @@
+{
+    "MotionBlurred": 1,
+    "MotionBlurStrength": 1.25,
+    "ReplicationOverride": "RO_NEVER",
+    "Attribs": {
+        "orientationBasis": "NEG_X_Z"
+    },
+    "VelocitySoundEffect": {
+        "VelocitySoundGain": [
+            -18,
+            0
+        ]
+    }
+}

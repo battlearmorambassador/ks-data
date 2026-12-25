@@ -1,0 +1,6 @@
+{
+    "Label": "Track Instances",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

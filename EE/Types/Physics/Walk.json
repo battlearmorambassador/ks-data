@@ -1,0 +1,4 @@
+{
+    "ControllerAttributes": "WalkingAttribs",
+    "CameraCollisionBehavior": "CC_CULL"
+}

@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsColony/BUFF_JET_BOOST",
+    "Description": "/Keystone/Language/CardsColony/BUFF_JET_BOOST_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/BUFF_JET_BOOST_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayPowerUpsCardArt",
+    "IsResurrectionCard": 1,
+    "Buff": "/Keystone/CardSet/Ray/Buff/JetBoost/JetBoostScriptBuff",
+    "CooldownEventsRequired": 0
+}

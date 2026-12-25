@@ -1,0 +1,97 @@
+{
+    "DisplayName": "/Keystone/Language/Menus/GameMode_TDM",
+    "MenuTitleName": "/Keystone/Language/Menus/GameMode_TDM",
+    "Script": {
+        "Script": "/Keystone/Scripts/TDMGameRules.lua"
+    },
+    "SpawnPolicy": "KeystoneTDMSpawnPolicy",
+    "RoundOverDelay": 20,
+    "AnnouncerVoiceBox": "/Keystone/Game/KeystoneAnnouncerTDMVoiceBox",
+    "RoundDuration": 900,
+    "SuddenDeathEnabled": 1,
+    "ScoreLimit": 40,
+    "MaxCapturePoints": 0,
+    "TimeRemainingEvents": [
+        {
+            "timeRemaining": 300,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "FiveMin",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "",
+            "siphonSpeedMultiplier": 1
+        },
+        {
+            "timeRemaining": 60,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "OneMin",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "One Minute Remaining!",
+            "siphonSpeedMultiplier": 1
+        },
+        {
+            "timeRemaining": 30,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "ThirtySec",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "Thirty Seconds Remaining!",
+            "siphonSpeedMultiplier": 1
+        },
+        {
+            "timeRemaining": 15,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "FifteenSec",
+            "winningFilter": "FifteenSec_Winning",
+            "losingFilter": "FifteenSec_Losing",
+            "message": "Time Is Running Out!",
+            "siphonSpeedMultiplier": 1
+        },
+        {
+            "timeRemaining": 10,
+            "announcerPhrase": "TIME_REMAINING",
+            "filter": "TenSec",
+            "winningFilter": "",
+            "losingFilter": "",
+            "message": "Ten Seconds Remaining!",
+            "siphonSpeedMultiplier": 1
+        }
+    ],
+    "ScoreRemainingAnnouncements": [
+        {
+            "scoreRemaining": 25,
+            "announcerPhrase": "TWENTY_FIVE_KILLS_TO_WIN",
+            "filter": "",
+            "winningFilter": "TwentyFiveKills_Winning",
+            "losingFilter": "TwentyFiveKills_Losing"
+        },
+        {
+            "scoreRemaining": 10,
+            "announcerPhrase": "TEN_KILLS_TO_WIN",
+            "filter": "",
+            "winningFilter": "TenKills_Winning",
+            "losingFilter": "TenKills_Losing"
+        },
+        {
+            "scoreRemaining": 5,
+            "announcerPhrase": "FIVE_KILLS_TO_WIN",
+            "filter": "",
+            "winningFilter": "FiveKills_Winning",
+            "losingFilter": "FiveKills_Losing"
+        },
+        {
+            "scoreRemaining": 1,
+            "announcerPhrase": "ONE_KILL_TO_WIN",
+            "filter": "",
+            "winningFilter": "OneKill_Winning",
+            "losingFilter": "OneKill_Losing"
+        }
+    ],
+    "ObjectivesDisabled": 1,
+    "IdleKickTime": 60,
+    "ImmunitySpawnKickTime": 60,
+    "TeamScoreMultiplierMedals": 0,
+    "KeystoneGameType": "TEAM_DEATH_MATCH",
+    "Description": "/Keystone/Language/Menus/GameMode_TDMDescription"
+}

@@ -1,0 +1,17 @@
+{
+    "DistortionMaterial": "SwordTrailMatDistort",
+    "ReplicaRunScriptInstance": 1,
+    "ReplicateCreator": 1,
+    "EdgeTime": 0.30000001,
+    "Length": 0.69999999,
+    "Subdivision": 8,
+    "Material": "SwordTrailMat",
+    "TextureScale": 0.2,
+    "Tint": [
+        83,
+        160,
+        227,
+        255
+    ],
+    "TintOnlyAlpha": 1
+}

@@ -1,0 +1,16 @@
+{
+    "BankDefaults": {
+        "MixingGroup": "/Keystone/Sounds/Mixers/MixingGroups/HEMeleeSurface",
+        "Gain": [
+            4,
+            6
+        ],
+        "AttenuationRadii": [
+            2,
+            30
+        ],
+        "DopplerScale": 0
+    },
+    "NoRepeatUntilLoop": 1,
+    "LocalBank": "Armour/SwordArmourImpactLocal"
+}

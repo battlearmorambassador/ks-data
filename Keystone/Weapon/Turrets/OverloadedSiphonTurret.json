@@ -1,0 +1,63 @@
+{
+    "Mesh": "/Keystone/Objects/Colony/Props/Placeables/ColoSiphonCan_skel.fbx",
+    "MeshScale": 1,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Weapons/Colony/SiphonCan/ColnySiphonCanDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/TurretScripts/SiphonMinerTurret.lua",
+        "Function": "Initialize",
+        "_damage": 10,
+        "_damageFrequency": 1,
+        "_range": 12,
+        "_maxDamageDealt": 0,
+        "_damageType": "DT_ENERGY_DRAIN",
+        "_maxTargets": 1,
+        "_noTargetSelfDestruct": 1,
+        "_activateEffect": "/Keystone/Fx/Gameplay/Syphon/SyphonBurstA",
+        "_activeLoopEffect": "/Keystone/Fx/Gameplay/Syphon/SyphonCanAttach",
+        "_deactivateEffect": "/Keystone/Fx/Decks/Desolation/PedestalDestructionSparks",
+        "_beamEffect": "/Keystone/Fx/Gameplay/Syphon/SyphonBeam",
+        "_endPointEffect": "/Keystone/Fx/Gameplay/Syphon/SyphonCanEndPoint",
+        "_attachSymbol": ""
+    },
+    "LocTag": "/Keystone/Language/Weapons/GoldenEagleTurret",
+    "AnimControllerType": "/Keystone/AnimTree/Turrets/SiphonTurretAnimTreeController",
+    "InventoryControllerType": "/Keystone/Game/KeystoneTurretInventoryController",
+    "HealEffectAttachBone": "GAME_C1_TOPHANDLE2",
+    "HealthRegenerationDisabled": 0,
+    "HealthRegenerationDelay": 0,
+    "HealthRegenerationRate": -20,
+    "InWorldInfoType": "/Keystone/Game/Avatars/Other/TurretInWorldInfo",
+    "AvatarName": "/Keystone/Language/CardsGeneric/PLACEMENT_OVERLOADED_SIPHON_TURRET",
+    "CanSiphon": 1,
+    "SiphonBaseDamage": 40
+}

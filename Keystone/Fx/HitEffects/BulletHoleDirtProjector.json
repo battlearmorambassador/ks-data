@@ -1,0 +1,20 @@
+{
+    "UseLightProbes": 0,
+    "UseAmbient": 0,
+    "DepthSortBias": 120,
+    "LifeSpan": 60,
+    "InvisibleLifeSpan": 0,
+    "Material": "BulletHoleDirtMat",
+    "MaterialLowSpec": "BulletHoleDirtMat",
+    "TileX": 2,
+    "TileY": 2,
+    "Width": 0.5,
+    "Height": 0.5,
+    "Length": 0.40000001,
+    "ScaleDeviation": [
+        0.40000001,
+        1
+    ],
+    "PolygonOffset": 0.02,
+    "UseHash": 1
+}

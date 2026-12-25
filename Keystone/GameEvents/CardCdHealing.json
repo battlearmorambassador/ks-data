@@ -1,0 +1,18 @@
+{
+    "HideChallenge": 1,
+    "UltimateReward": 1,
+    "ShowProgressOnFirstCount": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/CardCdHealing.lua",
+        "Function": "MatchAttackEvent",
+        "_capHealAmount": 100
+    },
+    "Injury": "HEAL",
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "CD_HEAL",
+    "SimpleCheck": 1,
+    "Title": "Healing"
+}

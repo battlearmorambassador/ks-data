@@ -1,0 +1,16 @@
+{
+    "LifeSpan": 60,
+    "InvisibleLifeSpan": 60,
+    "RandomMaterials": [
+        "",
+        "",
+        "",
+        ""
+    ],
+    "ScaleDeviation": [
+        1,
+        2
+    ],
+    "PolygonOffset": 0.012,
+    "UseHash": 1
+}

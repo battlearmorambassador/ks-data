@@ -1,0 +1,6 @@
+{
+    "Label": "Create MeshAggregate",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

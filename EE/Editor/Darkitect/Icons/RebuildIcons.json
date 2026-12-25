@@ -1,0 +1,14 @@
+{
+    "ImageWidth": 24,
+    "ImageHeight": 24,
+    "Bpp": "THIRTY_TWO_BIT_COLOR",
+    "Images": [
+        "RebuildCsg.ico",
+        "RebuildNavMesh.ico",
+        "RebuildTacticalMap.ico",
+        "RebuildLighting.ico",
+        "RebuildCommon.ico",
+        "RebuildAll.ico",
+        "RebuildMeshAggregation.ico"
+    ]
+}

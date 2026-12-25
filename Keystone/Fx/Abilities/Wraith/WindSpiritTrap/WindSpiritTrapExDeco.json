@@ -1,0 +1,44 @@
+{
+    "Mesh": "WindTrapSpiritTubes.fbx",
+    "ReplicationOverride": "RO_ALWAYS",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        -30,
+        0,
+        0
+    ],
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.60000002,
+            "Multiplier": 3,
+            "FadeRange": [
+                0.1,
+                0.5
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "Scalar2",
+            "TimeLength": 1,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

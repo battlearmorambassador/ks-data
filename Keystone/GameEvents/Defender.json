@@ -1,0 +1,14 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/CapturePointCombatDefender.lua",
+        "Function": "MatchAttackEvent",
+        "_keystoneModeGameType": "/Keystone/GameRules/KeystoneModeGameRules"
+    },
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "DEFENDER",
+    "XPReward": 10,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Defender.png"
+}

@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Game/Deck/Bristle/BristleBarkWallBasicDeck",
+        "/Keystone/CardSet/Bristle/Character/BristleBarkWall"
+    ],
+    "MarketName": "/Keystone/Language/Progression/BristleStarter",
+    "MarketDescription": "/Keystone/Language/Progression/BristleStarter_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/StarterDeck.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

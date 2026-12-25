@@ -1,0 +1,5 @@
+{
+    "ProjectionDistance": 0.025,
+    "ProjectionAngle": 5,
+    "SolverIterations": 12
+}

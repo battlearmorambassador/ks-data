@@ -1,0 +1,18 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/SmokeGrenade",
+    "LocDesc": "/Keystone/Language/Abilities/SmokeGrenade_Desc",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPSmokeGrenadeAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneSmokeGrenadeAbilitySubTree.animtree",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "BuffType": [
+        "/Keystone/CardSet/Revenant/Buff/SmokeGrenade/SmokeGrenadeBuff"
+    ],
+    "AddBuffsOnAnimEvent": 1,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Desolation/DesoSmokeGrenadeThrow"
+    }
+}

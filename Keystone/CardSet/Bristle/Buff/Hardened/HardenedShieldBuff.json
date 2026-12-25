@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_HARDENED",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_HARDENED",
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/BarkArmourAttachFP",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/BarkArmourAttachTP",
+    "Card": "/Keystone/CardSet/Bristle/Card/PowerUpHardened",
+    "Armor": 100
+}

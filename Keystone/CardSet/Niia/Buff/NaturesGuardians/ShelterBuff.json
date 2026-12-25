@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_SHELTER",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_SHELTER",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericBuffs.png",
+    "BuffElements": [
+        "ShelterDamageBuff"
+    ],
+    "StackMax": 100
+}

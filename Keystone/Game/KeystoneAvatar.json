@@ -1,0 +1,400 @@
+{
+    "ShadowLightmaps": 0,
+    "Mesh": "/Keystone/Characters/Tenno/Balanced/Tenno_skel.fbx",
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneWalk",
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/KeystoneAvatar.lua",
+        "Function": "Initialise"
+    },
+    "ReplicaRunScriptInstance": 1,
+    "EyeOffset": [
+        0,
+        1.5,
+        0
+    ],
+    "CrouchOffset": [
+        0,
+        1,
+        0
+    ],
+    "InputFilter": "/Keystone/Input/KeystoneInputFilter",
+    "Icon": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar3.png",
+    "BlockInputInCameraSpot": 1,
+    "RespondsToWorldCollisions": 1,
+    "CrouchTime": 0.15000001,
+    "AnimControllerType": "/Keystone/AnimTree/RevenantAnimTreeController",
+    "CameraControllerType": "DefaultCamera",
+    "ClimbControllerType": "KeystoneClimbController",
+    "WallSlideControllerType": "DefaultCover",
+    "DamageControllerType": "DefaultDamage",
+    "GameActionControllerType": "KeystoneGameActionController",
+    "InputControllerType": "KeystoneInputController",
+    "InventoryControllerType": "KeystoneInventoryController",
+    "RaycastProxy": {
+        "Type": "KeystoneFullBody"
+    },
+    "CollisionProxy": {
+        "LocalPosition": [
+            0,
+            1,
+            0
+        ],
+        "BoneName": "GAME_C1_HIP1",
+        "Type": "/EE/Types/Physics/FullBodyCollision"
+    },
+    "MaxStamina": 100,
+    "StaminaRechargeRate": 20,
+    "RunRequiresMovement": 1,
+    "RecreateCameraControllerOnPlayerChanged": 0,
+    "FallHardLandingThreshold": 15,
+    "CancelRunWhenJump": 0,
+    "FirstPersonProxy": {
+        "LocalPosition": [
+            0,
+            -0.44,
+            -0.2
+        ],
+        "Type": "/Keystone/FPEntity",
+        "Attach": 0
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/KeystoneFPAnimTreeController",
+    "MaxFirstPersonFallScreenShake": 17214532000,
+    "WeaponLag": {
+        "Enable": 1,
+        "ObjectLag": {
+            "bones": [
+                "GAME_L1_CLAV1",
+                "GAME_R1_CLAV1"
+            ],
+            "aimMode": "HIP_ONLY",
+            "positionStrength": [
+                -0.00125,
+                -0.00050000002,
+                -0.0049999999
+            ],
+            "positionTime": 0.1,
+            "positionCapX": [
+                -10,
+                50
+            ],
+            "positionCapZ": [
+                -0.0099999998,
+                0.0049999999
+            ],
+            "rotationVelocityAbsoluteX": 1,
+            "offsetRotationStrength": [
+                -0.0049999999,
+                0,
+                -0.0049999999
+            ],
+            "offsetRotationTime": 0.059999999
+        }
+    },
+    "NamedAvatarRadius": 0,
+    "NamedAvatarViewAngle": 0,
+    "UltimateGenerationRate": 100,
+    "JumpHoldMultiplier": 6,
+    "JumpHoldDuration": 0,
+    "JumpInterruptEnabled": 1,
+    "MaxParry": 1000,
+    "BurnCardHeal": 0.25,
+    "EnergyRegenerationRate": 0.2,
+    "ParryRechargeRate": 40,
+    "ParryRechargeDelay": 3,
+    "ParryFullyDrainedRechargeDelay": 3,
+    "FirstPersonShieldEffectType": "/Keystone/Fx/Decks/GreatPlains/Pickups/Armored",
+    "ThirdPersonShieldEffectType": "/Keystone/Fx/Decks/GreatPlains/Pickups/ArmoredThird",
+    "FirstPersonHealEffectType": "/Keystone/Fx/Gameplay/UniversalHealing/HealingSpawnerFP",
+    "ThirdPersonHealEffectType": "/Keystone/Fx/Gameplay/UniversalHealing/HealingSpawner",
+    "HealEffectDuration": 1,
+    "WeaponHolsterInfo": {
+        "PISTOL": {
+            "MainHandInfo": {
+                "BoneName": "GAME_R1_LEG1",
+                "Offset": [
+                    -0.15000001,
+                    0.0049999999,
+                    0.15000001
+                ],
+                "Rotation": [
+                    0,
+                    -0.70710677,
+                    0,
+                    0.70710677
+                ]
+            },
+            "OffHandInfo": {
+                "Offset": [
+                    -0.02,
+                    -0.039999999,
+                    0
+                ],
+                "Rotation": [
+                    0.27789,
+                    -0.26008701,
+                    0.301779,
+                    0.87410599
+                ]
+            }
+        },
+        "SMG": {
+            "MainHandInfo": {
+                "BoneName": "GAME_R1_LEG1",
+                "Offset": [
+                    -0.15000001,
+                    0.0049999999,
+                    0.15000001
+                ],
+                "Rotation": [
+                    0,
+                    -0.70710677,
+                    0,
+                    0.70710677
+                ]
+            },
+            "OffHandInfo": {
+                "BoneName": "GAME_L1_LEG1",
+                "Offset": [
+                    -0.15000001,
+                    -0.0049999999,
+                    -0.15000001
+                ],
+                "Rotation": [
+                    0,
+                    -0.70710677,
+                    0,
+                    0.70710677
+                ]
+            }
+        },
+        "SHOTGUN": {
+            "MainHandInfo": {
+                "BoneName": "GAME_C1_RIFLEATTACH",
+                "Offset": [
+                    -0.25,
+                    0.44999999,
+                    0.025
+                ],
+                "Rotation": [
+                    0.87353498,
+                    0.45473301,
+                    0.154028,
+                    0.080182999
+                ]
+            }
+        },
+        "RIFLE": {
+            "MainHandInfo": {
+                "BoneName": "GAME_C1_RIFLEATTACH",
+                "Offset": [
+                    0.090000004,
+                    0.064999998,
+                    0.025
+                ],
+                "Rotation": [
+                    0.78130102,
+                    0.59951299,
+                    0.13776401,
+                    0.105711
+                ]
+            }
+        },
+        "WIDE_RIFLE": {
+            "MainHandInfo": {
+                "BoneName": "GAME_C1_RIFLEATTACH",
+                "Offset": [
+                    0.090000004,
+                    0.064999998,
+                    -0.050000001
+                ],
+                "Rotation": [
+                    0.78130102,
+                    0.59951299,
+                    0.13776401,
+                    0.105711
+                ]
+            }
+        },
+        "SNIPER": {
+            "MainHandInfo": {
+                "BoneName": "GAME_C1_RIFLEATTACH",
+                "Offset": [
+                    0.090000004,
+                    0.07,
+                    -0.050000001
+                ],
+                "Rotation": [
+                    0.75440699,
+                    0.63302201,
+                    0.133022,
+                    0.111619
+                ]
+            }
+        },
+        "MELEE": {
+            "MainHandInfo": {
+                "BoneName": "GAME_C1_RIFLEATTACH",
+                "Rotation": [
+                    0.60000002,
+                    0.80000001,
+                    -0.80000001,
+                    -0.60000002
+                ]
+            }
+        },
+        "FIST": {
+            "OffHandInfo": {
+                "Rotation": [
+                    0,
+                    -0.70710677,
+                    -0.70710677,
+                    0
+                ]
+            }
+        },
+        "PUNCH_SLASH_KICK": {
+            "MainHandInfo": {
+                "Rotation": [
+                    -0.61186898,
+                    0.35380799,
+                    0.35319099,
+                    0.61293697
+                ]
+            },
+            "Extra2Info": {
+                "Offset": [
+                    0,
+                    0.059999999,
+                    0.0099999998
+                ]
+            }
+        },
+        "SHORT_MELEE": {
+            "MainHandInfo": {
+                "Offset": [
+                    -0.013,
+                    -0.041000001,
+                    -0.1
+                ],
+                "Rotation": [
+                    0.112122,
+                    -0.246971,
+                    0.72468501,
+                    0.63345599
+                ]
+            }
+        },
+        "DUAL_SHORT_MELEE": {
+            "MainHandInfo": {
+                "Offset": [
+                    -0.013,
+                    -0.041000001,
+                    -0.1
+                ],
+                "Rotation": [
+                    0.112122,
+                    -0.246971,
+                    0.72468501,
+                    0.63345599
+                ]
+            },
+            "OffHandInfo": {
+                "Offset": [
+                    0.039999999,
+                    -0.090999998,
+                    -0.079999998
+                ],
+                "Rotation": [
+                    0.241845,
+                    0.122788,
+                    -0.66446298,
+                    0.69636399
+                ]
+            }
+        },
+        "BOW": {
+            "MainHandInfo": {
+                "BoneName": "GAME_C1_SPINE5",
+                "Offset": [
+                    0.5,
+                    0.60000002,
+                    0.079999998
+                ],
+                "Rotation": [
+                    0.78130102,
+                    0.59951299,
+                    0.13776401,
+                    0.105711
+                ]
+            }
+        },
+        "LEFT_FOREARM_MOUNTED": {
+            "MainHandInfo": {
+                "BoneName": "GAME_C1_RIFLEATTACH",
+                "Offset": [
+                    0.090000004,
+                    0.064999998,
+                    -0.050000001
+                ],
+                "Rotation": [
+                    0.78130102,
+                    0.59951299,
+                    0.13776401,
+                    0.105711
+                ]
+            }
+        }
+    },
+    "OnDeathInputFilter": "/Keystone/Input/KeystoneDeadInputFilter",
+    "HealthRegenerationDelay": 9999,
+    "HealthRegenerationRate": 20,
+    "Custom Sprint Sounds": {
+        "SprintTiredTime": 2
+    },
+    "Fall Sound": {
+        "FallSound": "/Keystone/Sounds/Characters/Generic/ChampionHighFallWhoosh",
+        "FallSoundTriggerSpeed": 19
+    },
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnIn",
+    "SpawnInvulnAfterMoveTime": 0.5,
+    "DiminishingJumpCooldown": 0,
+    "DiminishingJumpMultiplier": 0,
+    "LowHealthSprintPhraseThreshold": 25,
+    "InWorldInfoType": "KeystoneInWorldInfo",
+    "BeginUltimateEffect": "/Keystone/Fx/ArchitectPowers/Invisibility/InvisibilitySpawn",
+    "ActivateUltimateEffect": "/Keystone/Fx/ArchitectPowers/RadialNuke/RadialNukeCast3P",
+    "AnimDrivenCardScript": {
+        "Script": "/Keystone/Scripts/Abilities/ActivateUltimate.lua",
+        "Function": "ActivateUltimate",
+        "_animations": [],
+        "_buff": "",
+        "_minionType": "",
+        "_minionsCount": 0
+    },
+    "SiphonBuff": "Buffs/Common/SyphonScriptBuff",
+    "SiphonHarvestBuff": "Buffs/Common/SyphonHarvest/SyphonHarvestRetrievalScriptBuff",
+    "SiphonBonusDamagePerAlly": 0,
+    "SiphonHarvestPickupType": "/Keystone/CardSet/Generic/Pickup/SyphonHarvestOrbPickup",
+    "SiphonStartTime": 0.30000001,
+    "SiphonEndTime": 0.30000001,
+    "SiphonCooldown": 1,
+    "VisibilityBarkScript": {
+        "Script": "/Keystone/Scripts/ChampionVisibilityBarkScript.lua",
+        "Function": "Initialize",
+        "_barkEnemySpottedWithinSeenTime": 120,
+        "_barkTimeout": 5,
+        "_barkEnemySpottedTimeout": 120,
+        "_barkEnemyDefenseSpottedTimeout": 3,
+        "_barkEnemyBehindFriendlyTimeout": 3,
+        "_avatarEnemySpottedTimeout": 120,
+        "_avatarEnemyDefenseSpottedTimeout": 6,
+        "_avatarEnemyBehindFriendlyTimeout": 6,
+        "_enemySeenTimeout": 120,
+        "_enemiesSeenTimeout": 4,
+        "_seeThroughParticlesFactor": 0.30000001,
+        "_viewRange": 15
+    },
+    "SpawnEntryFx": "/Keystone/Fx/Spawn/SpawnIndicator",
+    "InWorldInfoTargetType": "KeystoneInWorldTargetInfo",
+    "DisplayMarkerType": "AvatarMarkerInfo"
+}

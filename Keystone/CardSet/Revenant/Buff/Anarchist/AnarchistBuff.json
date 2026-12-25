@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_ANARCHIST",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_ANARCHIST",
+    "BuffGraphic": "/Keystone/Menus/Graphics/CardArt/AnarchistIcon_d.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Revenant/Card/DesoPowerUpSiphonBoost",
+    "DamageType": "DT_ENERGY_DRAIN",
+    "DamageMultiplier": 1.25,
+    "ApplyToType": [
+        "/Keystone/Game/KeystoneModDecoration",
+        "/Keystone/Game/KeystoneDestroyObjective"
+    ],
+    "ModifiesSiphonDamage": 1
+}

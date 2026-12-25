@@ -1,0 +1,97 @@
+{
+    "IgnoreParentRotation": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.80000001
+    ],
+    "Size": [
+        0.0099999998,
+        0.039999999
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.1
+        }
+    ],
+    "InitialCount": [
+        32,
+        32
+    ],
+    "Shape": "SH_LINE",
+    "Material": "/Keystone/Fx/Common/BasicSquareMat",
+    "ColorKeys": [
+        [
+            233,
+            143,
+            26,
+            230
+        ],
+        [
+            180,
+            106,
+            11,
+            230
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "Spin": [
+        -0.0060000001,
+        0.0060000001
+    ],
+    "FadeInOut": [
+        0.1,
+        0.30000001
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        0.69999999,
+        0,
+        1
+    ],
+    "NozzleSize": 0.1,
+    "Speed": [
+        1,
+        8
+    ],
+    "Drag": 1,
+    "Mass": [
+        -1,
+        -0.5
+    ],
+    "FlowVelocity": [
+        0.1,
+        0.1,
+        0.1
+    ]
+}

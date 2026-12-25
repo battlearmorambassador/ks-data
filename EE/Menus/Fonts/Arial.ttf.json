@@ -1,0 +1,40 @@
+{
+    "LanguageTTF": [
+        {
+            "Language": "en",
+            "TTF": "Arial.ttf",
+            "FaceName": "Arial",
+            "MaxPointSize": 60
+        },
+        {
+            "Language": "ru",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 60
+        },
+        {
+            "Language": "ja",
+            "TTF": "MSPGothic.ttf",
+            "FaceName": "MS PGothic",
+            "MaxPointSize": 60
+        },
+        {
+            "Language": "ko",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 60
+        },
+        {
+            "Language": "zh",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 60
+        },
+        {
+            "Language": "tc",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 60
+        }
+    ]
+}

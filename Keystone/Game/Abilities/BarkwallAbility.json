@@ -1,0 +1,18 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/Barkwall",
+    "LocDesc": "/Keystone/Language/Abilities/Barkwall",
+    "LocLongDesc": "/Keystone/Language/Abilities/Barkwall_Desc",
+    "AppendedPhraseFilter": "Barkwall",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPBarkWallAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/Keystone3PBarkWallAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Bristle/BarkWall.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 15,
+    "ModCard": {
+        "resource": "/Keystone/CardSet/Bristle/Card/BristleBarkwall"
+    },
+    "CooldownBlockedByPlaceableItemType": "/Keystone/CardSet/Bristle/PickUp/BarkWall/BarkwallItem"
+}

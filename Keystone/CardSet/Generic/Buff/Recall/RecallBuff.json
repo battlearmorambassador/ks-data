@@ -1,0 +1,15 @@
+{
+    "Name": "Recall",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericPowerUps.png",
+    "Duration": 0,
+    "StackMax": 100,
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Generic/Card/BuffRecall",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/Teleport.lua",
+        "Function": "OnActivate",
+        "_teleportTarget": "/Keystone/Game/KeystoneDestroyObjective",
+        "_effectOut": "/Keystone/Fx/Spawn/TeleportOut",
+        "_effectIn": "/Keystone/Fx/Spawn/TeleportIn"
+    }
+}

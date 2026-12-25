@@ -1,0 +1,8 @@
+{
+    "Label": "Shadow Caster View",
+    "KeyBinding": "CTRL+ALT+KEY_V",
+    "KeyBindingLabel": "Ctrl+Alt+V",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

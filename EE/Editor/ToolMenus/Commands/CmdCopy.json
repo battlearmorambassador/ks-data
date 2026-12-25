@@ -1,0 +1,10 @@
+{
+    "Label": "&Copy",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndInstanceSelected"
+    ],
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewLocked",
+        "/EE/Editor/ToolMenus/Conditions/CndPackageSelected"
+    ]
+}

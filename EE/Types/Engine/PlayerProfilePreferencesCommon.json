@@ -1,0 +1,43 @@
+{
+    "ST_GAMEPLAY_FP": {
+        "aimSensitivity[InputSensitivityType::IST_MOUSE]": 0.16,
+        "aimSensitivity[InputSensitivityType::IST_MOUSE_SCOPED]": 0.1,
+        "aimSensitivity[InputSensitivityType::IST_MOUSE_HIPFIRE]": 0.2
+    },
+    "ST_GAMEPLAY_3P": {
+        "aimSensitivity[InputSensitivityType::IST_MOUSE]": 0.16,
+        "aimSensitivity[InputSensitivityType::IST_MOUSE_SCOPED]": 0.1,
+        "aimSensitivity[InputSensitivityType::IST_MOUSE_HIPFIRE]": 0.2
+    },
+    "ST_SPECTATOR": {
+        "aimSensitivity[InputSensitivityType::IST_MOUSE]": 0.16,
+        "aimSensitivity[InputSensitivityType::IST_MOUSE_SCOPED]": 0.1,
+        "aimSensitivity[InputSensitivityType::IST_MOUSE_HIPFIRE]": 0.2
+    },
+    "aimSensitivityRange": [
+        0.0099999998,
+        3
+    ],
+    "MasterVolumeMixers": [
+        "/Keystone/Sounds/Mixers/MixingGroups/MenuVolume/MasterVolume"
+    ],
+    "MusicMixers": [
+        "/Keystone/Sounds/Mixers/MixingGroups/MenuVolume/MusicVolume"
+    ],
+    "EffectsMixers": [
+        "/Keystone/Sounds/Mixers/MixingGroups/MenuVolume/SoundEffectsVolume"
+    ],
+    "VoiceMixers": [
+        "/Keystone/Sounds/Mixers/MixingGroups/MenuVolume/SpeechVolume"
+    ],
+    "NarrativeVOMixers": [
+        "/Keystone/Sounds/Mixers/MixingGroups/MenuVolume/AnnouncerVolume"
+    ],
+    "OrdisVOMixers": [
+        "/Keystone/Sounds/Mixers/MixingGroups/MenuVolume/AnnouncerVolume"
+    ],
+    "BindPresets": [
+        "/EE/Types/Input/GamepadPresetOne",
+        "/EE/Types/Input/GamepadPresetTwo"
+    ]
+}

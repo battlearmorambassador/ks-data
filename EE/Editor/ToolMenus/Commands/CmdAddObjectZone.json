@@ -1,0 +1,6 @@
+{
+    "Label": "Zone",
+    "BaseType": "/EE/Types/Engine/Zone",
+    "Pick": "/EE/Types/GraphicsRes/Mesh",
+    "Parameter": "Mesh"
+}

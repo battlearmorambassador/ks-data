@@ -1,0 +1,15 @@
+{
+    "Frames": [
+        {
+            "Texture": "PCSingleKeySmall_d.png",
+            "Time": 0.5,
+            "NumFrames": 1
+        },
+        {
+            "Texture": "PCSingleKeyLargePressed_d.png",
+            "Time": 0.5,
+            "NumFrames": 1
+        }
+    ],
+    "TimeScale": 5
+}

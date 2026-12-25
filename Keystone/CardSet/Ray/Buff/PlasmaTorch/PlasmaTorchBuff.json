@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PLASMA_TORCH",
+    "Description": "/Keystone/Language/CardsColony/PLASMA_TORCH",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Ray/RayBuffs.png",
+    "DamageDesc": "/Keystone/DamageDesc/ColonyDamageDesc/RepairToolDamageDesc",
+    "BuffElements": [
+        "PlasmaTorchPlaceableDamageBuff"
+    ],
+    "StackMax": 100
+}

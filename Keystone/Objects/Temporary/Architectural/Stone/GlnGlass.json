@@ -1,0 +1,35 @@
+{
+    "Blend": "BLEND_ADD",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/NonBreakingGlass",
+    "Shader0": "/EE/Shaders/Glass.hlsl",
+    "CUBEMAP": "ZONE_MAP",
+    "FRESNEL": 0,
+    "PORTRAIT_HACK": 0,
+    "DISABLE_FOG": 0,
+    "CRACKS": 0,
+    "CRACKS_EX": 0,
+    "VS:NormalTile": [
+        1,
+        1
+    ],
+    "PS:EnviroAtten": 0.5,
+    "PS:TintColor": [
+        0.56999999,
+        0.56999999,
+        0.56999999,
+        0
+    ],
+    "PS:BaseColor": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:NormalAttenuation": 1,
+    "TX:DiffuseMap": "GlnGlass_d.png",
+    "TX:NormalMap": "GlnGlass_n.png",
+    "CastShadow": 0,
+    "Emissive": 1,
+    "AlphaTestValue": 0,
+    "AlphaWrite": 0
+}

@@ -1,0 +1,12 @@
+{
+    "Shape": "CAPSULE",
+    "Height": 0.1,
+    "Radius": 0.15000001,
+    "VelocityScaleModifier": 1.5,
+    "DebugColor": [
+        105,
+        112,
+        108,
+        96
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "Blend": "BLEND_SUBTRACT",
+    "Shader0": "/EE/Shaders/Projectors/Blood.hlsl",
+    "USE_DEFORMERS": 0,
+    "ENVIRO_MAP": 0,
+    "AMBIENT_SPEC": 0,
+    "PS:TintColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "TX:DiffuseMap": "",
+    "TX:NormalMap": ""
+}

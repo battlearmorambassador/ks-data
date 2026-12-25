@@ -1,0 +1,8 @@
+{
+    "UpgradeSkinOverride": "RayUFOPrototypeSkin",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/RayGunA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/RayGunASmall.png",
+    "MarketName": "Prototype",
+    "EntityType": "/Keystone/CardSet/Ray/Avatar/UFOTurretAvatar",
+    "CategoryName": "UFO Turret"
+}

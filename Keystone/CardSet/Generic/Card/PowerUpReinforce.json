@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/POWERUP_REINFORCE",
+    "Description": "/Keystone/Language/CardsGeneric/POWERUP_REINFORCE_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/POWERUP_REINFORCE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayBuffsCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Generic/Buff/Reinforce/ReinforceScriptBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdDevicePlaced"
+}

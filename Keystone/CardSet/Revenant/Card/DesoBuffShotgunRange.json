@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_SHOTGUN_RANGE",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_SHOTGUN_RANGE_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/BUFF_SHOTGUN_RANGE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "Rarity": "UncommonRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantBuffsCardArt",
+    "DrawCostA": 45,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/ShotgunRange/ShotgunRangeWeaponBuff",
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

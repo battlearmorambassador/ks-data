@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_CRITICAL_SUCCESS",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_CRITICAL_SUCCESS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaPowerUps.png",
+    "Duration": 30,
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Abilities/Wraith/CriticalBuffAttach",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/CriticalBuffProj",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/CriticalBuffProj",
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffCriticalSuccess",
+    "BonusCriticalDamage": 50
+}

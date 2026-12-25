@@ -1,0 +1,36 @@
+{
+    "LanguageTTF": [
+        {
+            "Language": "en",
+            "TTF": "Ksopenstandard.ttf",
+            "FaceName": "Ksopenstandard",
+            "MaxPointSize": 78
+        },
+        {
+            "Language": "ja",
+            "TTF": "NotoSansCJKjpRegular.otf",
+            "FaceName": "Noto Sans CJK JP Regular",
+            "MaxPointSize": 78
+        },
+        {
+            "Language": "tc",
+            "TTF": "NotoSansCJKtcRegular.otf",
+            "FaceName": "Noto Sans CJK TC Regular",
+            "MaxPointSize": 78
+        },
+        {
+            "Language": "ko",
+            "TTF": "NotoSansCJKkrRegular.otf",
+            "FaceName": "Noto Sans CJK KR Regular",
+            "MaxPointSize": 78
+        }
+    ],
+    "SizesUsedForInputFields": [
+        13,
+        14,
+        15,
+        18,
+        20,
+        25
+    ]
+}

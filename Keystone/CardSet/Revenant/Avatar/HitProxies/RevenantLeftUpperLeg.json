@@ -1,0 +1,14 @@
+{
+    "Shape": "CAPSULE",
+    "Width": 0.30000001,
+    "Height": 0.40000001,
+    "Radius": 0.17,
+    "VelocityScaleModifier": 2,
+    "DebugColor": [
+        18,
+        5,
+        252,
+        96
+    ],
+    "Part": "LEG_LEFT"
+}

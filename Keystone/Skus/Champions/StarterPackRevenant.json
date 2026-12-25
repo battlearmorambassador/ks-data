@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Revenant/Character/RevenantHavocBag"
+    ],
+    "MarketName": "/Keystone/Language/Progression/RevenantStarterPack",
+    "MarketDescription": "/Keystone/Language/Progression/RevenantStarterPack_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterRevenant.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack",
+    "SubstituteProgressionItem": "/Keystone/Skus/CardPacks/MarketCardPackFive",
+    "AutoConsume": 1
+}

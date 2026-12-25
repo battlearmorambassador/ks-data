@@ -1,0 +1,6 @@
+{
+    "Label": "Selection Modes",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdMarqueeSelectMode"
+    ]
+}

@@ -1,0 +1,69 @@
+{
+    "Mesh": "/Keystone/Objects/Temporary/Abilities/BristleBarkWallPillar.fbx",
+    "ServerChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystonePlacementTeamDestroyAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/Buffs/Bristle/PillarGrow.lua",
+        "Function": "Initialize",
+        "_baseWallDecoType": "BarkWallBaseDeco",
+        "_initialPillarScale": [
+            1,
+            0.0099999998,
+            1
+        ],
+        "_finalPillarScale": [
+            1,
+            1,
+            1
+        ],
+        "_timeToGrow": 0.40000001,
+        "_shouldDisableTurrets": 1,
+        "_pushAvatarPower": 2,
+        "_pushAvatarSearchRadiusMultiplier": 2
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "Health": 500,
+    "AlwaysShowHealth": 1,
+    "AcceptedDamageTypes": [],
+    "DestructionDelay": 0.25,
+    "RemoveOnDestroy": 1,
+    "CreateOnDestroy": {
+        "Type": "/Keystone/Fx/Characters/Bristle/Abilities/BarkWallDestroy",
+        "Attach": 1
+    },
+    "LifeSpan": 20,
+    "NavMeshInfluence": "NMI_CUT_WITH_BOUNDS",
+    "MaxHealth": 500,
+    "DisplayHighlight": 1,
+    "CanBeIgnoredByFriendlyRaycasts": 0
+}

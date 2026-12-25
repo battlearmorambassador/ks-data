@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_RAPID_RELOAD",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_RAPID_RELOAD_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/BUFF_RAPID_RELOAD_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantPowerUpsCardArt",
+    "DrawCostA": 5,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/RapidReload/RapidReloadSpeedBuff",
+    "CooldownEventsRequired": 0
+}

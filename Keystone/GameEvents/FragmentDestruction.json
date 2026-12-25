@@ -1,0 +1,12 @@
+{
+    "GameTag": "FRAGMENT_DESTRUCTION",
+    "XPReward": 10,
+    "Injury": "ANY",
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/DaringFragmentDestruction.lua",
+        "Function": "MatchAttackEvent",
+        "_objectType": "/Keystone/Game/KeystoneDestroyObjective"
+    },
+    "SimpleCheck": 1,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/KeystoneDestruction.png"
+}

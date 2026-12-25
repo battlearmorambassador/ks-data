@@ -1,0 +1,36 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/RevenantSprint",
+    "LocDesc": "/Keystone/Language/Abilities/RevenantSprint",
+    "LocLongDesc": "/Keystone/Language/Abilities/RevenantSprint_Desc",
+    "AbilityType": "ModifierAbility",
+    "IsMobility": 1,
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Revenant/Sprint.png",
+    "Inputs": [
+        "POWER_TAPPED"
+    ],
+    "CancellingInputs": [
+        "AIM_WEAPON",
+        "ATTACK",
+        "PRE_ATTACK",
+        "UBER_ATTACK",
+        "PICKUP",
+        "PICKUP_ALTERNATE",
+        "CROUCH",
+        "TOGGLE_SECONDARY_FIRE",
+        "NEXT_INV_ALT",
+        "MELEE",
+        "MELEE_ACTION",
+        "MELEE_SWING",
+        "INV_SLOT_0",
+        "INV_SLOT_1",
+        "INV_SLOT_2",
+        "INV_SLOT_3"
+    ],
+    "CastSound": {
+        "SoundResource": ""
+    },
+    "DisableWeaponOnActivate": 0,
+    "StopWeaponOnActivate": 0,
+    "SetAbilityActiveOnDeactivate": 1,
+    "TransformedInput": "RUN"
+}

@@ -1,0 +1,16 @@
+{
+    "Technique": "USE_PROJECTOR",
+    "Projector": "BulletHoleDirtProjector",
+    "Material": "BulletHoleDirtMat",
+    "LifeSpan": 15,
+    "Size": [
+        1,
+        2.5
+    ],
+    "TileX": 2,
+    "TileY": 2,
+    "SprayAmount": 50,
+    "SprayRange": 10,
+    "SprayDeviation": 0,
+    "MaxCount": 60
+}

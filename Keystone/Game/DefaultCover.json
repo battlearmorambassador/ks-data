@@ -1,0 +1,6 @@
+{
+    "SideSafetyAngle": 30,
+    "JumpInterruptMaxVerticalDistance": 2.2,
+    "JumpInterruptMinHeight": 1.5,
+    "JumpInterruptMantleLipHeight": 0.5
+}

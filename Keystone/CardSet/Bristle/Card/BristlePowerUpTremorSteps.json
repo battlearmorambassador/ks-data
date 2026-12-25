@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_TREMOR_STEPS",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_TREMOR_STEPS_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/POWERUP_TREMOR_STEPS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristlePowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Bristle/Buff/TremorSteps/TremorStepsTriggerBuff",
+    "CooldownEventsRequired": 0
+}

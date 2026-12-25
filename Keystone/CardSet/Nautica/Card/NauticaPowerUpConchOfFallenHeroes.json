@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_CONCH_OF_FALLEN_HEROES",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_CONCH_OF_FALLEN_HEROES_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/POWERUP_CONCH_OF_FALLEN_HEROES_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "Rarity": "UncommonRarity",
+    "CardType": "Animation",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaPowerUpsCardArt",
+    "IsResurrectionCard": 1,
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/ConchOfFallenHeroes/ConchOfFallenHeroesScriptBuff",
+    "CooldownEventsRequired": 0,
+    "AnimSequence": "/Keystone/AnimNotifies/ConchOfTheFallenHeroes/ConchOfTheFallenHeroesAnimSequence"
+}

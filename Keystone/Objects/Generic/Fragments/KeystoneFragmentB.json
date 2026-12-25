@@ -1,0 +1,11 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "Mesh": "KeystoneFragmentDebrisA.fbx",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        -16,
+        0,
+        0
+    ]
+}

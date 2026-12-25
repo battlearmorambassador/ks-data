@@ -1,0 +1,6 @@
+{
+    "Label": "Capture Video Clip Configure",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

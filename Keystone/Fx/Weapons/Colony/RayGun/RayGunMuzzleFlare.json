@@ -1,0 +1,96 @@
+{
+    "Size": 2.5,
+    "DepthCue": 0.44999999,
+    "QueryScale": 8,
+    "OpacityTime": 0,
+    "Tint": [
+        0,
+        0,
+        0,
+        255
+    ],
+    "GridX": 4,
+    "GridY": 0,
+    "LifeSpan": 0.30000001,
+    "LifeUsesBurst": 1,
+    "FlareParams": [
+        {
+            "GridX": 4,
+            "GridY": 0,
+            "GridSizeX": 2,
+            "GridSizeY": 2,
+            "Tile": 0,
+            "Distance": 0,
+            "Size": 1.5,
+            "Aspect": 1,
+            "Tint": [
+                177,
+                159,
+                64,
+                255
+            ],
+            "Brightness": 0.34999999,
+            "Rotating": 0,
+            "Orientation": 45,
+            "SpinRate": 0,
+            "CenteringScale": 1,
+            "CenteringFade": 1,
+            "AxisConstraint": "AC_NONE",
+            "LensDirt": 0,
+            "LensDirtX": 0,
+            "LensDirtY": 0
+        },
+        {
+            "GridX": 4,
+            "GridY": 0,
+            "GridSizeX": 2,
+            "GridSizeY": 2,
+            "Tile": 0,
+            "Distance": 0,
+            "Size": 2,
+            "Aspect": 0.02,
+            "Tint": [
+                75,
+                201,
+                203,
+                255
+            ],
+            "Brightness": 1,
+            "Rotating": 0,
+            "Orientation": 45,
+            "SpinRate": 0,
+            "CenteringScale": 1,
+            "CenteringFade": 1,
+            "AxisConstraint": "AC_NONE",
+            "LensDirt": 0,
+            "LensDirtX": 0,
+            "LensDirtY": 0
+        },
+        {
+            "GridX": 6,
+            "GridY": 2,
+            "GridSizeX": 2,
+            "GridSizeY": 2,
+            "Tile": 0,
+            "Distance": 0,
+            "Size": 0.80000001,
+            "Aspect": 1,
+            "Tint": [
+                83,
+                193,
+                220,
+                255
+            ],
+            "Brightness": 1,
+            "Rotating": 1,
+            "Orientation": 0,
+            "SpinRate": 0,
+            "CenteringScale": 1,
+            "CenteringFade": 1,
+            "AxisConstraint": "AC_NONE",
+            "LensDirt": 0,
+            "LensDirtX": 0,
+            "LensDirtY": 0
+        }
+    ]
+}

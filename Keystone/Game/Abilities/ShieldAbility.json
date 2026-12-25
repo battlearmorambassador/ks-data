@@ -1,0 +1,17 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/Invisibility",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPAbilitySubTree.animtree",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "BuffType": [
+        "ShieldScriptBuff"
+    ],
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/GreatPlains/GrPlSpiritStrike"
+    },
+    "DisableOnMelee": 0,
+    "DisableOnMantle": 0
+}

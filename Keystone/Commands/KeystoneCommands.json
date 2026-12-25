@@ -1,0 +1,33 @@
+{
+    "Commands": [
+        "CmdEndRound",
+        "CmdSetClock",
+        "CmdNoCooldown",
+        "CmdKeystoneGiveItem",
+        "CmdKeystoneJoinGame",
+        "CmdKeystoneGetDecks",
+        "CmdKeystoneGetProgressionInfo",
+        "CmdKeystoneGetItems",
+        "CmdKeystoneGetPurchasable",
+        "CmdKeystonePurchase",
+        "CmdKeystoneRemoveDeck",
+        "CmdKeystoneGiveXP",
+        "CmdKeystoneApplyMaterialOverride",
+        "CmdKeystoneGiveUltimate",
+        "CmdKeystoneToggleMoveRequest",
+        "",
+        "CmdKeystoneSetCharacter",
+        "CmdKeystonePlayPhrase",
+        "CmdKeystonePlayDemo",
+        "CmdKeystoneChangeTeam",
+        "CmdKeystoneGiveCard",
+        "CmdKeystoneYoutube",
+        "CmdKeystonePickResource",
+        "CmdKeystoneSetHealth",
+        "CmdKeystoneToggleAFK",
+        "CmdKeystoneTestAllCards",
+        "CmdKeystoneBoardEditPropertyBox",
+        "CmdKeystoneReportPlayer",
+        "CmdKeystoneToggleServerAdvertising"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/POWERUP_POISON_MELEE",
+    "Description": "/Keystone/Language/CardsGreatPlains/POWERUP_POISON_MELEE_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/POWERUP_POISON_MELEE_BLURB",
+    "FlavorText": "Poison effects added to melee.",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaPowerUpCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Niia/Buff/Poison/PoisonMeleeBuff",
+    "CooldownEventsRequired": 0
+}

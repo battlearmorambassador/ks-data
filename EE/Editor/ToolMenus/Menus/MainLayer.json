@@ -1,0 +1,8 @@
+{
+    "Label": "&Layers",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdAddLayer",
+        "/EE/Editor/ToolMenus/Commands/CmdReferenceLayer",
+        "/EE/Editor/ToolMenus/Commands/CmdImportLayer"
+    ]
+}

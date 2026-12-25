@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/POWERUP_FROSTBITE",
+    "Description": "/Keystone/Language/CardsCarythia/POWERUP_FROSTBITE_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/POWERUP_FROSTBITE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "Rarity": "UncommonRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterPowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Winter/Buff/FrostBite/FrostBiteMeleeBuff",
+    "CooldownEventsRequired": 0
+}

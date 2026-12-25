@@ -1,0 +1,8 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+    "ShouldReplicateLocalPositionRotation": 0,
+    "AcceptedDamageTypes": [
+        "DT_ENERGY_DRAIN"
+    ],
+    "AssistDamagePercent": 20
+}

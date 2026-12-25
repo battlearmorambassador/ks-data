@@ -1,0 +1,402 @@
+{
+    "HitProxies": [
+        {
+            "LocalPosition": [
+                -0.075000003,
+                0.050000001,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HEAD1",
+            "Type": "/Keystone/Game/Avatars/HeadNoCritMultiplier",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.30000001,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_SPINE2",
+            "Type": "GoliathTorso",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.13,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0.70710677,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_ARM1",
+            "Type": "/EE/Types/Npc/Avatars/HitProxies/RightUpperArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.15000001,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0.70710677,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_ARM2",
+            "Type": "/EE/Types/Npc/Avatars/HitProxies/RightLowerArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.13,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_ARM1",
+            "Type": "/EE/Types/Npc/Avatars/HitProxies/LeftUpperArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.15000001,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_ARM2",
+            "Type": "/EE/Types/Npc/Avatars/HitProxies/LeftLowerArm",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.25,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_LEG1",
+            "Type": "/EE/Types/Npc/Avatars/HitProxies/RightUpperLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.25,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_LEG2",
+            "Type": "/EE/Types/Npc/Avatars/HitProxies/RightLowerLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.25,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_LEG1",
+            "Type": "/EE/Types/Npc/Avatars/HitProxies/LeftUpperLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.25,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.5,
+                0.5,
+                -0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_LEG2",
+            "Type": "/EE/Types/Npc/Avatars/HitProxies/LeftLowerLeg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                -0.1,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_ARM3",
+            "Type": "/EE/Types/Npc/Avatars/TrooperMeleeProxy",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_R1_LEG3",
+            "Type": "",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "DamageProjection": "/EE/Types/FX/Blood/DynamicBloodProjector",
+    "FinisherOpenEffect": {
+        "Type": "/EE/Types/Npc/Avatars/Effects/FinisherVision"
+    },
+    "CreatedOnDeath": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "DestroyCorpseTime": 2,
+    "RagdollScene": "/EE/Characters/BoxMan/BoxmanRagdoll",
+    "BoneHead": "GAME_C1_HEAD1",
+    "BoneNeck": "GAME_C1_NECK2",
+    "BoneSpine": "GAME_C1_SPINE2",
+    "BonePelvis": "GAME_C1_HIP1",
+    "BoneArmL": "GAME_L1_ARM1",
+    "BoneWristL": "GAME_L1_ARM2",
+    "BoneThighL": "GAME_L1_LEG1",
+    "BoneShinL": "GAME_L1_LEG2",
+    "BoneArmR": "GAME_R1_ARM1",
+    "BoneWristR": "GAME_R1_ARM2",
+    "BoneThighR": "GAME_R1_LEG1",
+    "BoneShinR": "GAME_R1_LEG2",
+    "Death Handler": "/Keystone/Game/InjuryHandlers/KeystoneDeathHandler"
+}

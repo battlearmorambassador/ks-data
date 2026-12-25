@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_EXPLOSIVEFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_EXPLOSIVEFOCUS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Class/AssaultBuffs.png",
+    "BuffElements": [
+        "ExplosiveBuff",
+        "BallisticDebuff"
+    ],
+    "StackMax": 100
+}

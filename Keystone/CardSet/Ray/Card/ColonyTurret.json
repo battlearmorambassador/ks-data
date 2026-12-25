@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PLACEMENT_COLONY_TURRET",
+    "Description": "/Keystone/Language/CardsColony/PLACEMENT_COLONY_TURRET_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/PLACEMENT_COLONY_TURRET_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Placeable",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/DisruptorTurretCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Ray/Buff/Items/ColonyGiveItemBuffColonyTurret",
+    "CooldownEventsRequired": 0
+}

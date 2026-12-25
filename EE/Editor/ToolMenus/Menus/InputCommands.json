@@ -1,0 +1,32 @@
+{
+    "Commands": [
+        "MainGameMenu",
+        "/EE/Editor/ToolMenus/Commands/CmdClearGameProfileData",
+        "/EE/Editor/ToolMenus/Commands/CmdOpen",
+        "/EE/Editor/ToolMenus/Commands/CmdStream",
+        "/EE/Editor/ToolMenus/Commands/CmdDebugTeleport",
+        "/EE/Editor/ToolMenus/Commands/CmdDebugExportBounds",
+        "/EE/Editor/ToolMenus/Commands/CmdAnalyzeTextures",
+        "/EE/Editor/ToolMenus/Commands/CmdFlythrough",
+        "/EE/Editor/ToolMenus/Commands/CmdFlythroughAndTravel",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleDeveloperMode",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleGhostMode",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleFlyMode",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleFirstPersonMode",
+        "LevelCheckingCommands",
+        "/EE/Editor/ToolMenus/Commands/CmdSingleStepGame",
+        "/EE/Editor/ToolMenus/Commands/CmdTakeDamage",
+        "/EE/Editor/ToolMenus/Commands/CmdPinItem",
+        "/EE/Types/ScriptCommands/ScriptCommandsToolMenu",
+        "/EE/Editor/ToolMenus/Commands/CmdCopyFilenamesToClipboard",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenFileLocation",
+        "/EE/Editor/ToolMenus/Commands/CmdSnapEntitiesToOverseerCamera",
+        "/EE/Editor/ToolMenus/Commands/CmdSetActiveLayerEntity",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectSnapObjectToGrid",
+        "/EE/Editor/ToolMenus/Commands/CmdProfileCapOneFrame",
+        "/EE/Editor/ToolMenus/Commands/CmdReplayNetBuffer",
+        "/EE/Editor/ToolMenus/Commands/CmdAssertOnRelease",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleObjectDumper",
+        "Goto"
+    ]
+}

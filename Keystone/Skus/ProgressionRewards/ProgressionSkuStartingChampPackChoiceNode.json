@@ -1,0 +1,18 @@
+{
+    "GuaranteedItems": [
+        "ProgressionRayCardPack",
+        "ProgressionNiiaCardPack",
+        "ProgressionWinterCardPack",
+        "/Keystone/Skus/CardPacks/RevenantCardPack",
+        ""
+    ],
+    "GuaranteedItemChoice": 1,
+    "MarketName": "",
+    "MarketDescription": "",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

@@ -1,0 +1,17 @@
+{
+    "UseLightMap": 0,
+    "ReceivesShadows": 1,
+    "CastsShadows": 1,
+    "AmbientLight": [
+        16,
+        16,
+        16,
+        0
+    ],
+    "Mesh": "/Keystone/Characters/Female/Nautica/NauticaHair_skel.fbx",
+    "OverrideMaterial": [
+        "NauticaHairCardsSwordfish"
+    ],
+    "LitTransparency": 1,
+    "UseParentAnimState": 1
+}

@@ -1,0 +1,15 @@
+{
+    "IgnoreParentRotation": 1,
+    "Color": [
+        242,
+        124,
+        30,
+        255
+    ],
+    "Brightness": 8,
+    "FalloffExponent": 1.5,
+    "LightEffect": "FLICKER_PERLIN",
+    "EffectRate": 2,
+    "WarmUpTime": 0.30000001,
+    "CoolDownTime": 0.5
+}

@@ -1,0 +1,19 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/NauticaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NauticaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NauticaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NauticaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NauticaCardsRareOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/NauticaLCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/NauticaLCardPack_Desc",
+    "IsCardPack": 1,
+    "MarketCategory": "/Keystone/Skus/Categories/CardPacks",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterNautica.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/PreConstructedDecks/StarterNauticaSmall.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/CardPacks/KeystoneCardPackDeco",
+    "SubstituteProgressionItem": "",
+    "GameCredits": 420
+}

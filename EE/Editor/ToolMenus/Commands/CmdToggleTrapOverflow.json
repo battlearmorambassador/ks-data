@@ -1,0 +1,8 @@
+{
+    "Label": "Trap Overflow",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Group": "Math",
+    "Name": "TrapOverflow"
+}

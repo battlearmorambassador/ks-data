@@ -1,0 +1,54 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere10.fbx",
+    "MeshScale": 0.0099999998,
+    "OverrideMaterial": [
+        "StasisChargeDecoMat"
+    ],
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/WeaponAttachments/RayGun.lua",
+        "Function": "StasisChargeDecoUpdate",
+        "_spinMinVelocity": 32,
+        "_spinMaxVelocity": 480,
+        "_spinAcceleration": 360,
+        "_spinDecceleration": 300,
+        "_fanDecoType": "",
+        "_defaultRotation": [
+            0,
+            0,
+            0
+        ],
+        "_fanSmokeType": "",
+        "_fanSparksType": "",
+        "_jetDecoType": "",
+        "_muzzleEffectAType": "",
+        "_muzzleEffectBType": "",
+        "_muzzleLightType": "",
+        "_muzzleFlareType": "",
+        "_unChargedColor": [
+            35,
+            113,
+            150,
+            255
+        ],
+        "_chargedColor": [
+            187,
+            103,
+            36,
+            255
+        ],
+        "_isProto": 0
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "TestRotateSpeed": [
+        0,
+        0,
+        0
+    ],
+    "ReplicaPositionNoise": [
+        0,
+        0.5,
+        0,
+        0.1
+    ]
+}

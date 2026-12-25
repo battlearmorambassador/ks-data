@@ -1,0 +1,11 @@
+{
+    "Label": "Dynamic",
+    "Icon": "/EE/Editor/Darkitect/Icons/DynamicTab.ico",
+    "IconPressed": "/EE/Editor/Darkitect/Icons/DynamicTabPressed.ico",
+    "IconHot": "/EE/Editor/Darkitect/Icons/DynamicTabHot.ico",
+    "IconDisabled": "/EE/Editor/Darkitect/Icons/DynamicTabDisabled.ico",
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ],
+    "TabIndex": 1
+}

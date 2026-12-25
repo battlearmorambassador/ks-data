@@ -1,0 +1,183 @@
+{
+    "Name": "/Keystone/Language/Characters/RayProtoTurret",
+    "Description": "/Keystone/Language/Characters/RayPulseTurretCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/ControlClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/ProtoRayCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/RayCombatEngineer.png",
+    "CharacterName": "/Keystone/Language/Characters/RayProtoTurret",
+    "CharacterClassDesc": "/Keystone/Language/Characters/TurretRay_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/RayC_Desc",
+    "Avatar": "/Keystone/CardSet/Ray/Avatar/RayProtoTurret",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Ray/Avatar/RayProtoTurretCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayPrototype.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayPrototype.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Ray/RayCombatEngineer.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Ray/RayPrototype.png",
+    "UIIcon": "<RAYPROTO>",
+    "Diorama": "/Keystone/Levels/Dioramas/ProtoRay/ProtoRayA.level",
+    "GamePieceColors": [
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePiecePewter",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/RayPrototype/RayPrototypeGamePiece/RayPrototypeGamePieceGunPewter",
+            "Color": [
+                186,
+                178,
+                158,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/RayPrototype/RayPrototypeGamePiece/RayPrototypeGamePieceGold",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/RayPrototype/RayPrototypeGamePiece/RayPrototypeGamePieceGunGold",
+            "Color": [
+                236,
+                176,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/RayPrototype/RayPrototypeGamePiece/RayPrototypeGamePieceHandPainted",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBaseHandPaint",
+            "WeaponMaterial": "/Keystone/Characters/Male/RayPrototype/RayPrototypeGamePiece/RayPrototypeGamePieceGunHandPainted",
+            "Color": [
+                186,
+                38,
+                38,
+                0
+            ]
+        }
+    ],
+    "UsableCardSets": [
+        "/Keystone/CardSet/Ray/Ray",
+        "/Keystone/CardSet/GenericControl/GenericControl"
+    ],
+    "GamePieceAutoSimChildren": [
+        {
+            "LocalPosition": [
+                0.029999999,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Characters/Male/RayPrototype/RayPrototypeGamePiece/RayProtoGamePiecePoseA",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.029999999,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Characters/Male/RayPrototype/RayPrototypeGamePiece/RayProtoGamePieceGun",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.47999999,
+                2.3,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Game/KeystoneCharacterGamePieceTextAttachment",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.029999999,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Light/PrivateCardLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
+        "/Keystone/CardSet/Ray/Charms/RayUFOCharmUpgrade",
+        "/Keystone/Weapon/Cosmetics/FragmentCharmUpgrade",
+        "/Keystone/Weapon/Cosmetics/KeystoneApexCharmUpgrade"
+    ],
+    "DefaultDeck": "/Keystone/Game/Deck/RayProtoBasicDeck"
+}

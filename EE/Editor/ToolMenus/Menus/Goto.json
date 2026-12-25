@@ -1,0 +1,18 @@
+{
+    "Label": "Goto",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSomethingSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndExcludeCsgResultSelected"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdGotoTemplate",
+        "/EE/Editor/ToolMenus/Commands/CmdGotoMesh",
+        "/EE/Editor/ToolMenus/Commands/CmdGotoMaterial",
+        "/EE/Editor/ToolMenus/Commands/CmdGotoTexture",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdCopyFilenamesToClipboard",
+        "/EE/Editor/ToolMenus/Commands/CmdOpenFileLocation",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdGotoInstance"
+    ]
+}

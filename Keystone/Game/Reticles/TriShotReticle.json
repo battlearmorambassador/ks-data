@@ -1,0 +1,54 @@
+{
+    "ReticleParts": [
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/LineReticule.png",
+            "width": 32,
+            "height": 32,
+            "offset": 20,
+            "direction": 0,
+            "rotation": 0,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 1
+        },
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/LineReticule.png",
+            "width": 32,
+            "height": 32,
+            "offset": 20,
+            "direction": 120,
+            "rotation": 120,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 1
+        },
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/LineReticule.png",
+            "width": 32,
+            "height": 32,
+            "offset": 20,
+            "direction": 240,
+            "rotation": 240,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 1
+        },
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/TrishotArrowHorizontalLine.png",
+            "width": 62,
+            "height": 12,
+            "offset": 60,
+            "direction": 90,
+            "rotation": 0,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 0
+        },
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/TrishotArrowHorizontalLine.png",
+            "width": 62,
+            "height": 12,
+            "offset": 60,
+            "direction": -90,
+            "rotation": 180,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 0
+        }
+    ]
+}

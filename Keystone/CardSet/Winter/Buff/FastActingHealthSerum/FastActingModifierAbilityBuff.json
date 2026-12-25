@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/FAST_ACTING_HEALTH_SERUM",
+    "Description": "/Keystone/Language/CardsCarythia/FAST_ACTING_HEALTH_SERUM",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterBuffs.png",
+    "StackMax": 100,
+    "Ability": "/Keystone/Game/Abilities/HealthSerumAbility",
+    "AbilityModifierBuffs": [
+        "FastActingHealthBuff"
+    ]
+}

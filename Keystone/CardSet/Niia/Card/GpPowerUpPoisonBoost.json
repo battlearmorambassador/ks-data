@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/POWERUP_POISON_BOOST",
+    "Description": "/Keystone/Language/CardsGreatPlains/POWERUP_POISON_BOOST_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/POWERUP_POISON_BOOST_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaBuffCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Niia/Buff/Poison/PoisonBoostBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdAssistSupport"
+}

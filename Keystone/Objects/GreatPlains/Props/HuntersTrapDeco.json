@@ -1,0 +1,6 @@
+{
+    "Mesh": "GrPlHuntersTrap_skel.fbx",
+    "MeshScale": 0.40000001,
+    "PhysicsBehavior": "/EE/Types/Physics/DynamicAvatarsWalkThrough",
+    "AmbientAnimation": "/Keystone/Animations/Traps/HuntersTrap/Set_anim.fbx"
+}

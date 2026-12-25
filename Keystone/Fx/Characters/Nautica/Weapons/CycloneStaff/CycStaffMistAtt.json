@@ -1,0 +1,96 @@
+{
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        0.5,
+        0.80000001
+    ],
+    "Size": [
+        1,
+        2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "DistanceScale": 0.60000002,
+    "GrowthRate": [
+        0,
+        1
+    ],
+    "EmissionTime": [
+        9.1999998,
+        9.1999998
+    ],
+    "SpewCount": [
+        12,
+        12
+    ],
+    "Material": "CycloneSpinWaterCloudPreM",
+    "ColorMin": [
+        219,
+        219,
+        219,
+        255
+    ],
+    "ColorMax": [
+        201,
+        201,
+        201,
+        255
+    ],
+    "ColorKeys": [
+        [
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            255,
+            255,
+            255,
+            0
+        ],
+        [
+            116,
+            116,
+            116,
+            255
+        ]
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.003,
+        0.003
+    ],
+    "FadeInOut": [
+        0.1,
+        0.2
+    ],
+    "DrawRelative": 1,
+    "Nozzle": "RING",
+    "NozzleBox": [
+        5,
+        5,
+        5
+    ],
+    "NozzleSize": 0.30000001,
+    "Speed": [
+        20,
+        20
+    ],
+    "Drag": 3
+}

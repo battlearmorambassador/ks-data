@@ -1,0 +1,13 @@
+{
+    "Phrases": {
+        "ON_CAST_ABILITY": {
+            "delay": 1.4
+        },
+        "ON_CUSTOM_EVENT": {
+            "speakInterval": [
+                0,
+                0
+            ]
+        }
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "DETAILING": "TINT_MASK",
+    "DETAILMAPPING": "DETAIL_MAP",
+    "SPECULARMAP_IS_METALMAP": 0,
+    "PS:SpecularColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:Roughness": 0.69999999,
+    "PS:DetailMapParams": [
+        8,
+        8,
+        4,
+        4
+    ],
+    "PS:DetailMapDiffuse": 0.039999999,
+    "PS:DetailMapNormalRange": 100,
+    "PS:DetailMapDiffuseRange": 100,
+    "PS:DetailMapRoughness": 0,
+    "PS:DetailMapStrength": 0.60000002,
+    "PS:TintColor0": [
+        0.12,
+        0.16,
+        0.23999999,
+        0.5
+    ],
+    "PS:TintColor1": [
+        0,
+        0,
+        0,
+        0.5
+    ],
+    "PS:TintColor2": [
+        1,
+        0.99000001,
+        0.92000002,
+        0.5
+    ],
+    "PS:TintColor3": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+    ],
+    "TX:DiffuseMap": "CardFrontAndBackClean_d.png",
+    "TX:NormalMap": "CardFrontAndBackClean_n.png",
+    "TX:RoughnessMap": "CardFrontAndBack_r.png",
+    "TX:SpecularMap": "CardFrontAndBack_s.png",
+    "TX:DetailAlt": "CardFrontAndBackLinenDetail.png",
+    "TX:TintMaskMap": "CardFrontTintMask_d.png"
+}

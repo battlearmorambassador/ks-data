@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_DOUBLE_BAG",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_DOUBLE_BAG_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/BUFF_DOUBLE_BAG_BLURB",
+    "FlavorText": "Throw additional bag",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantPowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Revenant/Buff/DoubleBag/DoubleBagBuff",
+    "CooldownEventsRequired": 0
+}

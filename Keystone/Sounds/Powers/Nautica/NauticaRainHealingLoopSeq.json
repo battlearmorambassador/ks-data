@@ -1,0 +1,67 @@
+{
+    "Channels": [
+        {
+            "LoopCount": 1,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "NauticaRainHealingLoop",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        0,
+                        0
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        },
+        {
+            "LoopCount": 1,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "NauticaSeaStarEnter",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        0,
+                        0
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        },
+        {
+            "LoopCount": 0,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "NauticaRainHealingSplattyLoop",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        0,
+                        0
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        }
+    ]
+}

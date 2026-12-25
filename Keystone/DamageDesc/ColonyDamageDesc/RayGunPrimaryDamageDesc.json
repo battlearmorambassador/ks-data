@@ -1,0 +1,37 @@
+{
+    "Description": "Ray Gun",
+    "Icon": "/Keystone/Menus/Graphics/Icons/KillMethods/Ray/RayGun.png",
+    "IconOffset": 10,
+    "ReplicaCreatedOnDeath": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunPrimaryDeathEffect",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "CorpseDestroyTime": 4
+}

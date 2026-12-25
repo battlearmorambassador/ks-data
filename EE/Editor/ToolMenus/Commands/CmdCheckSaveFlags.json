@@ -1,0 +1,6 @@
+{
+    "Label": "Check Save Flags",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

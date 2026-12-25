@@ -1,0 +1,23 @@
+{
+    "Name": "Soul Drain",
+    "Description": "Soul Drain",
+    "Duration": 10,
+    "BuffElements": [
+        "SoulDrainHealthBuff",
+        "SoulDrainScriptBuff"
+    ],
+    "WeaponBuff": 1,
+    "ExtendsBuffTypes": [
+        "SoulDrainBuff"
+    ],
+    "AmbientSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Desolation/DesoSoulDrainLoop"
+    },
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Desolation/DesoSoulDrainDisable"
+    },
+    "FirstPersonBuffEffect": "/Keystone/Fx/Abilities/Revenant/SoulDrain",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Abilities/Revenant/SoulDrain",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Revenant/SoulDrain",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Revenant/SoulDrain"
+}

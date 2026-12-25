@@ -1,0 +1,92 @@
+{
+    "LocalPosition": [
+        0,
+        0,
+        1.6
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "RayGunProjectileVisualization",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "AttackData": {
+        "DT_IMPACT": 0,
+        "DT_PUNCTURE": 0,
+        "DT_SLASH": 1,
+        "Amount": 26,
+        "ProcChance": 0
+    },
+    "CriticalMultiplier": 1.2,
+    "ExplosiveAttack": {
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_FIRE",
+        "DT_ELECTRICITY",
+        "DT_EXPLOSION",
+        "DT_PHYSICAL"
+    ],
+    "HitEffect": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunBaseHitEffect",
+    "DieEffect": "/Keystone/Fx/Weapons/Colony/RayGun/RayGunHitEffectBaseSpawn",
+    "DieEffectOffset": [
+        0,
+        0,
+        0
+    ],
+    "MaxLife": 1,
+    "MaxLifeVariance": 0.1,
+    "WhizzBySound": "/Keystone/Sounds/Weapons/Impacts/Ballistic/Whizzby/LaserWhizzby",
+    "WhizzByRadius": 5,
+    "EmbedAttack": {
+        "Type": "DT_FIRE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "EmbedDeathAttack": {
+        "Amount": 90
+    },
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 120,
+    "KinematicMaxSpeed": 120,
+    "KinematicBulletRaycast": 0,
+    "ApplyColorCustomization": 1,
+    "ProjectileType": "RayGunBaseProjectile",
+    "Splits": 1,
+    "SplitAmount": 1,
+    "AngleFromNormal": 0,
+    "MaxIncidenceAngleRequirement": 15
+}

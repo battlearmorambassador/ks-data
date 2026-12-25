@@ -1,0 +1,14 @@
+{
+    "ImageWidth": 10,
+    "ImageHeight": 14,
+    "Bpp": "THIRTY_TWO_BIT_COLOR",
+    "Images": [
+        "CinematicPlay.ico",
+        "CinematicPause.ico",
+        "CinematicPrev.ico",
+        "CinematicNext.ico",
+        "CinematicFirePorts.ico",
+        "CinematicDontFirePort.ico",
+        "CinematicRefresh.ico"
+    ]
+}

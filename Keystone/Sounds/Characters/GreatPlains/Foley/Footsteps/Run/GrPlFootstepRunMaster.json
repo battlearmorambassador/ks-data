@@ -1,0 +1,12 @@
+{
+    "BankDefaults": {
+        "Gain": [
+            4,
+            6
+        ],
+        "AttenuationRadii": [
+            7,
+            50
+        ]
+    }
+}

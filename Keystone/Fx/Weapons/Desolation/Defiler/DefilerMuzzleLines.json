@@ -1,0 +1,41 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        }
+    ],
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "LifeSpan": 0,
+    "Life": [
+        0.2,
+        0.30000001
+    ],
+    "Size": [
+        0.012,
+        0.017999999
+    ],
+    "Aspect": [
+        4,
+        8
+    ],
+    "DistanceScale": 1,
+    "BurstCount": [
+        6,
+        8
+    ],
+    "Shape": "SH_LINE",
+    "Material": "/Keystone/Fx/HitEffects/HitSparksMatCM",
+    "FadeInOut": [
+        0.1,
+        0.80000001
+    ],
+    "NozzleDev": 0.059999999,
+    "Speed": [
+        32,
+        64
+    ]
+}

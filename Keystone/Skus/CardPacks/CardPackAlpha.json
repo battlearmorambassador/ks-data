@@ -1,0 +1,14 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/AlphaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/AlphaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/AlphaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/AlphaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/AlphaCardsUnCommonOrBetter"
+    ],
+    "MarketName": "Alpha Card Pack",
+    "MarketDescription": "A pack of five Keystone Alpha cards",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/CardPacks/PackOneSmall.png",
+    "GameCredits": 1000,
+    "DevClusterOnly": 1
+}

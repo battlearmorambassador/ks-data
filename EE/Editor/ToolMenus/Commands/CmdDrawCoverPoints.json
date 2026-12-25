@@ -1,0 +1,6 @@
+{
+    "Label": "Debug Cover &Points",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

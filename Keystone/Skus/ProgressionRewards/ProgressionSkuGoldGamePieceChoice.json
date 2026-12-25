@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/GamePieces/WinterGamePieceC",
+        "/Keystone/Skus/GamePieces/RevenantGamePieceC",
+        "/Keystone/Skus/GamePieces/RayGamePieceC",
+        "/Keystone/Skus/GamePieces/BristleGamePieceC",
+        "/Keystone/Skus/GamePieces/NauticaGamePieceC"
+    ],
+    "GuaranteedItemChoice": 1,
+    "MarketName": "Gold Game Piece",
+    "MarketDescription": "",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceWinterGold.png",
+    "ShouldDisplayItems": 0
+}

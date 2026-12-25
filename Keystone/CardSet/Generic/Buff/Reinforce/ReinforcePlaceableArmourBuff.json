@@ -1,0 +1,7 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/POWERUP_REINFORCE",
+    "Description": "/Keystone/Language/CardsGeneric/POWERUP_REINFORCE_DESC",
+    "BuffGraphic": "/Keystone/Menus/Graphics/CardArt/MagPlating_d.png",
+    "StackMax": 100,
+    "Armor": 25
+}

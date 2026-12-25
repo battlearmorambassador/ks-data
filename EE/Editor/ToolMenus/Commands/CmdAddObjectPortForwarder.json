@@ -1,0 +1,4 @@
+{
+    "Label": "Port Forwarder",
+    "BaseType": "/EE/Types/Effects/PortForwarder"
+}

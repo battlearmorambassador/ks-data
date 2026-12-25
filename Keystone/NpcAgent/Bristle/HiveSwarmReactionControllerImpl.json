@@ -1,0 +1,17 @@
+{
+    "IST_ENEMY": {
+        "ReactionForAW_IDLE": "ABOUT_TO_ENGAGE",
+        "ReactionForAW_ALERT": "ABOUT_TO_ENGAGE",
+        "ReactionForAW_COMBAT": "ABOUT_TO_ENGAGE"
+    },
+    "IST_ENEMY_DAMAGE": {
+        "ReactionForAW_IDLE": "NONE",
+        "ReactionForAW_ALERT": "NONE"
+    },
+    "INVESTIGATE_COMBAT": {
+        "voiceboxPhrase": "ON_ENEMY_SPOTTED"
+    },
+    "ABOUT_TO_ENGAGE": {
+        "voiceboxPhrase": "ON_ENEMY_SPOTTED"
+    }
+}

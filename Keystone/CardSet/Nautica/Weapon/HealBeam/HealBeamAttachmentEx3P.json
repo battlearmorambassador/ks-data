@@ -1,0 +1,686 @@
+{
+    "Mesh": "",
+    "PART_CHARMS": {
+        "LocalPosition": [
+            0,
+            -0.017999999,
+            -0.079999998
+        ],
+        "LocalRotation": [
+            0,
+            0.843391,
+            0,
+            0.53729999
+        ],
+        "Type": "/Keystone/Weapon/KeystoneDummyAttachment"
+    },
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                -0.18301301,
+                -0.18301301,
+                0.68301302,
+                0.68301302
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_L1_WEAPON1",
+            "Type": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/WaterBeamBlobDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "OnEnter": [
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [
+                1
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": "/Keystone/Scripts/WeaponAttachments/WaterBeam.lua",
+                "Function": "BeamMain",
+                "_beamType": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/HealBeam",
+                "_childBeamType": "",
+                "_attachEffects": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/HealBeamLight",
+                "_attachBone": "GAME_L1_WEAPON1",
+                "_attachOffset": [
+                    0,
+                    0,
+                    0
+                ],
+                "_attachRotation": [
+                    0,
+                    0,
+                    0
+                ],
+                "_targetEffects": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/HealBeamTargetSpawner",
+                "_targetBone": "GAME_C1_SPINE1",
+                "_waveScalar": 0.02,
+                "_Delay": 0.30000001,
+                "_changeSndPitch": 1,
+                "_fullHealthSndPitch": 1.2,
+                "_lowHealthSndPitch": 0.2
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 1,
+            "activeBehaviorIndexIgnoreList": [
+                0
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": "/Keystone/Scripts/WeaponAttachments/WaterBeam.lua",
+                "Function": "BeamMain",
+                "_beamType": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/DamageBeam",
+                "_childBeamType": "",
+                "_attachEffects": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/DamageBeamLight",
+                "_attachBone": "GAME_L1_WEAPON1",
+                "_attachOffset": [
+                    0,
+                    0,
+                    0
+                ],
+                "_attachRotation": [
+                    0,
+                    0,
+                    0
+                ],
+                "_targetEffects": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/DamageBeamTargetSpawner",
+                "_targetBone": "GAME_C1_SPINE1",
+                "_waveScalar": 0.02,
+                "_Delay": 0.30000001,
+                "_changeSndPitch": 0,
+                "_fullHealthSndPitch": 1,
+                "_lowHealthSndPitch": 1
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_CHARGE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [
+                1
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/3D/NauticaWaterBeamChargeLoop3DSeq",
+            "responseScript": {
+                "Script": ""
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_CHARGE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 1,
+            "activeBehaviorIndexIgnoreList": [
+                0
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/3D/NauticaWaterBeamChargeLoop3DSeq",
+            "responseScript": {
+                "Script": ""
+            }
+        }
+    ],
+    "OnExit": [
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [
+                1
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": "/Keystone/Scripts/WeaponAttachments/WaterBeam.lua",
+                "Function": "BeamExit",
+                "_beamType": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/HealBeam",
+                "_childBeamType": "",
+                "_attachEffects": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/HealBeamLight",
+                "_attachBone": "GAME_L1_WEAPON1",
+                "_attachOffset": [
+                    0,
+                    0,
+                    0
+                ],
+                "_attachRotation": [
+                    0,
+                    0,
+                    0
+                ],
+                "_targetEffects": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/HealBeamTargetSpawner",
+                "_targetBone": "GAME_C1_SPINE1",
+                "_waveScalar": 0.02,
+                "_Delay": 0.30000001,
+                "_changeSndPitch": 1,
+                "_fullHealthSndPitch": 1,
+                "_lowHealthSndPitch": 2
+            }
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_FIRE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 1,
+            "activeBehaviorIndexIgnoreList": [
+                0
+            ],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": "",
+            "soundSequencerType": "",
+            "responseScript": {
+                "Script": "/Keystone/Scripts/WeaponAttachments/WaterBeam.lua",
+                "Function": "BeamExit",
+                "_beamType": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/DamageBeam",
+                "_childBeamType": "",
+                "_attachEffects": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/DamageBeamLight",
+                "_attachBone": "GAME_L1_WEAPON1",
+                "_attachOffset": [
+                    0,
+                    0,
+                    0
+                ],
+                "_attachRotation": [
+                    0,
+                    0,
+                    0
+                ],
+                "_targetEffects": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/DamageBeamTargetSpawner",
+                "_targetBone": "GAME_C1_SPINE1",
+                "_waveScalar": 0.02,
+                "_Delay": 0.30000001,
+                "_changeSndPitch": 0,
+                "_fullHealthSndPitch": 1,
+                "_lowHealthSndPitch": 2
+            }
+        }
+    ],
+    "OnAnimEvent": [
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "",
+            "name": "DropBattery",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": "/Keystone/Scripts/WeaponAttachments/Furis.lua",
+                "Function": "ReloadDropClips",
+                "_clipType": "/Keystone/CardSet/Revenant/Weapon/LightningGun/ChainLightningBattery",
+                "_childType": "",
+                "_createdClipType": "/Keystone/CardSet/Revenant/Weapon/LightningGun/ChainLightningBatterySpawner",
+                "_diffMultiplier": 1,
+                "_priString": "DexFuris",
+                "_altString": "AltDexFuris",
+                "_spinMinVelocity": [
+                    0,
+                    0,
+                    110
+                ],
+                "_spinMaxVelocity": [
+                    0,
+                    0,
+                    1010
+                ],
+                "_decayRate": 2,
+                "_maxCharge": 20,
+                "_fastCharge": 10,
+                "_defaultRotation": [
+                    0,
+                    0,
+                    0
+                ],
+                "_primaryIncrement": 1,
+                "_secondaryIncrement": 1
+            },
+            "overrideTag": ""
+        },
+        {
+            "sound": "",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "condition": "RF_ALWAYS",
+            "animation": "",
+            "name": "GrabBattery",
+            "matchParam": 1,
+            "activeBehaviorIndex": 0,
+            "param": 0,
+            "hand": "ANY_HAND",
+            "suitMode": "SUIT_ANY",
+            "weaponStates": [],
+            "allowWhenDormant": 0,
+            "responseScript": {
+                "Script": "/Keystone/Scripts/WeaponAttachments/Furis.lua",
+                "Function": "MakeClipsVisible",
+                "_clipType": "/Keystone/CardSet/Revenant/Weapon/LightningGun/ChainLightningBattery",
+                "_childType": "",
+                "_createdClipType": "",
+                "_diffMultiplier": 1,
+                "_priString": "DexFuris",
+                "_altString": "AltDexFuris",
+                "_spinMinVelocity": [
+                    0,
+                    0,
+                    110
+                ],
+                "_spinMaxVelocity": [
+                    0,
+                    0,
+                    1010
+                ],
+                "_decayRate": 2,
+                "_maxCharge": 20,
+                "_fastCharge": 10,
+                "_defaultRotation": [
+                    0,
+                    0,
+                    0
+                ],
+                "_primaryIncrement": 1,
+                "_secondaryIncrement": 1
+            },
+            "overrideTag": ""
+        }
+    ],
+    "OnAnimEventResource": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/3D/NauticaWaterBeam3D",
+    "OnChargeCancelled": [
+        {
+            "sound": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/3D/NauticaWaterBeamFizzleOut3D",
+            "playerType": "PT_ANY",
+            "soundEnemy": "",
+            "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+            "ammoInClipRangeLimit": [
+                0,
+                0
+            ],
+            "multiplyPitchByFireRateRatio": 0,
+            "adjustPitchByChargeRatio": 0,
+            "reverbCategory": "UNSPECIFIED",
+            "fireRatePitchMultiplier": 1,
+            "chargePitchRange": [
+                0,
+                0
+            ],
+            "adjustPitchByAmmoInClip": 0,
+            "ammoInClipPitchRange": [
+                0,
+                0
+            ],
+            "stopSoundOnExitState": 0,
+            "stopSoundEventNames": [],
+            "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+            "useRandomPitchSeed": 0,
+            "randomPitchSeed": [
+                1,
+                1
+            ],
+            "animation": "",
+            "state": "WS_CHARGE",
+            "matchTransitionState": 0,
+            "transitionState": "WS_READY",
+            "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+            "equippedHand": "ANY_HAND",
+            "aimMode": "HIP_AND_AIM",
+            "suitMode": "SUIT_ANY",
+            "activeBehaviorIndex": 0,
+            "activeBehaviorIndexIgnoreList": [],
+            "stateSignalAttachments": [],
+            "effectsToCreate": [],
+            "effectsToDestroy": [],
+            "ammoStatus": "ALL_CASES",
+            "condition": "RF_NON_OWNER",
+            "newBehaviorIndex": -1,
+            "upgradeType": "NONE",
+            "forceFeedbackEffect": "",
+            "continuousForceFeedback": 0,
+            "overrideTag": ""
+        }
+    ]
+}

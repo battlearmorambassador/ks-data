@@ -1,0 +1,46 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Shine.fbx",
+    "MeshScale": 0.36000001,
+    "OverrideMaterial": [
+        "KeystoneVortexSwirlAMat"
+    ],
+    "IgnoreParentRotation": 1,
+    "IgnoreParentScale": 1,
+    "Tag": "VortexEffectDeco",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 6,
+            "Multiplier": 1,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ],
+    "TriggeredMaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 5,
+            "Multiplier": 4,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 1,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

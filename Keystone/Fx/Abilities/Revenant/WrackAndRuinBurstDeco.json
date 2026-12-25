@@ -1,0 +1,72 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere10.fbx",
+    "MeshScale": 0.0099999998,
+    "OverrideMaterial": [
+        "WrackAndRuinBurstDecoMat"
+    ],
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 0
+        }
+    ],
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "DistortionMaterial": "/Keystone/Fx/ArchitectPowers/RadialNuke/RadialNukeCastDecoDistortion",
+    "ReplicationOverride": "RO_NEVER",
+    "Health": 300,
+    "Invulnerable": 1,
+    "IgnoreDamageFromCreatorFaction": 1,
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.5,
+            "Multiplier": 5,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.5,
+            "Multiplier": 6,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0.0099999998,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 1,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "DistortAtten",
+            "TimeLength": 0.5,
+            "Multiplier": 10,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

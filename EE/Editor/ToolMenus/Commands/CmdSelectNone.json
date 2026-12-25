@@ -1,0 +1,8 @@
+{
+    "Label": "Select &None",
+    "KeyBinding": "KEY_ESCAPE",
+    "KeyBindingLabel": "Esc",
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndTransformWidgetSelected"
+    ]
+}

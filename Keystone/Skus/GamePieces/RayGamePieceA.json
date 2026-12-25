@@ -1,0 +1,20 @@
+{
+    "MarketName": "/Keystone/Language/Market/GamePieceUpgrade",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceRayBronze.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/RayBronzeSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceRayBronze",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+    "RequisiteGamePieceLevel": 0,
+    "GameCredits": 300,
+    "AutoConsume": 1,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "/Keystone/CardSet/Ray/Character/RayPhaseWalk",
+        "/Keystone/CardSet/Ray/Character/RayHealStation"
+    ]
+}

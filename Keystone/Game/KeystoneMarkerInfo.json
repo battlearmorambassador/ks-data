@@ -1,0 +1,9 @@
+{
+    "DeadParentInheritanceRule": "NONE",
+    "LiveParentInheritanceRule": "NONE",
+    "RestrictToSameZone": 0,
+    "IconScale": 3,
+    "IconBackerScale": 3,
+    "ShowIconBacker": 0,
+    "DrawAsFloatingIcon": 1
+}

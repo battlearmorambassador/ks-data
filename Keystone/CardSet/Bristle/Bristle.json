@@ -1,0 +1,7 @@
+{
+    "CardSetName": "/Keystone/Language/Factions/Forest",
+    "Description": "/Keystone/Language/Factions/ForestDesc",
+    "Graphic": "/Keystone/Menus/Graphics/Icons/Factions/BristleIcon.png",
+    "UIIcon": "<FOREST>",
+    "IsChampionCardSet": 1
+}

@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/PICKUP_CYCLONESTAFF",
+    "Description": "/Keystone/Language/CardsNautica/PICKUP_CYCLONESTAFF",
+    "AppliedDescription": "SLOWED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/SpeedReduction.png",
+    "DisplayInUI": 0,
+    "HostileBuff": 1,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "SpeedModifier": -2.5
+}

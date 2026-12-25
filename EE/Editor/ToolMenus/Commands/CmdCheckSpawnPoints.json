@@ -1,0 +1,6 @@
+{
+    "Label": "Check Spawn Points",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

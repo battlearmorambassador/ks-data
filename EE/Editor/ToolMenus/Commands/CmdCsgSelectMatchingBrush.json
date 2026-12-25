@@ -1,0 +1,6 @@
+{
+    "Label": "Select Faces Matching Brush",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyCsgResultSelected"
+    ]
+}

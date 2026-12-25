@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Winter/Character/WinterWhiteNoise",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpCryoGun",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpCryoGun",
+        "/Keystone/CardSet/Winter/Card/CaryBuffCryoShots",
+        "/Keystone/CardSet/Winter/Card/CaryBuffCryoShots"
+    ],
+    "MarketName": "/Keystone/Language/Progression/WinterChampPackOne",
+    "MarketDescription": "/Keystone/Language/Progression/WinterChampPackOne_Desc",
+    "IsCardPack": 1,
+    "MarketCategory": "/Keystone/Skus/Categories/CardPacks",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterWinter.png",
+    "DisplayDeco": "/Keystone/Objects/CardPacks/KeystoneCardPackDeco"
+}

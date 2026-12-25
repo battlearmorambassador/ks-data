@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_SHOCK_SKIN",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_SHOCK_SKIN",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantPowerUps.png",
+    "Duration": 0,
+    "DisplayInUI": 0,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Desolation/DesoShockSkinActivate"
+    },
+    "FirstPersonBuffEffect": "/Keystone/Fx/Decks/Desolation/Powerups/ShockSkinAttachFP",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Decks/Desolation/Powerups/ShockSkinAttachTP",
+    "TriggerType": "ShockSkinDisruptionTrigger"
+}

@@ -1,0 +1,8 @@
+{
+    "PositionalReverbSpill": 0,
+    "FrontLeftAngle": 90,
+    "FrontRightAngle": -90,
+    "FrontLeftEnabled": 1,
+    "FrontRightEnabled": 1,
+    "DestinationChannelCount": 2
+}

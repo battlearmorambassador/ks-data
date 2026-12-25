@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_HAUNT_DURATION",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_HAUNT_DURATION",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaBuffs.png",
+    "StackMax": 100,
+    "DurationModifier": 2,
+    "Ability": "/Keystone/Game/Abilities/NiiaHauntAbility"
+}

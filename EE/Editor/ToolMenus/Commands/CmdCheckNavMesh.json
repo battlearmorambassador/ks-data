@@ -1,0 +1,6 @@
+{
+    "Label": "Check NavMesh",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

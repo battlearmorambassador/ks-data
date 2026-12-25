@@ -1,0 +1,6 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_DASHSTRIKE",
+    "Duration": 30,
+    "ChampionAbilityBuff": 1,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffDashStrike"
+}

@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/PICKUP_PLANTHANDS",
+    "Description": "/Keystone/Language/CardsBristle/PICKUP_PLANTHANDS_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/PICKUP_PLANTHANDS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/CarnivorousPlantHandsCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Item/BristleGiveItemBuffPlantHands",
+    "CooldownEventsRequired": 0
+}

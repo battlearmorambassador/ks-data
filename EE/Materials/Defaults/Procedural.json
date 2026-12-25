@@ -1,0 +1,14 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/EE/Shaders/Procedurals.hlsl",
+    "VS:StereoDepth": 0,
+    "PS:MultiplyColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "TX:DiffuseMap": "/EE/Materials/Basic/White_d.png",
+    "CastShadow": 0
+}

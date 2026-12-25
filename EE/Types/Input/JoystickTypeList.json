@@ -1,0 +1,48 @@
+{
+    "Map": [
+        {
+            "name": "XBOX 360 For Windows (Controller)",
+            "type": "Xbox360ForWindowsMap"
+        },
+        {
+            "name": "PLAYSTATION(R)3 Controller",
+            "type": "PS3ForWindowsMap"
+        },
+        {
+            "name": "SmartJoy PLUS Adapter",
+            "type": "SmartJoyMap"
+        },
+        {
+            "name": "SmartJoy PLUS USB Adapter",
+            "type": "SmartJoyMap"
+        },
+        {
+            "name": "MP-8888 USB Joypad",
+            "type": "SmartJoyMap"
+        },
+        {
+            "name": "Logitech Dual Action",
+            "type": "LogitechDualActionMap"
+        },
+        {
+            "name": "Logitech Dual Action USB",
+            "type": "LogitechDualActionMap"
+        },
+        {
+            "name": "Logitech RumblePad 2 USB",
+            "type": "LogitechDualActionMap"
+        },
+        {
+            "name": "PS to USB convert cable",
+            "type": "PSToUSBButtonMap"
+        },
+        {
+            "name": "Controller (XBOX 360 For Windows)",
+            "type": "Xbox360ForWindowsMap"
+        },
+        {
+            "name": "Controller (Xbox 360 Wireless Receiver for Windows)",
+            "type": "Xbox360ForWindowsMap"
+        }
+    ]
+}

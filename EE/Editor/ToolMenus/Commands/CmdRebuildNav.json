@@ -1,0 +1,8 @@
+{
+    "Label": "Rebuild Dynamic Nav",
+    "KeyBinding": "CTRL+SHIFT+KEY_N",
+    "KeyBindingLabel": "Ctrl+Shift+N",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

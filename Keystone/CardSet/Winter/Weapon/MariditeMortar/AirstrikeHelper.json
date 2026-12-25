@@ -1,0 +1,25 @@
+{
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/TurretScripts/Airstrike.lua",
+        "Function": "Initialize",
+        "_mortarsIncomingSound": "",
+        "_areaEffectDeco": "/Keystone/Fx/Weapons/Carythians/Mortar/MariditeMortarRadiusIndicator",
+        "_projectileType": "MariditeMortarShell",
+        "_damageDesc": "/Keystone/DamageDesc/CarythianDamageDesc/MariditeMortarDamageDesc",
+        "_numProjectiles": 12,
+        "_periodTime": 5,
+        "_dist": 40,
+        "_airstrikeCountdownTime": 2,
+        "_maxOffsetFromTarget": 4,
+        "_checkProjectileSpawnValidity": 1,
+        "_invalidProjectileSpawnUseTopDown": 0,
+        "_numTriesToFindValidProjectileSpawn": 8,
+        "_projectileDownwardAngle": 1,
+        "_maxMortarSounds": 4,
+        "_minMortarSounds": 2
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "ReplicateCreator": 1,
+    "NavMeshInfluence": "NMI_NONE"
+}

@@ -1,0 +1,5 @@
+{
+    "DefaultPhysics": "/EE/Types/Physics/NormalPhysics",
+    "PhysicsMgrDesc": "/EE/Types/Physics/AsyncPhysicsMgrDesc",
+    "EntityVisibilityType": "/EE/Types/Engine/EntityVisibility"
+}

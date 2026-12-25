@@ -1,0 +1,15 @@
+{
+    "Mesh": "/Keystone/Fx/Characters/Bristle/Abilities/BarkWallPlacementMesh.fbx",
+    "MaterialParams": [
+        {
+            "name": "vScales",
+            "type": "Float4",
+            "slot": -1,
+            "value": 1,
+            "value1": 2,
+            "value2": 0.85000002,
+            "value3": 0
+        }
+    ],
+    "PhysicsBehavior": ""
+}

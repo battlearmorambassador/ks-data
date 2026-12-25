@@ -1,0 +1,10 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Plane10x10.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Fx/Environments/GreatPlains/GrPlPondWaterOMat"
+    ],
+    "DepthSortBias": 60,
+    "MaterialsLowSpec": [
+        "/Keystone/Fx/Environments/GreatPlains/GrPlPondWaterOMatLowSpec"
+    ]
+}

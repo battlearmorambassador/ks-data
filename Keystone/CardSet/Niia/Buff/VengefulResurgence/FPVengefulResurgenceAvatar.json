@@ -1,0 +1,26 @@
+{
+    "Mesh": "/Keystone/Characters/Female/Wraith01/FPArms/WraithFemaleFP_skel.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyCMatVResurge",
+        "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyCMatVResurge",
+        "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyCMatVResurge"
+    ],
+    "MaterialParams": [
+        {
+            "name": "FresnelPower",
+            "type": "Float",
+            "slot": -1,
+            "value": 1
+        },
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 5
+        }
+    ],
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "DistortionMaterial": "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyDMatVResurge",
+    "UseOcclusionQuery": 0
+}

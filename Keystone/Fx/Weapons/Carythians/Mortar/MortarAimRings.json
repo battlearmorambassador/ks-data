@@ -1,0 +1,47 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.40000001,
+        0.40000001
+    ],
+    "Size": [
+        1.4,
+        1.8
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "EmissionTime": [
+        0.69999999,
+        0.69999999
+    ],
+    "SpewCount": [
+        16,
+        16
+    ],
+    "Material": "/Keystone/Fx/Common/ShockwaveMatA",
+    "ColorMin": [
+        48,
+        130,
+        235,
+        255
+    ],
+    "ColorMax": [
+        104,
+        39,
+        208,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.050000001,
+        0.5
+    ],
+    "DrawRelative": 1
+}

@@ -1,0 +1,68 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "InheritVelocity": [
+        0.1,
+        0.2
+    ],
+    "Life": [
+        0.2,
+        0.25
+    ],
+    "Size": [
+        0.2,
+        0.40000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1.6
+        }
+    ],
+    "DistanceScale": 1.25,
+    "GrowthRate": [
+        0,
+        1
+    ],
+    "SpewCount": [
+        36,
+        36
+    ],
+    "Material": "CryoGunFlamePMat",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        65,
+        144,
+        255,
+        255
+    ],
+    "ColorMax": [
+        23,
+        112,
+        240,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.68000001
+    ],
+    "EyeFadeDist": 0.40000001,
+    "LightingOffset": [
+        0,
+        0,
+        2
+    ],
+    "NozzleDev": 0.039999999,
+    "NozzleBox": [
+        0,
+        0,
+        4
+    ],
+    "Speed": [
+        2,
+        3
+    ]
+}

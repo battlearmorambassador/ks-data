@@ -1,0 +1,16 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/POWERUP_PENOATH",
+    "Description": "/Keystone/Language/CardsCarythia/POWERUP_PENOATH",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterPowerUps.png",
+    "Duration": 20,
+    "BuffElements": [
+        "PenOathkeeperProjectileBuff"
+    ],
+    "WeaponBuff": 1,
+    "PersistsAfterDeath": 0,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Decks/Carythia/Powerups/FrostAndFuryAttach",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Decks/Carythia/Powerups/FrostAndFuryAttachTP"
+}

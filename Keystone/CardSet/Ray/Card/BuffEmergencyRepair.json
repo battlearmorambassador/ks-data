@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_EMERGENCY_REPAIR",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_EMERGENCY_REPAIR_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/BUFF_EMERGENCY_REPAIR_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayPowerUpsCardArt",
+    "DrawCostA": 5,
+    "Buff": "/Keystone/CardSet/Generic/Buff/EmergencyRepair/EmergencyRepairScriptBuff",
+    "CooldownEventsRequired": 0
+}

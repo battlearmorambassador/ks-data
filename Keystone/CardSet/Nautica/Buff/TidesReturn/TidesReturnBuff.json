@@ -1,0 +1,23 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_TIDES_RETURN",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_TIDES_RETURN",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericPowerUps.png",
+    "Duration": 0,
+    "DisableOnCharacterChange": 1,
+    "StackMax": 100,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Nautica/NauticaTidesReturnSpawn",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "PersistsAfterDeath": 0,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "Card": "/Keystone/CardSet/Generic/Card/BuffReturn",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/Teleport.lua",
+        "Function": "OnActivate",
+        "_teleportTarget": "",
+        "_effectOut": "/Keystone/Fx/Spawn/TeleportOut",
+        "_effectIn": "/Keystone/Fx/Spawn/TeleportIn"
+    }
+}

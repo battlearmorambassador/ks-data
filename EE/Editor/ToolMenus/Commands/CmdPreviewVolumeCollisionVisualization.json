@@ -1,0 +1,8 @@
+{
+    "Label": "Volume Collision",
+    "RadioGroup": "PreviewWindowVisualization",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndCollisionView"
+    ],
+    "Visualization": "VOLUME_COLLISION"
+}

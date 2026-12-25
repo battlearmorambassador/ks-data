@@ -1,0 +1,7 @@
+{
+    "Weapon": "/Keystone/CardSet/Ray/Weapon/RayGun/RayGunPrimary",
+    "UpgradeSkinOverride": "RayGunPeppermintSkin",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/RayGunB.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/RayGunBSmall.png",
+    "MarketName": "/Keystone/Language/Market/RayGunPeppermintSkin"
+}

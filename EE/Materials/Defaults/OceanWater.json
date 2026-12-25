@@ -1,0 +1,100 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Fluid",
+    "Shader0": "/EE/Shaders/Ocean.hlsl",
+    "Shader11": "/EE/Shaders/PostFX/LocalReflection.hlsl",
+    "CUBE_MAPPING": "CUBE_MAP",
+    "LAYERS": "NONE",
+    "NORMALS": "NONE",
+    "DX11_TESSELLATION_TYPE": "SMOOTH_TESSELLATION_EXPENSIVE",
+    "INVERT_RED_VERT": 0,
+    "WAVES": 0,
+    "OFFSET_WAVES_ALONG_NORMAL": 0,
+    "USE_UV_FOR_WAVES": 1,
+    "EXTRUDE_BLUE_VERTEX": 0,
+    "CLAMP_NEGATIVE_Y": 0,
+    "SCALE_WAVES": 1,
+    "REFLECTED_WAVES": 1,
+    "USE_V_POSITION_FOR_BLUE_EXTRUDE": 0,
+    "SOFT_CLIP": 1,
+    "HEIGHT_FIELD_WATER": 0,
+    "SURFACE_SLUDGE": 0,
+    "TEXTURE_CLIP": 0,
+    "TINT_CUBE_MAP": 0,
+    "FOG": 1,
+    "SURFACE_FLOW": 0,
+    "AMBIENT_SPEC": 0,
+    "OPACITY": 1,
+    "LOCAL_REFLECTION": 1,
+    "LOCAL_REFLECTION_USE_SPECULAR": 0,
+    "LOCAL_REFLECTION_USE_PACKMAP": 0,
+    "LOCAL_REFLECTION_WATER": 1,
+    "LOCAL_REFLECTION_USE_NORMAL_MAP": 0,
+    "LOCAL_REFLECTION_BLENDED_PBR": 0,
+    "UV_TILE": 0,
+    "PACK_MAP": 0,
+    "HEIGHT_MAP_BLENDING": 0,
+    "DX11_TESSELLATION_DISPLACEMENT": 0,
+    "VS:PanUV0": [
+        0.0099999998,
+        -0.050000001,
+        1,
+        1
+    ],
+    "VS:PanUV1": [
+        -0.0099999998,
+        0.050000001,
+        1,
+        1
+    ],
+    "VS:UVOffsets": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "VS:TintColor": [
+        0.37,
+        0.41999999,
+        0.43000001,
+        1
+    ],
+    "VS:BaseColor": [
+        0.017000001,
+        0.017000001,
+        0.017000001,
+        1
+    ],
+    "VS:Transition": 0.82200003,
+    "VS:PeakColor": [
+        0.344024,
+        0.32972801,
+        0.121987,
+        0.50196099
+    ],
+    "VS:uvWaveScale": 50,
+    "VS:TessellationSmoothingFactor": 1,
+    "PS:EnviroAtten": 0.30000001,
+    "PS:Hardness": 2,
+    "PS:NormalStrength": 1,
+    "PS:LocalReflectionParams": [
+        0.02,
+        0.98000002,
+        5,
+        1.5
+    ],
+    "PS:LocalReflectionNoiseFrequency": 1,
+    "PS:LocalReflectionNoiseSpread": 0.001,
+    "PS:LocalReflectionBlendControl": [
+        0.050000001,
+        0.029999999
+    ],
+    "TX:NormalMap0": "/Lotus/Fx/Water/WaterWrap_n.png",
+    "TX:NormalMap1": "/Lotus/Fx/Water/WaterWrap_n.png",
+    "TX:CubeMap": "/DS/Environments/Residential/Slums/Materials/CubeMaps/Mainhall_cube0.png",
+    "CastShadow": 0,
+    "Emissive": 1,
+    "AlphaTestValue": 50,
+    "AlphaWrite": 0,
+    "CullInMirrors": 1
+}

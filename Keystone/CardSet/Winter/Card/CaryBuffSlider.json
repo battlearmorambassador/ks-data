@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_SLIDER",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_SLIDER_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/BUFF_SLIDER_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterBuffsCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Winter/Buff/Slider/SliderBaseBuff"
+}

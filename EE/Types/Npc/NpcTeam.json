@@ -1,0 +1,4 @@
+{
+    "TargeterType": "TeamTargeterImpl",
+    "TacPosMgrType": "TacticalPositionManagerImpl"
+}

@@ -1,0 +1,14 @@
+{
+    "AttackTime": 1,
+    "DecayTime": 1,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbienceSubmix",
+            "gainAdjust": -15
+        },
+        {
+            "mixGroup": "/EE/Sounds/Mixer/Powers3D",
+            "gainAdjust": -6
+        }
+    ]
+}

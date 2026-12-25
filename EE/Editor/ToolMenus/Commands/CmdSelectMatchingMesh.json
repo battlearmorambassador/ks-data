@@ -1,0 +1,6 @@
+{
+    "Label": "Select &Matching Mesh",
+    "KeyBinding": "SHIFT+KEY_E",
+    "KeyBindingLabel": "Shift+E",
+    "FilterType": "/EE/Types/GraphicsRes/Mesh"
+}

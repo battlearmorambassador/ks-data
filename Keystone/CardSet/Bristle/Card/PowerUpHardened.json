@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_HARDENED",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_HARDENED_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/POWERUP_HARDENED_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristlePowerUpsCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Hardened/HardenedBuff",
+    "CooldownEventsRequired": 0
+}

@@ -1,0 +1,52 @@
+{
+    "Mesh": "/Keystone/Objects/Generic/Keystone.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                -11,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Objects/Generic/Fragments/KeystoneFragmentA",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ScoreEffectType": "SE_TEAM_SCORES",
+    "ScoreEffectParams": [
+        {
+            "name": "EmissiveMapAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        },
+        {
+            "name": "EmissiveClip_EmissiveClipSharpen",
+            "type": "Float4",
+            "slot": -1,
+            "value": -1,
+            "value1": 0,
+            "value2": 0,
+            "value3": 0
+        }
+    ]
+}

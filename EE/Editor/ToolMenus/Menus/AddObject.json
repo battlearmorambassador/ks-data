@@ -1,0 +1,20 @@
+{
+    "HasDynamicLabel": 1,
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewLocked"
+    ],
+    "Commands": [
+        "AddCommonArt",
+        "AddCommonDesign",
+        "",
+        "AddDiagnostics",
+        "AddEffect",
+        "AddGameplay",
+        "AddLogic",
+        "AddNavigation",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectComment",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectOther"
+    ]
+}

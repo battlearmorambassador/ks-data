@@ -1,0 +1,13 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/KeystoneFragmentDestroyer.lua",
+        "Function": "MatchAttackEvent",
+        "_objectType": "/Keystone/Game/KeystoneDestroyObjective",
+        "_capDamage": 100
+    },
+    "Injury": "ANY",
+    "GameTag": "SIPHONER",
+    "XPReward": 10,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/KeystoneDestruction.png",
+    "SimpleCheck": 1
+}

@@ -1,0 +1,14 @@
+{
+    "MarketName": "/Keystone/Language/Progression/MarketAdvanceNodeToken_Desc",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionAdvanceNodeToken_Desc",
+    "IsLevelUpToken": 1,
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/Token_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/NodeProgression/NodeProgressionSingleSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 0,
+    "LevelUpsAwarded": 1,
+    "GameCredits": 400
+}

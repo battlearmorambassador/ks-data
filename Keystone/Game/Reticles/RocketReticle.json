@@ -1,0 +1,44 @@
+{
+    "ReticleParts": [
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/RocketReticuleCorner.png",
+            "width": 32,
+            "height": 32,
+            "offset": 20,
+            "direction": 45,
+            "rotation": 45,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 3
+        },
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/RocketReticuleCorner.png",
+            "width": 32,
+            "height": 32,
+            "offset": 20,
+            "direction": 135,
+            "rotation": 135,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 3
+        },
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/RocketReticuleCorner.png",
+            "width": 32,
+            "height": 32,
+            "offset": 20,
+            "direction": 225,
+            "rotation": 225,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 3
+        },
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/RocketReticuleCorner.png",
+            "width": 32,
+            "height": 32,
+            "offset": 20,
+            "direction": 315,
+            "rotation": 315,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 3
+        }
+    ]
+}

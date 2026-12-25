@@ -1,0 +1,12 @@
+{
+    "BankDefaults": {
+        "MixingGroup": "/Keystone/Sounds/Mixers/MixingGroups/FootstepPlayer",
+        "Gain": [
+            2,
+            2
+        ],
+        "DopplerScale": 0
+    },
+    "NoRepeatUntilLoop": 1,
+    "MaxInstancesPlaying": 8
+}

@@ -1,0 +1,12 @@
+{
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/KillMethods/Generic/Trap.png",
+    "DisplayInUI": 0,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "Script": {
+        "Script": "/Keystone/Scripts/Abilities/HuntersTrap.lua",
+        "Function": "Initialize",
+        "_grenadeType": "RaidBeaconProjectile",
+        "_boneName": "GAME_L1_ARM3"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "Mesh": "TurbulenceAirMesh.fbx",
+    "OverrideMaterial": [
+        "TornadoBaseTurbulenceAirMeshMatAMagnetic"
+    ],
+    "ReplicationOverride": "RO_NEVER"
+}

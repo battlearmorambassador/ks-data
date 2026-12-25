@@ -1,0 +1,49 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1.2,
+        2.2
+    ],
+    "Size": [
+        1.8,
+        2.3
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "InitialCount": [
+        1,
+        2
+    ],
+    "Material": "/Keystone/Fx/Decks/Desolation/ExplosionLargeDesolation",
+    "AnimateTiles": 1,
+    "AnimatePower": [
+        2,
+        3
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.75
+    ],
+    "NozzleDev": 0.80000001,
+    "NozzleBox": [
+        0.5,
+        0,
+        0.5
+    ],
+    "Speed": [
+        0.30000001,
+        2.5999999
+    ],
+    "Drag": 3,
+    "WindAffected": 1,
+    "WindDragIncrease": 4,
+    "WindAlphaDispersion": 0
+}

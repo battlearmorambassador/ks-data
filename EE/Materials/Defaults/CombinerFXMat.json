@@ -1,0 +1,61 @@
+{
+    "Blend": "BLEND_ADD",
+    "Shader0": "/EE/Shaders/CombinerFXFill.hlsl",
+    "COMBINER_OP": "ADD",
+    "MAPPING": "NO_MAPPING",
+    "VERTEX_EFFECT": "NONE",
+    "COLOR_SPECIAL": "NONE",
+    "CUBE_MAP": "NONE",
+    "OFFSET_W_PARTICLE_ALPHA": 0,
+    "OFFSET_W_WORLDPOS": 0,
+    "FLIP_SECOND_TEX": 0,
+    "RED_VERT_MULTIPLY": 0,
+    "DISTANCE_FADE": 0,
+    "SOFT_CLIP": 0,
+    "FRESNEL_MASK": 0,
+    "INVERT_FRESNEL": 0,
+    "FRESNEL_GRADIENT_MAPPING": 0,
+    "LUMINOSITY_CLIP_MASK": 0,
+    "CREATE_ALPHA_FROM_LUM": 0,
+    "RIPPLE": 0,
+    "THRESHOLD_CLIP": 0,
+    "FLIPBOOK": 0,
+    "ALPHA_MATERIAL": 0,
+    "INVERT_SOFT_CLIP": 0,
+    "FADEYEDGE": 0,
+    "FADEXEDGE": 0,
+    "CM_THIN_STRIP": 0,
+    "VS:Pan": [
+        0,
+        0,
+        0
+    ],
+    "VS:PanSecond": [
+        0,
+        0,
+        0
+    ],
+    "VS:uvScales": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "VS:uvOffsets": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:Scalar2": 1,
+    "PS:Scalar1": 1,
+    "PS:TintColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:UnlitAtten": 1,
+    "TX:DiffuseMap": "Textures/Default_d.png",
+    "TX:SecondaryMap": "Textures/Default_d.png"
+}

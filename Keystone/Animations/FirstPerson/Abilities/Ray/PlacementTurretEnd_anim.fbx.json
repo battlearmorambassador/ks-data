@@ -1,0 +1,16 @@
+{
+    "Events": [
+        {
+            "Time": 1,
+            "Event": "ChampionAbilityAnimEnd",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.18000001,
+            "Event": "SFXRayPlacementTurretButtonPush",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ]
+}

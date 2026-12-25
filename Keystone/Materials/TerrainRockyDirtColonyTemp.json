@@ -1,0 +1,30 @@
+{
+    "LAYERS": "X3",
+    "X3": 1,
+    "VS:LayerUV23": [
+        1.2,
+        1.2,
+        1,
+        1
+    ],
+    "PS:LayerGloss": [
+        10,
+        10,
+        10,
+        20
+    ],
+    "PS:LayerShine": [
+        0.1,
+        0.1,
+        0.1,
+        0.1
+    ],
+    "PS:Shine": 0.025445299,
+    "PS:Gloss": -100,
+    "TX:Layer_Blue_DiffuseMap": "/Keystone/Objects/Temporary/Natural/Terrain/MediumRockGrey_d.png",
+    "TX:Layer_Blue_OcclusionMap": "/Keystone/Objects/Temporary/Natural/Terrain/MediumRockGrey_o.png",
+    "TX:Layer_Green_DiffuseMap": "/Keystone/Objects/Temporary/Natural/Terrain/GreyRock_d.png",
+    "TX:Layer_Green_OcclusionMap": "/Keystone/Objects/Temporary/Natural/Terrain/GreyRock_o.png",
+    "TX:Layer_Red_DiffuseMap": "/Keystone/Objects/Temporary/Natural/Terrain/MediumRockGrey_d.png",
+    "TX:Layer_Red_OcclusionMap": "/Keystone/Objects/Temporary/Natural/Terrain/MediumRockGrey_o.png"
+}

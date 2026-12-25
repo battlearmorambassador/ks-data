@@ -1,0 +1,17 @@
+{
+    "Name": "/Keystone/Language/Abilities/Haunt",
+    "Description": "HAUNTED!",
+    "AppliedDescription": "HAUNTED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericDebuffs.png",
+    "Duration": 100,
+    "HostileBuff": 1,
+    "StackMax": 100,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "FirstPersonBuffEffect": "/Keystone/Fx/Abilities/Wraith/Haunt/HauntTargetScreenOverlaySpawner",
+    "UniqueStatOnDeath": "HauntedTargetKills",
+    "DamageMultiplier": 1.1,
+    "ApplyWhenOwnerIsVictim": 1,
+    "AppliesToCreator": 1,
+    "CreateEffectOnModifiedDamageHit": 0
+}

@@ -1,0 +1,15 @@
+{
+    "Name": "/Keystone/Language/Characters/BristleVineCage",
+    "Description": "/Keystone/Language/Characters/BristleVineCageCard_Desc",
+    "Rarity": "CommonRarity",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristleVineCageCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/BristleVineCage.png",
+    "CharacterClassDesc": "/Keystone/Language/Characters/BristleVineCage_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/BristleC_Desc",
+    "Avatar": "/Keystone/CardSet/Bristle/Avatar/BristleVineCage",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Bristle/Avatar/BristleVineCageCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Bristle/BristleVineCage.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Bristle/BristleVineCage.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Bristle/BristleVineCage.png",
+    "BoardPieceMesh": ""
+}

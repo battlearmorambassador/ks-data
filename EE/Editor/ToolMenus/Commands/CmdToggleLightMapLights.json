@@ -1,0 +1,6 @@
+{
+    "Label": "Toggle LightMap-Lights to RealTime Lights",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

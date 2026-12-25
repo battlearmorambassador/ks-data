@@ -1,0 +1,54 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.31999999,
+        0.40000001
+    ],
+    "Size": [
+        0.079999998,
+        0.12
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.40000001
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "EmissionTime": [
+        0.85000002,
+        0.85000002
+    ],
+    "DecayRegenByEmission": 1,
+    "SpewCount": [
+        40,
+        40
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeFlipANoClip",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        73,
+        72,
+        71,
+        200
+    ],
+    "ColorMax": [
+        134,
+        134,
+        134,
+        222
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.44999999
+    ],
+    "NozzleDev": 0.1,
+    "Speed": [
+        1,
+        2
+    ],
+    "Drag": 8
+}

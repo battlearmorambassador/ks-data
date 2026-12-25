@@ -1,0 +1,6 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_TRAIL_BLAZER",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_TRAIL_BLAZER_BLURB",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Decks/Generic/Powerups/TrailBlazer",
+    "SpeedModifier": 4
+}

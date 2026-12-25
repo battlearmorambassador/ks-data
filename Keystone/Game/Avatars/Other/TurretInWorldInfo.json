@@ -1,0 +1,10 @@
+{
+    "AnimConstantAttachPart": "TORSO",
+    "OwnerAttachBone": "",
+    "Offset": [
+        0,
+        0.25,
+        0
+    ],
+    "AlwaysShowFriendlyHealth": 1
+}

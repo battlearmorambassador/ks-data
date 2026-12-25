@@ -1,0 +1,21 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunAlphaSkinUpgrade",
+        "/Keystone/Menus/Graphics/Icons/AvatarImages/AlphaTesterAvatar.png"
+    ],
+    "MarketName": "/Keystone/Language/Market/RayGunAlphaSkin",
+    "MarketDescription": "/Keystone/Language/Market/RayGunAlphaSkin",
+    "MarketCategory": "/Keystone/Skus/Categories/Test",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/AlphaTester.png",
+    "Purchasable": 1,
+    "GameCredits": 1,
+    "DevClusterOnly": 1,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "/Keystone/CardSet/Ray/Character/RayProtoTurret"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunAlphaSkinUpgrade",
+        "RayGunAlphaSkin"
+    ]
+}

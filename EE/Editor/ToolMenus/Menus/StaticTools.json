@@ -1,0 +1,10 @@
+{
+    "Label": "&Tools",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdFindAndReplaceMaterial",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleTagsSearchability",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleDebugMode"
+    ]
+}

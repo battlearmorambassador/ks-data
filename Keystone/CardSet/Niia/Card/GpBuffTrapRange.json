@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_TRAP_RANGE",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_TRAP_RANGE_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_TRAP_RANGE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "UncommonRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaBuffCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Niia/Buff/TrapRange/TrapRangeScriptBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdAssistSupport"
+}

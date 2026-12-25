@@ -1,0 +1,11 @@
+{
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyPrefabsSelected"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdOpenPrefab",
+        "/EE/Editor/ToolMenus/Commands/CmdRevertPrefab",
+        ""
+    ],
+    "Expand": 1
+}

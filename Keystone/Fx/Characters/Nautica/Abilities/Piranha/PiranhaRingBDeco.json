@@ -1,0 +1,39 @@
+{
+    "UseLightMap": 1,
+    "BakeShadowsOnLightMaps": 1,
+    "UseLightProbes": 1,
+    "LightMap": [
+        "",
+        ""
+    ],
+    "LightMapCoords": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "LightMapNormalize": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "LightMapNormalize1": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "IndexedLightMaps": [],
+    "Mesh": "PiranhaRingA.fbx",
+    "MeshScale": 0.80000001,
+    "PhysicsBehavior": "/EE/Types/Physics/Static",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        120,
+        0,
+        0
+    ],
+    "RemoveOnDestroy": 0,
+    "NavMeshInfluence": "NMI_DEFAULT"
+}

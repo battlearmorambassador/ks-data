@@ -1,0 +1,65 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/Haunt",
+    "LocDesc": "/Keystone/Language/Abilities/Haunt",
+    "LocLongDesc": "/Keystone/Language/Abilities/Haunt_Desc",
+    "AppendedPhraseFilter": "Haunt",
+    "AbilityType": "ModifierAbility",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Niia/Haunt.png",
+    "Inputs": [
+        "POWER_TAPPED"
+    ],
+    "CooldownDuration": 10,
+    "CooldownOnFail": 1.5,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/GreatPlains/GrPlHauntActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "StopWeaponOnActivate": 0,
+    "StopAimingOnActivate": 0,
+    "MarkerInfoType": "NiiaHauntMarkerInfo",
+    "MarkerAttachPosition": [
+        0,
+        2.5,
+        0
+    ],
+    "MarkerFx": "/Keystone/Fx/Abilities/Wraith/Haunt/HauntTargetAttachFXSpawner",
+    "MarkerDuration": 6,
+    "MarkedDebuff": "/Keystone/CardSet/Niia/Buff/Haunt/HauntDebuff",
+    "VexedDebuff": "/Keystone/CardSet/Niia/Buff/VexingHaunt/VexingHauntDeBuff",
+    "EntityMarkedSfx": "/Keystone/Sounds/Powers/GreatPlains/GrPlHauntTargetImpact",
+    "EntityMarkedVoice": "/Keystone/Sounds/Dialog/Barks/Battle/NiiaSpirit/OnBeingMarked/BbOnBeingMarkedNiiaSpirit",
+    "FailedToCast": "/Keystone/Sounds/Powers/GreatPlains/GrPlHauntFailedLocal",
+    "CasterFirstPersonFX": [
+        {
+            "type": "/Keystone/Fx/Abilities/Wraith/Haunt/HauntCasterScreenOverlaySpawner",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "bone": ""
+        }
+    ],
+    "CasterFirstPersonFailFX": [
+        {
+            "type": "/Keystone/Fx/Abilities/Wraith/Haunt/HauntCasterScreenOverlaySpawnerFailed",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "bone": ""
+        }
+    ],
+    "UseAimEndPointEntity": 0
+}

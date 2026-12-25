@@ -1,0 +1,88 @@
+{
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        0.80000001,
+        1
+    ],
+    "Size": [
+        1,
+        2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "GrowthRate": [
+        0.5,
+        2
+    ],
+    "InitialCount": [
+        20,
+        20
+    ],
+    "Material": "/Keystone/Fx/Characters/Nautica/NauticaSplashPMat",
+    "ColorMin": [
+        221,
+        248,
+        247,
+        255
+    ],
+    "ColorMax": [
+        200,
+        243,
+        241,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0040000002,
+        0.0040000002
+    ],
+    "FadeInOut": [
+        0.1,
+        0.5
+    ],
+    "EyeFadeDist": 0.5,
+    "ParticleMeshes": [
+        "/Keystone/Fx/Water/SplashOmni.fbx"
+    ],
+    "MeshUsesColor": 1,
+    "MeshUsesDissolve": 1,
+    "Nozzle": "SPHERE",
+    "NozzleMeshScale": [
+        0,
+        0,
+        0
+    ],
+    "NozzleBox": [
+        0.30000001,
+        0.30000001,
+        0.30000001
+    ],
+    "Speed": [
+        3,
+        5
+    ],
+    "Drag": 1,
+    "Mass": [
+        0.5,
+        0.80000001
+    ],
+    "FlowVelocity": [
+        1,
+        24,
+        1
+    ],
+    "FlowVelocityEndLife": [
+        0,
+        -40,
+        0
+    ]
+}

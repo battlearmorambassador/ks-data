@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_ENERGYFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_ENERGYFOCUS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Class/AssaultBuffs.png",
+    "BuffElements": [
+        "EnergyBuff",
+        "MeleeDebuff"
+    ],
+    "StackMax": 100
+}

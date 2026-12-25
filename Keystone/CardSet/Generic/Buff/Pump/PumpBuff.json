@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_PUMP",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_PUMP",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericPowerUps.png",
+    "Duration": 20,
+    "BuffElements": [
+        "PumpSpeedBuff"
+    ],
+    "StackMax": 100,
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "Card": "/Keystone/CardSet/Generic/Card/BuffPump"
+}

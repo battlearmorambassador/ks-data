@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PLACEMENT_HEAL_TURRET",
+    "Description": "/Keystone/Language/CardsColony/PLACEMENT_HEAL_TURRET_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/PLACEMENT_HEAL_TURRET_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "Rarity": "UncommonRarity",
+    "CardType": "Placeable",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/MedStationCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Ray/Buff/Items/ColonyGiveItemBuffHealTurret",
+    "CooldownEventsRequired": 0,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdHealing"
+}

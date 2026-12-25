@@ -1,0 +1,8 @@
+{
+    "Description": "Poisoned",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/Poison.png",
+    "DamageDesc": "/Keystone/DamageDesc/GreatPlainsDamageDesc/PoisonMeleeDamageDesc",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Poisoned1P",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Poisoned3P",
+    "HealthPerSecond": -5
+}

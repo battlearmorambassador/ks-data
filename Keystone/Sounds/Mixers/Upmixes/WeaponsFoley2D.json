@@ -1,0 +1,53 @@
+{
+    "ToSurround": {
+        "Mono": {
+            "FrontLeft": -1.5,
+            "Center": -48,
+            "FrontRight": -1.5,
+            "RearLeft": -13.5,
+            "SubWoofer": -48,
+            "RearRight": -13.5
+        },
+        "Left": {
+            "FrontLeft": -4.5,
+            "Center": -48,
+            "FrontRight": -48,
+            "RearLeft": -16.5,
+            "SubWoofer": -48,
+            "RearRight": -48
+        },
+        "Right": {
+            "FrontLeft": -48,
+            "Center": -48,
+            "FrontRight": -4.5,
+            "RearLeft": -48,
+            "SubWoofer": -48,
+            "RearRight": -16.5
+        }
+    },
+    "ToStereo": {
+        "Mono": {
+            "FrontLeft": -6,
+            "Center": -48,
+            "FrontRight": 0,
+            "RearLeft": -48,
+            "SubWoofer": -48,
+            "RearRight": -48
+        },
+        "Left": {
+            "FrontLeft": -6,
+            "Center": -48,
+            "FrontRight": -48,
+            "RearLeft": -48,
+            "SubWoofer": -48,
+            "RearRight": -48
+        },
+        "Right": {
+            "FrontLeft": -48,
+            "Center": -48,
+            "RearLeft": -48,
+            "SubWoofer": -48,
+            "RearRight": -48
+        }
+    }
+}

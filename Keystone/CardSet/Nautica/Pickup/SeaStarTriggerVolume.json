@@ -1,0 +1,26 @@
+{
+    "LocalRotation": [
+        1,
+        0,
+        0,
+        0
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "ReplicationOverride": "RO_NEVER",
+    "IsCenterBaseOriented": 1,
+    "Dimensions": [
+        6,
+        1,
+        6
+    ],
+    "TouchSound": "/Keystone/Sounds/Powers/Nautica/NauticaSeaStarHealEnter",
+    "TouchSoundReplication": "SR_REMOTE_AND_LOCAL",
+    "TouchSoundUseEntityAsEmitter": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/SeaStarHealTrigger.lua",
+        "Function": "OnAvatarEntered"
+    },
+    "FriendlyBuff": "SeaStarHealBuff",
+    "TriggerUsesOnlyApplyToEnemy": 0,
+    "DestroyParentOnDeath": 1
+}

@@ -1,0 +1,172 @@
+{
+    "ShouldBeCapturedByKillcam": 1,
+    "UseLightMap": 1,
+    "BakeShadowsOnLightMaps": 1,
+    "UseLightProbes": 1,
+    "LightMap": [
+        "",
+        ""
+    ],
+    "LightMapCoords": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "LightMapNormalize": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "LightMapNormalize1": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "IndexedLightMaps": [],
+    "Mesh": "Whale_skel.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Fx/Characters/Nautica/Abilities/WhaleTime/WhaleOMat"
+    ],
+    "LocalReflections": 0,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/Nautica/NauticaWhaleEnterSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Nautica/Abilities/WhaleTime/WhaleRainBody",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/WhaleOfATime.lua",
+        "Function": "DecoUpdate",
+        "_whaleDecoration": "",
+        "_whaleTrailDecoration": "WhaleHealingTrailDecoration",
+        "_whaleTrailOffsetProportion": 1,
+        "_whaleMoveSpeedMPerS": 3,
+        "_whaleHeightFromGround": 10,
+        "_whaleDespawnSound": ""
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicateCreator": 1,
+    "ShouldReplicateLocalPositionRotation": 0,
+    "SoundEvents": [
+        {
+            "EventName": "SFXNauticaWhaleTailFlap",
+            "Sound": "/Keystone/Sounds/Powers/Nautica/NauticaWhaleTailFlap",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        }
+    ],
+    "AmbientAnimation": "Idle_anim.fbx",
+    "AcceptedDamageTypes": [
+        "DT_ENERGY_DRAIN"
+    ],
+    "DestructionDelay": 1,
+    "StateChangeScript": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/WhaleOfATime.lua",
+        "Function": "DecoStateChange",
+        "_whaleDecoration": "",
+        "_whaleTrailDecoration": "",
+        "_whaleTrailOffsetProportion": 1,
+        "_whaleMoveSpeedMPerS": 1,
+        "_whaleHeightFromGround": 10,
+        "_whaleDespawnSound": "/Keystone/Sounds/Powers/Nautica/NauticaWhaleExit"
+    },
+    "LifeSpan": 20,
+    "IgnoreDamageFromCreatorFaction": 1,
+    "NavMeshInfluence": "NMI_DEFAULT",
+    "MaterialFade": [
+        {
+            "Parameter": "ClipThreshold",
+            "TimeLength": 1,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ],
+    "TriggeredMaterialFade": [
+        {
+            "Parameter": "ClipThreshold",
+            "TimeLength": 1,
+            "Multiplier": 1,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

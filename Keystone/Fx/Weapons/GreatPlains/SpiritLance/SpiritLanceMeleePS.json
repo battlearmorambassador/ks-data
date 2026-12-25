@@ -1,0 +1,78 @@
+{
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.60000002,
+        1.2
+    ],
+    "Size": [
+        0.0099999998,
+        0.029999999
+    ],
+    "SpawnDelay": [
+        0,
+        0.1
+    ],
+    "InitialCount": [
+        40,
+        40
+    ],
+    "Shape": "SH_LINE",
+    "Material": "/Keystone/Fx/Common/BasicGlowMat",
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "FadeInOut": [
+        0.1,
+        0.2
+    ],
+    "Nozzle": "PARENT_SKELETON",
+    "NozzleDev": 1,
+    "SkeletalBoneMask": [
+        "GAME_C1_SPINE1"
+    ],
+    "InvertSkeletalMask": 1,
+    "Speed": [
+        3,
+        5
+    ],
+    "Drag": 5,
+    "PushVector": [
+        -8,
+        0,
+        0
+    ],
+    "PushMass": [
+        0.5,
+        1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolumeB",
+    "FlowVelocityEndLife": [
+        1,
+        10,
+        1
+    ],
+    "FlowScale": [
+        0.2,
+        1,
+        0.2
+    ],
+    "FlowOffsetRate": [
+        0,
+        0.029999999,
+        0
+    ],
+    "FlowVolumeLocal": 1
+}

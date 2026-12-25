@@ -1,0 +1,61 @@
+{
+    "Dimensions": [
+        12,
+        50,
+        30
+    ],
+    "AcceptType": "",
+    "RunOnInstigator": 1,
+    "Replication": "BOTH",
+    "Scripts": [
+        {
+            "Target": "",
+            "Script": {
+                "Script": ""
+            }
+        }
+    ],
+    "ExitWaterScripts": [
+        {
+            "Target": "",
+            "Script": {
+                "Script": ""
+            }
+        }
+    ],
+    "BreakSurfaceScripts": [
+        {
+            "Target": "",
+            "Script": {
+                "Script": ""
+            }
+        }
+    ],
+    "UnderSurfaceScripts": [
+        {
+            "Target": "",
+            "Script": {
+                "Script": ""
+            }
+        }
+    ],
+    "CameraBreakSurfaceScripts": [
+        {
+            "Target": "",
+            "Script": {
+                "Script": ""
+            }
+        }
+    ],
+    "CameraUnderSurfaceScripts": [
+        {
+            "Target": "",
+            "Script": {
+                "Script": ""
+            }
+        }
+    ],
+    "IdealAvatarDistanceFromSurface": 0.80000001,
+    "SurfaceTriggerDefaultHeight": 0.5,
+    "UnderWaterColor": "/EE/Materials/PostFX/StarkBlue_v.png"
+}

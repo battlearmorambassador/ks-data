@@ -1,0 +1,7 @@
+{
+    "Label": "Rebuild Common",
+    "KeyBinding": "CTRL+SHIFT+KEY_R",
+    "KeyBindingLabel": "Ctrl+Shift+R",
+    "Icon": "/EE/Editor/Darkitect/Icons/RebuildCommon.ico",
+    "Index": -2
+}

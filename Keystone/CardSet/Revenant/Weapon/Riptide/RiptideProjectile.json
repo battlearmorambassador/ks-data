@@ -1,0 +1,153 @@
+{
+    "Mesh": "RiptideCartridge.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Riptide/RiptideProjectileSmoke",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/Riptide/RiptideProjectileFlames",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Weapons/Desolation/DesoRiptide/DesoRiptideProjWhizzBySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "ReplicationOverride": "RO_NEVER",
+    "AttackData": {
+        "Type": "DT_IMPACT",
+        "Amount": 50,
+        "ProcChance": 0
+    },
+    "ExplosiveAttack": {
+        "Amount": 175,
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_FIRE",
+        "DT_ELECTRICITY",
+        "DT_EXPLOSION",
+        "DT_PHYSICAL"
+    ],
+    "DamageRadius": 4.5,
+    "DamageRadiusFalloffStart": 4,
+    "MinExplosionDamage": 30,
+    "HitEffect": "RiptideHitFX",
+    "DieEffect": "/Keystone/Fx/Weapons/Riptide/RiptideExplosionSpawnNoSound",
+    "DieEffectOffset": [
+        0,
+        0,
+        0
+    ],
+    "Toughness": 20,
+    "MaxLife": 4,
+    "WhizzByRadius": 10,
+    "VerticalImpulse": 300,
+    "HorizontalImpulse": 300,
+    "Health": 5,
+    "AngleSpeed": [
+        10,
+        10
+    ],
+    "EmbedAttack": {
+        "Type": "DT_FIRE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "EmbedDeathAttack": {
+        "Amount": 90
+    },
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 25,
+    "KinematicMaxSpeed": 25,
+    "KinematicGravityMultiplier": 0,
+    "KinematicRestitution": 0,
+    "KinematicRestitutionParallel": 0,
+    "KinematicBulletRaycast": 0,
+    "FaceVelocity": 1,
+    "FlightAxis": "FA_Z"
+}

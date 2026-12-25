@@ -1,0 +1,77 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SyphonEndPointFlare",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ReplicationOverride": "RO_NEVER",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 8,
+    "Life": [
+        0.5,
+        0.80000001
+    ],
+    "Size": [
+        0.69999999,
+        0.80000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 3
+        },
+        {
+            "Value": 0.2
+        }
+    ],
+    "SpewCount": [
+        15,
+        15
+    ],
+    "Material": "SyphonEnergyMat",
+    "ColorMin": [
+        42,
+        173,
+        190,
+        255
+    ],
+    "ColorMax": [
+        56,
+        203,
+        176,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.80000001,
+        0.80000001
+    ],
+    "UseRootForParent": 0,
+    "NozzleDev": 1
+}

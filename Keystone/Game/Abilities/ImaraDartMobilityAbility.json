@@ -1,0 +1,24 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/Dart",
+    "AbilityType": "ModifierAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPModifierAbilitySubTree.animtree",
+    "Inputs": [
+        "POWER_TAPPED"
+    ],
+    "CooldownDuration": 10,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/GreatPlains/GrPlSpiritStrike"
+    },
+    "Script": {
+        "Script": "ImaraDart.lua",
+        "Function": "ActivateAbility",
+        "_distance": 2.5,
+        "_resetVelocity": 1,
+        "_speed": 25,
+        "_teleportStartEffect": "",
+        "_teleportEndEffect": "",
+        "_travelDeco": "",
+        "_colorCorrection": "",
+        "_fovModifier": 1
+    }
+}

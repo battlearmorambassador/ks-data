@@ -1,0 +1,63 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        }
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "TyphonMuzzleFlashMesh",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "Active": 1,
+    "FreezeParticles": 1,
+    "Size": [
+        0.2,
+        0.2
+    ],
+    "SizeKeys": [],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Material": "TyphonMuzzleFlashMat",
+    "ColorMax": [
+        209,
+        133,
+        35,
+        230
+    ],
+    "Speed": [
+        0,
+        0
+    ]
+}

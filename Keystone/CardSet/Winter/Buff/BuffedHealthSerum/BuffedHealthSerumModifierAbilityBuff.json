@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/HEALTH_SERUM_COMMON",
+    "Description": "/Keystone/Language/CardsCarythia/HEALTH_SERUM_COMMON",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterBuffs.png",
+    "StackMax": 100,
+    "Ability": "/Keystone/Game/Abilities/HealthSerumAbility",
+    "AbilityModifierBuffs": [
+        "BuffedHealthSerumHealthBuff"
+    ]
+}

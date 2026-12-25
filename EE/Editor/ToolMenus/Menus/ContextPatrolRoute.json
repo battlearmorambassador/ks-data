@@ -1,0 +1,10 @@
+{
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyPatrolRouteSelected"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdAddPatrolWaypoint",
+        ""
+    ],
+    "Expand": 1
+}

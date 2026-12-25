@@ -1,0 +1,95 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SwarmBombVisualization",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "ReplicationOverride": "RO_NEVER",
+    "AttackData": {
+        "Type": "DT_IMPACT",
+        "Amount": 40,
+        "ProcChance": 0
+    },
+    "ExplosiveAttack": {
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreCover": 0,
+    "ExplodeOnImpact": 1,
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_FIRE",
+        "DT_ELECTRICITY",
+        "DT_EXPLOSION",
+        "DT_PHYSICAL"
+    ],
+    "DamageRadius": 6,
+    "DamageRadiusFalloffStart": 3,
+    "MinExplosionDamage": 10,
+    "HitEffect": "SwarmBombHitFX",
+    "DieEffectOffset": [
+        0,
+        0,
+        0
+    ],
+    "Toughness": 2,
+    "MaxLife": 20,
+    "WhizzByRadius": 10,
+    "Health": 5,
+    "AngleSpeed": [
+        10,
+        10
+    ],
+    "EmbedAttack": {
+        "Type": "DT_EXPLOSION",
+        "Amount": 20
+    },
+    "EmbedTime": [
+        0.1,
+        1
+    ],
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 30,
+    "KinematicMaxSpeed": 30,
+    "KinematicGravity": 1,
+    "KinematicGravityMultiplier": 1.75,
+    "KinematicRestitution": 0,
+    "KinematicRestitutionParallel": 0,
+    "KinematicBulletRaycast": 0,
+    "OnProjectileStoppedScript": {
+        "Script": "/Keystone/Scripts/WeaponAttachments/SwarmBomb.lua",
+        "Function": "Initialize",
+        "_swarmType": "/Keystone/NpcAgent/Bristle/HiveSwarmAgent",
+        "_numSwarms": 3,
+        "_swarmRadius": 20
+    },
+    "ApplyColorCustomization": 1
+}

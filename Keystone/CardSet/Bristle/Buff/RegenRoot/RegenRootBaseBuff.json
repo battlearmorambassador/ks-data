@@ -1,0 +1,19 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_REGENROOT",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_REGENROOT",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "Duration": 5,
+    "BuffElements": [
+        "RegenRootHealthRegenBuff",
+        "RegenRootSpeedDeBuff"
+    ],
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleRegenerativeRootsDeactivate"
+    },
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleRegenerativeRootsActivate"
+    },
+    "PersistsAfterDeath": 0,
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/RegenRootsAttachFP",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/RegenRootsAttachTP"
+}

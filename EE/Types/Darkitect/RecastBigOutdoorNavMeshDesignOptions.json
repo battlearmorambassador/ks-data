@@ -1,0 +1,30 @@
+{
+    "BuildSteps:NavMeshBuildSteps": {
+        "BuildSteps": [
+            {
+                "Function": "RecastBuild",
+                "Parameters": {
+                    "RecastProperties": {
+                        "CellSize": 0.5,
+                        "CellHeight": 0.2,
+                        "WalkableSlopeAngle": 45,
+                        "WalkableClimb": 3,
+                        "WalkableHeight": 20,
+                        "WalkableRadius": 1,
+                        "PartitioningMethod": "RPM_WATERSHED",
+                        "MinRegionArea": 10,
+                        "MergeRegionArea": 1000,
+                        "MaxSimplificationError": 2,
+                        "MaxEdgeLen": 100,
+                        "BuildDetailMesh": 0,
+                        "DetailSampleDist": 2,
+                        "DetailSampleMaxError": 1,
+                        "CullUnreachable": 1,
+                        "DistUnderNav": 10,
+                        "UseRegionsForIslands": 0
+                    }
+                }
+            }
+        ]
+    }
+}

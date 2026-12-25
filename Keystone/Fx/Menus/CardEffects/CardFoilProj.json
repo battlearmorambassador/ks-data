@@ -1,0 +1,9 @@
+{
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/CardBurnEffect.lua",
+        "Function": "GetCardFront",
+        "_particleType": ""
+    },
+    "ReplicaRunScriptInstance": 1,
+    "Material": "CardFoilHologramMat"
+}

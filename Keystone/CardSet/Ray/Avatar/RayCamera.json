@@ -1,0 +1,11 @@
+{
+    "FallBobMaxStrength": 5,
+    "FallBobDepth": 0.1,
+    "FallBobDisplaceTime": 0.1,
+    "FallBobRecoveryTime": 0.30000001,
+    "RunViewOffset": [
+        1,
+        100,
+        1
+    ]
+}

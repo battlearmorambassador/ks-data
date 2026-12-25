@@ -1,0 +1,8 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+    "ActionPriority": "CA_PRIORITY_HIGHEST",
+    "ActionText": "/Keystone/Language/Menus/HUD_PressToCancel",
+    "IsExclusive": 0,
+    "DestroyOnUse": 1,
+    "EnablePrePress": 0
+}

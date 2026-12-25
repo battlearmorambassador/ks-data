@@ -1,0 +1,216 @@
+{
+    "ViewShake": {
+        "ShakeFactorPos": 0,
+        "ShakeFactorRot": [
+            0,
+            0,
+            0
+        ]
+    },
+    "RumbleShake": {
+        "ShakeFactorPos": 0.2,
+        "ShakeFactorRot": [
+            0.0099999998,
+            0.1,
+            0
+        ],
+        "ShakeDampening": 5
+    },
+    "ZoomShake": {
+        "ShakeFactorPos": 0,
+        "ShakeFactorRot": [
+            0.2,
+            0.2,
+            0.1
+        ],
+        "ShakeSpeed": 0.079999998
+    },
+    "RunShake": 5,
+    "JogShake": 5,
+    "WalkShake": 1,
+    "SpeedRatioConvergance": 0.079999998,
+    "PitchClamp": [
+        -85,
+        85
+    ],
+    "BankClamp": [
+        -35,
+        35
+    ],
+    "BaseFovOverride": 71,
+    "FPCameraBobTranslationScale": 0.07,
+    "GlanceViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "InAirAimingFOVMultiplier": 1,
+    "SupportsFirstPersonView": 1,
+    "CamStartInFirstPerson": 1,
+    "StrafeBankingScale": 1.5,
+    "RunBankingScale": 1.5,
+    "FPStrafeBankingScale": 0.40000001,
+    "FPBankSpeed": 0.079999998,
+    "AimBobWidth": 0,
+    "AimBobDepth": 0,
+    "AimBobRate": 0,
+    "WalkBobWidth": 0,
+    "WalkBobDepth": 0,
+    "WalkBobRate": 0,
+    "RunBobWidth": 0,
+    "RunBobDepth": 0,
+    "RunBobRate": 0,
+    "FallBobMaxStrength": 0,
+    "FallBobDepth": 0,
+    "FallBobDisplaceTime": 0,
+    "FallBobRecoveryTime": 0,
+    "FallRateDampener": 0,
+    "ApplyFallRotation": 1,
+    "FallRotateRate": 1.25,
+    "FallRotatePitchDepth": 0.25,
+    "FallRotateDefaultJumpLandSpeed": 7.7651768,
+    "UseAvatarCameraChannel": 1,
+    "ViewOffset": [
+        0,
+        0,
+        -2
+    ],
+    "AimViewOffset": [
+        0,
+        0,
+        0
+    ],
+    "DualWieldingAimViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "RunViewOffset": [
+        0,
+        0,
+        0
+    ],
+    "TightViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "UseFirstPersonInTightSpace": 0,
+    "CoverRightViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "CoverAimLeftViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "CoverAimRightViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "CrouchCoverAimRightViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "CoverAimDiscLeftViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "CoverAimDiscRightViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "DodgeOffset": [
+        999,
+        999,
+        999
+    ],
+    "DodgeRotation": [
+        999,
+        999,
+        999
+    ],
+    "AfterTouchViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "InAirViewOffset": [
+        0,
+        0,
+        0
+    ],
+    "InAirAimViewOffset": [
+        0,
+        0,
+        0
+    ],
+    "ZipLineViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "ZipLineAimViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "WallRunLeftViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "WallRunLeftAimViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "WallRunRightViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "WallRunRightAimViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "WallRunUpViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "WallRunUpAimViewOffset": [
+        999,
+        999,
+        999
+    ],
+    "AfterTouchTransitionTime": 0.2,
+    "AimHeadingDeadZone": 13,
+    "AimPitchDeadZone": 8,
+    "ConvergeSpeed": 1,
+    "ConvergeThreshold": 0.5,
+    "DeadZoneSoften": 0.89999998,
+    "CameraRotationSmoothTime": 0.15000001,
+    "CameraChannel": "GAME_C1_CAMERA",
+    "AfterTouchPostProcess": {
+        "blur": 0.5,
+        "viewShake": {
+            "ShakeFactorPos": 0.050000001,
+            "ShakeFactorRot": [
+                0.050000001,
+                0.1,
+                0.2
+            ],
+            "ShakeSpeed": 6,
+            "ShakeAmbient": 2,
+            "ShakeDampening": 1
+        }
+    }
+}

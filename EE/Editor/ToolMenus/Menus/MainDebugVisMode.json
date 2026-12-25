@@ -1,0 +1,8 @@
+{
+    "Label": "Debug",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdDrawContextActions",
+        "/EE/Editor/ToolMenus/Commands/CmdDrawCoverPoints",
+        "/EE/Editor/ToolMenus/Commands/CmdDrawBlockingVolumes"
+    ]
+}

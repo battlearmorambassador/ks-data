@@ -1,0 +1,59 @@
+{
+    "Params": {
+        "Stages": [
+            {
+                "enabled": 1,
+                "mix": 0.30000001,
+                "type": "DSP_DELAY",
+                "delay": {
+                    "delayTime": 0.058380399,
+                    "feedback": 0.40612099
+                }
+            },
+            {
+                "enabled": 1,
+                "mix": 0.25,
+                "type": "DSP_FLANGER",
+                "flanger": {
+                    "paramSweepRate": 0,
+                    "paramWidth": 0.30000001,
+                    "paramFeedback": 0,
+                    "paramDelay": 0.2,
+                    "paramMixMode": 0
+                }
+            },
+            {
+                "enabled": 1,
+                "mix": 1,
+                "type": "DSP_EQ",
+                "eq": {
+                    "lg": 0.93408698,
+                    "mg": 0.911488,
+                    "hg": 1,
+                    "eqLowMid": [
+                        300,
+                        3000
+                    ]
+                }
+            },
+            {
+                "enabled": 1,
+                "mix": 1,
+                "type": "DSP_EQ",
+                "eq": {
+                    "lg": 0.78125,
+                    "mg": 1,
+                    "hg": 0.83593798,
+                    "eqLowMid": [
+                        800,
+                        5000
+                    ]
+                }
+            }
+        ]
+    },
+    "Gain": [
+        1,
+        1
+    ]
+}

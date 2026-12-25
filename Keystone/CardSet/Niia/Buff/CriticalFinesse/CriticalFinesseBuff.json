@@ -1,0 +1,21 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_CRITICAL_FINESSE",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_CRITICAL_FINESSE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaPowerUps.png",
+    "Duration": 15,
+    "DisplayMarkerOnAvatarOwner": 1,
+    "ShowAllModMarkersInHUD": 1,
+    "ExtendsBuffTypes": [
+        "CriticalFinesseBuff"
+    ],
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Abilities/Wraith/CriticalBuffAttach",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/CriticalBuffProj",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/CriticalBuffProj",
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffCriticalFinesse",
+    "ForceCriticalHit": 1,
+    "ApplyToMelee": 0,
+    "ApplyWithSource": [
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/DemonBowWeapon"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "AttackTime": 0.40000001,
+    "DecayTime": 0.40000001,
+    "EarlyDecayTime": 1,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/AmbientForegroundClose",
+            "gainAdjust": -6
+        },
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Weapons/Blowtorch/HEBlowtorchAltLocal",
+            "gainAdjust": -9
+        }
+    ]
+}

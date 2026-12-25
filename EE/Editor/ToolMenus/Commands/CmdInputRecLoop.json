@@ -1,0 +1,8 @@
+{
+    "Label": "&Loop",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndInputRecorderHasData",
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Mode": "LOOP"
+}

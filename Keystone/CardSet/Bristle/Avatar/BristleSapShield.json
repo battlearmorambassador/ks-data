@@ -1,0 +1,29 @@
+{
+    "OverrideMaterial": [
+        "/Keystone/Characters/Male/Bristle/BristleSapWall/BristleFPArmsSapWall",
+        "/Keystone/Characters/Male/Bristle/BristleSapWall/BristleHeadSapWall",
+        "/Keystone/Characters/Male/Bristle/BristleSapWall/BristlelegsSapWall",
+        "/Keystone/Characters/Male/Bristle/BristleSapWall/BristleTorsoSapWall",
+        "/Keystone/Characters/Male/Bristle/BristleSapWall/BristleUpperArmsSapWall"
+    ],
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Bristle/BristleSapShieldVoicebox",
+    "AnimControllerType": "/Keystone/AnimTree/BristleAnimTreeController",
+    "InputControllerType": "BristleInputController",
+    "SoundEvents": [
+        {
+            "EventName": "SFXChampionSelectLand",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Land/Dirt/BristleLandDirtChampSelectLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        }
+    ],
+    "Abilities": [
+        "/Keystone/Game/Abilities/SapShieldAbility",
+        "/Keystone/CardSet/Bristle/Abilities/BristleActivateActionCard01Ability",
+        "/Keystone/CardSet/Bristle/Abilities/BristleActivateActionCard02Ability",
+        "/Keystone/CardSet/Bristle/Abilities/BristleActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/BristleRegenAbility"
+    ]
+}

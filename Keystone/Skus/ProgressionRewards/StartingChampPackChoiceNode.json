@@ -1,0 +1,17 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/CardPacks/RevenantCardPack",
+        "ProgressionWinterCardPack",
+        "ProgressionRayCardPack",
+        "/Keystone/Skus/CardPacks/BristleCardPack",
+        "/Keystone/Skus/CardPacks/NauticaCardPack"
+    ],
+    "GuaranteedItemChoice": 1,
+    "MarketName": "/Keystone/Language/Progression/GenericChoice",
+    "MarketDescription": "/Keystone/Language/Progression/GenericChoice_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

@@ -1,0 +1,28 @@
+{
+    "LanguageTTF": [
+        {
+            "Language": "en",
+            "TTF": "Ksburbank.ttf",
+            "FaceName": "",
+            "MaxPointSize": 78
+        },
+        {
+            "Language": "ru",
+            "TTF": "/EE/Menus/Fonts/ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 78
+        },
+        {
+            "Language": "ja",
+            "TTF": "NotoSansCJKjp-Regular.otf",
+            "FaceName": "Noto Sans CJK JP Regular",
+            "MaxPointSize": 78
+        },
+        {
+            "Language": "tc",
+            "TTF": "NotoSansCJKtcRegular.otf",
+            "FaceName": "",
+            "MaxPointSize": 78
+        }
+    ]
+}

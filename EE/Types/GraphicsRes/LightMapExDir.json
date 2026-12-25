@@ -1,0 +1,6 @@
+{
+    "MaxResolution": "MR_2048",
+    "Compression": "TWO_COMPONENT",
+    "Filter": "TRILINEAR",
+    "Clamp": "CLAMP"
+}

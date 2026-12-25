@@ -1,0 +1,7 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PLACEMENT_RAY_TURRET",
+    "Description": "/Keystone/Language/CardsColony/PLACEMENT_RAY_TURRET_DESC",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Placeable",
+    "Buff": "/Keystone/CardSet/Ray/Buff/Items/ColonyGiveItemBuffRayHealStation"
+}

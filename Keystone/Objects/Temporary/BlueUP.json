@@ -1,0 +1,39 @@
+{
+    "NORMALS": "NONE",
+    "SPECULAR_MASK": "NONE",
+    "DETAILING": "TINT_MASK",
+    "UP_BLEND_BIAS": 1,
+    "VS:UpBlend": [
+        0,
+        1,
+        0.80000001
+    ],
+    "PS:TintColor0": [
+        1,
+        1,
+        1,
+        0.5
+    ],
+    "PS:TintColor1": [
+        1,
+        1,
+        1,
+        0.5
+    ],
+    "PS:TintColor2": [
+        1,
+        1,
+        1,
+        0.5
+    ],
+    "PS:TintColor3": [
+        0.16,
+        0.25,
+        0.31999999,
+        0
+    ],
+    "PS:LocalReflectionNoiseSpread": 0.0058823498,
+    "TX:DiffuseMap": "/Sandbox/Mario/DefaultScene/Materials/Gray1_d.png",
+    "TX:DiffuseMap1": "/Lotus/Objects/Natural/SnowSkirt_d.png",
+    "TX:TintMaskMap": ""
+}

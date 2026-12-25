@@ -1,0 +1,19 @@
+{
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterRay.png",
+    "Cards": [
+        "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunAlt",
+        "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunUpgrade",
+        "/Keystone/CardSet/Ray/Card/ColonyPlacementHealTurret",
+        "/Keystone/CardSet/Ray/Card/ColonyPlacementAmmoStation",
+        "/Keystone/CardSet/Ray/Card/UFOTurret",
+        "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunFastOverheat",
+        "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunSlowFire",
+        "/Keystone/CardSet/Ray/Card/BallisticUpgrade",
+        "/Keystone/CardSet/Ray/Card/PlasmaTorch",
+        "/Keystone/CardSet/Ray/Card/HealChain",
+        "/Keystone/CardSet/Ray/Card/BuffMaintenanceMicroBots",
+        "/Keystone/CardSet/Generic/Card/BuffRecall",
+        "/Keystone/CardSet/Ray/Card/ColonyBuffJetBoost",
+        "/Keystone/CardSet/Generic/Card/PowerUpAdditionalPlaceable"
+    ]
+}

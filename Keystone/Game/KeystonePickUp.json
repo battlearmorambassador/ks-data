@@ -1,0 +1,22 @@
+{
+    "PhysicsSleep": 0,
+    "PhysicsBehavior": "/EE/Types/Physics/Dynamic",
+    "ShouldReplicateLocalPositionRotation": 0,
+    "StationaryPhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidableRaycastable",
+    "ImmediateCreate": 1,
+    "PickUpActionType": "KeystonePickUpAction",
+    "RecurrentAppearEffect": "/Keystone/Sounds/Gameplay/Pickups/Generic/ModSpawnSeq",
+    "HideWhenDisabled": 0,
+    "AttachmentOffset": [
+        0,
+        0.34999999,
+        0
+    ],
+    "AttachmentScale": [
+        3.5,
+        3.5,
+        3.5
+    ],
+    "DroppedPickUpDestroyTime": 20,
+    "TimerDecoration": "/Keystone/Objects/Generic/ModCard/InGameModCardTimerDeco"
+}

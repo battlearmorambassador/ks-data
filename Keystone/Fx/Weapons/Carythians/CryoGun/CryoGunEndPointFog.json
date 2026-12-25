@@ -1,0 +1,141 @@
+{
+    "DepthSortBias": 10,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "CryoGunEndPointFlamePS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "CryoGunEndPointFlow",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        }
+    ],
+    "HasLifeSpan": 0,
+    "Life": [
+        0.64999998,
+        1.6
+    ],
+    "Size": [
+        1,
+        2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "SpewCount": [
+        16,
+        16
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeFlipA",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "AnimateRate": 0.80000001,
+    "ColorMin": [
+        195,
+        194,
+        190,
+        155
+    ],
+    "ColorMax": [
+        201,
+        196,
+        191,
+        166
+    ],
+    "ColorKeys": [
+        [
+            170,
+            221,
+            255,
+            0
+        ],
+        [
+            84,
+            140,
+            227,
+            120
+        ],
+        [
+            41,
+            61,
+            90,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            255
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.2
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleDev": 1,
+    "Speed": [
+        2,
+        4
+    ],
+    "Drag": 5
+}

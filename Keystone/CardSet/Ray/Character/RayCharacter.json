@@ -1,0 +1,215 @@
+{
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CharacterDescription": "/Keystone/Language/Characters/Ray_Lore",
+    "UIIcon": "<RAY>",
+    "Diorama": "/Keystone/Levels/Dioramas/Ray/RayA.level",
+    "BoardPieceMesh": "/Keystone/Objects/Generic/GamePieces/GamePieceBaseA_skel.fbx",
+    "GamePieceIconMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBaseEmissive",
+    "GamePieceColors": [
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePiecePewter",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceGunPewter",
+            "Color": [
+                186,
+                178,
+                158,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceBronze",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceGunBronze",
+            "Color": [
+                143,
+                111,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceSilver",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceGunSilver",
+            "Color": [
+                196,
+                208,
+                204,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceGold",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceGunGold",
+            "Color": [
+                236,
+                176,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePiecePlatinum",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceGunPlatinum",
+            "Color": [
+                168,
+                166,
+                184,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceEmerald",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceGunEmerald",
+            "Color": [
+                40,
+                148,
+                32,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceRuby",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceGunRuby",
+            "Color": [
+                186,
+                38,
+                38,
+                0
+            ]
+        }
+    ],
+    "UsableCardSets": [
+        "/Keystone/CardSet/Ray/Ray",
+        "/Keystone/CardSet/GenericSupport/GenericSupport"
+    ],
+    "UniqueStatNames": [
+        "DevicesPlaced",
+        "RepairPoints",
+        "TurretKills"
+    ],
+    "GamePieceAutoSimChildren": [
+        {
+            "LocalPosition": [
+                0.029999999,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePiecePoseA",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.029999999,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Characters/Male/RaySpace/RayBoardGamePieces/RayGamePieceGun",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.47999999,
+                2.3,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Game/KeystoneCharacterGamePieceTextAttachment",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.029999999,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Light/PrivateCardLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "DefaultDeck": "/Keystone/Game/Deck/RayBasicDeck"
+}

@@ -1,0 +1,6 @@
+{
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_NEEDS_A_DESC",
+    "BuffGraphic": "/Keystone/Menus/Graphics/CardArt/PlaceholderIcon_d.png",
+    "FirstPersonActivatedEffect": "/Keystone/Fx/Gameplay/CastCastFP",
+    "ThirdPersonActivatedEffect": "/Keystone/Fx/Gameplay/CardCastTP"
+}

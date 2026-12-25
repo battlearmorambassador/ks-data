@@ -1,0 +1,36 @@
+{
+    "AutoSimChildren": [],
+    "Material": "TyphonBeamMat",
+    "Tint": [
+        233,
+        143,
+        26,
+        230
+    ],
+    "NumPlanes": 3,
+    "Radius": 0.0099999998,
+    "SectionLength": 2,
+    "Waves": [],
+    "MaxLength": 500,
+    "MaterialFade": [
+        {
+            "Parameter": "EmitterWorldPos",
+            "TimeLength": 1,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsAmplitude": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 1
+        }
+    ],
+    "Lifespan": [
+        1,
+        1
+    ]
+}

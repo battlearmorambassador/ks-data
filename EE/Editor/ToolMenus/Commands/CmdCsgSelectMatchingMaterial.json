@@ -1,0 +1,6 @@
+{
+    "Label": "Select Faces Matching Material",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyCsgResultSelected"
+    ]
+}

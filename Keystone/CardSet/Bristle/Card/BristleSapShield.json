@@ -1,0 +1,6 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/ABILITY_SAPSHIELD",
+    "Description": "/Keystone/Language/CardsNautica/ABILITY_SAPSHIELD_DESC",
+    "CardType": "Placeable",
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Item/GiveItemBristleSapShield"
+}

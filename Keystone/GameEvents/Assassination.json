@@ -1,0 +1,9 @@
+{
+    "GameTag": "ASSASSINATION_KILL",
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Assassination.png",
+    "TagsToHide": [
+        "MELEE_KILL"
+    ],
+    "DamageDirection": 180,
+    "DamageDirectionSpread": 90
+}

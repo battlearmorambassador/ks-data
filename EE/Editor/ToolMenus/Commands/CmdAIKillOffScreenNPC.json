@@ -1,0 +1,7 @@
+{
+    "Label": "Kill Off Screen NPCs",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "OnScreen": 0
+}

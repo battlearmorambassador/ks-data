@@ -1,0 +1,52 @@
+{
+    "Name": "Siphoning",
+    "Description": "SIPHONING!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/Siphon.png",
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/Syphon.lua",
+        "Function": "Update",
+        "_damageType": "DT_ENERGY_DRAIN",
+        "_damageFrequency": 1,
+        "_activateSound": "/Keystone/Sounds/Characters/Generic/ChampionSiphonCast",
+        "_activeLoopSound": "/Keystone/Sounds/Characters/Desolation/Syphon/DesoSyphonLoop",
+        "_activeAltLoopSound": "/Keystone/Sounds/Characters/Generic/ChampionSiphonFeedbackLoop",
+        "_deactivateSound": "/Keystone/Sounds/Characters/Generic/ChampionSiphonDeactivate",
+        "_gainModifierStartPercent": 0,
+        "_gainModifierEndPercent": 0,
+        "_gainModifierTarget": -48,
+        "_gainModifierAltStartPercent": 0.5,
+        "_gainModifierAltEndPercent": 0,
+        "_gainModifierAltInitial": -28,
+        "_activateEffect": "/Keystone/Fx/Gameplay/Syphon/SyphonBurstA",
+        "_activeLoopEffect": "/Keystone/Fx/Gameplay/Syphon/SyphonAttach",
+        "_deactivateEffect": "/Keystone/Fx/Gameplay/Syphon/SyphonFinishedSparks",
+        "_friendlyBeamEffect": "/Keystone/Fx/Gameplay/Syphon/FriendlySiphonBeam",
+        "_enemyBeamEffect": "/Keystone/Fx/Gameplay/Syphon/EnemySiphonBeam",
+        "_damageBeamType": "/Keystone/Fx/Gameplay/Syphon/SyphonDamageShockBeam",
+        "_damageBurstType": "/Keystone/Fx/Gameplay/Syphon/SyphonDamageBurst",
+        "_endPointEffect": "/Keystone/Fx/Gameplay/Syphon/SyphonEndPoint",
+        "_attachSymbol": "GAME_C1_SPINE3",
+        "_defTintColor": [
+            81,
+            221,
+            235,
+            255
+        ],
+        "_anarchistBuffRes": "/Keystone/CardSet/Revenant/Buff/Anarchist/AnarchistBuff",
+        "_anarchistAttach": "/Keystone/Fx/Gameplay/Syphon/SyphonAnarchistAttach",
+        "_shelterBuffRes": "/Keystone/CardSet/Niia/Buff/NaturesGuardians/ShelterBuff",
+        "_shelterBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttachSparks",
+        "_ultiplierBuffRes": "/Keystone/CardSet/Generic/Buff/Ultiplier/UltiplierBuff",
+        "_pumpBuffRes": "/Keystone/CardSet/Generic/Buff/Pump/PumpBuff",
+        "_pumpTintColor": [
+            195,
+            113,
+            236,
+            255
+        ],
+        "_beamBaseRadius": 0.029999999,
+        "_beamSiphoningRateRadiusMultiplier": 0.050000001,
+        "_beamSiphoningRateRadiusPower": 4
+    }
+}

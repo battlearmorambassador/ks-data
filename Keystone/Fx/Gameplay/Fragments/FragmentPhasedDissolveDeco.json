@@ -1,0 +1,55 @@
+{
+    "UseLightProbes": 1,
+    "Mesh": "FragmentDestroyed_skel.fbx",
+    "MeshScale": 0.40000001,
+    "DepthSortBias": 10,
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/MaterialFade.lua",
+        "Function": "SetWorldPos",
+        "_OriginalValue": 1,
+        "_NewValue": 2,
+        "_TimeLength": 1,
+        "_OriginalScale": 0.1,
+        "_NewScale": 1,
+        "_Peak": 0.5,
+        "_PeakEnd": 0.80000001,
+        "_PeakValue": 1,
+        "_ValleyValue": 0,
+        "_ValleyEndValue": 0,
+        "_Param": "CloakVector",
+        "_TargetDeco": [],
+        "_Delay": 0,
+        "_OriginalValueTwo": 1,
+        "_NewValueTwo": 2,
+        "_ParamTwo": "",
+        "_destroyAtEnd": 0,
+        "_hideAtEnd": 0,
+        "_meshScaleValley": 0.1,
+        "_meshScalePeak": 1,
+        "_applyToParent": 0,
+        "_powScale": 0,
+        "_invertPowScale": 0,
+        "_powerAmount": 3,
+        "_isRandomMeshScale": 0,
+        "_worldPosLength": 2
+    },
+    "ReplicationOverride": "RO_NEVER",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 2,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                0.5
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 1,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

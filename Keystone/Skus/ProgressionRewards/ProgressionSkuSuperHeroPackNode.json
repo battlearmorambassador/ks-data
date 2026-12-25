@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/CardPacks/SuperHeroCardPack"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionSuperHeroCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionSuperHeroCardPack_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/Placeholder.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

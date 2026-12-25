@@ -1,0 +1,8 @@
+{
+    "Mesh": "TempGoliathBodyMesh.fbx",
+    "MeshScale": 1.4,
+    "OverrideMaterial": [
+        "/Keystone/Materials/PaleBlue"
+    ],
+    "UseParentAnimState": 1
+}

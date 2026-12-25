@@ -1,0 +1,12 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/RevenantCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/RevenantCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/RevenantCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/RevenantCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/RevenantCardsRareOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/LegendaryRevenantCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/LegendaryRevenantCardPack_Desc",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterRevenant.png"
+}

@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/Abilities/ProtectiveBlades",
+    "Description": "/Keystone/Language/Abilities/ProtectiveBlades_Desc",
+    "Duration": 12,
+    "BuffElements": [
+        "ProtectiveBladesScriptBuff"
+    ],
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/HouseOfBlades/ImaraRangeDisable"
+    }
+}

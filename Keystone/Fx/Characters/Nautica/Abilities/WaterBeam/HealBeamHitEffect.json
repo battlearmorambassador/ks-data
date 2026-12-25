@@ -1,0 +1,8 @@
+{
+    "Sound Loop:FLESH": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamHealHitEffectLoop",
+    "Sound Loop:PLAYER_FLESH": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamHealHitEffectLoop",
+    "Sound Loop:STALKER_FLESH": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamHealHitEffectLoop",
+    "Sound Loop:FLESH_HEAD": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamHealHitEffectLoop",
+    "ThrottledPerSecond": 2,
+    "SoundOcclusionAllowed": 1
+}

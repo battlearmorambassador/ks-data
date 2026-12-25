@@ -1,0 +1,6 @@
+{
+    "Label": "Revert object to prefab",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndAllSelectedIsInPrefab"
+    ]
+}

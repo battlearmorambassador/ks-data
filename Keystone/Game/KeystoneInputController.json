@@ -1,0 +1,239 @@
+{
+    "AllowDuringRunCodes": [
+        "AIM_WEAPON",
+        "ATTACK",
+        "CROUCH",
+        "INV_SLOT_0",
+        "INV_SLOT_1",
+        "INV_SLOT_2",
+        "INV_SLOT_3",
+        "JUMP",
+        "MELEE",
+        "MELEE_ACTION",
+        "MELEE_PARRY",
+        "MELEE_SWING",
+        "NEXT_INV",
+        "NEXT_INV_ALT",
+        "PICKUP",
+        "PICKUP_ALTERNATE",
+        "PREV_INV",
+        "PRE_ATTACK",
+        "RELOAD",
+        "RELOAD_ALTERNATE",
+        "SWITCH_GUN",
+        "TOGGLE_RUN",
+        "TOGGLE_SECONDARY_FIRE",
+        "UBER_ATTACK"
+    ],
+    "InterruptRunCodes": [],
+    "FovRatioPowerCurve": 0,
+    "RunDelay": 0.15000001,
+    "AimAssist:TargetRange": [
+        100,
+        150
+    ],
+    "AimAssist:TargetFadeOutTime": 0.0099999998,
+    "AimAssist:FadeInTime": 0,
+    "AimAssist:FadeOutTime": 0,
+    "AimAssist:DampeningScreenRadius": [
+        0,
+        0.1
+    ],
+    "AimAssist:DampeningOverTargetX": [
+        0.5,
+        1
+    ],
+    "AimAssist:DampeningOverTargetY": [
+        0.5,
+        1
+    ],
+    "AimAssist:DampeningOverTargetWhileAimingX": [
+        0.5,
+        1
+    ],
+    "AimAssist:DampeningOverTargetWhileAimingY": [
+        0.5,
+        1
+    ],
+    "AimAssist:DampeningMinRange": [
+        0,
+        0
+    ],
+    "AimAssist:StickyStrength": [
+        0.1,
+        0.41772199
+    ],
+    "AimAssist:StickyStrengthWhileAiming": [
+        0,
+        0.29746801
+    ],
+    "AimAssist:StickyScreenRadius": [
+        0,
+        0.1
+    ],
+    "AimAssist:StickyMaxRotation": 50,
+    "AimAssist:StickyCompensate": 0,
+    "AimAssist:AvatarPositionOffset": 0.80000001,
+    "AimAssist:OutlineScaleY": 1.2,
+    "AimAssist:OutlineOffsetX": -0.029999999,
+    "AimAssist:OutlineOffsetY": 0,
+    "TurnRateHorizontal": 200,
+    "TurnRateVertical": 100,
+    "TurnRateAimMultiplier": 0.60000002,
+    "MakeDiagonalsSquare": 0,
+    "SmoothIn": 0.1,
+    "SmoothOut": 0,
+    "YawInputRamp": [
+        [
+            0,
+            0
+        ],
+        [
+            0.2,
+            0.0099999998
+        ],
+        [
+            0.40000001,
+            0.07
+        ],
+        [
+            0.57999998,
+            0.25
+        ],
+        [
+            0.75,
+            0.5
+        ],
+        [
+            1,
+            1
+        ]
+    ],
+    "PitchInputRamp": [
+        [
+            0,
+            0
+        ],
+        [
+            0.2,
+            0.0099999998
+        ],
+        [
+            0.40000001,
+            0.07
+        ],
+        [
+            0.57999998,
+            0.25
+        ],
+        [
+            0.75,
+            0.5
+        ],
+        [
+            1,
+            1
+        ]
+    ],
+    "InputKickPoint": [
+        0,
+        0
+    ],
+    "InputKickPointTime": [
+        0,
+        0
+    ],
+    "MaxInputKick": [
+        0,
+        0
+    ],
+    "DemuxInputs": [
+        {
+            "InputCode": "USE",
+            "TapInputCodes": [
+                "RELOAD",
+                "DROP_ITEM"
+            ],
+            "HoldInputCodes": [
+                "PICKUP"
+            ],
+            "RequiredHoldTime": 0.2,
+            "ExecuteTapOnDown": 1,
+            "ContextActionIgnoresReloadTapOnDown": 1,
+            "RunStopsInput": 0,
+            "NotifyHud": 0,
+            "RequireInputDirection": 0
+        },
+        {
+            "InputCode": "USE",
+            "TapInputCodes": [],
+            "HoldInputCodes": [
+                "DISARM"
+            ],
+            "RequiredHoldTime": 5,
+            "ExecuteTapOnDown": 1,
+            "ContextActionIgnoresReloadTapOnDown": 1,
+            "RunStopsInput": 0,
+            "NotifyHud": 0,
+            "RequireInputDirection": 0
+        },
+        {
+            "InputCode": "USE",
+            "TapInputCodes": [],
+            "HoldInputCodes": [
+                "PLANT"
+            ],
+            "RequiredHoldTime": 5,
+            "ExecuteTapOnDown": 1,
+            "ContextActionIgnoresReloadTapOnDown": 1,
+            "RunStopsInput": 0,
+            "NotifyHud": 0,
+            "RequireInputDirection": 0
+        },
+        {
+            "InputCode": "MELEE",
+            "TapInputCodes": [
+                "MELEE_SWING"
+            ],
+            "HoldInputCodes": [
+                "MELEE_PARRY"
+            ],
+            "RequiredHoldTime": 1,
+            "ExecuteTapOnDown": 1,
+            "ContextActionIgnoresReloadTapOnDown": 0,
+            "RunStopsInput": 0,
+            "NotifyHud": 0,
+            "RequireInputDirection": 0
+        },
+        {
+            "InputCode": "NEXT_INV",
+            "TapInputCodes": [
+                "TOGGLE_SECONDARY_FIRE"
+            ],
+            "HoldInputCodes": [
+                "NEXT_INV_ALT"
+            ],
+            "RequiredHoldTime": 0.40000001,
+            "ExecuteTapOnDown": 0,
+            "ContextActionIgnoresReloadTapOnDown": 0,
+            "RunStopsInput": 0,
+            "NotifyHud": 0,
+            "RequireInputDirection": 0
+        },
+        {
+            "InputCode": "POWER_TAPPED",
+            "TapInputCodes": [],
+            "HoldInputCodes": [
+                "POWER_HELD"
+            ],
+            "RequiredHoldTime": 0.2,
+            "ExecuteTapOnDown": 0,
+            "ContextActionIgnoresReloadTapOnDown": 0,
+            "RunStopsInput": 0,
+            "NotifyHud": 0,
+            "RequireInputDirection": 0
+        }
+    ],
+    "RunStaminaDrain": 20,
+    "DeadzoneCompensate": 1
+}

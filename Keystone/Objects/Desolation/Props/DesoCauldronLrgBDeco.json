@@ -1,0 +1,196 @@
+{
+    "LightMap": [
+        "/Keystone/Levels/DesolationDeck/DesolationMapA/5_clr.png",
+        "/Keystone/Levels/DesolationDeck/DesolationMapA/5_dir.png"
+    ],
+    "LightMapCoords": [
+        0.25195313,
+        0.75195313,
+        0.05859375,
+        0.05859375
+    ],
+    "LightMapNormalize": [
+        0.89095181,
+        0.76166892,
+        0.48800987,
+        0.45318016
+    ],
+    "LightMapNormalize1": [
+        0,
+        0,
+        0,
+        1.5658628
+    ],
+    "IndexedLightMaps": [
+        {
+            "lights": [
+                "Layer7/GlobalLight0",
+                "Layer7/GlobalLight1",
+                "",
+                ""
+            ],
+            "lightMap": "/Keystone/Levels/DesolationDeck/DesolationMapA/10_I_l1.png",
+            "lightMapScalar": [
+                1,
+                1,
+                1,
+                1
+            ],
+            "lightMapCoords": [
+                0.12695313,
+                0.62695313,
+                0.05859375,
+                0.05859375
+            ]
+        }
+    ],
+    "Mesh": "DesoCauldronLrgB.fbx",
+    "MeshScale": 0.85000002,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                1,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Desolation/Objects/DesoCauldronLrgAFireEmberPS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.60000002,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Desolation/Objects/DesoCauldronLrgASmokePS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.5,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Desolation/Objects/DesoCauldronLrgABrightSmokePS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.69999999,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Desolation/Objects/DesoCauldronLrgFlameDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                1.5,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/DamageTriggerFireLrg",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/BristleAbilityRegen",
+    "LocDesc": "/Keystone/Language/Abilities/BristleAbilityRegen_Desc",
+    "LocLongDesc": "/Keystone/Language/Abilities/BristleAbilityRegen_Desc",
+    "AppendedPhraseFilter": "Regen",
+    "AbilityType": "ModifierAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPBristleCardAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneBristleCardAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Bristle/RegenerativeRoot.png",
+    "Inputs": [
+        "POWER_TAPPED"
+    ],
+    "CooldownDuration": 20,
+    "ShouldReplicate": 0,
+    "BuffType": [
+        "/Keystone/CardSet/Bristle/Buff/AbilityRegen/AbilityRegenBaseBuff"
+    ],
+    "RemoveBuffsOnEnd": 1,
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "DelayedDeactivate.lua",
+        "Function": "ActivateAbility",
+        "_delay": 3
+    }
+}

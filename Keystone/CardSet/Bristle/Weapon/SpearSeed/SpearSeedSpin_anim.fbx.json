@@ -1,0 +1,20 @@
+{
+    "Attribs": {
+        "FreezeAtEnd": 1
+    },
+    "Events": [
+        {
+            "Time": 0.30000001,
+            "Event": "SFXBristleSeedlingBounceSpin",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.76999998,
+            "Event": "SeedlingLandedEffect",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ],
+    "TrimEnd": 175
+}

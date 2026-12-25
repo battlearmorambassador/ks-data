@@ -1,0 +1,24 @@
+{
+    "GuaranteedItems": [
+        "FoundersCItems"
+    ],
+    "MarketName": "Adventurer Upgrade",
+    "MarketDescription": "Upgrade to Adventurer Founders Pack",
+    "FoundersLevelConferred": 3,
+    "MarketCategory": "/Keystone/Skus/Categories/Founders",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/FounderTier3.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Bundles/FounderTier3Small.png",
+    "Purchasable": 1,
+    "BetaKeys": 4,
+    "RequisiteFoundersLevel": 2,
+    "Price[USD]": 5000,
+    "Price[GBP]": 3799,
+    "Price[EUR]": 4599,
+    "Price[RUB]": 899,
+    "Price[BRL]": 9099,
+    "Price[JPY]": 4980,
+    "Price[KRW]": 54000,
+    "Price[CAD]": 5499,
+    "ShouldDisplayItems": 0,
+    "ExternalWeb": "gamelogin?redirect=founders"
+}

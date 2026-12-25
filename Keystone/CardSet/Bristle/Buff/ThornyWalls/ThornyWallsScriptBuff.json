@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_THORNYWALLS",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_THORNYWALLS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "DamageDesc": "/Keystone/DamageDesc/ExplosionDamageDesc",
+    "Duration": 45,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleThornyWallsActivateB",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "PersistsAfterDeath": 0
+}

@@ -1,0 +1,20 @@
+{
+    "Name": "Sword Rain Victim",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/PowersArchitect/Nuke.png",
+    "Duration": 10,
+    "HostileBuff": 1,
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Game/Abilities/SwordRainVictim.lua",
+        "Function": "Update",
+        "_castEffect": "",
+        "_activateEffect": "",
+        "_deactivateEffect": "",
+        "_swordDropObject": "/Keystone/CardSet/Imara/Weapon/MageBlades/MageBladesHomingProjectile",
+        "_swordDropRandom": 0,
+        "_swordStartingHeight": 10,
+        "_swordDropSpeed": 50,
+        "_swordDropSpawnIntervalMin": 1,
+        "_swordDropSpawnIntervalMax": 1
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "Label": "Rebuild All",
+    "Icon": "/EE/Editor/Darkitect/Icons/RebuildAll.ico",
+    "IconHot": "/EE/Editor/Darkitect/Icons/RebuildAllHot.ico",
+    "IconDisabled": "/EE/Editor/Darkitect/Icons/RebuildAllDisabled.ico",
+    "Index": -1
+}

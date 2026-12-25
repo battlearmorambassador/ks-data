@@ -1,0 +1,15 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Desolation/SmokeGrenade.lua",
+        "Function": "Initialize",
+        "_activeAnim": "",
+        "_grenadeType": "/Keystone/CardSet/Revenant/Weapon/Defiler/SmokeGrenadeProjectile",
+        "_Hand": "GAME_L1_WEAPON1",
+        "_fogDecoType": "",
+        "_buffTypeRes": "",
+        "_swapType": "",
+        "_range": 5,
+        "_damageType": "DT_GAS",
+        "_targetableTypes": []
+    }
+}

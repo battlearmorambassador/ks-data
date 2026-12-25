@@ -1,0 +1,17 @@
+{
+    "PIXELATE": 1,
+    "VS:CubeMapEyePos": [
+        0,
+        0,
+        -1
+    ],
+    "PS:PixelateBias": [
+        0,
+        1,
+        1,
+        0
+    ],
+    "TX:PixelateMap": "/Lotus/Fx/Common/WrapTextureA_d.png",
+    "DepthTest": 1,
+    "AlphaTest": 1
+}

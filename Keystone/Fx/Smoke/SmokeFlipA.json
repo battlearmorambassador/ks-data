@@ -1,0 +1,12 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "SOFTEN_ALPHA": 1,
+    "VS:tileX": 8,
+    "VS:tileY": 4,
+    "PS:Hardness": 3,
+    "PS:DepthBias": 0,
+    "PS:AlphaScale": 1,
+    "TX:DiffuseMap": "SmokeFlipA_d.png",
+    "AlphaTest": 1,
+    "AlphaTestValue": 1
+}

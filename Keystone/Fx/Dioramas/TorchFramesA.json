@@ -1,0 +1,107 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0.40000001
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "TorchFlamesEmbers",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0.31999999
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "TorchFlamesB",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "IgnoreParentScale": 1,
+    "HasLifeSpan": 0,
+    "FreezeParticles": 1,
+    "Life": [
+        0.60000002,
+        1
+    ],
+    "Size": [
+        0.40000001,
+        0.80000001
+    ],
+    "Aspect": [
+        0.5,
+        0.5
+    ],
+    "GrowthRate": [
+        0.1,
+        0.2
+    ],
+    "InitialCount": [
+        1,
+        2
+    ],
+    "SpewCount": [
+        2,
+        2
+    ],
+    "Material": "/Keystone/Fx/Fire/TorchFireFlipB",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "Pivot": [
+        0,
+        -0.80000001,
+        0
+    ],
+    "FadeInOut": [
+        0,
+        0.80000001
+    ],
+    "Drag": 1,
+    "FlowVelocity": [
+        0,
+        0,
+        0
+    ]
+}

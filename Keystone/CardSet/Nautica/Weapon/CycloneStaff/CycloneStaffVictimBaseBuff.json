@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/PICKUP_CYCLONESTAFF",
+    "Description": "/Keystone/Language/CardsNautica/PICKUP_CYCLONESTAFF",
+    "AppliedDescription": "SLOWED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/SpeedReduction.png",
+    "DamageDesc": "/Keystone/DamageDesc/Nautica/CycloneStaffDamageDesc",
+    "BuffElements": [
+        "CycloneStaffSpeedDebuff",
+        "CycloneStaffHealthDebuff"
+    ],
+    "HostileBuff": 1,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": ""
+}

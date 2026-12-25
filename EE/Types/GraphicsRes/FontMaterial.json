@@ -1,0 +1,12 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/EE/Shaders/Font.hlsl",
+    "PS:DetailTiling": 1,
+    "TX:DiffuseMap": "",
+    "TX:DetailMap": "/EE/Materials/Basic/White_d.png",
+    "CastShadow": 0,
+    "DepthTest": 0,
+    "AlphaTestValue": 128,
+    "Color": "/EE/Materials/Basic/White_d.png"
+}

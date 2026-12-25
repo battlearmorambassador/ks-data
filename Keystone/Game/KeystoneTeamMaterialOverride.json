@@ -1,0 +1,20 @@
+{
+    "NeutralTintColor": [
+        255,
+        0,
+        239,
+        0
+    ],
+    "FriendlyTintColor": [
+        22,
+        173,
+        195,
+        0
+    ],
+    "OpposingTintColor": [
+        214,
+        110,
+        37,
+        0
+    ]
+}

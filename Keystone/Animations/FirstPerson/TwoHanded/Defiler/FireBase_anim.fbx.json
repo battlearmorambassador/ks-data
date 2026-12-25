@@ -1,0 +1,10 @@
+{
+    "Events": [
+        {
+            "Time": 0.31,
+            "Event": "ShrapnelBlastFirePump",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ]
+}

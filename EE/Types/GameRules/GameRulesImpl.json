@@ -1,0 +1,19 @@
+{
+    "HumanPlayerType": "/EE/Types/Engine/HumanPlayer",
+    "DeadAvatarType": "DeadAvatar",
+    "AttractModeCamera": "/EE/Types/Game/AttractModeCameraSpot",
+    "CamStartInFirstPerson": 1,
+    "CamAllowFirstPersonToggle": 1,
+    "ChallengeMgrType": "/Keystone/GameEvents/KeystoneGameEventMgr",
+    "PauseMenuMovie": "/EE/Menus/Pause.swf",
+    "PlayerStatsType": "/EE/Types/Engine/PlayerStats",
+    "GameStateType": "GameStateImpl",
+    "IgnoreTypesForGroundCheck": [
+        "/EE/Types/Engine/BaseAvatar",
+        "/EE/Types/Engine/HitProxy",
+        "/EE/Types/Engine/HitProxyPhysics",
+        "/EE/Types/Physics/Ragdoll",
+        "/EE/Types/Engine/Trigger",
+        "/EE/Types/Game/PickUp"
+    ]
+}

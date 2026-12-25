@@ -1,0 +1,10 @@
+{
+    "Label": "GraphVizScript",
+    "Qualifications": [
+        "CndFocusTreeSelected"
+    ],
+    "ScriptInstance": {
+        "Script": "GraphVizScript.lua",
+        "Function": "Graph"
+    }
+}

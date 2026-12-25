@@ -1,0 +1,12 @@
+{
+    "StackMax": 100,
+    "Weapons": [
+        "/Keystone/CardSet/Ray/Weapon/RayTurret/HealBeamTurret",
+        "/Keystone/CardSet/Ray/Weapon/RayTurret/RayHealBeamStation"
+    ],
+    "ApplyToWeaponSlot": "SLOT_1",
+    "RemoveWithWeapon": 1,
+    "Friendly": 1,
+    "Hostile": 0,
+    "AdditionalChains": 1
+}

@@ -1,0 +1,7 @@
+{
+    "Responsiveness": "NONRESPONSIVE",
+    "Detection": "OVERLAP",
+    "AvatarsWalkThrough": 1,
+    "ReplicateForces": 0,
+    "ForceRegisterForSceneQueries": 1
+}

@@ -1,0 +1,87 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/StingRaySurf",
+    "LocDesc": "/Keystone/Language/Abilities/StingRaySurf_Desc",
+    "LocLongDesc": "/Keystone/Language/Abilities/StingRaySurf_Desc",
+    "AbilityType": "ModifierAbility",
+    "IsMobility": 1,
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Nautica/MantaRaySurf.png",
+    "Inputs": [
+        "POWER_TAPPED"
+    ],
+    "CancellingInputs": [
+        "AIM_WEAPON",
+        "ATTACK",
+        "PRE_ATTACK",
+        "UBER_ATTACK",
+        "PICKUP",
+        "PICKUP_ALTERNATE",
+        "CROUCH",
+        "TOGGLE_SECONDARY_FIRE",
+        "NEXT_INV_ALT",
+        "MELEE",
+        "MELEE_ACTION",
+        "MELEE_SWING",
+        "INV_SLOT_0",
+        "INV_SLOT_1",
+        "INV_SLOT_2",
+        "INV_SLOT_3"
+    ],
+    "StartCooldownOnActivate": 0,
+    "StartCooldownOnDeactivate": 1,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Characters/Nautica/MantaRaySurf/NauticaMantaRaySurfActivate"
+    },
+    "ActiveSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Nautica/NauticaMantaRaySurfLoop"
+    },
+    "AbilityMovie": "/Keystone/Menus/Abilities/Surf/SurfStamina.swf",
+    "RequiresUpdate": 1,
+    "StopWeaponOnActivate": 0,
+    "PersistScriptContext": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/Surf.lua",
+        "Function": "ActivateAbility",
+        "_ActiveDecorationType": "/Keystone/Fx/Characters/Nautica/Abilities/StingRaySurf/StingRayBuddyDeco",
+        "_StingRaySpawnAnimation": "",
+        "_StingRayDespawnAnimation": "",
+        "_StingRayIdleAnimation": "",
+        "_DefaultPhysicsBehaviour": "/Keystone/Physics/KeystoneNauticaWalk",
+        "_CustomMotionControllerType": "/Keystone/Physics/KeystoneNauticaSurf",
+        "_SideEffect": "/Keystone/Fx/Characters/Nautica/Abilities/StingRaySurf/RayEdgeSplash",
+        "_SideEffectFp": "/Keystone/Fx/Characters/Nautica/Abilities/StingRaySurf/RayEdgeSplashFp",
+        "_SideEffectOffset": [
+            0.60000002,
+            0,
+            1.3
+        ],
+        "_SideEffectOffsetFp": [
+            0.30000001,
+            0.5,
+            0.1
+        ],
+        "_BackEffect": "/Keystone/Fx/Characters/Nautica/Abilities/StingRaySurf/RayEdgeSplash",
+        "_BackEffectFp": "/Keystone/Fx/Characters/Nautica/Abilities/StingRaySurf/RayBackSplashFp",
+        "_BackEffectOffset": [
+            0,
+            0,
+            0
+        ],
+        "_BackEffectOffsetFp": [
+            0,
+            0.30000001,
+            1.5
+        ],
+        "_minMoveRate": 0.0099999998,
+        "_maxMoveRate": 1,
+        "_turnClampAngle": 120,
+        "_minTurnRate": 260,
+        "_maxTurnRate": 180,
+        "_turnRateExponent": 2,
+        "_maxBankAngle": 45,
+        "_bankingExponent": 1.5,
+        "_bankingSpeed": 8
+    },
+    "SetAbilityActiveOnDeactivate": 1,
+    "DeactiveWhenOutOfStamina": 1,
+    "TransformedInput": "RUN"
+}

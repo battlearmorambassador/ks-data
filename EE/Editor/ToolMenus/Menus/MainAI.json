@@ -1,0 +1,21 @@
+{
+    "Label": "&AI",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdRebuildNav",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleAISuspend",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleAILogging",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdAIViewNext",
+        "/EE/Editor/ToolMenus/Commands/CmdAIViewPrevious",
+        "/EE/Editor/ToolMenus/Commands/CmdAIViewAll",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdAIKillOnScreenNPC",
+        "/EE/Editor/ToolMenus/Commands/CmdAIKillOffScreenNPC",
+        "/EE/Editor/ToolMenus/Commands/CmdAIStunOnScreenNPC",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdAIResetDebugger",
+        "/EE/Editor/ToolMenus/Commands/CmdAIResetAgents",
+        "/EE/Editor/ToolMenus/Commands/CmdEECreateAgent"
+    ]
+}

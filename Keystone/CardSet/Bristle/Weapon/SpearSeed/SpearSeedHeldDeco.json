@@ -1,0 +1,6 @@
+{
+    "Mesh": "SpearSeed_skel.fbx",
+    "MeshScale": 1.2,
+    "PhysicsBehavior": "",
+    "TestRotateMode": "TRM_AUTONOMOUS"
+}

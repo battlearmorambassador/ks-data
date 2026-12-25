@@ -1,0 +1,8 @@
+{
+    "Description": "HEALING !",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericBuffs.png",
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "HealthPerSecond": 4,
+    "TimerTickRate": 0.2
+}

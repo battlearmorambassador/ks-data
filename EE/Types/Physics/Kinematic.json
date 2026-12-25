@@ -1,0 +1,4 @@
+{
+    "CollisionAttributes": "/EE/Types/Collision/Dynamic",
+    "PhysicsType": "PT_KINEMATIC"
+}

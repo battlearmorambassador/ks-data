@@ -1,0 +1,16 @@
+{
+    "LanguageTTF": [
+        {
+            "Language": "en",
+            "TTF": "DF-ReiSho-W6003.ttf",
+            "FaceName": "DFGLeiSho-SB",
+            "MaxPointSize": 30
+        },
+        {
+            "Language": "ja",
+            "TTF": "DF-ReiSho-W6003.ttf",
+            "FaceName": "DFGLeiSho-SB",
+            "MaxPointSize": 30
+        }
+    ]
+}

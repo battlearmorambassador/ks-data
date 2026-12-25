@@ -1,0 +1,28 @@
+{
+    "ShouldReplicate": 1,
+    "CameraViewOffsetClampMin": [
+        45,
+        0,
+        0
+    ],
+    "CameraViewOffsetClampMax": [
+        45,
+        0,
+        0
+    ],
+    "AimOffsetClamp": [
+        0,
+        -83.5,
+        0
+    ],
+    "AimOffsetClampMin": [
+        0,
+        -83.5,
+        0
+    ],
+    "AimOffsetClampMax": [
+        0,
+        -50,
+        0
+    ]
+}

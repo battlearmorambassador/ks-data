@@ -1,0 +1,17 @@
+{
+    "Mesh": "MainMenu/MenuBlackHoleDome.fbx",
+    "MeshScale": 0.2,
+    "DepthSortBias": 20,
+    "MaterialParams": [
+        {
+            "name": "vScales",
+            "type": "Float4",
+            "slot": -1,
+            "value": 1,
+            "value1": 0,
+            "value2": 1,
+            "value3": 1
+        }
+    ],
+    "UseParentVisibility": 0
+}

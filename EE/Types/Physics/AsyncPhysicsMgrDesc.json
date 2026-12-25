@@ -1,0 +1,4 @@
+{
+    "AllowAsyncQueries": 1,
+    "AllowAsyncControllers": 1
+}

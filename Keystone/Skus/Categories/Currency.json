@@ -1,0 +1,6 @@
+{
+    "Name": "Currency",
+    "Priority": 1,
+    "CallToAction": 1,
+    "ExternalWeb": "gamelogin?redirect=buytokens"
+}

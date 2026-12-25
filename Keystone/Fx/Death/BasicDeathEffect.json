@@ -1,0 +1,17 @@
+{
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/DeathEffects.lua",
+        "Function": "DissolveTheEnemy",
+        "_timeLength": 3,
+        "_forceStrength": 0,
+        "_delay": 8,
+        "_applyForce": 0,
+        "_additionalEffectsToCreate": "AdditionalDeathEffects"
+    },
+    "ReplicaRunScriptInstance": 1,
+    "WaitOnScriptToAutoDestroy": 1,
+    "AutoDelayRange": [
+        2,
+        2
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Aggregate Reference...",
+    "BaseType": "/EE/Types/Engine/AggregatedReferenceEntity",
+    "PickInstances": "/EE/Types/GraphicsRes/MeshAggregate",
+    "Parameter": "RefMeshAggregate"
+}

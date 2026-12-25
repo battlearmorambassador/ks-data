@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_COOLING_WINDS",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_COOLING_WINDS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterBuffs.png",
+    "BuffElements": [
+        "CoolingWindsSpeedBuff"
+    ],
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Winter/Card/CaryBuffCoolingWinds"
+}

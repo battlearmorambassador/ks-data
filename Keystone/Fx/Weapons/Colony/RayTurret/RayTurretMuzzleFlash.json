@@ -1,0 +1,58 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 3
+        }
+    ],
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.12,
+        0.22
+    ],
+    "Size": [
+        0.25,
+        0.44999999
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "BurstCount": [
+        1,
+        2
+    ],
+    "Material": "/Keystone/Fx/Common/ShockwaveAFlowMapped",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        56,
+        191,
+        197,
+        255
+    ],
+    "ColorMax": [
+        33,
+        213,
+        222,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.1
+    ],
+    "DrawRelative": 1,
+    "NozzleDev": 0.25,
+    "Speed": [
+        0.2,
+        3
+    ],
+    "Drag": 5
+}

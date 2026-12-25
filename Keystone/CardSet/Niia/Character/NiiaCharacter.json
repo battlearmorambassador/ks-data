@@ -1,0 +1,214 @@
+{
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CharacterDescription": "/Keystone/Language/Characters/Wraith_Lore",
+    "UIIcon": "<WRAITH>",
+    "BoardPieceMesh": "/Keystone/Objects/Generic/GamePieces/GamePieceBaseA_skel.fbx",
+    "GamePieceIconMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBaseEmissive",
+    "GamePieceColors": [
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePiecePewter",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceGunPewter",
+            "Color": [
+                186,
+                178,
+                158,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceBronze",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceGunBronze",
+            "Color": [
+                143,
+                111,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceSilver",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceGunSilver",
+            "Color": [
+                196,
+                208,
+                204,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceGold",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceGunGold",
+            "Color": [
+                236,
+                176,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePiecePlatinum",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceGunPlatinum",
+            "Color": [
+                168,
+                166,
+                184,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceEmerald",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceGunEmerald",
+            "Color": [
+                40,
+                148,
+                32,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceRuby",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceGunRuby",
+            "Color": [
+                186,
+                38,
+                38,
+                0
+            ]
+        }
+    ],
+    "UsableCardSets": [
+        "/Keystone/CardSet/Niia/Niia",
+        "/Keystone/CardSet/GenericControl/GenericControl"
+    ],
+    "UniqueStatNames": [
+        "Headshots",
+        "TrapsPlaced",
+        "HauntedTargetKills"
+    ],
+    "GamePieceAutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0.13052601,
+                0,
+                0.991445
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePiecePose",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0.13052601,
+                0,
+                0.991445
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Characters/Female/Niaa/NiaaGamePiece/NiiaGamePieceGun",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0.30000001,
+                1.95,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_GAMEPIECE",
+            "Type": "/Keystone/Game/KeystoneCharacterGamePieceTextAttachment",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Light/PrivateCardLight",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "DefaultDeck": "/Keystone/Game/Deck/NiiaBasicDeck"
+}

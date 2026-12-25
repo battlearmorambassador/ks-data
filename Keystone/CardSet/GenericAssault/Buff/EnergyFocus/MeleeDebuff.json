@@ -1,0 +1,12 @@
+{
+    "HitTypes": {
+        "DHT_NONE": 0,
+        "DHT_TRACE": 0,
+        "DHT_PROJECTILE": 0,
+        "DHT_RADIAL": 0,
+        "DHT_SCRIPT": 0,
+        "DHT_LINK": 0,
+        "DHT_DOT": 0
+    },
+    "DamageMultiplier": 0.89999998
+}

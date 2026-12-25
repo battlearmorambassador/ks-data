@@ -1,0 +1,20 @@
+{
+    "Color": [
+        91,
+        178,
+        255,
+        255
+    ],
+    "Brightness": 10,
+    "FalloffExponent": 2.6422861,
+    "Radius": 3,
+    "DarkeningFactor": 0.136508,
+    "FastDynamicLight": 1,
+    "AllowPortalWalks": 0,
+    "LightMapShadows": 0,
+    "AffectsPowers": 0,
+    "UseSpotlightFalloffForTexture": 0,
+    "LightEffect": "PULSE",
+    "EffectRate": 0.30000001,
+    "EffectSecondary": 0.412698
+}

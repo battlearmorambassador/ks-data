@@ -1,0 +1,48 @@
+{
+    "Mesh": "CharaMenuSpiralB.fbx",
+    "MeshScale": 0.60000002,
+    "OverrideMaterial": [
+        "MatchOutcomeScreenSpiralCMatVictory"
+    ],
+    "MaterialParams": [
+        {
+            "name": "vScales",
+            "type": "Float4",
+            "slot": -1,
+            "value": 0.80000001,
+            "value1": 1,
+            "value2": 0.80000001,
+            "value3": 1
+        },
+        {
+            "name": "TintColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                1,
+                0.0065000001,
+                0.0065000001,
+                1
+            ]
+        }
+    ],
+    "UseParentVisibility": 0,
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        -20,
+        0,
+        0
+    ],
+    "ReplicaPositionNoise": [
+        0.02,
+        0.02,
+        0.02,
+        0.029999999
+    ],
+    "ReplicaRotationNoise": [
+        30,
+        30,
+        30,
+        0.0099999998
+    ]
+}

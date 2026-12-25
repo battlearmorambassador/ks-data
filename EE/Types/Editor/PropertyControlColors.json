@@ -1,0 +1,8 @@
+{
+    "PC_GROUP": "/EE/Editor/PropertyBox/GroupColors",
+    "PC_EXPANDABLE": "/EE/Editor/PropertyBox/ExpandableColors",
+    "PC_PROPERTY_EVEN": "/EE/Editor/PropertyBox/EvenRowColors",
+    "PC_PROPERTY_ODD": "/EE/Editor/PropertyBox/OddRowColors",
+    "PC_PROPERTY_EVEN_OVERRIDDEN": "/EE/Editor/PropertyBox/EvenRowOverriddenColors",
+    "PC_PROPERTY_ODD_OVERRIDDEN": "/EE/Editor/PropertyBox/OddRowOverriddenColors"
+}

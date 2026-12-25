@@ -1,0 +1,7 @@
+{
+    "Label": "EditFieldX",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSomethingSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndSelectedIsEditable"
+    ]
+}

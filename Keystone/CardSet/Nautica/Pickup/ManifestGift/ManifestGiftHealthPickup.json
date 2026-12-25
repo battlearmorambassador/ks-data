@@ -1,0 +1,142 @@
+{
+    "Mesh": "/Keystone/Fx/Characters/Nautica/HealPickup/NauticaHealIcon.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Nautica/HealPickup/HealIconSparksInit",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Mods/Nautica/NauticaManifestGiftHealthSpawnSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Nautica/HealPickup/NauticaHealIconBubblesPS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Nautica/HealPickup/NauticaHealIconGlowPS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ReplicationOverride": "RO_ALWAYS",
+    "PhysicsBehavior": "/Lotus/Types/PickUps/LotusPickUpPhysics",
+    "StationaryPhysicsBehavior": "/EE/Types/Physics/KinematicPickUpAvatarsNoRagdolls",
+    "ReplicateCreator": 1,
+    "PickUpItemType": "/Keystone/CardSet/Generic/Item/HealthPickUpBuffItemNauticaManifest",
+    "ExplodeEffect": "/Keystone/Fx/Characters/Nautica/HealPickup/HealPopSpawn",
+    "RecurrentAppearEffect": "",
+    "CreatorOverrideMaterial": "/Keystone/Fx/Characters/Nautica/HealPickup/NauticaHealIconCrossMat",
+    "TeamOverrideMaterial": "/Keystone/Fx/Characters/Nautica/HealPickup/NauticaHealIconCrossMat",
+    "OpposingTeamOverrideMaterial": "/Keystone/Fx/Characters/Nautica/HealPickup/NauticaHealIconCrossMatOpp",
+    "DroppedPickUpDestroyTime": 15,
+    "DropTimer": 15,
+    "LaunchPickup": 1,
+    "UpForce": [
+        5,
+        10
+    ],
+    "SideForce": [
+        1,
+        2
+    ]
+}

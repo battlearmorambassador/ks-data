@@ -1,0 +1,113 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "ReceivesShadows": 1,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "CameraDependantHybridShadows": 0,
+    "Mesh": "RaySpaceLRTube_skel.fbx",
+    "DebugVis": "CV_DISTANCE_CONSTRAINTS",
+    "SourceMesh": "RaySpaceLRTube_skel.fbx",
+    "DefaultBoneConfig": {
+        "distContraint": 0.5
+    },
+    "ControlData": "RaySpaceLRTubeSkeletalClothData",
+    "Collision": "/Keystone/Characters/Male/RaySpace/RaySpaceSimCollision",
+    "Attribs": {
+        "dampeningRange": [
+            0.1,
+            0.5
+        ],
+        "collidingDampeningRange": [
+            0,
+            0
+        ],
+        "massRange": [
+            0,
+            0.5
+        ],
+        "distConstraintRange": [
+            0.0049999999,
+            0.1
+        ],
+        "worldVelocityAtten": [
+            1.5,
+            1.5,
+            1.5
+        ],
+        "worldVelocitySmooth": 0,
+        "shearingStiffness": 1,
+        "windAffected": 0,
+        "wind": [
+            1,
+            0,
+            1
+        ],
+        "windStrength": [
+            0,
+            0
+        ],
+        "windVolume": "/EE/Types/GraphicsRes/DefaultFlowVolumeB",
+        "windVolumeStrength": [
+            0.75,
+            0.75,
+            0.75
+        ],
+        "windVolumeScale": [
+            4,
+            4,
+            4
+        ],
+        "windVolumeOffsetRate": [
+            0.1,
+            0.1,
+            0.1
+        ],
+        "windVelocityScale": 2,
+        "windVelocityRateScale": 2,
+        "noiseSpeed": 2,
+        "localSmoothing": 0,
+        "addFloorPlaneCollision": 0,
+        "collisionExemptions": [
+            "GAME_L1_ARM1",
+            "GAME_R1_ARM1",
+            "GAME_L1_ARM2",
+            "GAME_R1_ARM2"
+        ],
+        "reduceStretchExponent": 10,
+        "orientationBasis": "X_Z"
+    },
+    "RigidFollowers": [
+        {
+            "parentBone": "GAME_R1_JPLTUBEATTCH",
+            "localBone": "GAME_R1_LTUBE17",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "type": ""
+        },
+        {
+            "parentBone": "GAME_R1_JPLTUBEATTCH",
+            "localBone": "GAME_R1_LTUBE34",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "type": ""
+        }
+    ]
+}

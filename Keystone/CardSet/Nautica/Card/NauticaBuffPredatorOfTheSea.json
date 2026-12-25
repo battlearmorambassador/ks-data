@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/BUFF_PREDATOR_OF_THE_SEA",
+    "Description": "/Keystone/Language/CardsNautica/BUFF_PREDATOR_OF_THE_SEA_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/BUFF_PREDATOR_OF_THE_SEA_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "Rarity": "RareRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaBuffsCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/PredatorOfTheSea/PredatorOfTheSeaScriptBuff"
+}

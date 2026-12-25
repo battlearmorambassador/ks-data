@@ -1,0 +1,6 @@
+{
+    "Label": "Port Editor",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

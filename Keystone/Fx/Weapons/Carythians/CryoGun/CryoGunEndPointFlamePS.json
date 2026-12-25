@@ -1,0 +1,96 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        }
+    ],
+    "HasLifeSpan": 0,
+    "Life": [
+        0.40000001,
+        0.55000001
+    ],
+    "Size": [
+        0.5,
+        0.80000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "GrowthRate": [
+        1,
+        2
+    ],
+    "SpewCount": [
+        32,
+        32
+    ],
+    "Material": "CryoGunFlamePMat",
+    "AnimateTiles": 1,
+    "AnimateRate": 0.60000002,
+    "ColorMin": [
+        195,
+        194,
+        190,
+        155
+    ],
+    "ColorMax": [
+        201,
+        196,
+        191,
+        166
+    ],
+    "ColorKeys": [
+        [
+            109,
+            166,
+            255,
+            255
+        ],
+        [
+            0,
+            28,
+            67,
+            255
+        ],
+        [
+            0,
+            12,
+            29,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "OrbitOffset": 0,
+    "FadeInOut": [
+        0.1,
+        0.80000001
+    ],
+    "EyeFadeDist": 0.60000002,
+    "LightingOffset": [
+        0,
+        0,
+        2
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleDev": 0.050000001,
+    "NozzleSize": 0.2,
+    "SkeletalBoneMask": [
+        ""
+    ],
+    "Speed": [
+        0.2,
+        1
+    ],
+    "Mass": [
+        -1,
+        -0.64999998
+    ]
+}

@@ -1,0 +1,102 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SpearSeedProjectileVisualization",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "ReplicationOverride": "RO_ALWAYS",
+    "AttackData": {
+        "Type": "DT_IMPACT",
+        "Amount": 75,
+        "ProcChance": 0
+    },
+    "ExplosiveAttack": {
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_FIRE",
+        "DT_ELECTRICITY",
+        "DT_EXPLOSION",
+        "DT_PHYSICAL"
+    ],
+    "DamageRadius": 6,
+    "DamageRadiusFalloffStart": 3,
+    "MinExplosionDamage": 30,
+    "DieEffect": "/Keystone/Fx/Characters/Bristle/Weapons/SpearSeedExplosion",
+    "DieEffectOffset": [
+        0,
+        0,
+        0
+    ],
+    "SetAutoChildThrower": 1,
+    "Toughness": 20,
+    "MaxLife": 20,
+    "WhizzByRadius": 10,
+    "Health": 5,
+    "AngleSpeed": [
+        10,
+        10
+    ],
+    "EmbedAttack": {
+        "Type": "DT_FIRE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "EmbedDeathAttack": {
+        "Amount": 90
+    },
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 30,
+    "KinematicMaxSpeed": 30,
+    "KinematicGravity": 1,
+    "KinematicGravityMultiplier": 1.75,
+    "KinematicRestitution": 0,
+    "KinematicRestitutionParallel": 0,
+    "KinematicBulletRaycast": 0,
+    "BaseRotation": [
+        0.70710677,
+        0,
+        0,
+        0.70710677
+    ],
+    "OnProjectileDeathScript": {
+        "Script": "/Keystone/Scripts/WeaponAttachments/ProjectileCreateEntity.lua",
+        "Function": "Initialize",
+        "_entityType": "SpearSeedDecoration"
+    },
+    "ApplyColorCustomization": 1
+}

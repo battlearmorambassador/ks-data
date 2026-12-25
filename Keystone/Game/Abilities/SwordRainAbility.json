@@ -1,0 +1,23 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/SwordRain",
+    "LocDesc": "/Keystone/Language/Abilities/SwordRain_Desc",
+    "AbilityType": "UltimateAbility",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/PowersChampion/Placeholder.png",
+    "Inputs": [
+        "ACTIVATE_ABILITY_3"
+    ],
+    "ShouldReplicate": 1,
+    "BuffType": [
+        "/Keystone/CardSet/Imara/Buff/SwordRain/SwordRainBuff"
+    ],
+    "TeamBuff": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Abilities/ActivateUltimate.lua",
+        "Function": "ActivateAbility",
+        "_animations": [],
+        "_buff": "",
+        "_minionType": "",
+        "_minionsCount": 0
+    },
+    "ScriptDuration": 0
+}

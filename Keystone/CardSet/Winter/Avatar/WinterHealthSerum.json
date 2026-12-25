@@ -1,0 +1,74 @@
+{
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneKryosWalk",
+    "EyeOffset": [
+        0,
+        1.3,
+        0
+    ],
+    "CrouchOffset": [
+        0,
+        0.60000002,
+        0
+    ],
+    "Icon": "/Keystone/Menus/Graphics/ChampionPortraits/Winter/WinterRedVora.png",
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Kryos/WinterSkirmisherVoicebox",
+    "AnimControllerType": "/Keystone/AnimTree/CarythianAnimTreeController",
+    "CameraControllerType": "WinterCamera",
+    "DamageControllerType": "WinterDamageController",
+    "FacialMorphHeadAttachmentType": "/Keystone/CardSet/Revenant/Avatar/RevenantHeadMorphsDeco",
+    "DefaultFacialMorph": "FM_RAGE",
+    "Alert Morph Name": "Morphs.Alert",
+    "Rage Morph Name": "Morphs.AngryBrow",
+    "Fear Morph Name": "Morphs.Fear",
+    "Dead Morph Name": "Morphs.Dead",
+    "Smug Morph Name": "Morphs.Smug",
+    "Pain Morph Name": "Morphs.Pain",
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/CarythianFPAnimTreeController",
+    "MaxShield": 300,
+    "MaxArmor": 300,
+    "Abilities": [
+        "/Keystone/Game/Abilities/HealthSerumAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/WinterIceSlideMobilityAbility"
+    ],
+    "CharacterSelectSpawnAnimation": "/Keystone/Animations/Diorama/Winter/CharacterSelect_anim.fbx",
+    "CharacterSelectIdleAnimation": "/Keystone/Animations/Diorama/Winter/CharacterSelect_anim.fbx",
+    "CharacterSelectedIdleAnimation": "/Keystone/Animations/Diorama/Winter/CharacterSelect_anim.fbx",
+    "AvatarName": "WinterHealthSerum Bot",
+    "BeginUltimateEffect": "",
+    "ActivateUltimateEffect": "",
+    "Anim Script Event": {
+        "OnAnimEventScript": {
+            "Script": "/Keystone/Game/Abilities/WrathOfGod.lua",
+            "Function": "Initialize",
+            "_castEffect": "",
+            "_activateEffect": "",
+            "_deactivateEffect": "",
+            "_damageDesc": "",
+            "_portalObject": "/Keystone/Fx/Abilities/Kryos/WrathOfGodPortalSpawn",
+            "_shipDecoType": "",
+            "_beamType": "",
+            "_spaceShipSpeed": 10,
+            "_spaceShipHeight": 90,
+            "_objectScale": 1,
+            "_bombDropObject": "",
+            "_bombDropRandom": 0,
+            "_bombDropWidth": 2,
+            "_bombDropLength": 2,
+            "_bombDropFrequency": 4,
+            "_bombDropCount": 2,
+            "_bombDropSpeed": 10,
+            "_initialBombDelay": 5,
+            "_bombEnemySFX": "",
+            "_mapSizeRadius": 100,
+            "_cameraSpotType": "/EE/Types/Game/CameraSpot",
+            "_cameraSpotYDirection": 0.40000001,
+            "_cameraSpotDistanceAwayFromPortal": 60
+        },
+        "AnimEvents": [
+            "ClosePortal"
+        ]
+    }
+}

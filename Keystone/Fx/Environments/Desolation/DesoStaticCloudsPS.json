@@ -1,0 +1,45 @@
+{
+    "UseLightProbes": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "FreezeParticles": 1,
+    "Life": [
+        1,
+        1
+    ],
+    "Size": [
+        3,
+        6
+    ],
+    "DistanceScale": 0.5,
+    "InitialCount": [
+        5,
+        5
+    ],
+    "Material": "DesoStaticCloudPMat",
+    "RandomStartFrame": 1,
+    "ColorMin": [
+        91,
+        91,
+        91,
+        16
+    ],
+    "ColorMax": [
+        162,
+        162,
+        162,
+        32
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        1
+    ],
+    "EyeFadeDist": 2,
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        5,
+        1,
+        3
+    ]
+}

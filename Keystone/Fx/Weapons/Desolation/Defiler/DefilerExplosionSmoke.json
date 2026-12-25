@@ -1,0 +1,51 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1.2,
+        1.6
+    ],
+    "Size": [
+        2,
+        3.2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "InitialCount": [
+        2,
+        3
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        20,
+        19,
+        17,
+        244
+    ],
+    "ColorMax": [
+        46,
+        44,
+        43,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.80000001
+    ],
+    "EyeFadeDist": 0.40000001,
+    "Nozzle": "SPHERE",
+    "NozzleSize": 1,
+    "Speed": [
+        0.2,
+        5
+    ],
+    "Drag": 5
+}

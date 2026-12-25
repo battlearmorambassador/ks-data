@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_MELEE_PROTECTION",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_MELEE_PROTECTION_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/POWERUP_MELEE_PROTECTION_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantPowerUpsCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/MeleeProtection/MeleeProtectionBuff",
+    "CooldownEventsRequired": 0
+}

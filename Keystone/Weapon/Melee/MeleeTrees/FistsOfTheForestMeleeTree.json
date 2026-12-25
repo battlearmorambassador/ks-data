@@ -1,0 +1,39 @@
+{
+    "LocalizeTag": "",
+    "LocalizeDescTag": "",
+    "UnequippedAttackSets": {
+        "CC_GROUND": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick",
+        "CC_GROUND_BRANCH_A": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick",
+        "CC_GROUND_HEAVY": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick",
+        "CC_SLIDING": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick",
+        "CC_AIR": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick",
+        "CC_WALLRUN": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick",
+        "CC_DOWNED_ENEMY": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick"
+    },
+    "EquippedAttackSets": {
+        "CC_GROUND": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick",
+        "CC_GROUND_BRANCH_A": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick",
+        "CC_GROUND_HEAVY": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick",
+        "CC_AIR": "/Keystone/Weapon/Melee/AttackSets/FistsOfTheForestQuick"
+    },
+    "GroundEquivalent": [
+        "CC_GROUND",
+        "CC_GROUND_BRANCH_A",
+        "CC_GROUND_BRANCH_B",
+        "CC_GROUND_BRANCH_C"
+    ],
+    "Links": [
+        {
+            "from": {
+                "context": "CC_GROUND",
+                "index": 2
+            },
+            "buttonPress": "BP_NORMAL",
+            "to": {
+                "context": "CC_GROUND",
+                "index": 1
+            }
+        }
+    ],
+    "AvatarDamageFalloff": 0.60000002
+}

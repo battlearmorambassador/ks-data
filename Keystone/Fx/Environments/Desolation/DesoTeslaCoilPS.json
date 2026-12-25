@@ -1,0 +1,67 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.2,
+        0.40000001
+    ],
+    "Size": [
+        1,
+        2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "GrowthRate": [
+        -1,
+        1
+    ],
+    "EmissionTime": [
+        0.5,
+        0.5
+    ],
+    "SpewCount": [
+        8,
+        20
+    ],
+    "Material": "DesoTeslaCoilBoltPMat",
+    "ColorKeys": [
+        [
+            102,
+            24,
+            255,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            176,
+            122,
+            255,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Nozzle": "PLANE"
+}

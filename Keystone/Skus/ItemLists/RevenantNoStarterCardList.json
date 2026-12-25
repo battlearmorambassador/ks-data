@@ -1,0 +1,20 @@
+{
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterRevenant.png",
+    "Cards": [
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpHighNoon",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpLightningGun",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpDefilerUpgrade",
+        "/Keystone/CardSet/Revenant/Card/DesoPowerUpMeleeProtection",
+        "/Keystone/CardSet/Revenant/Card/DesoPowerUpChargedHatchet",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffBattleScarred",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffSerratedAmmo",
+        "/Keystone/CardSet/Generic/Card/PowerUpSteadyHand",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffLightningStrike",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffDoubleBag",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpLightningHand",
+        "/Keystone/CardSet/Revenant/Card/DesoPowerUpShockSkin",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffMeleeBoost",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffBetterBag",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpDefilerAlt"
+    ]
+}

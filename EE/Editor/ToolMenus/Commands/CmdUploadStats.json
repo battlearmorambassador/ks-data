@@ -1,0 +1,6 @@
+{
+    "Label": "Upload Stats",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/POWERUP_POISON_BOOST",
+    "Description": "/Keystone/Language/CardsGreatPlains/POWERUP_POISON_BOOST",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Niia/Card/GpPowerUpPoisonBoost",
+    "DamageType": "DT_POISON",
+    "DamageMultiplier": 1.2
+}

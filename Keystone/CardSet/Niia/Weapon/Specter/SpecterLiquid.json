@@ -1,0 +1,36 @@
+{
+    "Blend": "BLEND_OPAQUE",
+    "RIPPLE": 1,
+    "VS:Pan": [
+        -0.0049999999,
+        0.039999999,
+        0
+    ],
+    "VS:PanSecond": [
+        0.039999999,
+        0.079999998,
+        0
+    ],
+    "PS:Scalar1": 4,
+    "PS:TintColor": [
+        0.059,
+        0.56999999,
+        0.77999997,
+        1
+    ],
+    "PS:UnlitAtten": 8,
+    "PS:RipplePan": [
+        0.039999999,
+        0.029999999,
+        1,
+        1
+    ],
+    "PS:RippleScale": [
+        0.1,
+        0.1
+    ],
+    "TX:DiffuseMap": "/Keystone/CardSet/Revenant/Weapon/Defiler/DefilerLiquid_d.png",
+    "TX:SecondaryMap": "/Keystone/CardSet/Revenant/Weapon/Defiler/DefilerLiquid_d.png",
+    "TX:NormalMap": "/Keystone/Fx/Common/SmoothWrap_n.png",
+    "DepthWrite": 1
+}

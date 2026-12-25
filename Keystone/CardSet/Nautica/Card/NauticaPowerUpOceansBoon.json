@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_OCEANS_BOON",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_OCEANS_BOON_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/POWERUP_OCEANS_BOON_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaPowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Nautica/Buff/OceansBoon/OceansBoonBuff",
+    "CooldownEventsRequired": 0
+}

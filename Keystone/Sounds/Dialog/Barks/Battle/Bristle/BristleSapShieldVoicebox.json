@@ -1,0 +1,38 @@
+{
+    "Phrases": {
+        "ON_CAST_ABILITY": {
+            "delay": 1.4
+        },
+        "ON_CUSTOM_EVENT": {
+            "speakInterval": [
+                0,
+                0
+            ]
+        },
+        "ON_CHAMPION_SELECT": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBBristle00280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBBristle00290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnChampionSelectB/BbOnChampionSelectBBristle00300_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ]
+        }
+    }
+}

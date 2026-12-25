@@ -1,0 +1,7 @@
+{
+    "Weapon": "/Keystone/CardSet/Revenant/Weapon/Dentist/Splitter",
+    "UpgradeSkinOverride": "SplitterCarnivalSkin",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/DentistA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/DentistBSmall.png",
+    "MarketName": "/Keystone/Language/Market/SplitterCarnivalSkin"
+}

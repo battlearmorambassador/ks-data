@@ -1,0 +1,49 @@
+{
+    "UseParentVisibility": 0,
+    "ReplicationOverride": "RO_ALWAYS",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "SleepOffscreen": 0,
+    "Life": [
+        1,
+        1
+    ],
+    "Size": [
+        0.029999999,
+        0.029999999
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.5
+        }
+    ],
+    "RibbonSegmentLength": 0.5,
+    "BurstProbability": 0,
+    "SpewCount": [
+        100,
+        100
+    ],
+    "Shape": "SH_RIBBON",
+    "Material": "DemonBowArrowTrailPMat",
+    "RibbonTextureStretch": 0,
+    "ColorMin": [
+        66,
+        224,
+        224,
+        255
+    ],
+    "ColorMax": [
+        66,
+        224,
+        224,
+        255
+    ],
+    "FadeInOut": [
+        0,
+        0.2
+    ],
+    "EyeFadeDist": 0.5
+}

@@ -1,0 +1,79 @@
+{
+    "MaxDistToLeader": 1,
+    "AllowRun": 0,
+    "MoveFacingControl": "MFC_FACE_TARGET",
+    "FollowerPositions": [
+        [
+            0,
+            0,
+            -1.5
+        ]
+    ],
+    "FormationRole": "FR_ALWAYS_LEADER",
+    "CombatOnly": 0,
+    "FollowerAction:Type": "/EE/Types/Npc/GenericBehaviorSelector",
+    "FollowerAction:DefaultReevaluationDelay": 0,
+    "FollowerAction:Actions": [
+        "/EE/Types/Npc/ShootingDecoratorBehavior"
+    ],
+    "FollowerAction:ShootingDecoratorBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "FailOnChildFail": 0,
+        "FailOnDamage": 0,
+        "ShootTime": [
+            8,
+            8
+        ],
+        "WaitTime": [
+            1.5,
+            1.5
+        ],
+        "DecorativeReloads": 0,
+        "DesiredTimeBetweenReloads": [
+            3,
+            6
+        ],
+        "AllowSuppressingFire": 0,
+        "SuppressionTargetDistDiff": 2.5,
+        "PointBlankRange": 5,
+        "AllowShootingControllerToAim": 0,
+        "MinAngleToTurn": 40,
+        "MinAimMask": 0.89999998,
+        "LookAtTarget": 1,
+        "LookHorizRate": 120,
+        "LookVertRate": 120,
+        "FiringPreferencesOverride": [],
+        "Action:Type": "/EE/Types/Npc/GuardBehavior",
+        "Action:GuardBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "WaitAction:Type": "/EE/Types/Npc/WaitAction",
+            "WaitAction:Enabled": 1,
+            "WaitAction:OnStartScript": {
+                "Script": ""
+            },
+            "WaitAction:OnDamagedScript": {
+                "Script": ""
+            },
+            "RandomFacingChange": [
+                0,
+                0
+            ]
+        },
+        "ActivePostures": []
+    },
+    "FollowerAction:FailOnChildFailure": 0
+}

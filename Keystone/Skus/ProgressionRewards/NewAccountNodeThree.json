@@ -1,0 +1,12 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/Features/DeckEditor",
+        "StartingChampPackChoiceNode"
+    ],
+    "MarketName": "/Keystone/Language/Progression/NewAccountNodeThree",
+    "MarketDescription": "/Keystone/Language/Progression/NewAccountNodeThree_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/DeckBuilding.png"
+}

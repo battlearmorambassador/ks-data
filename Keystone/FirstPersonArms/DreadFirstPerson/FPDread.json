@@ -1,0 +1,8 @@
+{
+    "Mesh": "/Keystone/Characters/Male/Dread/DreadFPA/DreadFPArms_skel.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Characters/Male/Dread/DreadFPA/DreadFPAHavoc/DreadArmLeftHavoc",
+        "/Keystone/Characters/Male/Dread/DreadFPA/DreadFPAHavoc/DreadArmRightHavoc",
+        "/Keystone/Characters/Male/Dread/DreadFPA/DreadFPAHavoc/DreadElementsHavoc"
+    ]
+}

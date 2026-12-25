@@ -1,0 +1,10 @@
+{
+    "Label": "Absolute Coordinates  ",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ],
+    "Items": [
+        "CmdDarkitectSetTransformationCoordinateModeAbsolute",
+        "CmdDarkitectSetTransformationCoordinateModeRelative"
+    ]
+}

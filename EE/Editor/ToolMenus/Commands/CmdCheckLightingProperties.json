@@ -1,0 +1,6 @@
+{
+    "Label": "Check Lighting Properties",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "Mesh": "/Keystone/Fx/Menus/CardEffects/MenuRadialSwirlA.fbx",
+    "MeshScale": 0.1,
+    "OverrideMaterial": [
+        "SyphonAttachDecoMat"
+    ],
+    "ReplicationOverride": "RO_NEVER"
+}

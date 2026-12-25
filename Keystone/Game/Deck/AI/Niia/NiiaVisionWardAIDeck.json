@@ -1,0 +1,19 @@
+{
+    "Cards": [
+        "/Keystone/CardSet/Niia/Card/GpBuffVenomousBite",
+        "/Keystone/CardSet/Niia/Card/GpPickUpFireTrap",
+        "/Keystone/CardSet/Niia/Card/GpBuffHauntDuration",
+        "/Keystone/CardSet/Niia/Card/GpBuffVexingHaunt",
+        "/Keystone/CardSet/Niia/Card/GpPickUpSpecter",
+        "/Keystone/CardSet/Generic/Card/BuffTrailBlazer",
+        "/Keystone/CardSet/Niia/Card/GpBuffVenomousBite",
+        "/Keystone/CardSet/Niia/Card/GpPickUpFireTrap",
+        "/Keystone/CardSet/Niia/Card/GpBuffHauntDuration",
+        "/Keystone/CardSet/Niia/Card/GpBuffVexingHaunt",
+        "/Keystone/CardSet/Niia/Card/GpPickUpSpecter",
+        "/Keystone/CardSet/Generic/Card/BuffTrailBlazer"
+    ],
+    "DeckName": "NiiaVisionWardAIDeck",
+    "Character": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+    "Locked": 1
+}

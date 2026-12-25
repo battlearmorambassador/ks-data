@@ -1,0 +1,12 @@
+{
+    "UseParentVisibility": 0,
+    "Color": [
+        255,
+        170,
+        24,
+        255
+    ],
+    "LightEffect": "FLICKER_PERLIN",
+    "HasLifeSpan": 1,
+    "LifeSpan": 1.6
+}

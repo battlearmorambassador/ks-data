@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PICKUP_RAY_GUN_FAST_OVERHEAT",
+    "Description": "/Keystone/Language/CardsColony/PICKUP_RAY_GUN_FAST_OVERHEAT_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/PICKUP_RAY_GUN_FAST_OVERHEAT_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "Rarity": "UncommonRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/VonHelmstadt",
+    "IsResurrectionCard": 1,
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Ray/Buff/Items/ColonyGiveItemBuffRayGunFastOverheat",
+    "CooldownReductionAmount": 100,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdAssist"
+}

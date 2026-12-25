@@ -1,0 +1,88 @@
+{
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/EE/Shaders/PostFX/FinalScenePass.hlsl",
+    "Shader1": "/EE/Shaders/PostFX/BrightPassFilter.hlsl",
+    "COLOR_CORRECTION": "COLOR_CORRECTION_ENABLED",
+    "NOISE": 0,
+    "ADAPTIVE_EXPOSURE": 0,
+    "ADAPTIVE_EXPOSURE_GAUGES": 0,
+    "ADAPTIVE_EXPOSURE_COMPARE": 0,
+    "DOF_MOTION_ENABLED": 0,
+    "CHROMATIC_SHIFT": 0,
+    "UNDERWATER": 0,
+    "GLITCH": 0,
+    "SIMPLE_VIGNETTE": 0,
+    "TAA_SHARPEN": 0,
+    "FILMIC_TONE_MAP": 0,
+    "BLOOM_ENABLED": 0,
+    "VS:ExposureParams": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "VS:InvRenderTargetSize": [
+        0,
+        0
+    ],
+    "PS:FadeOut": 0,
+    "PS:Brightness": 1,
+    "PS:ExposureParams": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:Saturation": 0,
+    "PS:Contrast": 0,
+    "PS:DesaturateColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:ChromaticShift": 0,
+    "PS:UnderwaterParams": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:GlitchWeight": 0,
+    "PS:NoiseContrast": 0.30000001,
+    "PS:VignetteAmount": 0.1,
+    "PS:VignetteFalloff": 0.60000002,
+    "PS:ToneAdjust": [
+        1,
+        1,
+        1,
+        0
+    ],
+    "PS:Sharpen": [
+        2.0999999,
+        -0.27500001
+    ],
+    "PS:Bloom": 0,
+    "PS:ScatterParams": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:BloomTint": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "TX:Frame": "/EE/Materials/Frame",
+    "TX:Bloom": "",
+    "TX:DOFMotionBlur": "",
+    "TX:ColorVolume": "NeutralColor_v.png",
+    "TX:UnderwaterDistortion": "",
+    "TX:GlitchNoise": "",
+    "TX:Noise": "",
+    "TX:BloomDirt": "/Lotus/Interface/HudGraphics/FromWeb/LensDirt.png",
+    "TX:AdaptedLuminance": "",
+    "TX:DownsampledDepth": ""
+}

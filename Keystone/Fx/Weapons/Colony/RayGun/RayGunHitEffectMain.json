@@ -1,0 +1,48 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.2,
+        0.30000001
+    ],
+    "Size": [
+        0.2,
+        0.31999999
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 3
+        }
+    ],
+    "InitialCount": [
+        3,
+        4
+    ],
+    "Material": "/Keystone/Fx/Common/EnergyBasic",
+    "ColorMin": [
+        234,
+        218,
+        50,
+        255
+    ],
+    "ColorMax": [
+        232,
+        194,
+        44,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.40000001
+    ],
+    "NozzleDev": 0.85256398,
+    "Speed": [
+        0.2,
+        1
+    ],
+    "Drag": 5
+}

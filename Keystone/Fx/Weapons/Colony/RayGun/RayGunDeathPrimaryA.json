@@ -1,0 +1,41 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 8,
+    "Life": [
+        0.60000002,
+        1
+    ],
+    "Size": [
+        0.40000001,
+        0.5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1.6
+        }
+    ],
+    "EmissionTime": [
+        1.5,
+        1.5
+    ],
+    "DecayRegenByEmission": 1,
+    "SpewCount": [
+        32,
+        32
+    ],
+    "Material": "/Keystone/Fx/Explosions/ExplosionEnergyFlipFlames",
+    "AnimateTiles": 1,
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.80000001
+    ],
+    "Nozzle": "PARENT_SKELETON",
+    "NozzleDev": 1,
+    "Drag": 8
+}

@@ -1,0 +1,17 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_TREMOR_STEPS",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_TREMOR_STEPS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericDebuffs.png",
+    "BuffRange": 6,
+    "DisplayInUI": 0,
+    "HostileBuff": 1,
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Bristle/TremorSteps.lua",
+        "Function": "Initialize",
+        "_distanceFalloffExponent": 5,
+        "_minStrengthShake": 0.2,
+        "_maxStrengthShake": 1.2,
+        "_reevaluateStrengthDelay": 0.5
+    }
+}

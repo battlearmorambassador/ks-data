@@ -1,0 +1,21 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunSodaUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/RayGunSodaSkin",
+    "MarketDescription": "/Keystone/Language/Market/RayGunSodaSkin",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/RayGunA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/RayGunASmall.png",
+    "Purchasable": 1,
+    "GameCredits": 290,
+    "DevClusterOnly": 1,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "/Keystone/CardSet/Ray/Character/RayProtoTurret"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunSodaUpgrade",
+        "RayGunSoda"
+    ]
+}

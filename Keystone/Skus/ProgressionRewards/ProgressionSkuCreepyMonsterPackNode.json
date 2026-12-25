@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/CardPacks/CreepyMonsterCardPack"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionCreepyMonsterCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionCreepyMonsterCardPack_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/Placeholder.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

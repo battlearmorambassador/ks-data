@@ -1,0 +1,9 @@
+{
+    "FpMaterialOverrides": [
+        ""
+    ],
+    "TpMaterialOverrides": [
+        ""
+    ],
+    "TpMeshOverride": "/Keystone/Weapons/Turrets/ProtoRayTurret_skel.fbx"
+}

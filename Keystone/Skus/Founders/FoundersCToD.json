@@ -1,0 +1,25 @@
+{
+    "GuaranteedItems": [
+        "FoundersDItems"
+    ],
+    "MarketName": "Legend Upgrade",
+    "MarketDescription": "Upgrade to Legend Founders Pack",
+    "FoundersLevelConferred": 4,
+    "MarketCategory": "/Keystone/Skus/Categories/Founders",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/FounderTier4.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Bundles/FounderTier4Small.png",
+    "Purchasable": 1,
+    "BetaKeys": 8,
+    "FoundersKeysA": 1,
+    "RequisiteFoundersLevel": 3,
+    "Price[USD]": 15000,
+    "Price[GBP]": 11499,
+    "Price[EUR]": 13999,
+    "Price[RUB]": 2579,
+    "Price[BRL]": 25299,
+    "Price[JPY]": 15380,
+    "Price[KRW]": 162100,
+    "Price[CAD]": 16599,
+    "ShouldDisplayItems": 0,
+    "ExternalWeb": "gamelogin?redirect=founders"
+}

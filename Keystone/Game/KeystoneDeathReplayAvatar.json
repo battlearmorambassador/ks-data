@@ -1,0 +1,8 @@
+{
+    "PhysicsSleep": 1,
+    "BakeShadowsOnLightMaps": 0,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "ShouldReplicateLocalPositionRotation": 0,
+    "InWorldInfoType": "KeystoneInWorldInfo"
+}

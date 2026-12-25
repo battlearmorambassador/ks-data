@@ -1,0 +1,128 @@
+{
+    "Phrases": {
+        "ON_DAMAGED_INITIAL": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "DesoGruntPain",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "delay": 0.2,
+            "playWhileBlocking": 1
+        },
+        "ON_DAMAGED_NOT_KILLED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "DesoGruntPain",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "playWhileBlocking": 1
+        },
+        "ON_SPRINT": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "DesoGruntSprintBeathing",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "DesoGruntSprintBreathing"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "DesoGruntWalkBreathing",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "DesoGruntWalkBreathing"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 1
+        },
+        "ON_SPRINT_LOW_HEALTH": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "DesoGruntAttackVocal",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.85000002
+        },
+        "ON_SPRINT_END": {
+            "barkSelectors": []
+        },
+        "ON_CUSTOM_EVENT": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "DesoGruntIdleVocal",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "DesoGruntIdle"
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "playWhileBlocking": 1
+        }
+    }
+}

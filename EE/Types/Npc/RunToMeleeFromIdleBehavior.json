@@ -1,0 +1,14 @@
+{
+    "IdealDistance": [
+        5,
+        5
+    ],
+    "EvaluateDistance": [
+        5,
+        10
+    ],
+    "ReleaseTeamMeleeLock": 0,
+    "MeleeIdleDistance": 8,
+    "MeleeAcquireLockDistance": 10,
+    "RequireMeleeLock": 1
+}

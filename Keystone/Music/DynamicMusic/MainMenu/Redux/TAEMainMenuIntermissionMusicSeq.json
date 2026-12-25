@@ -1,0 +1,83 @@
+{
+    "TransitionArray": [
+        {
+            "FromState": 0,
+            "ToState": 0,
+            "TransitionSound": "",
+            "CrossFadeInTime": -1,
+            "CrossFadeInType": "CFT_LINEAR",
+            "CrossFadeOutTime": -1,
+            "CrossFadeOutType": "CFT_LINEAR",
+            "CrossFadeOutCascadeDelay": 0,
+            "CrossFadeOutTrackOrder": []
+        }
+    ],
+    "DefaultTransition": {
+        "CrossFadeInTime": 3,
+        "CrossFadeOutTime": 10
+    },
+    "MinimumPlayDuration": 60,
+    "MusicQueries": [
+        {
+            "PresetName": "MainMenuIntermissionMusic",
+            "Sequencer": "",
+            "MultiTrackMusic": "TAEMainMenuC",
+            "MixEffect": "",
+            "FaderPresets": [],
+            "RandomizeFaderTime": [
+                0,
+                0
+            ],
+            "Intensity": [
+                0,
+                100
+            ],
+            "AlertedAgents": [
+                0,
+                100
+            ],
+            "LocallyTargetingAgents": [
+                0,
+                100
+            ],
+            "TotalTargetingAgents": [
+                0,
+                100
+            ],
+            "PerformDistanceChecks": 0,
+            "NearbyAgents": [
+                0,
+                100
+            ],
+            "NearbyAllyAgents": [
+                0,
+                100
+            ],
+            "NearbyEnemyPlayers": [
+                0,
+                100
+            ],
+            "NearbyAllyPlayers": [
+                0,
+                100
+            ],
+            "NearnessThreshold": [
+                0,
+                100
+            ],
+            "DistanceToObjective": [
+                0,
+                0
+            ],
+            "ValidTimeInState": [
+                0,
+                0
+            ],
+            "MinReevalDelay": 0,
+            "MinTimePostStateFail": 0,
+            "ChanceToPlay": 1,
+            "ValidPreviousStates": [],
+            "VariableLinks": []
+        }
+    ]
+}

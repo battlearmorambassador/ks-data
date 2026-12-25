@@ -1,0 +1,95 @@
+{
+    "UseParentVisibility": 0,
+    "IgnoreParentRotation": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        0.60000002,
+        1
+    ],
+    "Size": [
+        1,
+        2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "DistanceScale": 0.60000002,
+    "EmissionTime": [
+        9,
+        9
+    ],
+    "SpewCount": [
+        16,
+        16
+    ],
+    "Material": "CycloneSpinWaterCloud",
+    "ColorMin": [
+        219,
+        219,
+        219,
+        255
+    ],
+    "ColorMax": [
+        201,
+        201,
+        201,
+        255
+    ],
+    "RandOrientation": 1,
+    "RandOrient": [
+        -0.003,
+        0.003
+    ],
+    "Spin": [
+        -0.003,
+        0.003
+    ],
+    "FadeInOut": [
+        0.30000001,
+        0.60000002
+    ],
+    "EyeFadeDist": 1,
+    "Nozzle": "DISC",
+    "NozzleBox": [
+        1,
+        1,
+        1
+    ],
+    "NozzleSize": 0.5,
+    "Speed": [
+        2,
+        2
+    ],
+    "Drag": 0.5,
+    "Mass": [
+        0.60000002,
+        1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/AirFlowVolumeY",
+    "FlowVelocity": [
+        0,
+        20,
+        0
+    ],
+    "FlowVelocityEndLife": [
+        30,
+        -30,
+        30
+    ]
+}

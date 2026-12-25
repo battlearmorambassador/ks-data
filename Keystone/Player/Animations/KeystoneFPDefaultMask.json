@@ -1,0 +1,449 @@
+{
+    "Masks": [
+        {
+            "Name": "GAME_C1_CAMERA",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_ARM1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_ARM2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_ARM3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_CLAV1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_CUP",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_INDEX1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_INDEX2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_INDEX3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_INDEX4",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_INDEX5",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_INDEX6",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_INDEXKNUCKLE",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_INDEXMETA1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_MID1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_MID2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_MID3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_MID4",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_MID5",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_MID6",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_MIDKNUCKLE",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_MIDMETA1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_PINKY1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_PINKY2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_PINKY3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_PINKY4",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_PINKY5",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_PINKY6",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_PINKYKNUCKLE",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_PINKYMETA1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_RING1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_RING2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_RING3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_RING4",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_RING5",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_RING6",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_RINGKNUCKLE",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_RINGMETA1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_THUMB1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_THUMB2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_THUMB3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_THUMB4",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_TWIST1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_TWIST2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_L1_WEAPON1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_ARM1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_ARM2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_ARM3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_CLAV1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_CUP",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_INDEX1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_INDEX2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_INDEX3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_INDEX4",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_INDEX5",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_INDEX6",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_INDEXKNUCKLE",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_INDEXMETA1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_MID1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_MID2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_MID3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_MID4",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_MID5",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_MID6",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_MIDKNUCKLE",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_MIDMETA1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_PINKY1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_PINKY2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_PINKY3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_PINKY4",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_PINKY5",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_PINKY6",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_PINKYKNUCKLE",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_PINKYMETA1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_RING1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_RING2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_RING3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_RING4",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_RING5",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_RING6",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_RINGKNUCKLE",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_RINGMETA1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_THUMB1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_THUMB2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_THUMB3",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_THUMB4",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_TWIST1",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_TWIST2",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_R1_WEAPON1",
+            "Weight": 1,
+            "Additive": 1
+        }
+    ]
+}

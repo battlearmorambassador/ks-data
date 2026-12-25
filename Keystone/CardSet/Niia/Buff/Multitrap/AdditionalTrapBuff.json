@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/MULTITRAP",
+    "Description": "/Keystone/Language/CardsGreatPlains/MULTITRAP",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaBuffs.png",
+    "StackMax": 4,
+    "Card": "/Keystone/CardSet/Niia/Card/PowerUpAdditionalTrap",
+    "AdditionalMaxPlaceables": 1,
+    "AdditionalMaxPlayerAbilityPlacements": 1,
+    "AdditionalMaxCombinedPlaceables": 1
+}

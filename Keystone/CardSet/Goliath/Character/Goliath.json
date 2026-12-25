@@ -1,0 +1,12 @@
+{
+    "KeystoneCardSet": "/Keystone/CardSet/Goliath/Goliath",
+    "CharacterName": "/Keystone/Language/Characters/Goliath",
+    "Avatar": "/Keystone/CardSet/Goliath/Avatar/Goliath",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Goliath/Avatar/GoliathBase",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Special/Empty.png",
+    "UIIcon": "<GOLIATH>",
+    "UsableCardSets": [
+        "/Keystone/CardSet/Goliath/Goliath",
+        ""
+    ]
+}

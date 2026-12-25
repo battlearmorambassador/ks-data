@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_SPINES_OF_THE_DEEP",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_SPINES_OF_THE_DEEP_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/POWERUP_SPINES_OF_THE_DEEP_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaBuffsCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/SpinesOfTheDeep/SpinesOfTheDeepScriptBuff",
+    "CooldownEventsRequired": 0
+}

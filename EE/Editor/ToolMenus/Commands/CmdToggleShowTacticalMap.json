@@ -1,0 +1,10 @@
+{
+    "Label": "Show Tactical Map",
+    "KeyBinding": "CTRL+KEY_9",
+    "KeyBindingLabel": "Ctrl+9",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Group": "AI",
+    "Name": "ShowTacticalMap"
+}

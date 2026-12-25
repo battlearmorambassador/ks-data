@@ -1,0 +1,26 @@
+{
+    "Blend": "BLEND_ADD",
+    "Shader13": "/EE/Shaders/ProceduralPostProcess/ProcPostGlowVertical.hlsl",
+    "Shader14": "/EE/Shaders/ProceduralPostProcess/ProcPostGlowHorizontal.hlsl",
+    "GLOW_TYPE": "OUTER_GLOW",
+    "GLOW_KERNEL": "THREE_TAPS",
+    "GLOW_FILTER": "GAUSSIAN_FILTER",
+    "GLOW_BOOST_PULSATE": 0,
+    "NOISE_DISTORTION": 0,
+    "PS:GlowColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:GlowBoost": 1,
+    "PS:GlowOffset": [
+        0,
+        0
+    ],
+    "PS:GlowKernelScale": [
+        1,
+        1
+    ],
+    "PS:GlowKernelBoost": 1
+}

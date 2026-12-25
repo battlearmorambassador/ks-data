@@ -1,0 +1,8 @@
+{
+    "Label": "&Pause Agents",
+    "KeyBinding": "CTRL+SHIFT+KEY_P",
+    "KeyBindingLabel": "Ctrl+Shift+P",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

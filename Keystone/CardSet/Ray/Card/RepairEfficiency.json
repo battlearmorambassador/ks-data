@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsColony/REPAIR_EFFICIENCY",
+    "Description": "/Keystone/Language/CardsColony/REPAIR_EFFICIENCY_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/REPAIR_EFFICIENCY_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayBuffsCardArt",
+    "IsResurrectionCard": 1,
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Ray/Buff/RepairBuff/RepairEfficiencyBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdDevicePlaced"
+}

@@ -1,0 +1,7 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "Mesh": "KSCard.fbx",
+    "PhysicsBehavior": "",
+    "RemoveOnDestroy": 1
+}

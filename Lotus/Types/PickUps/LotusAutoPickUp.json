@@ -1,0 +1,12 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTriggerAvatarNoRagdolls",
+    "Dimensions": [
+        4,
+        4,
+        4
+    ],
+    "IsAutoActivated": 1,
+    "CylinderRadius": 4,
+    "CylinderOffset": 0,
+    "BlockingAction": 0
+}

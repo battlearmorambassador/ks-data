@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/POWERUP_ADDITIONAL_PLACEABLE",
+    "Description": "/Keystone/Language/CardsGeneric/POWERUP_ADDITIONAL_PLACEABLE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Ray/RayBuffs.png",
+    "StackMax": 4,
+    "Card": "/Keystone/CardSet/Generic/Card/PowerUpAdditionalPlaceable",
+    "AdditionalMaxPlaceables": 1,
+    "AdditionalMaxPlayerAbilityPlacements": 1,
+    "AdditionalMaxTurrets": 1,
+    "AdditionalMaxCombinedPlaceables": 1
+}

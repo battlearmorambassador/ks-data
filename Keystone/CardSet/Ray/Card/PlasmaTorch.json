@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PLASMA_TORCH",
+    "Description": "/Keystone/Language/CardsColony/PLASMA_TORCH_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/PLASMA_TORCH_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayBuffsCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Ray/Buff/PlasmaTorch/PlasmaTorchBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdDevicePlaced"
+}

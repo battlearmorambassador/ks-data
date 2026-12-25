@@ -1,0 +1,6 @@
+{
+    "Label": "Rebuild LightProbeVolumes",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndLightProbeVolumeSelected"
+    ]
+}

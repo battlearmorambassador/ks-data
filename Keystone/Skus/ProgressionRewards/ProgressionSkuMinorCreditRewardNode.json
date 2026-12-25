@@ -1,0 +1,12 @@
+{
+    "MarketName": "/Keystone/Language/Progression/ProgressionMinorCredit_Desc",
+    "MarketDescription": "",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CurrencyMinor_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Currency/CurrencyMinor.png",
+    "IsUnique": 0,
+    "AwardedGameCredits": 300,
+    "ShouldDisplayItems": 0
+}

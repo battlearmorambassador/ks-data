@@ -1,0 +1,19 @@
+{
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Colony/PhaseWalk.lua",
+        "Function": "WeaponFiredCallback",
+        "_firstPersonOverrideMat": "/Keystone/Fx/Abilities/Ray/PhaseWalkAvatarMat",
+        "_thirdPersonOverrideMat": "/Keystone/Fx/Abilities/Ray/PhaseWalkAvatarMat",
+        "_buffToRemoveOnWeaponFire": "PhaseWalkBuff",
+        "_projType": "/Keystone/Fx/ArchitectPowers/Invisibility/InvisibilityProj",
+        "_burstEffect": "/Keystone/Fx/ArchitectPowers/Invisibility/InvisibilitySpawn",
+        "_deactivateSound": "/Keystone/Sounds/Powers/Architect/ArchitectInvisibilityAbilityDeactivate",
+        "_speedTracker": "/Keystone/Fx/ArchitectPowers/Invisibility/InvisibilityHelper",
+        "_activateAnim": "",
+        "_activateFpAnim": "",
+        "_deactivateAnim": "",
+        "_deactivateFpAnim": ""
+    }
+}

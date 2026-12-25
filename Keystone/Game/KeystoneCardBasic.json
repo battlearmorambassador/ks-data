@@ -1,0 +1,17 @@
+{
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Special/Placeholder",
+    "CardTypeText[KeystoneCardType::NotSet]": "/Keystone/Language/Menus/CardTypeDescription_NotSet",
+    "CardTypeText[KeystoneCardType::Buff]": "/Keystone/Language/Menus/CardTypeDescription_Buff",
+    "CardTypeText[KeystoneCardType::Weapon]": "/Keystone/Language/Menus/CardTypeDescription_Weapon",
+    "CardTypeText[KeystoneCardType::PowerWeapon]": "/Keystone/Language/Menus/CardTypeDescription_PowerWeapon",
+    "CardTypeText[KeystoneCardType::Placeable]": "/Keystone/Language/Menus/CardTypeDescription_Placeable",
+    "CardTypeText[KeystoneCardType::Minion]": "/Keystone/Language/Menus/CardTypeDescription_Minion",
+    "CardTypeText[KeystoneCardType::Shield]": "/Keystone/Language/Menus/CardTypeDescription_Shield",
+    "CardTypeText[KeystoneCardType::Item]": "/Keystone/Language/Menus/CardTypeDescription_Item",
+    "CardTypeText[KeystoneCardType::Powerup]": "/Keystone/Language/Menus/CardTypeDescription_Powerup",
+    "CardRarityText[KeystoneCardRarity::CommonRarity]": "/Keystone/Language/Gameplay/COMMON",
+    "CardRarityText[KeystoneCardRarity::UncommonRarity]": "/Keystone/Language/Gameplay/UNCOMMON",
+    "CardRarityText[KeystoneCardRarity::RareRarity]": "/Keystone/Language/Gameplay/RARE",
+    "CardRarityText[KeystoneCardRarity::LegendaryRarity]": "/Keystone/Language/Gameplay/LEGENDARY",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/Placeholder_d.png"
+}

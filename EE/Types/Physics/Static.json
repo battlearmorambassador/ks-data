@@ -1,0 +1,4 @@
+{
+    "CollisionAttributes": "/EE/Types/Collision/StaticGeometry",
+    "KinematicFallback": "Kinematic"
+}

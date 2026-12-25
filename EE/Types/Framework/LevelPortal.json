@@ -1,0 +1,8 @@
+{
+    "UseLightProbes": 0,
+    "Mesh": "/EE/Editor/Darkitect/Objects/MaterialCube.fbx",
+    "OverrideMaterial": [
+        "/EE/Materials/Shadowing"
+    ],
+    "Material": "/EE/Editor/Darkitect/Materials/LevelPortal"
+}

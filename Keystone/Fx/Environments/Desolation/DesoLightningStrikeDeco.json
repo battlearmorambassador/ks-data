@@ -1,0 +1,57 @@
+{
+    "UseLightProbes": 1,
+    "UseAmbient": 0,
+    "Mesh": "LightningStrikeMeshA.fbx",
+    "MeshScale": 1.5,
+    "TestRotateSpeed": [
+        0,
+        0,
+        50
+    ],
+    "ReplicaPositionNoise": [
+        0,
+        0,
+        0,
+        0.1
+    ],
+    "ReplicaRotationNoise": [
+        0,
+        0,
+        80,
+        0.5
+    ],
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 32,
+            "FadeRange": [
+                0,
+                0.40000001
+            ],
+            "BaseValue": 0.2,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "BlueClipThreshold",
+            "TimeLength": 0.1,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.1,
+                0.1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

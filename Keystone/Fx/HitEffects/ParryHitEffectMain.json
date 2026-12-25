@@ -1,0 +1,68 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "BulletHitEffectSparks",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.2,
+        0.30000001
+    ],
+    "Size": [
+        0.079999998,
+        0.12
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "InitialCount": [
+        2,
+        2
+    ],
+    "Material": "/Keystone/Fx/Explosions/ExplosionFlipFlames",
+    "AnimateTiles": 1,
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.80000001
+    ],
+    "NozzleDev": 0.85256398,
+    "Speed": [
+        0.1,
+        0.2
+    ],
+    "Drag": 5
+}

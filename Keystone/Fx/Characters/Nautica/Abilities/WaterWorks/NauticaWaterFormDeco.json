@@ -1,0 +1,55 @@
+{
+    "Mesh": "/Keystone/Fx/Characters/Nautica/NauticaSwellDisc.fbx",
+    "MeshScale": 0.16,
+    "OverrideMaterial": [
+        "NauticaWaveFormCMat"
+    ],
+    "DissolveOverride": "/Keystone/Fx/Water/RiverFoamAlpha_d.png",
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/NauticaEffects.lua",
+        "Function": "WaterWorksScaling",
+        "_Delay": 0,
+        "_TimeLength": 0.60000002,
+        "_HeightMin": 1,
+        "_HeightMax": 0.1,
+        "_SpreadMin": 0.050000001,
+        "_SpreadMax": 3,
+        "_PeakTimeRatio": 1
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.60000002,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.1,
+                0.80000001
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "",
+            "TimeLength": 0.60000002,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 1,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

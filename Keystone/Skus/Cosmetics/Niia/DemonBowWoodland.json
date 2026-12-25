@@ -1,0 +1,22 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowWoodlandUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/DemonBowWoodlandSkin",
+    "MarketDescription": "/Keystone/Language/Market/DemonBowWoodlandSkin",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/BowA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/BowASmall.png",
+    "Purchasable": 1,
+    "UseConvertedCurrencies": 0,
+    "GameCredits": 290,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+        "/Keystone/CardSet/Niia/Character/NiiaSpiritTrap",
+        "/Keystone/CardSet/Niia/Character/NiiaVisionWard"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowWoodlandUpgrade",
+        "DemonBowWoodland"
+    ]
+}

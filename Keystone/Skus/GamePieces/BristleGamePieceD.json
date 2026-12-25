@@ -1,0 +1,15 @@
+{
+    "MarketName": "/Keystone/Language/Market/BristlePlatinum",
+    "MarketDescription": "/Keystone/Language/Market/BristlePlatinum_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceBristlePlatinum.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/BristlePlatinumSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceNiia",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+    "RequisiteGamePieceLevel": 3,
+    "GameCredits": 700,
+    "AutoConsume": 1
+}

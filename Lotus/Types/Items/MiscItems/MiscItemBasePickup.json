@@ -1,0 +1,11 @@
+{
+    "Mesh": "/Lotus/Objects/Gameplay/ResourceCommonA.fbx",
+    "MeshScale": 0.5,
+    "UseParentVisibility": 0,
+    "AutoSimChildren": [],
+    "IgnoreParentScale": 1,
+    "DestroyWhenItemTaken": 0,
+    "PositionBehavior": "PB_SYNCHRONIZE_ON_SLEEP",
+    "AutonomousPickup": 1,
+    "PickUpActionType": "MiscItemAutoPickUp"
+}

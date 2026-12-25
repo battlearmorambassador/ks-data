@@ -1,0 +1,45 @@
+{
+    "DETAILMAPPING": "DETAIL_MAP",
+    "EMISSIVE_FX": "EMISSIVE_MULTI_TINT_AND_CLIP",
+    "FX": "CLOAK",
+    "EMISSIVE_MAP": 1,
+    "PS:Roughness": 0.53968298,
+    "PS:EmissiveTintColor": [
+        0.021,
+        0.1,
+        1,
+        1
+    ],
+    "PS:EmissiveMapAtten": 8,
+    "PS:EmissiveClip": 1,
+    "PS:EmissiveClipSharpen": 10,
+    "PS:DetailMapParams": [
+        4,
+        4,
+        4,
+        4
+    ],
+    "PS:DetailMapDiffuse": 1,
+    "PS:DetailMapNormalRange": 20,
+    "PS:DetailMapDiffuseRange": 100,
+    "PS:DetailMapRoughness": 0,
+    "PS:DetailMapStrength": 2,
+    "PS:CloakHDR": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "PS:CloakVector": [
+        0,
+        0,
+        0,
+        1
+    ],
+    "TX:DiffuseMap": "KeystoneFragment_d.png",
+    "TX:NormalMap": "KeystoneFragment_n.png",
+    "TX:RoughnessMap": "KeystoneFragment_r.png",
+    "TX:SpecularMap": "KeystoneFragment_s.png",
+    "TX:EmissiveMap": "KeystoneFragment_e.png",
+    "TX:DetailAlt": "/Keystone/Objects/Desolation/DesoDetailRockB.png"
+}

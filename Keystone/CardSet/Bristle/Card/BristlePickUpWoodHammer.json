@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/PICKUP_WOODHAMMER",
+    "Description": "/Keystone/Language/CardsBristle/PICKUP_WOODHAMMER_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/PICKUP_WOODHAMMER_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/WoodHammerCardArt",
+    "DrawCostA": 40,
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Item/BristleGiveItemBuffWoodHammer",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

@@ -1,0 +1,57 @@
+{
+    "HasLifeSpan": 0,
+    "Life": [
+        0.059999999,
+        0.2
+    ],
+    "Size": [
+        1,
+        5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 3
+        }
+    ],
+    "GrowthRate": [
+        0,
+        1
+    ],
+    "SpawnDelay": [
+        0,
+        0.2
+    ],
+    "EmissionTime": [
+        0.5,
+        0.5
+    ],
+    "InitialCount": [
+        1,
+        2
+    ],
+    "RegenCount": [
+        1,
+        2
+    ],
+    "Material": "DesoTeslaCoilGlowPMat",
+    "ColorMin": [
+        207,
+        159,
+        255,
+        255
+    ],
+    "ColorMax": [
+        42,
+        15,
+        126,
+        255
+    ],
+    "FadeInOut": [
+        0.1,
+        0.2
+    ],
+    "Nozzle": "PLANE"
+}

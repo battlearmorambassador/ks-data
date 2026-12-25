@@ -1,0 +1,7 @@
+{
+    "Weapon": "/Keystone/CardSet/Winter/Weapon/CarythianPistol/CarythianPistol",
+    "UpgradeSkinOverride": "OathkeeperJungleSkin",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/OathkeeperA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/OathkeeperASmall.png",
+    "MarketName": "/Keystone/Language/Market/OathkeeperJungleSkin"
+}

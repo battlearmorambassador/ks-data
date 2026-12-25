@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/PICKUP_RIPTIDE",
+    "Description": "/Keystone/Language/CardsDesolation/PICKUP_RIPTIDE_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/PICKUP_RIPTIDE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RavagerCardArt",
+    "DrawCostA": 60,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/Items/DesoGiveItemBuffRiptide",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

@@ -1,0 +1,5 @@
+{
+    "PlacementType": "RayProtoTurretPlacement",
+    "PlacedTypeRes": "/Keystone/CardSet/Ray/Avatar/ProtoTurretAvatar",
+    "AgentTypeRes": "/Keystone/NpcAgent/Colony/RayProtoTurretAgent"
+}

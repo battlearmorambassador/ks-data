@@ -1,0 +1,9 @@
+{
+    "PersistsAfterDeath": 0,
+    "EvaluationScript": {
+        "Script": "/Keystone/Scripts/Buffs/AiEvaluationScripts/ShouldEquipItem.lua",
+        "Function": "Evaluate",
+        "_inventorySlot": "SLOT_2"
+    },
+    "ItemType": "/Keystone/CardSet/Nautica/Weapon/Bident/Bident"
+}

@@ -1,0 +1,12 @@
+{
+    "Sound:FLESH": "/Keystone/Sounds/Weapons/Bristle/SwarmBomb/BristleSwarmBombInsectPainHit",
+    "Sound:TECHNOCITE_FLESH": "/Keystone/Sounds/Weapons/Bristle/SwarmBomb/BristleSwarmBombInsectPainHit",
+    "Sound:TECHNOCITE_FLESH_BIG": "/Keystone/Sounds/Weapons/Bristle/SwarmBomb/BristleSwarmBombInsectPainHit",
+    "Sound:PLAYER_FLESH": "/Keystone/Sounds/Weapons/Bristle/SwarmBomb/BristleSwarmBombInsectPainHit",
+    "Sound:STALKER_FLESH": "/Keystone/Sounds/Weapons/Bristle/SwarmBomb/BristleSwarmBombInsectPainHit",
+    "Sound:BONE": "/Keystone/Sounds/Weapons/Bristle/SwarmBomb/BristleSwarmBombInsectPainHit",
+    "Sound:FLESH_HEAD": "/Keystone/Sounds/Weapons/Bristle/SwarmBomb/BristleSwarmBombInsectPainHit",
+    "Sound:FLESH_DEATH": "/Keystone/Sounds/Weapons/Bristle/SwarmBomb/BristleSwarmBombInsectPainHit",
+    "ThrottledPerSecond": 1,
+    "SoundOcclusionAllowed": 1
+}

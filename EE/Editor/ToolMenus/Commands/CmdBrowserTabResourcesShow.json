@@ -1,0 +1,8 @@
+{
+    "Label": "Resources",
+    "Icon": "/EE/Editor/Darkitect/Icons/ResourcesTab.ico",
+    "IconPressed": "/EE/Editor/Darkitect/Icons/ResourcesTabPressed.ico",
+    "IconHot": "/EE/Editor/Darkitect/Icons/ResourcesTabHot.ico",
+    "IconDisabled": "/EE/Editor/Darkitect/Icons/ResourcesTabDisabled.ico",
+    "TabIndex": 2
+}

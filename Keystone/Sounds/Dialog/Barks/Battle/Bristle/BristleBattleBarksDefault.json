@@ -1,0 +1,65 @@
+{
+    "BankDefaults": {
+        "ReverbAtten": 1.5,
+        "MixingGroup": "/Keystone/Sounds/Mixers/MixingGroups/DialogBattleBarks",
+        "OverrideGroup": "BristleBarks3D",
+        "OverridePerEmitter": 1,
+        "OverrideKeepsCurrent": 1,
+        "Gain": [
+            2.5,
+            2.5
+        ],
+        "AttenuationRadii": [
+            5,
+            40
+        ],
+        "DopplerScale": 0,
+        "DspEffect": "/Keystone/Sounds/Dialog/Barks/Battle/ChampionDefault3pDSP"
+    },
+    "Samples": [
+        {
+            "Sample": "",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 1,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                600,
+                600
+            ],
+            "DecayTime": [
+                0.1,
+                0.1
+            ],
+            "DistanceIndex": -1
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "&Current",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

@@ -1,0 +1,100 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "ParticleAttachmentType": [
+        "VisWardSpritesPS"
+    ],
+    "Life": [
+        2,
+        2
+    ],
+    "Size": [
+        0.5,
+        0.5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 0.94999999
+        },
+        {
+            "Value": 0.97500002
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "Aspect": [
+        0.89999998,
+        1.1
+    ],
+    "SpewCount": [
+        1,
+        1
+    ],
+    "Material": "VisWardEyesPMat",
+    "ColorKeys": [
+        [
+            17,
+            77,
+            77,
+            255
+        ],
+        [
+            55,
+            121,
+            128,
+            255
+        ],
+        [
+            34,
+            86,
+            128,
+            255
+        ],
+        [
+            8,
+            30,
+            64,
+            255
+        ],
+        [
+            4,
+            13,
+            47,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            255
+        ]
+    ],
+    "FadeInOut": [
+        0.029999999,
+        0.029999999
+    ],
+    "Nozzle": "SHELL",
+    "NozzleDev": 1,
+    "NozzleBox": [
+        0.2,
+        0.2,
+        0.5
+    ],
+    "Drag": 3
+}

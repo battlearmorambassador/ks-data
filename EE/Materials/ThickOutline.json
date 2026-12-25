@@ -1,0 +1,37 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "CanLight": 0,
+    "Shader0": "/EE/Shaders/ThickOutlineDrawer.hlsl",
+    "Shader9": "/EE/Shaders/ThickOutlineDrawer.hlsl",
+    "DEPTH_FADE": 1,
+    "USE_GEOMETRY_SHADER": 0,
+    "VS:OutlineParams": [
+        2,
+        1,
+        2,
+        20
+    ],
+    "VS:OutlineOffsetDir": [
+        0,
+        0
+    ],
+    "PS:OutlineColor": [
+        1,
+        0,
+        0,
+        1
+    ],
+    "PS:DepthFadeDist": [
+        0,
+        50
+    ],
+    "PS:DepthFadeRange": [
+        0.5,
+        2,
+        2,
+        20
+    ],
+    "CastShadow": 0,
+    "Emissive": 1
+}

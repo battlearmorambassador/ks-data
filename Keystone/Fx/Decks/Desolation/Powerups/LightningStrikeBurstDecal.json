@@ -1,0 +1,12 @@
+{
+    "DepthSortBias": 200,
+    "LifeSpan": 2,
+    "FadeParameter": "UnlitAtten",
+    "RequiresTarget": 0,
+    "Material": "LightningStrikeBurstDecalMat",
+    "Width": 7,
+    "Height": 7,
+    "Length": 2,
+    "PolygonOffset": 0.050000001,
+    "UseDiscardAngle": 1
+}

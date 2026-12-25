@@ -1,0 +1,6 @@
+{
+    "Label": "Debug - Write all Apex Factories as .apx files",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

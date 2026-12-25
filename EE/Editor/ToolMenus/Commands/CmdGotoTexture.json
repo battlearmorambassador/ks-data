@@ -1,0 +1,7 @@
+{
+    "Label": "Texture",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSomethingSelected"
+    ],
+    "FilterType": "/EE/Types/GraphicsRes/Texture"
+}

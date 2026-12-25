@@ -1,0 +1,27 @@
+{
+    "PickUpText": "/Keystone/Language/Weapons/DefaultWeaponPickUp",
+    "IsDroppable": 0,
+    "PlacementType": "HealStationPlacement",
+    "HasAgent": 1,
+    "PlacedTypeRes": "HealStationPlaced",
+    "AgentTypeRes": "/Keystone/NpcAgent/Colony/HealStationAgent",
+    "PlacementPhraseFilter": "HeroPowerPlacement_HealStation",
+    "ForwardOffset": 2,
+    "RotationalOffset": [
+        90,
+        0,
+        0
+    ],
+    "CollisionSweepStartOffset": [
+        0,
+        0.30000001,
+        0
+    ],
+    "PlacementScript": {
+        "Script": "/Keystone/Scripts/TurretScripts/MachineGunTurret.lua",
+        "Function": "Initialize",
+        "_destroyActionType": "/Keystone/Game/KeystonePlacementDestroyAction",
+        "_destroyOnCharacterSwitch": 1,
+        "_destroyOnCharacterDeath": 0
+    }
+}

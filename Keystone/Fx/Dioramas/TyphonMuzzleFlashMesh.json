@@ -1,0 +1,27 @@
+{
+    "MaterialParams": [
+        {
+            "name": "RipplePan",
+            "type": "Float4",
+            "slot": -1,
+            "value": 0,
+            "value1": 0,
+            "value2": 0.5,
+            "value3": 0.5
+        },
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1.25
+        }
+    ],
+    "Active": 1,
+    "FreezeParticles": 1,
+    "SizeKeys": [],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "ColorKeys": []
+}

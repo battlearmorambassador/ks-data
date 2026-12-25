@@ -1,0 +1,26 @@
+{
+    "AllowReplay": 1,
+    "Channels": [
+        {
+            "LoopCount": 1,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "NauticaTridentDamageBeamLoop3D",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        0,
+                        0
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0.5,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "View &All Agents",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

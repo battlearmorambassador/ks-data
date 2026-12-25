@@ -1,0 +1,23 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_BURNED",
+    "Description": "BURN!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/BurnDamage.png",
+    "DamageDesc": "/Keystone/DamageDesc/GreatPlainsDamageDesc/TrapDamageDesc",
+    "Duration": 2,
+    "DisplayMarkerOnAvatarOwner": 1,
+    "Indestructable": 1,
+    "BuffElements": [
+        "FireBurnedVictimHealthBuff"
+    ],
+    "IgnoreHostility": 1,
+    "HostileBuff": 1,
+    "DurationMax": 5,
+    "ExtendsBuffTypes": [
+        "FireSpiritVictimBurnBuff"
+    ],
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "FirstPersonBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Burning1P",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/StatusEffects/Burning3P",
+    "Card": "/Keystone/CardSet/Niia/Card/GpPickUpFireTrap"
+}

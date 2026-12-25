@@ -1,0 +1,7 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "ActionPriority": "CA_PRIORITY_HIGH",
+    "ActionSound": "/Keystone/Sounds/Gameplay/Pickups/Weapons/GenericWeaponPickup",
+    "InstantPickUp": 0,
+    "DualWieldEnabled": 1
+}

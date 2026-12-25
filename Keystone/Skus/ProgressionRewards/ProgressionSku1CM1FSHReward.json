@@ -1,0 +1,12 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/CardPacks/CreepyMonsterCardPack",
+        "/Keystone/Skus/CardPacks/SuperHeroCardPack"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionDuoPack_CM_FSH",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionDuoPack_CM_FSH_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

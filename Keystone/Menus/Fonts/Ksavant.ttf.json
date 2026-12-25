@@ -1,0 +1,36 @@
+{
+    "LanguageTTF": [
+        {
+            "Language": "en",
+            "TTF": "Ksavant.ttf",
+            "FaceName": "Ksavant",
+            "MaxPointSize": 78
+        },
+        {
+            "Language": "ja",
+            "TTF": "NotoSansCJKjpBold.otf",
+            "FaceName": "Noto Sans CJK JP Bold",
+            "MaxPointSize": 78
+        },
+        {
+            "Language": "tc",
+            "TTF": "NotoSansCJKtcBold.otf",
+            "FaceName": "Noto Sans CJK TC Bold",
+            "MaxPointSize": 78
+        },
+        {
+            "Language": "ko",
+            "TTF": "NotoSansCJKkrBold.otf",
+            "FaceName": "Noto Sans CJK KR Bold",
+            "MaxPointSize": 78
+        }
+    ],
+    "SizesUsedForInputFields": [
+        13,
+        15,
+        18,
+        20,
+        25,
+        40
+    ]
+}

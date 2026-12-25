@@ -1,0 +1,26 @@
+{
+    "PickUpText": "/Keystone/Language/Weapons/DefaultWeaponPickUp",
+    "IsDroppable": 0,
+    "PlacementType": "AmmoStationPlacement",
+    "HasAgent": 1,
+    "PlacedTypeRes": "/Keystone/CardSet/Ray/Pickup/Turrets/AmmoStationPlaced",
+    "AgentTypeRes": "/Keystone/NpcAgent/Colony/AmmoStationAgent",
+    "ForwardOffset": 2,
+    "RotationalOffset": [
+        90,
+        0,
+        0
+    ],
+    "CollisionSweepStartOffset": [
+        0,
+        0.30000001,
+        0
+    ],
+    "PlacementScript": {
+        "Script": "/Keystone/Scripts/TurretScripts/MachineGunTurret.lua",
+        "Function": "Initialize",
+        "_destroyActionType": "/Keystone/Game/CreatorPlacementDestroyAction",
+        "_destroyOnCharacterSwitch": 1,
+        "_destroyOnCharacterDeath": 0
+    }
+}

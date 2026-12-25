@@ -1,0 +1,4378 @@
+{
+    "SuggestedDeviceSettings": [
+        {
+            "Description": "ATI MOBILITY RADEON",
+            "VendorID": 4098,
+            "DeviceID": 12624,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireMV 2400",
+            "VendorID": 4098,
+            "DeviceID": 12625,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON X300",
+            "VendorID": 4098,
+            "DeviceID": 12626,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FireGL V3200",
+            "VendorID": 4098,
+            "DeviceID": 12628,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireMV 2400 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 12657,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X600/X550 Series",
+            "VendorID": 4098,
+            "DeviceID": 15952,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V3200",
+            "VendorID": 4098,
+            "DeviceID": 15956,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X600/X550 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 15984,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V3200 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 15988,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9500",
+            "VendorID": 4098,
+            "DeviceID": 16708,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9600TX",
+            "VendorID": 4098,
+            "DeviceID": 16710,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL Z1",
+            "VendorID": 4098,
+            "DeviceID": 16711,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9800 SE",
+            "VendorID": 4098,
+            "DeviceID": 16712,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9500",
+            "VendorID": 4098,
+            "DeviceID": 16713,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON 9600 Series",
+            "VendorID": 4098,
+            "DeviceID": 16720,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON 9600 Series",
+            "VendorID": 4098,
+            "DeviceID": 16721,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON 9600 Series",
+            "VendorID": 4098,
+            "DeviceID": 16722,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon 9550/X1050 Series",
+            "VendorID": 4098,
+            "DeviceID": 16723,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL T2",
+            "VendorID": 4098,
+            "DeviceID": 16724,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON 9600 Series",
+            "VendorID": 4098,
+            "DeviceID": 16725,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9500 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16740,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9600TX Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16742,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL Z1 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16743,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9800 SE Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16744,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9500 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16745,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON 9600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16752,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON 9600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16753,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON 9600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16754,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon 9550/X1050 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16755,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL T2 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16756,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON 9600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 16757,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 Series",
+            "VendorID": 4098,
+            "DeviceID": 19016,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 PRO",
+            "VendorID": 4098,
+            "DeviceID": 19017,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 Series",
+            "VendorID": 4098,
+            "DeviceID": 19018,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 XT",
+            "VendorID": 4098,
+            "DeviceID": 19019,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 Series",
+            "VendorID": 4098,
+            "DeviceID": 19020,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL X3-256",
+            "VendorID": 4098,
+            "DeviceID": 19021,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON 9800",
+            "VendorID": 4098,
+            "DeviceID": 19022,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 SE",
+            "VendorID": 4098,
+            "DeviceID": 19023,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 XT Platinum Edition",
+            "VendorID": 4098,
+            "DeviceID": 19024,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 VE",
+            "VendorID": 4098,
+            "DeviceID": 19028,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19048,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 PRO Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19049,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19050,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 XT Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19051,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19052,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL X3-256 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19053,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 SE Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19055,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 XT Platinum Edition Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19056,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 VE Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19060,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X850 XT",
+            "VendorID": 4098,
+            "DeviceID": 19273,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X850 SE",
+            "VendorID": 4098,
+            "DeviceID": 19274,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X850 PRO",
+            "VendorID": 4098,
+            "DeviceID": 19275,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X850 XT Platinum Edition",
+            "VendorID": 4098,
+            "DeviceID": 19276,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X850 XT Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19305,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X850 SE Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19306,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X850 PRO Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19307,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X850 XT Platinum Edition Secondary",
+            "VendorID": 4098,
+            "DeviceID": 19308,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON 7500",
+            "VendorID": 4098,
+            "DeviceID": 19543,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FIRE GL 7800",
+            "VendorID": 4098,
+            "DeviceID": 19544,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON",
+            "VendorID": 4098,
+            "DeviceID": 19545,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9700 PRO",
+            "VendorID": 4098,
+            "DeviceID": 20036,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9500 PRO / 9700",
+            "VendorID": 4098,
+            "DeviceID": 20037,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9600 TX",
+            "VendorID": 4098,
+            "DeviceID": 20038,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL X1",
+            "VendorID": 4098,
+            "DeviceID": 20039,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9800 PRO",
+            "VendorID": 4098,
+            "DeviceID": 20040,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9800",
+            "VendorID": 4098,
+            "DeviceID": 20041,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9800 XT",
+            "VendorID": 4098,
+            "DeviceID": 20042,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL X2-256/X2-256t",
+            "VendorID": 4098,
+            "DeviceID": 20043,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON 9600/9700 Series",
+            "VendorID": 4098,
+            "DeviceID": 20048,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON 9600 Series",
+            "VendorID": 4098,
+            "DeviceID": 20049,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON 9500",
+            "VendorID": 4098,
+            "DeviceID": 20050,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FIRE GL T2/T2e",
+            "VendorID": 4098,
+            "DeviceID": 20052,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON 9550",
+            "VendorID": 4098,
+            "DeviceID": 20054,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9700 PRO Secondary",
+            "VendorID": 4098,
+            "DeviceID": 20068,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9500 PRO / 9700 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 20069,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9600 TX Secondary",
+            "VendorID": 4098,
+            "DeviceID": 20070,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL X1 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 20071,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9800 PRO Secondary",
+            "VendorID": 4098,
+            "DeviceID": 20072,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9800 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 20073,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon 9800 XT Secondary",
+            "VendorID": 4098,
+            "DeviceID": 20074,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL X2-256/X2-256t Secondary",
+            "VendorID": 4098,
+            "DeviceID": 20075,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON 9600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 20081,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON X300",
+            "VendorID": 4098,
+            "DeviceID": 21600,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON X300",
+            "VendorID": 4098,
+            "DeviceID": 21601,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON X600 SE",
+            "VendorID": 4098,
+            "DeviceID": 21602,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FireGL V3100",
+            "VendorID": 4098,
+            "DeviceID": 21604,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 Series",
+            "VendorID": 4098,
+            "DeviceID": 21832,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 GTO",
+            "VendorID": 4098,
+            "DeviceID": 21833,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 XT Platinum Edition",
+            "VendorID": 4098,
+            "DeviceID": 21834,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 GT",
+            "VendorID": 4098,
+            "DeviceID": 21835,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X800 XL",
+            "VendorID": 4098,
+            "DeviceID": 21837,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 CrossFire Edition",
+            "VendorID": 4098,
+            "DeviceID": 21837,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X800 GT",
+            "VendorID": 4098,
+            "DeviceID": 21838,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 GTO",
+            "VendorID": 4098,
+            "DeviceID": 21839,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V7100",
+            "VendorID": 4098,
+            "DeviceID": 21840,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V5100",
+            "VendorID": 4098,
+            "DeviceID": 21841,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 21864,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 GTO Secondary",
+            "VendorID": 4098,
+            "DeviceID": 21865,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 XT Platinum Edition Secondary",
+            "VendorID": 4098,
+            "DeviceID": 21866,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 GT Secondary",
+            "VendorID": 4098,
+            "DeviceID": 21867,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X800 XL Secondary",
+            "VendorID": 4098,
+            "DeviceID": 21869,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 CrossFire Edition Secondary",
+            "VendorID": 4098,
+            "DeviceID": 21869,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI RADEON X800 GT Secondary",
+            "VendorID": 4098,
+            "DeviceID": 21870,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 GTO Secondary",
+            "VendorID": 4098,
+            "DeviceID": 21871,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V7100 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 21872,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V5100  Secondary",
+            "VendorID": 4098,
+            "DeviceID": 21873,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FireGL V5000",
+            "VendorID": 4098,
+            "DeviceID": 22090,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FireGL V5000",
+            "VendorID": 4098,
+            "DeviceID": 22091,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X550/X700 Series",
+            "VendorID": 4098,
+            "DeviceID": 22095,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON X700",
+            "VendorID": 4098,
+            "DeviceID": 22098,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON X700",
+            "VendorID": 4098,
+            "DeviceID": 22099,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY/RADEON X700",
+            "VendorID": 4098,
+            "DeviceID": 22099,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X550/X700 Series",
+            "VendorID": 4098,
+            "DeviceID": 22103,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON X700 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 22131,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X550/X700 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 22135,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 22612,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 22644,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 22868,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 22869,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 22900,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 22901,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 23105,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 23106,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 23107,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 23137,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 23138,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress Series",
+            "VendorID": 4098,
+            "DeviceID": 23139,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X300/X550/X1050 Series",
+            "VendorID": 4098,
+            "DeviceID": 23392,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X600 Series",
+            "VendorID": 4098,
+            "DeviceID": 23394,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X300/X550/X1050 Series",
+            "VendorID": 4098,
+            "DeviceID": 23395,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V3100",
+            "VendorID": 4098,
+            "DeviceID": 23396,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireMV 2200",
+            "VendorID": 4098,
+            "DeviceID": 23397,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X300/X550/X1050 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23408,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23410,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X300/X550/X1050 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23411,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V3100 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23412,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireMV 2200 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23413,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON X800  XT",
+            "VendorID": 4098,
+            "DeviceID": 23880,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FireGL V5100",
+            "VendorID": 4098,
+            "DeviceID": 23881,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY RADEON X800",
+            "VendorID": 4098,
+            "DeviceID": 23882,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X850 XT Platinum Edition",
+            "VendorID": 4098,
+            "DeviceID": 23885,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 GTO",
+            "VendorID": 4098,
+            "DeviceID": 23887,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V7200",
+            "VendorID": 4098,
+            "DeviceID": 23888,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X850 CrossFire Edition",
+            "VendorID": 4098,
+            "DeviceID": 23890,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X850 XT",
+            "VendorID": 4098,
+            "DeviceID": 23890,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 XT",
+            "VendorID": 4098,
+            "DeviceID": 23895,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X850 XT Platinum Edition Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23917,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 GTO Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23919,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V7200 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23920,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X850 CrossFire Edition Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23922,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X850 XT Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23922,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X800 XT Secondary",
+            "VendorID": 4098,
+            "DeviceID": 23927,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V5000",
+            "VendorID": 4098,
+            "DeviceID": 24136,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X700 XT",
+            "VendorID": 4098,
+            "DeviceID": 24138,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X700 PRO",
+            "VendorID": 4098,
+            "DeviceID": 24139,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X700 SE",
+            "VendorID": 4098,
+            "DeviceID": 24140,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X700",
+            "VendorID": 4098,
+            "DeviceID": 24141,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X700/X550 Series",
+            "VendorID": 4098,
+            "DeviceID": 24143,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V5000 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 24168,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X700 XT Secondary",
+            "VendorID": 4098,
+            "DeviceID": 24170,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X700 PRO Secondary",
+            "VendorID": 4098,
+            "DeviceID": 24171,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X700 SE Secondary",
+            "VendorID": 4098,
+            "DeviceID": 24172,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X700 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 24173,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X700/X550 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 24175,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 5800 Series",
+            "VendorID": 4098,
+            "DeviceID": 26776,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 5800 Series",
+            "VendorID": 4098,
+            "DeviceID": 26777,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 5900 Series",
+            "VendorID": 4098,
+            "DeviceID": 26780,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 5800 Series",
+            "VendorID": 4098,
+            "DeviceID": 26782,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 5700 Series",
+            "VendorID": 4098,
+            "DeviceID": 26808,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 5600 Series",
+            "VendorID": 4098,
+            "DeviceID": 26809,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 5700 Series",
+            "VendorID": 4098,
+            "DeviceID": 26814,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 5600 Series",
+            "VendorID": 4098,
+            "DeviceID": 26840,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 5690",
+            "VendorID": 4098,
+            "DeviceID": 26840,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 5730",
+            "VendorID": 4098,
+            "DeviceID": 26840,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 5500 Series",
+            "VendorID": 4098,
+            "DeviceID": 26841,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 5630",
+            "VendorID": 4098,
+            "DeviceID": 26841,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 5500 Series",
+            "VendorID": 4098,
+            "DeviceID": 26842,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 5630",
+            "VendorID": 4098,
+            "DeviceID": 26842,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 5400 Series",
+            "VendorID": 4098,
+            "DeviceID": 26873,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 5470",
+            "VendorID": 4098,
+            "DeviceID": 26873,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 5490",
+            "VendorID": 4098,
+            "DeviceID": 26873,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 5450",
+            "VendorID": 4098,
+            "DeviceID": 26873,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 5530",
+            "VendorID": 4098,
+            "DeviceID": 26873,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series",
+            "VendorID": 4098,
+            "DeviceID": 28928,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1800 XT",
+            "VendorID": 4098,
+            "DeviceID": 28929,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1800",
+            "VendorID": 4098,
+            "DeviceID": 28930,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FireGL V7200",
+            "VendorID": 4098,
+            "DeviceID": 28931,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V7200",
+            "VendorID": 4098,
+            "DeviceID": 28932,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V5300",
+            "VendorID": 4098,
+            "DeviceID": 28933,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FireGL V7100",
+            "VendorID": 4098,
+            "DeviceID": 28934,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series",
+            "VendorID": 4098,
+            "DeviceID": 28936,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series",
+            "VendorID": 4098,
+            "DeviceID": 28937,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series",
+            "VendorID": 4098,
+            "DeviceID": 28938,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series",
+            "VendorID": 4098,
+            "DeviceID": 28939,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series",
+            "VendorID": 4098,
+            "DeviceID": 28940,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V7300",
+            "VendorID": 4098,
+            "DeviceID": 28942,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V7350",
+            "VendorID": 4098,
+            "DeviceID": 28943,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 28960,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V7200 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 28964,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V5300 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 28965,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 28968,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 28969,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 28970,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 28971,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1800 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 28972,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V7300 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 28974,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V7350 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 28975,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series",
+            "VendorID": 4098,
+            "DeviceID": 28992,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300/X1550 Series",
+            "VendorID": 4098,
+            "DeviceID": 28994,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1550 Series",
+            "VendorID": 4098,
+            "DeviceID": 28995,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1400",
+            "VendorID": 4098,
+            "DeviceID": 28997,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 / X1550 Series",
+            "VendorID": 4098,
+            "DeviceID": 28998,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1550 64-bit",
+            "VendorID": 4098,
+            "DeviceID": 28999,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1300",
+            "VendorID": 4098,
+            "DeviceID": 29001,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1300",
+            "VendorID": 4098,
+            "DeviceID": 29002,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1300",
+            "VendorID": 4098,
+            "DeviceID": 29003,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1300",
+            "VendorID": 4098,
+            "DeviceID": 29004,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 Series",
+            "VendorID": 4098,
+            "DeviceID": 29005,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 Series",
+            "VendorID": 4098,
+            "DeviceID": 29006,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V3300",
+            "VendorID": 4098,
+            "DeviceID": 29010,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V3350",
+            "VendorID": 4098,
+            "DeviceID": 29011,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 Series",
+            "VendorID": 4098,
+            "DeviceID": 29022,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1550 64-bit",
+            "VendorID": 4098,
+            "DeviceID": 29023,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29024,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300/X1550 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29026,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1550 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29027,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 / X1550 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29030,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1550 64-bit Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29031,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29037,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29038,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V3300 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29042,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V3350 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29043,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29054,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1550 64-bit Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29055,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300/X1550 Series",
+            "VendorID": 4098,
+            "DeviceID": 29056,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series",
+            "VendorID": 4098,
+            "DeviceID": 29057,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300/X1550 Series",
+            "VendorID": 4098,
+            "DeviceID": 29059,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1450",
+            "VendorID": 4098,
+            "DeviceID": 29062,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300/X1550 Series",
+            "VendorID": 4098,
+            "DeviceID": 29063,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X2300",
+            "VendorID": 4098,
+            "DeviceID": 29064,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X2300",
+            "VendorID": 4098,
+            "DeviceID": 29066,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1350",
+            "VendorID": 4098,
+            "DeviceID": 29067,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1350",
+            "VendorID": 4098,
+            "DeviceID": 29068,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1450",
+            "VendorID": 4098,
+            "DeviceID": 29069,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 Series",
+            "VendorID": 4098,
+            "DeviceID": 29071,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1550 Series",
+            "VendorID": 4098,
+            "DeviceID": 29075,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1350",
+            "VendorID": 4098,
+            "DeviceID": 29078,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireMV 2250",
+            "VendorID": 4098,
+            "DeviceID": 29083,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1550 64-bit",
+            "VendorID": 4098,
+            "DeviceID": 29087,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300/X1550 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29088,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29089,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300/X1550 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29091,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300/X1550 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29095,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29103,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1550 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29107,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireMV 2250 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29115,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series",
+            "VendorID": 4098,
+            "DeviceID": 29120,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1650 Series",
+            "VendorID": 4098,
+            "DeviceID": 29121,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series",
+            "VendorID": 4098,
+            "DeviceID": 29122,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 Series",
+            "VendorID": 4098,
+            "DeviceID": 29123,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FireGL V5200",
+            "VendorID": 4098,
+            "DeviceID": 29124,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1600",
+            "VendorID": 4098,
+            "DeviceID": 29125,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series",
+            "VendorID": 4098,
+            "DeviceID": 29126,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1650 Series",
+            "VendorID": 4098,
+            "DeviceID": 29127,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series",
+            "VendorID": 4098,
+            "DeviceID": 29133,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Pro / Radeon X1300 XT",
+            "VendorID": 4098,
+            "DeviceID": 29134,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V3400",
+            "VendorID": 4098,
+            "DeviceID": 29138,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI MOBILITY FireGL V5250",
+            "VendorID": 4098,
+            "DeviceID": 29140,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1700",
+            "VendorID": 4098,
+            "DeviceID": 29141,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1700 XT",
+            "VendorID": 4098,
+            "DeviceID": 29142,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V5200",
+            "VendorID": 4098,
+            "DeviceID": 29146,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon X1700",
+            "VendorID": 4098,
+            "DeviceID": 29150,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29152,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1650 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29153,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29154,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1300 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29155,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29158,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1650 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29159,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29165,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1600 Pro / Radeon X1300 XT Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29166,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V3400 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29170,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI FireGL V5200 Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29178,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon HD 2300",
+            "VendorID": 4098,
+            "DeviceID": 29200,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon HD 2300",
+            "VendorID": 4098,
+            "DeviceID": 29201,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1950 Series",
+            "VendorID": 4098,
+            "DeviceID": 29248,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29251,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1950 Series",
+            "VendorID": 4098,
+            "DeviceID": 29252,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29253,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29254,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29255,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29256,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1950 XTX Uber - Limited Edition",
+            "VendorID": 4098,
+            "DeviceID": 29256,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29257,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29258,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29259,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29260,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29261,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI FireStream 2U",
+            "VendorID": 4098,
+            "DeviceID": 29262,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1900 Series",
+            "VendorID": 4098,
+            "DeviceID": 29263,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1950 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29280,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29283,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1950 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29284,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29285,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29286,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29287,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29288,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1950 XTX Uber - Limited Edition Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29288,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29289,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29290,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29291,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29292,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29293,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI FireStream 2U Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29294,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1900 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29295,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1950 Series",
+            "VendorID": 4098,
+            "DeviceID": 29312,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI Mobility Radeon X1900",
+            "VendorID": 4098,
+            "DeviceID": 29316,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon X1950 GT",
+            "VendorID": 4098,
+            "DeviceID": 29320,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1650 Series",
+            "VendorID": 4098,
+            "DeviceID": 29329,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1650 Series",
+            "VendorID": 4098,
+            "DeviceID": 29331,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1950 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29344,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI Radeon X1950 GT Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29352,
+            "Preset": 3
+        },
+        {
+            "Description": "Radeon X1650 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29361,
+            "Preset": 2
+        },
+        {
+            "Description": "Radeon X1650 Series Secondary",
+            "VendorID": 4098,
+            "DeviceID": 29363,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon X1200 Series",
+            "VendorID": 4098,
+            "DeviceID": 31006,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon X1200 Series",
+            "VendorID": 4098,
+            "DeviceID": 31007,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress 1200 Series",
+            "VendorID": 4098,
+            "DeviceID": 31039,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress 1200 Series",
+            "VendorID": 4098,
+            "DeviceID": 31041,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon Xpress 1200 Series",
+            "VendorID": 4098,
+            "DeviceID": 31042,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 2900 XT",
+            "VendorID": 4098,
+            "DeviceID": 37888,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 2900 XT",
+            "VendorID": 4098,
+            "DeviceID": 37889,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 2900 XT",
+            "VendorID": 4098,
+            "DeviceID": 37890,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 2900 XT",
+            "VendorID": 4098,
+            "DeviceID": 37891,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 2900 GT",
+            "VendorID": 4098,
+            "DeviceID": 37893,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 4800 Series",
+            "VendorID": 4098,
+            "DeviceID": 37952,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4870",
+            "VendorID": 4098,
+            "DeviceID": 37952,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4870 X2",
+            "VendorID": 4098,
+            "DeviceID": 37953,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4800 Series",
+            "VendorID": 4098,
+            "DeviceID": 37954,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4850",
+            "VendorID": 4098,
+            "DeviceID": 37954,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4850 X2",
+            "VendorID": 4098,
+            "DeviceID": 37955,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4800 Series",
+            "VendorID": 4098,
+            "DeviceID": 37962,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4800 Series",
+            "VendorID": 4098,
+            "DeviceID": 37964,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4830",
+            "VendorID": 4098,
+            "DeviceID": 37964,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4700 Series",
+            "VendorID": 4098,
+            "DeviceID": 37966,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4730 Series",
+            "VendorID": 4098,
+            "DeviceID": 37966,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4810 Series",
+            "VendorID": 4098,
+            "DeviceID": 37966,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4820",
+            "VendorID": 4098,
+            "DeviceID": 37966,
+            "Preset": 6
+        },
+        {
+            "Description": "AMD FireStream 9270",
+            "VendorID": 4098,
+            "DeviceID": 37968,
+            "Preset": 5
+        },
+        {
+            "Description": "AMD FireStream 9250",
+            "VendorID": 4098,
+            "DeviceID": 37970,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4800 Series",
+            "VendorID": 4098,
+            "DeviceID": 37984,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4800 Series",
+            "VendorID": 4098,
+            "DeviceID": 37986,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4600 Series",
+            "VendorID": 4098,
+            "DeviceID": 38032,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 4710",
+            "VendorID": 4098,
+            "DeviceID": 38032,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4600 Series",
+            "VendorID": 4098,
+            "DeviceID": 38040,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 4650",
+            "VendorID": 4098,
+            "DeviceID": 38040,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 4670",
+            "VendorID": 4098,
+            "DeviceID": 38040,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 4700",
+            "VendorID": 4098,
+            "DeviceID": 38040,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4720",
+            "VendorID": 4098,
+            "DeviceID": 38040,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4770",
+            "VendorID": 4098,
+            "DeviceID": 38067,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4700 Series",
+            "VendorID": 4098,
+            "DeviceID": 38068,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4770",
+            "VendorID": 4098,
+            "DeviceID": 38069,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 2400 XT",
+            "VendorID": 4098,
+            "DeviceID": 38081,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 2350 Series",
+            "VendorID": 4098,
+            "DeviceID": 38083,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 2400 Series",
+            "VendorID": 4098,
+            "DeviceID": 38083,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 3410",
+            "VendorID": 4098,
+            "DeviceID": 38083,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 2350",
+            "VendorID": 4098,
+            "DeviceID": 38087,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon HD 2400 XT",
+            "VendorID": 4098,
+            "DeviceID": 38088,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon HD 2400",
+            "VendorID": 4098,
+            "DeviceID": 38089,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 2400 Series",
+            "VendorID": 4098,
+            "DeviceID": 38092,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 3690",
+            "VendorID": 4098,
+            "DeviceID": 38145,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI Radeon HD 3800 Series",
+            "VendorID": 4098,
+            "DeviceID": 38145,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI Radeon HD 3870",
+            "VendorID": 4098,
+            "DeviceID": 38145,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI Radeon HD 4750",
+            "VendorID": 4098,
+            "DeviceID": 38145,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 3690",
+            "VendorID": 4098,
+            "DeviceID": 38149,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 3800 Series",
+            "VendorID": 4098,
+            "DeviceID": 38149,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 3850",
+            "VendorID": 4098,
+            "DeviceID": 38149,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 3850",
+            "VendorID": 4098,
+            "DeviceID": 38149,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4730",
+            "VendorID": 4098,
+            "DeviceID": 38149,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 4750",
+            "VendorID": 4098,
+            "DeviceID": 38149,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 3830",
+            "VendorID": 4098,
+            "DeviceID": 38151,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 3870 X2",
+            "VendorID": 4098,
+            "DeviceID": 38159,
+            "Preset": 6
+        },
+        {
+            "Description": "ATI Radeon HD 3850 X2",
+            "VendorID": 4098,
+            "DeviceID": 38163,
+            "Preset": 6
+        },
+        {
+            "Description": "AMD FireStream 9170",
+            "VendorID": 4098,
+            "DeviceID": 38169,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4550",
+            "VendorID": 4098,
+            "DeviceID": 38208,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4590",
+            "VendorID": 4098,
+            "DeviceID": 38208,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4300/4500 Series",
+            "VendorID": 4098,
+            "DeviceID": 38223,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 4450",
+            "VendorID": 4098,
+            "DeviceID": 38223,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 4520",
+            "VendorID": 4098,
+            "DeviceID": 38223,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 4550",
+            "VendorID": 4098,
+            "DeviceID": 38223,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Mobility Radeon HD 2600",
+            "VendorID": 4098,
+            "DeviceID": 38273,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Mobility Radeon HD 2600 XT",
+            "VendorID": 4098,
+            "DeviceID": 38275,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 2600 XT",
+            "VendorID": 4098,
+            "DeviceID": 38280,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 2600 PRO",
+            "VendorID": 4098,
+            "DeviceID": 38281,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 3600 Series",
+            "VendorID": 4098,
+            "DeviceID": 38281,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 3610",
+            "VendorID": 4098,
+            "DeviceID": 38281,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 3610",
+            "VendorID": 4098,
+            "DeviceID": 38281,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 2600 X2 Series",
+            "VendorID": 4098,
+            "DeviceID": 38282,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 3600 Series",
+            "VendorID": 4098,
+            "DeviceID": 38289,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI All-in-Wonder HD",
+            "VendorID": 4098,
+            "DeviceID": 38296,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 3600 Series",
+            "VendorID": 4098,
+            "DeviceID": 38296,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 3730",
+            "VendorID": 4098,
+            "DeviceID": 38296,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 4570",
+            "VendorID": 4098,
+            "DeviceID": 38296,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4570",
+            "VendorID": 4098,
+            "DeviceID": 38296,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4580",
+            "VendorID": 4098,
+            "DeviceID": 38296,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4580",
+            "VendorID": 4098,
+            "DeviceID": 38296,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD 4610",
+            "VendorID": 4098,
+            "DeviceID": 38296,
+            "Preset": 5
+        },
+        {
+            "Description": "ATI Radeon HD3750",
+            "VendorID": 4098,
+            "DeviceID": 38296,
+            "Preset": 4
+        },
+        {
+            "Description": "ATI Radeon HD 3400 Series",
+            "VendorID": 4098,
+            "DeviceID": 38336,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI Radeon HD 3550",
+            "VendorID": 4098,
+            "DeviceID": 38336,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI Radeon HD 3570",
+            "VendorID": 4098,
+            "DeviceID": 38336,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI Radeon HD 4250",
+            "VendorID": 4098,
+            "DeviceID": 38336,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 3400 Series",
+            "VendorID": 4098,
+            "DeviceID": 38341,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 3450",
+            "VendorID": 4098,
+            "DeviceID": 38341,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 3550",
+            "VendorID": 4098,
+            "DeviceID": 38341,
+            "Preset": 3
+        },
+        {
+            "Description": "ATI Radeon HD 4230",
+            "VendorID": 4098,
+            "DeviceID": 38341,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 4250",
+            "VendorID": 4098,
+            "DeviceID": 38341,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 3200 Graphics",
+            "VendorID": 4098,
+            "DeviceID": 38416,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon 3100 Graphics",
+            "VendorID": 4098,
+            "DeviceID": 38417,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 3300 Graphics",
+            "VendorID": 4098,
+            "DeviceID": 38420,
+            "Preset": 2
+        },
+        {
+            "Description": "AMD 760G",
+            "VendorID": 4098,
+            "DeviceID": 38422,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 4200",
+            "VendorID": 4098,
+            "DeviceID": 38672,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 4290",
+            "VendorID": 4098,
+            "DeviceID": 38676,
+            "Preset": 2
+        },
+        {
+            "Description": "ATI Radeon HD 4250",
+            "VendorID": 4098,
+            "DeviceID": 38677,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 Ultra",
+            "VendorID": 4318,
+            "DeviceID": 64,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800",
+            "VendorID": 4318,
+            "DeviceID": 65,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 LE",
+            "VendorID": 4318,
+            "DeviceID": 66,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 XE",
+            "VendorID": 4318,
+            "DeviceID": 67,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 XT",
+            "VendorID": 4318,
+            "DeviceID": 68,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 GT",
+            "VendorID": 4318,
+            "DeviceID": 69,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 GT",
+            "VendorID": 4318,
+            "DeviceID": 70,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 GS",
+            "VendorID": 4318,
+            "DeviceID": 71,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 XT",
+            "VendorID": 4318,
+            "DeviceID": 72,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 3400",
+            "VendorID": 4318,
+            "DeviceID": 77,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 4000",
+            "VendorID": 4318,
+            "DeviceID": 78,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7800 GTX",
+            "VendorID": 4318,
+            "DeviceID": 144,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7800 GTX",
+            "VendorID": 4318,
+            "DeviceID": 145,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7800 GT",
+            "VendorID": 4318,
+            "DeviceID": 146,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7800 GS",
+            "VendorID": 4318,
+            "DeviceID": 147,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7800 SLI",
+            "VendorID": 4318,
+            "DeviceID": 149,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce Go 7800",
+            "VendorID": 4318,
+            "DeviceID": 152,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce Go 7800 GTX",
+            "VendorID": 4318,
+            "DeviceID": 153,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 4500",
+            "VendorID": 4318,
+            "DeviceID": 157,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 GS",
+            "VendorID": 4318,
+            "DeviceID": 192,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800",
+            "VendorID": 4318,
+            "DeviceID": 193,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 LE",
+            "VendorID": 4318,
+            "DeviceID": 194,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 XT",
+            "VendorID": 4318,
+            "DeviceID": 195,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce Go 6800",
+            "VendorID": 4318,
+            "DeviceID": 200,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce Go 6800 Ultra",
+            "VendorID": 4318,
+            "DeviceID": 201,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX Go1400",
+            "VendorID": 4318,
+            "DeviceID": 204,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 3450/4000 SDI",
+            "VendorID": 4318,
+            "DeviceID": 205,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 1400",
+            "VendorID": 4318,
+            "DeviceID": 206,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6600 GT",
+            "VendorID": 4318,
+            "DeviceID": 241,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6600",
+            "VendorID": 4318,
+            "DeviceID": 242,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6200",
+            "VendorID": 4318,
+            "DeviceID": 243,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6600 LE",
+            "VendorID": 4318,
+            "DeviceID": 244,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7800 GS",
+            "VendorID": 4318,
+            "DeviceID": 245,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 GS/XT",
+            "VendorID": 4318,
+            "DeviceID": 246,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 3400/4400",
+            "VendorID": 4318,
+            "DeviceID": 248,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 Series GPU",
+            "VendorID": 4318,
+            "DeviceID": 249,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce PCX 5750",
+            "VendorID": 4318,
+            "DeviceID": 250,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce PCX 5900",
+            "VendorID": 4318,
+            "DeviceID": 251,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro PCI-E Series",
+            "VendorID": 4318,
+            "DeviceID": 253,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro PCI-E Series",
+            "VendorID": 4318,
+            "DeviceID": 253,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 1300",
+            "VendorID": 4318,
+            "DeviceID": 254,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce2 MX/MX 400",
+            "VendorID": 4318,
+            "DeviceID": 272,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce2 MX/MX 400",
+            "VendorID": 4318,
+            "DeviceID": 272,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce2 MX200",
+            "VendorID": 4318,
+            "DeviceID": 273,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro2 MXR/EX",
+            "VendorID": 4318,
+            "DeviceID": 275,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6600 GT",
+            "VendorID": 4318,
+            "DeviceID": 320,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6600",
+            "VendorID": 4318,
+            "DeviceID": 321,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6600 LE",
+            "VendorID": 4318,
+            "DeviceID": 322,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6600 VE",
+            "VendorID": 4318,
+            "DeviceID": 323,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6610 XL",
+            "VendorID": 4318,
+            "DeviceID": 325,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6700 XL",
+            "VendorID": 4318,
+            "DeviceID": 327,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce Go 6600",
+            "VendorID": 4318,
+            "DeviceID": 328,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS 440",
+            "VendorID": 4318,
+            "DeviceID": 330,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 540M",
+            "VendorID": 4318,
+            "DeviceID": 332,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 550",
+            "VendorID": 4318,
+            "DeviceID": 333,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 540",
+            "VendorID": 4318,
+            "DeviceID": 334,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6200",
+            "VendorID": 4318,
+            "DeviceID": 335,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6500",
+            "VendorID": 4318,
+            "DeviceID": 352,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6200 TurboCache(TM)",
+            "VendorID": 4318,
+            "DeviceID": 353,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6200SE TurboCache(TM)",
+            "VendorID": 4318,
+            "DeviceID": 354,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6200 LE",
+            "VendorID": 4318,
+            "DeviceID": 355,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS 285",
+            "VendorID": 4318,
+            "DeviceID": 357,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce Go 6200/6400",
+            "VendorID": 4318,
+            "DeviceID": 359,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce Go 6200/6400",
+            "VendorID": 4318,
+            "DeviceID": 360,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6250",
+            "VendorID": 4318,
+            "DeviceID": 361,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7100 GS",
+            "VendorID": 4318,
+            "DeviceID": 362,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 MX 460",
+            "VendorID": 4318,
+            "DeviceID": 368,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 MX 440",
+            "VendorID": 4318,
+            "DeviceID": 369,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 MX 420",
+            "VendorID": 4318,
+            "DeviceID": 370,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 MX 440-SE",
+            "VendorID": 4318,
+            "DeviceID": 371,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro4 550 XGL",
+            "VendorID": 4318,
+            "DeviceID": 376,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS",
+            "VendorID": 4318,
+            "DeviceID": 378,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS",
+            "VendorID": 4318,
+            "DeviceID": 378,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 MX 440 with AGP8X",
+            "VendorID": 4318,
+            "DeviceID": 385,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce MX 4000",
+            "VendorID": 4318,
+            "DeviceID": 389,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro4 580 XGL",
+            "VendorID": 4318,
+            "DeviceID": 392,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS with AGP8X",
+            "VendorID": 4318,
+            "DeviceID": 394,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS with AGP8X",
+            "VendorID": 4318,
+            "DeviceID": 394,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro4 380 XGL",
+            "VendorID": 4318,
+            "DeviceID": 395,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8800 GTX",
+            "VendorID": 4318,
+            "DeviceID": 401,
+            "Preset": 4
+        },
+        {
+            "Description": "GeForce 8800 GTS",
+            "VendorID": 4318,
+            "DeviceID": 403,
+            "Preset": 4
+        },
+        {
+            "Description": "GeForce 8800 Ultra",
+            "VendorID": 4318,
+            "DeviceID": 404,
+            "Preset": 4
+        },
+        {
+            "Description": "Tesla C870",
+            "VendorID": 4318,
+            "DeviceID": 407,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 5600",
+            "VendorID": 4318,
+            "DeviceID": 413,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 4600",
+            "VendorID": 4318,
+            "DeviceID": 414,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7350 LE",
+            "VendorID": 4318,
+            "DeviceID": 464,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7300 LE",
+            "VendorID": 4318,
+            "DeviceID": 465,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7550 LE",
+            "VendorID": 4318,
+            "DeviceID": 466,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7300 SE/7200 GS",
+            "VendorID": 4318,
+            "DeviceID": 467,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS 120M",
+            "VendorID": 4318,
+            "DeviceID": 475,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7500 LE",
+            "VendorID": 4318,
+            "DeviceID": 477,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 350",
+            "VendorID": 4318,
+            "DeviceID": 478,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7300 GS",
+            "VendorID": 4318,
+            "DeviceID": 479,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800",
+            "VendorID": 4318,
+            "DeviceID": 529,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 LE",
+            "VendorID": 4318,
+            "DeviceID": 530,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 GT",
+            "VendorID": 4318,
+            "DeviceID": 533,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6800 XT",
+            "VendorID": 4318,
+            "DeviceID": 536,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6200",
+            "VendorID": 4318,
+            "DeviceID": 545,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6200 A-LE",
+            "VendorID": 4318,
+            "DeviceID": 546,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6150",
+            "VendorID": 4318,
+            "DeviceID": 576,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6150 LE",
+            "VendorID": 4318,
+            "DeviceID": 577,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6100",
+            "VendorID": 4318,
+            "DeviceID": 578,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS 210S / NVIDIA GeForce 6150LE",
+            "VendorID": 4318,
+            "DeviceID": 581,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 Ti 4600",
+            "VendorID": 4318,
+            "DeviceID": 592,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 Ti 4400",
+            "VendorID": 4318,
+            "DeviceID": 593,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 Ti 4200",
+            "VendorID": 4318,
+            "DeviceID": 595,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro4 900 XGL",
+            "VendorID": 4318,
+            "DeviceID": 600,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro4 750 XGL",
+            "VendorID": 4318,
+            "DeviceID": 601,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro4 700 XGL",
+            "VendorID": 4318,
+            "DeviceID": 603,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 Ti 4800",
+            "VendorID": 4318,
+            "DeviceID": 640,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 Ti 4200 with AGP8X",
+            "VendorID": 4318,
+            "DeviceID": 641,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce4 Ti 4800SE",
+            "VendorID": 4318,
+            "DeviceID": 642,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro4 980 XGL",
+            "VendorID": 4318,
+            "DeviceID": 648,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro4 Go700",
+            "VendorID": 4318,
+            "DeviceID": 652,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7900 GTX",
+            "VendorID": 4318,
+            "DeviceID": 656,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7900 GT/GTO",
+            "VendorID": 4318,
+            "DeviceID": 657,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7900 GS",
+            "VendorID": 4318,
+            "DeviceID": 658,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7950 GX2",
+            "VendorID": 4318,
+            "DeviceID": 659,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7950 GX2",
+            "VendorID": 4318,
+            "DeviceID": 660,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7950 GT",
+            "VendorID": 4318,
+            "DeviceID": 661,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce Go 7900 GS",
+            "VendorID": 4318,
+            "DeviceID": 664,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce Go 7900 GTX",
+            "VendorID": 4318,
+            "DeviceID": 665,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 5500",
+            "VendorID": 4318,
+            "DeviceID": 668,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 3500",
+            "VendorID": 4318,
+            "DeviceID": 669,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 1500",
+            "VendorID": 4318,
+            "DeviceID": 670,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 4500 X2",
+            "VendorID": 4318,
+            "DeviceID": 671,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7600 GT",
+            "VendorID": 4318,
+            "DeviceID": 736,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7600 GS",
+            "VendorID": 4318,
+            "DeviceID": 737,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7300 GT",
+            "VendorID": 4318,
+            "DeviceID": 738,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7900 GS",
+            "VendorID": 4318,
+            "DeviceID": 739,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7950 GT",
+            "VendorID": 4318,
+            "DeviceID": 740,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5800 Ultra",
+            "VendorID": 4318,
+            "DeviceID": 769,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5800",
+            "VendorID": 4318,
+            "DeviceID": 770,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 2000",
+            "VendorID": 4318,
+            "DeviceID": 776,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 1000",
+            "VendorID": 4318,
+            "DeviceID": 777,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5600 Ultra",
+            "VendorID": 4318,
+            "DeviceID": 785,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5600",
+            "VendorID": 4318,
+            "DeviceID": 786,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5600XT",
+            "VendorID": 4318,
+            "DeviceID": 788,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX Go5600",
+            "VendorID": 4318,
+            "DeviceID": 794,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX Go700",
+            "VendorID": 4318,
+            "DeviceID": 796,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5200 Ultra",
+            "VendorID": 4318,
+            "DeviceID": 801,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5200",
+            "VendorID": 4318,
+            "DeviceID": 802,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5200LE",
+            "VendorID": 4318,
+            "DeviceID": 803,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX Go5200 64M",
+            "VendorID": 4318,
+            "DeviceID": 804,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5500",
+            "VendorID": 4318,
+            "DeviceID": 806,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5500",
+            "VendorID": 4318,
+            "DeviceID": 806,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS 280 PCI",
+            "VendorID": 4318,
+            "DeviceID": 810,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 500/FX 600",
+            "VendorID": 4318,
+            "DeviceID": 811,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 500/FX 600",
+            "VendorID": 4318,
+            "DeviceID": 811,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5900 Ultra",
+            "VendorID": 4318,
+            "DeviceID": 816,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5900",
+            "VendorID": 4318,
+            "DeviceID": 817,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5950 Ultra",
+            "VendorID": 4318,
+            "DeviceID": 819,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 3000",
+            "VendorID": 4318,
+            "DeviceID": 824,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 700",
+            "VendorID": 4318,
+            "DeviceID": 831,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5700 Ultra",
+            "VendorID": 4318,
+            "DeviceID": 833,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5700",
+            "VendorID": 4318,
+            "DeviceID": 834,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5700LE",
+            "VendorID": 4318,
+            "DeviceID": 835,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX 5700VE",
+            "VendorID": 4318,
+            "DeviceID": 836,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce FX Go5700",
+            "VendorID": 4318,
+            "DeviceID": 839,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX Go1000",
+            "VendorID": 4318,
+            "DeviceID": 844,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 1100",
+            "VendorID": 4318,
+            "DeviceID": 846,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7650 GS",
+            "VendorID": 4318,
+            "DeviceID": 907,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7650 GS",
+            "VendorID": 4318,
+            "DeviceID": 912,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7600 GT",
+            "VendorID": 4318,
+            "DeviceID": 913,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7600 GS",
+            "VendorID": 4318,
+            "DeviceID": 914,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7300 GT",
+            "VendorID": 4318,
+            "DeviceID": 915,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7600 LE",
+            "VendorID": 4318,
+            "DeviceID": 916,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7300 GT",
+            "VendorID": 4318,
+            "DeviceID": 917,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 560",
+            "VendorID": 4318,
+            "DeviceID": 926,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6150SE nForce 430",
+            "VendorID": 4318,
+            "DeviceID": 976,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6100 nForce 405",
+            "VendorID": 4318,
+            "DeviceID": 977,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6100 nForce 400",
+            "VendorID": 4318,
+            "DeviceID": 978,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 6100 nForce 420",
+            "VendorID": 4318,
+            "DeviceID": 981,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7025 / NVIDIA nForce 630a",
+            "VendorID": 4318,
+            "DeviceID": 982,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8600 GTS",
+            "VendorID": 4318,
+            "DeviceID": 1024,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 8600 GT",
+            "VendorID": 4318,
+            "DeviceID": 1025,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 8600 GT",
+            "VendorID": 4318,
+            "DeviceID": 1026,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 8600 GS",
+            "VendorID": 4318,
+            "DeviceID": 1027,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8400 GS",
+            "VendorID": 4318,
+            "DeviceID": 1028,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8300 GS",
+            "VendorID": 4318,
+            "DeviceID": 1030,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 370",
+            "VendorID": 4318,
+            "DeviceID": 1034,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 570",
+            "VendorID": 4318,
+            "DeviceID": 1038,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 1700",
+            "VendorID": 4318,
+            "DeviceID": 1039,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce GT 330",
+            "VendorID": 4318,
+            "DeviceID": 1040,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8400 SE",
+            "VendorID": 4318,
+            "DeviceID": 1056,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8500 GT",
+            "VendorID": 4318,
+            "DeviceID": 1057,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8400 GS",
+            "VendorID": 4318,
+            "DeviceID": 1058,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8300 GS",
+            "VendorID": 4318,
+            "DeviceID": 1059,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8400 GS",
+            "VendorID": 4318,
+            "DeviceID": 1060,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9400 GT",
+            "VendorID": 4318,
+            "DeviceID": 1068,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS 290",
+            "VendorID": 4318,
+            "DeviceID": 1071,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7050 PV / NVIDIA nForce 630a",
+            "VendorID": 4318,
+            "DeviceID": 1338,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7050 PV / NVIDIA nForce 630a",
+            "VendorID": 4318,
+            "DeviceID": 1339,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7025 / NVIDIA nForce 630a",
+            "VendorID": 4318,
+            "DeviceID": 1342,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce GTX 295",
+            "VendorID": 4318,
+            "DeviceID": 1504,
+            "Preset": 5
+        },
+        {
+            "Description": "GeForce GTX 280",
+            "VendorID": 4318,
+            "DeviceID": 1505,
+            "Preset": 5
+        },
+        {
+            "Description": "GeForce GTX 260",
+            "VendorID": 4318,
+            "DeviceID": 1506,
+            "Preset": 4
+        },
+        {
+            "Description": "GeForce GTX 285",
+            "VendorID": 4318,
+            "DeviceID": 1507,
+            "Preset": 5
+        },
+        {
+            "Description": "GeForce GTX 275",
+            "VendorID": 4318,
+            "DeviceID": 1510,
+            "Preset": 5
+        },
+        {
+            "Description": "Tesla C1060",
+            "VendorID": 4318,
+            "DeviceID": 1511,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce GTX 260",
+            "VendorID": 4318,
+            "DeviceID": 1514,
+            "Preset": 4
+        },
+        {
+            "Description": "GeForce GTX 295",
+            "VendorID": 4318,
+            "DeviceID": 1515,
+            "Preset": 5
+        },
+        {
+            "Description": "Quadroplex 2200 D2",
+            "VendorID": 4318,
+            "DeviceID": 1517,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadroplex 2200 S4",
+            "VendorID": 4318,
+            "DeviceID": 1528,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro CX",
+            "VendorID": 4318,
+            "DeviceID": 1529,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 5800",
+            "VendorID": 4318,
+            "DeviceID": 1533,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 4800",
+            "VendorID": 4318,
+            "DeviceID": 1534,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 3800",
+            "VendorID": 4318,
+            "DeviceID": 1535,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8800 GTS 512",
+            "VendorID": 4318,
+            "DeviceID": 1536,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 9800 GT",
+            "VendorID": 4318,
+            "DeviceID": 1537,
+            "Preset": 4
+        },
+        {
+            "Description": "GeForce 8800 GT",
+            "VendorID": 4318,
+            "DeviceID": 1538,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce GT 230",
+            "VendorID": 4318,
+            "DeviceID": 1539,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9800 GX2",
+            "VendorID": 4318,
+            "DeviceID": 1540,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 9800 GT",
+            "VendorID": 4318,
+            "DeviceID": 1541,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 8800 GS",
+            "VendorID": 4318,
+            "DeviceID": 1542,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce GTS 240",
+            "VendorID": 4318,
+            "DeviceID": 1543,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8800 GS",
+            "VendorID": 4318,
+            "DeviceID": 1549,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 9600 GSO",
+            "VendorID": 4318,
+            "DeviceID": 1552,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 8800 GT",
+            "VendorID": 4318,
+            "DeviceID": 1553,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 9800 GTX/9800 GTX+",
+            "VendorID": 4318,
+            "DeviceID": 1554,
+            "Preset": 4
+        },
+        {
+            "Description": "GeForce 9800 GTX+",
+            "VendorID": 4318,
+            "DeviceID": 1555,
+            "Preset": 4
+        },
+        {
+            "Description": "GeForce 9800 GT",
+            "VendorID": 4318,
+            "DeviceID": 1556,
+            "Preset": 4
+        },
+        {
+            "Description": "GeForce GTS 250",
+            "VendorID": 4318,
+            "DeviceID": 1557,
+            "Preset": 3
+        },
+        {
+            "Description": "Quadro FX 4700 X2",
+            "VendorID": 4318,
+            "DeviceID": 1561,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 3700",
+            "VendorID": 4318,
+            "DeviceID": 1562,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro VX 200",
+            "VendorID": 4318,
+            "DeviceID": 1563,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9600 GT",
+            "VendorID": 4318,
+            "DeviceID": 1570,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 9600 GS",
+            "VendorID": 4318,
+            "DeviceID": 1571,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 9600 GSO 512",
+            "VendorID": 4318,
+            "DeviceID": 1573,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce GT 130",
+            "VendorID": 4318,
+            "DeviceID": 1574,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce GT 140",
+            "VendorID": 4318,
+            "DeviceID": 1575,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9600 GT",
+            "VendorID": 4318,
+            "DeviceID": 1581,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 9600 GT",
+            "VendorID": 4318,
+            "DeviceID": 1582,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 9600 GSO",
+            "VendorID": 4318,
+            "DeviceID": 1589,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 9600 GT",
+            "VendorID": 4318,
+            "DeviceID": 1591,
+            "Preset": 3
+        },
+        {
+            "Description": "Quadro FX 1800",
+            "VendorID": 4318,
+            "DeviceID": 1592,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9500 GT",
+            "VendorID": 4318,
+            "DeviceID": 1600,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9400 GT",
+            "VendorID": 4318,
+            "DeviceID": 1601,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9500 GT",
+            "VendorID": 4318,
+            "DeviceID": 1603,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9500 GS",
+            "VendorID": 4318,
+            "DeviceID": 1604,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9500 GS",
+            "VendorID": 4318,
+            "DeviceID": 1605,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce GT 120",
+            "VendorID": 4318,
+            "DeviceID": 1606,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 380",
+            "VendorID": 4318,
+            "DeviceID": 1624,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 580",
+            "VendorID": 4318,
+            "DeviceID": 1625,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9400 GT",
+            "VendorID": 4318,
+            "DeviceID": 1627,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce G210",
+            "VendorID": 4318,
+            "DeviceID": 1631,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce GTX 480",
+            "VendorID": 4318,
+            "DeviceID": 1728,
+            "Preset": 6
+        },
+        {
+            "Description": "GeForce GTX 465",
+            "VendorID": 4318,
+            "DeviceID": 1732,
+            "Preset": 5
+        },
+        {
+            "Description": "GeForce GTX 470",
+            "VendorID": 4318,
+            "DeviceID": 1741,
+            "Preset": 5
+        },
+        {
+            "Description": "GeForce 9300 GE",
+            "VendorID": 4318,
+            "DeviceID": 1760,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9300 GS",
+            "VendorID": 4318,
+            "DeviceID": 1761,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8400",
+            "VendorID": 4318,
+            "DeviceID": 1762,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8400 SE",
+            "VendorID": 4318,
+            "DeviceID": 1763,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8400 GS",
+            "VendorID": 4318,
+            "DeviceID": 1764,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce G100",
+            "VendorID": 4318,
+            "DeviceID": 1766,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9300 SE",
+            "VendorID": 4318,
+            "DeviceID": 1767,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9300M GS",
+            "VendorID": 4318,
+            "DeviceID": 1769,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS 420",
+            "VendorID": 4318,
+            "DeviceID": 1784,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro FX 370 LP",
+            "VendorID": 4318,
+            "DeviceID": 1785,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS 450",
+            "VendorID": 4318,
+            "DeviceID": 1786,
+            "Preset": 2
+        },
+        {
+            "Description": "Quadro NVS 295",
+            "VendorID": 4318,
+            "DeviceID": 1789,
+            "Preset": 2
+        },
+        {
+            "Description": "HICx16 + Graphics",
+            "VendorID": 4318,
+            "DeviceID": 1791,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7150 / NVIDIA nForce 630i",
+            "VendorID": 4318,
+            "DeviceID": 2016,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7100 / NVIDIA nForce 630i",
+            "VendorID": 4318,
+            "DeviceID": 2017,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7050 / NVIDIA nForce 630i",
+            "VendorID": 4318,
+            "DeviceID": 2018,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7050 / NVIDIA nForce 610i",
+            "VendorID": 4318,
+            "DeviceID": 2019,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 7050 / NVIDIA nForce 620i",
+            "VendorID": 4318,
+            "DeviceID": 2021,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9200",
+            "VendorID": 4318,
+            "DeviceID": 2118,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9100",
+            "VendorID": 4318,
+            "DeviceID": 2119,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8300",
+            "VendorID": 4318,
+            "DeviceID": 2120,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8200",
+            "VendorID": 4318,
+            "DeviceID": 2121,
+            "Preset": 2
+        },
+        {
+            "Description": "nForce 730a",
+            "VendorID": 4318,
+            "DeviceID": 2122,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9200",
+            "VendorID": 4318,
+            "DeviceID": 2123,
+            "Preset": 2
+        },
+        {
+            "Description": "nForce 980a/780a SLI",
+            "VendorID": 4318,
+            "DeviceID": 2124,
+            "Preset": 2
+        },
+        {
+            "Description": "nForce 750a SLI",
+            "VendorID": 4318,
+            "DeviceID": 2125,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 8100 / nForce 720a",
+            "VendorID": 4318,
+            "DeviceID": 2127,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9400",
+            "VendorID": 4318,
+            "DeviceID": 2144,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9400",
+            "VendorID": 4318,
+            "DeviceID": 2145,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9300",
+            "VendorID": 4318,
+            "DeviceID": 2148,
+            "Preset": 2
+        },
+        {
+            "Description": "ION",
+            "VendorID": 4318,
+            "DeviceID": 2149,
+            "Preset": 2
+        },
+        {
+            "Description": "nForce 760i SLI",
+            "VendorID": 4318,
+            "DeviceID": 2152,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9400",
+            "VendorID": 4318,
+            "DeviceID": 2154,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9300 / nForce 730i",
+            "VendorID": 4318,
+            "DeviceID": 2156,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9200",
+            "VendorID": 4318,
+            "DeviceID": 2157,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9200",
+            "VendorID": 4318,
+            "DeviceID": 2161,
+            "Preset": 2
+        },
+        {
+            "Description": "ION",
+            "VendorID": 4318,
+            "DeviceID": 2164,
+            "Preset": 2
+        },
+        {
+            "Description": "ION",
+            "VendorID": 4318,
+            "DeviceID": 2166,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 9400",
+            "VendorID": 4318,
+            "DeviceID": 2170,
+            "Preset": 2
+        },
+        {
+            "Description": "ION",
+            "VendorID": 4318,
+            "DeviceID": 2173,
+            "Preset": 2
+        },
+        {
+            "Description": "ION",
+            "VendorID": 4318,
+            "DeviceID": 2660,
+            "Preset": 2
+        },
+        {
+            "Description": "ION LE",
+            "VendorID": 4318,
+            "DeviceID": 2174,
+            "Preset": 2
+        },
+        {
+            "Description": "ION LE",
+            "VendorID": 4318,
+            "DeviceID": 2175,
+            "Preset": 2
+        },
+        {
+            "Description": "GeForce 210",
+            "VendorID": 4318,
+            "DeviceID": 2595,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce G210",
+            "VendorID": 4318,
+            "DeviceID": 2656,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 205",
+            "VendorID": 4318,
+            "DeviceID": 2658,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce 210",
+            "VendorID": 4318,
+            "DeviceID": 2661,
+            "Preset": 3
+        },
+        {
+            "Description": "Quadro FX 380 LP",
+            "VendorID": 4318,
+            "DeviceID": 2680,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce GT 220",
+            "VendorID": 4318,
+            "DeviceID": 2592,
+            "Preset": 4
+        },
+        {
+            "Description": "GeForce GT 330",
+            "VendorID": 4318,
+            "DeviceID": 3232,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce GT 320",
+            "VendorID": 4318,
+            "DeviceID": 3234,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce GT 240",
+            "VendorID": 4318,
+            "DeviceID": 3235,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce GT 340",
+            "VendorID": 4318,
+            "DeviceID": 3236,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce GT 330",
+            "VendorID": 4318,
+            "DeviceID": 3239,
+            "Preset": 3
+        },
+        {
+            "Description": "GeForce GTS 450",
+            "VendorID": 4318,
+            "DeviceID": 3524,
+            "Preset": 5
+        },
+        {
+            "Description": "GeForce GTX 460",
+            "VendorID": 4318,
+            "DeviceID": 3618,
+            "Preset": 5
+        },
+        {
+            "Description": "GeForce GTX 580",
+            "VendorID": 4318,
+            "DeviceID": 4224,
+            "Preset": 5
+        }
+    ]
+}

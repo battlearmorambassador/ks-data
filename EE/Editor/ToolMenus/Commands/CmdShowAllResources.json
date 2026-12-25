@@ -1,0 +1,7 @@
+{
+    "Label": "Show All",
+    "RadioGroup": "Show Resources",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

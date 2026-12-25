@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/PICKUP_TYPHON",
+    "Description": "/Keystone/Language/CardsCarythia/PICKUP_TYPHON_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/PICKUP_TYPHON_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/TyphonCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Winter/Buff/Items/CaryGiveItemBuffTyphon",
+    "CooldownEventsRequired": 0
+}

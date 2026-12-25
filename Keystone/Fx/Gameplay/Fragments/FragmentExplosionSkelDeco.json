@@ -1,0 +1,59 @@
+{
+    "UseLightProbes": 1,
+    "Mesh": "FragmentDestroyed_skel.fbx",
+    "MeshScale": 0.40000001,
+    "DepthSortBias": 10,
+    "DistortionMaterial": "/Keystone/Fx/Weapons/Riptide/RiptideExplosionDecoDistortMat",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "FragmentExplosionProj",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ReplicationOverride": "RO_NEVER",
+    "TriggeredAnimation": "FragmentDestroyedA_anim.fbx",
+    "PlayTriggeredAnimOnStart": 1,
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 3.0999999,
+            "Multiplier": 0.30000001,
+            "FadeRange": [
+                0,
+                0.94999999
+            ],
+            "BaseValue": 0.1,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 1,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

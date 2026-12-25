@@ -1,0 +1,22 @@
+{
+    "PhysicsSleep": 1,
+    "BakeShadowsOnLightMaps": 0,
+    "CastsShadows": 0,
+    "UseLightProbes": 0,
+    "Mesh": "/Keystone/Fx/Characters/Nautica/PlacementGeyser.fbx",
+    "UseParentVisibility": 0,
+    "DeadParentInheritanceRule": "COPY",
+    "AttachmentDeformerType": "CULL",
+    "PhysicsBehavior": "",
+    "InterpolateKinematicMovement": 0,
+    "LandingCollisionVolume": [
+        2,
+        1,
+        2
+    ],
+    "LandingCollisionOffset": [
+        0,
+        0.80000001,
+        0
+    ]
+}

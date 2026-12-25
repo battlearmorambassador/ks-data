@@ -1,0 +1,105 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "HasLifeSpan": 0,
+    "LifeSpan": 0,
+    "Life": [
+        1.6,
+        3
+    ],
+    "Size": [
+        0.30000001,
+        0.60000002
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1.6
+        }
+    ],
+    "GrowthRate": [
+        0.2,
+        0.5
+    ],
+    "SpewCount": [
+        12,
+        16
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeFlipA",
+    "AnimateTiles": 1,
+    "ColorMax": [
+        255,
+        255,
+        255,
+        0
+    ],
+    "ColorKeys": [
+        [
+            255,
+            149,
+            0,
+            120
+        ],
+        [
+            67,
+            52,
+            41,
+            120
+        ],
+        [
+            31,
+            27,
+            24,
+            255
+        ],
+        [
+            11,
+            10,
+            9,
+            64
+        ]
+    ],
+    "RandOrientation": 1,
+    "Pivot": [
+        0,
+        -0.5,
+        0
+    ],
+    "FadeInOut": [
+        0.30000001,
+        0.30000001
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        0.1,
+        0.1,
+        0
+    ],
+    "NozzleSize": 0.30000001,
+    "Speed": [
+        2,
+        3
+    ],
+    "Drag": 0.5,
+    "Mass": [
+        -0.1,
+        -0.1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocityEndLife": [
+        8,
+        0,
+        8
+    ],
+    "FlowScale": [
+        0.2,
+        1,
+        0.2
+    ],
+    "FlowOffsetRate": [
+        0.1,
+        0,
+        0.1
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "Mesh": "ShieldWallParabolic.fbx",
+    "MeshScale": 0.75,
+    "DeadParentInheritanceRule": "INHERIT",
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidableRaycastable"
+}

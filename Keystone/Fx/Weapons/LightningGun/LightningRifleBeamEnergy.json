@@ -1,0 +1,52 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 24
+        }
+    ],
+    "ReplicaRunScriptInstance": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.44999999
+    ],
+    "Size": [
+        0.30000001,
+        0.40000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "SpewCount": [
+        16,
+        16
+    ],
+    "Material": "/Keystone/Fx/Electrical/ElectricalRoundMatEnergyColor",
+    "RandomStartFrame": 1,
+    "ColorMin": [
+        162,
+        100,
+        245,
+        255
+    ],
+    "ColorMax": [
+        177,
+        144,
+        237,
+        255
+    ],
+    "RandOrientation": 1,
+    "DrawRelative": 1,
+    "NozzleDev": 0.0099999998,
+    "NozzleSize": 0.5,
+    "Drag": 2
+}

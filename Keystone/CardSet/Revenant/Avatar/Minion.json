@@ -1,0 +1,18 @@
+{
+    "ShadowLightmaps": 1,
+    "Mesh": "/Keystone/Characters/Male/Revenant/DesoGrunt/DesoGrunt_skel.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Objects/Temporary/BlueUP"
+    ],
+    "Icon": "/Keystone/Menus/Graphics/ChampionPortraits/Special/Empty.png",
+    "VoiceBox": "/Keystone/Sounds/Characters/Desolation/Grunt/Vocals/DesoGruntVoicebox",
+    "AnimControllerType": "/Keystone/AnimTree/GruntAnimTreeController",
+    "DamageControllerType": "/Keystone/Game/FFADamageController",
+    "InventoryControllerType": "RevenantMinionInventoryController",
+    "IsCameraIndependent": 1,
+    "UseLegacyCameraCorrection": 1,
+    "MaxShield": 100,
+    "MaxArmor": 100,
+    "AvatarName": "/Keystone/Language/Characters/DesolationGrunt",
+    "PrimaryPlacementType": "MINION"
+}

@@ -1,0 +1,42 @@
+{
+    "Blend": "BLEND_ADD",
+    "Shader0": "/EE/Shaders/SkyboxFill.hlsl",
+    "COMBINER_OP": "NONE",
+    "WORLD_POS_GLOW": 0,
+    "USE_SECOND_TEXTURE": 0,
+    "SECOND_TEXTURE_USES_UV1": 0,
+    "RED_VERT_MULTIPLY": 0,
+    "SECOND_COLOR_TINT": 0,
+    "FRESNEL_MASK": 0,
+    "INVERT_FRESNEL": 0,
+    "RIPPLE": 0,
+    "RIPPLE_AFFECTS_SECONDARY": 0,
+    "FADEYEDGE": 0,
+    "FADEXEDGE": 0,
+    "VS:Pan": [
+        0,
+        0,
+        0
+    ],
+    "VS:uvOffset": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "VS:uvScales": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:Scalar1": 1,
+    "PS:TintColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:UnlitAtten": 1,
+    "TX:DiffuseMap": "Textures/Default_d.png"
+}

@@ -1,0 +1,191 @@
+{
+    "AnimTree": "BristleFPAnimTree.animtree",
+    "SoundEvents": [
+        {
+            "EventName": "SFXChampionBodyfall",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionBodyfall",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionClamberFoley",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionMantleFoley",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionJumpFoley",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/Movement/GrPlJump",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyStep",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Foley/BristleFoleyStep",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": "SFXChampionFoleyStepCancel"
+        },
+        {
+            "EventName": "SFXChampionFoleyJumpLift",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Foley/BristleFoleyJumpLift",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyJumpLanding",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Foley/BristleFoleyStep",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXBristleClamberHandPlant",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Foley/BristleClamberHandPlantLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionClamberFoley",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Foley/BristleFoleyStepClamberHandPlantLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXBristleRockThrowFoleyPullback",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Foley/BristleFoleyRockThrowPull",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyCardEquip",
+            "Sound": "/Keystone/Sounds/Characters/Bristle/Foley/BristleFoleyWallEquip",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "BristleThrowGrunt",
+            "Sound": "/Keystone/Sounds/Dialog/Barks/Battle/Bristle/OnMelee/BristleThrowGrunt",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        }
+    ],
+    "ParticleEvents": [
+        {
+            "EventName": "BristleMeleeRH",
+            "ParticleSys": "/Keystone/Fx/Characters/Bristle/BristleMeleeBasic",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_R1_WEAPON1",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_ALL"
+        }
+    ],
+    "SurfaceSensitiveEffects": [
+        {
+            "AnimEventSymbols": [
+                "FPStepL"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Bristle/Footsteps/BristleStepWalk",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "RUN",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Bristle/Footsteps/BristleStepWalk"
+                },
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Bristle/Footsteps/BristleStepWalk"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPStepR"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Bristle/Footsteps/BristleStepWalk",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "RUN",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Bristle/Footsteps/BristleStepWalk"
+                },
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Bristle/Footsteps/BristleStepWalk"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 1,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPLandSoft"
+            ],
+            "RaycasterBoneName": "GAME_C1_ROOT",
+            "HitEffect": "/Keystone/Sounds/Characters/Bristle/Land/BristleLand",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 0,
+            "AnimTreeVarsToSet": []
+        },
+        {
+            "AnimEventSymbols": [
+                "FPLandHeavy"
+            ],
+            "RaycasterBoneName": "GAME_C1_ROOT",
+            "HitEffect": "/Keystone/Sounds/Characters/Bristle/Land/BristleLand",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 0,
+            "AnimTreeVarsToSet": []
+        }
+    ]
+}

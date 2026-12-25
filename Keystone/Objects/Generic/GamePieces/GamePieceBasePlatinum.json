@@ -1,0 +1,33 @@
+{
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Metal",
+    "DETAILMAPPING": "DETAIL_MAP",
+    "NORMALS": "NONE",
+    "DIFFUSE_MAP": 0,
+    "ROUGHNESS_MAP": 0,
+    "SPECULAR_MAP": 0,
+    "VERTEX_AO": 1,
+    "PS:DiffuseColor": [
+        0.56,
+        0.58999997,
+        0.95999998,
+        1
+    ],
+    "PS:SpecularColor": [
+        0.94999999,
+        0.94999999,
+        0.94999999,
+        1
+    ],
+    "PS:DetailMapParams": [
+        5,
+        5,
+        1,
+        1
+    ],
+    "PS:DetailMapDiffuse": 0,
+    "PS:DetailMapNormalRange": 300,
+    "PS:DetailMapDiffuseRange": 100,
+    "PS:DetailMapRoughness": 0,
+    "PS:DetailMapStrength": 2,
+    "TX:DetailAlt": "GamePieceDetail_n.png"
+}

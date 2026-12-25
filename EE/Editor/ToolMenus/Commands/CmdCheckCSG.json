@@ -1,0 +1,6 @@
+{
+    "Label": "Check CSG Sheets",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

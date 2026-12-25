@@ -1,0 +1,14 @@
+{
+    "Sound Loop:DEFAULT": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamFleshHitEffectLoop",
+    "Sound Initial Contact:DEFAULT": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamFleshHit",
+    "Sound Loop:FLESH": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamFleshHitEffectLoop",
+    "Sound Initial Contact:FLESH": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamFleshHit",
+    "Sound Loop:PLAYER_FLESH": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamFleshHitEffectLoop",
+    "Sound Initial Contact:PLAYER_FLESH": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamFleshHit",
+    "Sound Loop:STALKER_FLESH": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamFleshHitEffectLoop",
+    "Sound Initial Contact:STALKER_FLESH": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamFleshHit",
+    "Sound Loop:FLESH_HEAD": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamFleshHitEffectLoop",
+    "Sound Initial Contact:FLESH_HEAD": "/Keystone/Sounds/Weapons/Nautica/WaterBeam/HitEffects/NauticaWaterBeamFleshHit",
+    "ThrottledPerSecond": 2,
+    "SoundOcclusionAllowed": 1
+}

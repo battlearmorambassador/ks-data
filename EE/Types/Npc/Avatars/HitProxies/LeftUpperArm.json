@@ -1,0 +1,7 @@
+{
+    "Shape": "CAPSULE",
+    "Height": 0.30000001,
+    "Radius": 0.1,
+    "Part": "ARM_LEFT",
+    "CriticalMultiplier": 1
+}

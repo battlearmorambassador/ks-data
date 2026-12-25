@@ -1,0 +1,14 @@
+{
+    "DepthSortBias": 200,
+    "DissolveOverride": "/Keystone/Fx/Common/CloudWrapA_d.png",
+    "IgnoreParentScale": 1,
+    "FadeParameter": "UnlitAtten",
+    "RequiresTarget": 0,
+    "Material": "/Keystone/Objects/Temporary/Abilities/BristleDebrisPile",
+    "Width": 3.5,
+    "Height": 3.5,
+    "Length": 2,
+    "ScaleU": 0.66000003,
+    "PolygonOffset": 0.050000001,
+    "UseDiscardAngle": 1
+}

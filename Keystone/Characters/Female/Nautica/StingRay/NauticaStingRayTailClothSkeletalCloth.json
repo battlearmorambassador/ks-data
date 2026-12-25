@@ -1,0 +1,73 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "ReceivesShadows": 1,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "CameraDependantHybridShadows": 0,
+    "Mesh": "NauticaStingRayTail_skel.fbx",
+    "SourceMesh": "NauticaStingRayTail_skel.fbx",
+    "DefaultBoneConfig": {
+        "distContraint": 0.5
+    },
+    "ControlData": "NauticaStingRayTailClothSkeletalClothData",
+    "Attribs": {
+        "dampeningRange": [
+            0.078299999,
+            0.097259998
+        ],
+        "collidingDampeningRange": [
+            0.053691,
+            0.087247998
+        ],
+        "massRange": [
+            0.248366,
+            0.30000001
+        ],
+        "distConstraintRange": [
+            0.0099999998,
+            2.2910221
+        ],
+        "worldVelocityAtten": [
+            1,
+            1,
+            1
+        ],
+        "worldVelocitySmooth": 0,
+        "shearingStiffness": 0.23,
+        "wind": [
+            1,
+            0,
+            1
+        ],
+        "windStrength": [
+            0,
+            0
+        ],
+        "windVolume": "/EE/Types/GraphicsRes/DefaultFlowVolumeB",
+        "windVolumeStrength": [
+            0.5,
+            0.5,
+            0.5
+        ],
+        "windVolumeScale": [
+            2,
+            2,
+            2
+        ],
+        "windVolumeOffsetRate": [
+            0.5,
+            0.5,
+            0.5
+        ],
+        "localSmoothing": 0,
+        "usePeerCollision": 0,
+        "dividingPlane": [
+            0,
+            0,
+            -1,
+            0
+        ],
+        "reduceStretchExponent": 1,
+        "orientationBasis": "NEG_X_Y"
+    }
+}

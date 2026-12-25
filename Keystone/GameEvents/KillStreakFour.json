@@ -1,0 +1,19 @@
+{
+    "ShowProgressOnFirstCount": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/KillStreak.lua",
+        "Function": "MatchAttackEvent",
+        "_stopStreakKillsNeeded": 4
+    },
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "KILL_STREAK_FOUR",
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/KillingSpree.png",
+    "SimpleCheck": 1,
+    "TagsToHide": [
+        "KILL"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "Name": "/Keystone/Language/Characters/NiiaVisionWard",
+    "Description": "/Keystone/Language/Characters/NiiaVisionWardCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/ControlClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaVisionWardCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/NiiaVision.png",
+    "CharacterName": "/Keystone/Language/Characters/Niia",
+    "CharacterClassDesc": "/Keystone/Language/Characters/WraithC_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/WraithC_Desc",
+    "Avatar": "/Keystone/CardSet/Niia/Avatar/NiiaVisionWard",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Niia/Avatar/NiiaVisionWardCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Niia/NiiaVision.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Niia/NiiaVision.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Niia/NiiaVision.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Niia/NiiaVision.png",
+    "Diorama": "/Keystone/Levels/Dioramas/Niia/NiiaA.level",
+    "BoardPieceMesh": "",
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowArcticFeatherUpgrade",
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowWoodlandUpgrade"
+    ]
+}

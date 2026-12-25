@@ -1,0 +1,10 @@
+{
+    "Label": "&Selectable Groups",
+    "Icon": "/EE/Editor/Toolbars/CommonTools/SelectableSmall.ico",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectToggleDecorationsSelectability",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectToggleCsgBrushSelectability",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectToggleIconsSelectability",
+        "/EE/Editor/ToolMenus/Commands/CmdToggleEffectsClickable"
+    ]
+}

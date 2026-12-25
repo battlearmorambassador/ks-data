@@ -1,0 +1,12 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "CameraDependantHybridShadows": 0,
+    "UseLightProbes": 0,
+    "Mesh": "TestCubeBoxUnitSquareUV.fbx",
+    "MeshScale": 1.001,
+    "OverrideMaterial": [
+        "/EE/Materials/Basic/HundredGrey"
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable"
+}

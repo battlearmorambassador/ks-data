@@ -1,0 +1,7 @@
+{
+    "WindowClass": "RebuildProcessWindowClass",
+    "ToolBar": "/EE/Editor/ToolMenus/Menus/RebuildProcessToolBar",
+    "StatusTextWindowType": "StatusTextWindowImpl",
+    "ColorBackground": "/EE/Editor/PreviewWindow/BackgroundColor",
+    "ColorTextNormal": "/EE/Editor/Browser/TextRegularColor"
+}

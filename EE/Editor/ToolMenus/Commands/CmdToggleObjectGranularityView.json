@@ -1,0 +1,8 @@
+{
+    "Label": "Object Granularity View",
+    "KeyBinding": "CTRL+ALT+KEY_O",
+    "KeyBindingLabel": "Ctrl+Alt+O",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

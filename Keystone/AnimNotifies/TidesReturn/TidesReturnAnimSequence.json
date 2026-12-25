@@ -1,0 +1,114 @@
+{
+    "FirstPersonSubTree": {
+        "SubTree": "/Keystone/AnimTree/KeystoneFPTidesReturnAbilitySubTree.animtree",
+        "SubTreeNodeId": "PRN_PRIMARY"
+    },
+    "ThirdPersonSubTree": {
+        "SubTree": "/Keystone/AnimTree/KeystoneTidesReturnAbilitySubTree.animtree",
+        "SubTreeNodeId": "PRN_PRIMARY",
+        "Handler:KeystoneAnimNotifyHandler": {
+            "Notifies": [
+                {
+                    "EventName": "ExecutesTidesReturnScript",
+                    "TargetContext": "All",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionAddBuff",
+                            "Action:KeystoneAnimNotifyActionAddBuff": {
+                                "Buff": "/Keystone/CardSet/Nautica/Buff/TidesReturn/TidesReturnBuff"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "EventName": "RemoveInvulnBuff",
+                    "TargetContext": "All",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionRemoveBuff",
+                            "Action:KeystoneAnimNotifyActionRemoveBuff": {
+                                "Buff": "/Keystone/CardSet/Nautica/Buff/TidesReturn/TidesReturnDamageBuff"
+                            }
+                        },
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionPopInputFilter",
+                            "Action:KeystoneAnimNotifyActionPopInputFilter": {
+                                "InputFilter": "/Keystone/Input/KeystoneNoInputInputFilter"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "EventName": "AddInvulnBuff",
+                    "TargetContext": "All",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionAddBuff",
+                            "Action:KeystoneAnimNotifyActionAddBuff": {
+                                "Buff": "/Keystone/CardSet/Nautica/Buff/TidesReturn/TidesReturnDamageBuff"
+                            }
+                        },
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionPushInputFilter",
+                            "Action:KeystoneAnimNotifyActionPushInputFilter": {
+                                "InputFilter": "/Keystone/Input/KeystoneNoInputInputFilter"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "EventName": "TidesTeleportOutFX",
+                    "TargetContext": "All",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionCreateDecoration",
+                            "Action:KeystoneAnimNotifyActionCreateDecoration": {
+                                "Decoration": {
+                                    "EntityType": "/Keystone/Fx/Characters/Nautica/Abilities/TidesReturn/TidesTeleportDecoOut",
+                                    "Name": "TidesOutDeco",
+                                    "Attach": 1,
+                                    "AttachBoneName": "GAME_C1_ROOT",
+                                    "Position:Type": "/Keystone/AnimNotifies/KeystoneVectorBinding",
+                                    "Position:KeystoneVectorBinding": [],
+                                    "Rotation:Type": "/Keystone/AnimNotifies/KeystoneRotationBinding",
+                                    "Rotation:KeystoneRotationBinding": []
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "EventName": "TidesTeleportInFX",
+                    "TargetContext": "All",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionCreateDecoration",
+                            "Action:KeystoneAnimNotifyActionCreateDecoration": {
+                                "Decoration": {
+                                    "EntityType": "/Keystone/Fx/Characters/Nautica/Abilities/TidesReturn/TidesTeleportDecoIn",
+                                    "Name": "TidesTeleportInDeco",
+                                    "Attach": 1,
+                                    "AttachBoneName": "GAME_C1_ROOT",
+                                    "Position:Type": "/Keystone/AnimNotifies/KeystoneVectorBinding",
+                                    "Position:KeystoneVectorBinding": [],
+                                    "Rotation:Type": "/Keystone/AnimNotifies/KeystoneRotationBinding",
+                                    "Rotation:KeystoneRotationBinding": []
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

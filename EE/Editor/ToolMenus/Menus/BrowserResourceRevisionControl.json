@@ -1,0 +1,7 @@
+{
+    "Label": "Revision Control",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdSubmitAllChanges",
+        "/EE/Editor/ToolMenus/Commands/CmdShowLonelyFiles"
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1,
+        1
+    ],
+    "SpewCount": [
+        4,
+        4
+    ],
+    "Material": "/Keystone/Fx/Common/CurvedBasicGlowMat",
+    "ColorMin": [
+        0,
+        42,
+        82,
+        255
+    ],
+    "ColorMax": [
+        17,
+        113,
+        176,
+        255
+    ],
+    "FadeInOut": [
+        0.30000001,
+        0.5
+    ],
+    "DrawRelative": 1
+}

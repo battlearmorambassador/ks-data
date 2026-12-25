@@ -1,0 +1,70 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "ReceivesShadows": 1,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "CameraDependantHybridShadows": 0,
+    "Mesh": "DesoGruntDangleB_skel.fbx",
+    "AttachBone": "GAME_C1_SPINE5",
+    "DebugVis": "CV_DISTANCE_CONSTRAINTS",
+    "SourceMesh": "DesoGruntDangleB_skel.fbx",
+    "DefaultBoneConfig": {
+        "distContraint": 0.5
+    },
+    "ControlData": "DesoGruntDangleBSkeletalClothData",
+    "Collision": "DesoGruntPowerSuitSimCollision",
+    "Attribs": {
+        "dampeningRange": [
+            0.07,
+            0.07
+        ],
+        "massRange": [
+            0.60000002,
+            0.60000002
+        ],
+        "distConstraintRange": [
+            0.1,
+            1
+        ],
+        "worldVelocityAtten": [
+            1.5,
+            1.5,
+            1.5
+        ],
+        "worldVelocitySmooth": 0,
+        "shearingStiffness": 1,
+        "wind": [
+            1,
+            0,
+            1
+        ],
+        "windStrength": [
+            0,
+            0
+        ],
+        "windVolume": "/EE/Types/GraphicsRes/DefaultFlowVolumeB",
+        "windVolumeStrength": [
+            0.75,
+            0.75,
+            0.75
+        ],
+        "windVolumeScale": [
+            4,
+            4,
+            4
+        ],
+        "windVolumeOffsetRate": [
+            0.1,
+            0.1,
+            0.1
+        ],
+        "windVelocityScale": 2,
+        "windVelocityRateScale": 2,
+        "noiseSpeed": 2,
+        "localSmoothing": 0,
+        "addFloorPlaneCollision": 0,
+        "reduceStretch": 0,
+        "reduceStretchExponent": 0.0099999998,
+        "orientationBasis": "X_Z"
+    }
+}

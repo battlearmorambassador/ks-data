@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/ULTIMATE_WRATH_OF_GOD",
+    "Description": "/Keystone/Language/CardsCarythia/ULTIMATE_WRATH_OF_GOD_DESC",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "Rarity": "LegendaryRarity",
+    "CardType": "Buff",
+    "Buff": "/Keystone/CardSet/Winter/Buff/WrathOfGod/WrathOfGodBuff"
+}

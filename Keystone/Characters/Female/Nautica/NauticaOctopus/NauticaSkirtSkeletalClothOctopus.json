@@ -1,0 +1,80 @@
+{
+    "BakeShadowsOnLightMaps": 0,
+    "ReceivesShadows": 1,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "CameraDependantHybridShadows": 0,
+    "Mesh": "/Keystone/Characters/Female/Nautica/Cloth/NauticaSkirt_skel.fbx",
+    "OverrideMaterial": [
+        "",
+        "NauticaGemsOctopus",
+        "NauticaLegsOctopus",
+        "NauticaSkirtScalesOctopus",
+        "NauticaSkirtScalesOctopus"
+    ],
+    "DebugVis": "CV_SHEAR_FOLD",
+    "SourceMesh": "/Keystone/Characters/Female/Nautica/Cloth/NauticaSkirt_skel.fbx",
+    "DefaultBoneConfig": {
+        "distContraint": 0.5
+    },
+    "ControlData": "/Keystone/Characters/Female/Nautica/Cloth/NauticaSkirtSkeletalClothData",
+    "Collision": "/Keystone/Characters/Female/Nautica/Cloth/NauticaSkirtSimCollision",
+    "AddedCollisionIsLocal": 1,
+    "Attribs": {
+        "dampeningRange": [
+            0,
+            0.0099999998
+        ],
+        "collidingDampeningRange": [
+            0.0099999998,
+            0.34999999
+        ],
+        "massRange": [
+            0.0099999998,
+            0.5
+        ],
+        "distConstraintRange": [
+            0.050000001,
+            0.5
+        ],
+        "worldVelocityAtten": [
+            1,
+            1.25,
+            1
+        ],
+        "worldVelocitySmooth": 0,
+        "shearingStiffness": 0.2,
+        "windAffected": 0,
+        "wind": [
+            1,
+            0,
+            1
+        ],
+        "windStrength": [
+            0,
+            0
+        ],
+        "windVolume": "/EE/Types/GraphicsRes/DefaultFlowVolumeB",
+        "windVolumeStrength": [
+            0.75,
+            0.75,
+            0.75
+        ],
+        "windVolumeScale": [
+            4,
+            4,
+            4
+        ],
+        "windVolumeOffsetRate": [
+            0.1,
+            0.1,
+            0.1
+        ],
+        "windVelocityScale": 2,
+        "windVelocityRateScale": 2,
+        "noiseSpeed": 2,
+        "localSmoothing": 0,
+        "reduceStretchExponent": 1,
+        "orientationBasis": "X_Y"
+    }
+}

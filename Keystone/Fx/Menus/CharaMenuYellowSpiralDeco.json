@@ -1,0 +1,13 @@
+{
+    "Mesh": "MenuGalaxySpiral.fbx",
+    "MeshScale": 0.30000001,
+    "OverrideMaterial": [
+        "MenuGalaxySpiralCMatGlow"
+    ],
+    "UseParentVisibility": 0,
+    "TestRotateSpeed": [
+        -5,
+        0,
+        0
+    ]
+}

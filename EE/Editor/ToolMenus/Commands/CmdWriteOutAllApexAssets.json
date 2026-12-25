@@ -1,0 +1,6 @@
+{
+    "Label": "Debug - Write all Apex AssetTypes as .apx files",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

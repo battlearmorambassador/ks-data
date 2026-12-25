@@ -1,0 +1,10 @@
+{
+    "CanLight": 0,
+    "Shader0": "/EE/Shaders/PostFX/VolumetricLightFilter.hlsl",
+    "XPASS": 1,
+    "YPASS": 0,
+    "TX:SampleBuffer": "/EE/Materials/BrightPassTexture",
+    "EdgeHighlight": 0,
+    "DepthTest": 0,
+    "AlphaWrite": 0
+}

@@ -1,0 +1,64 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1
+        }
+    ],
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.1,
+        0.15000001
+    ],
+    "Size": [
+        2.5999999,
+        2.5999999
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.40000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "BurstCount": [
+        1,
+        1
+    ],
+    "Shape": "SH_MESH",
+    "Material": "SpecterMuzzleFlashMeshAMat",
+    "ColorKeys": [
+        [
+            59,
+            191,
+            222,
+            255
+        ],
+        [
+            7,
+            58,
+            70,
+            255
+        ],
+        [
+            0,
+            16,
+            60,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0
+    ],
+    "DrawRelative": 1,
+    "ParticleMeshes": [
+        "/Keystone/Fx/Weapons/MuzzleFlashes/MuzzleFlashMeshA.fbx"
+    ],
+    "MeshUsesColor": 1
+}

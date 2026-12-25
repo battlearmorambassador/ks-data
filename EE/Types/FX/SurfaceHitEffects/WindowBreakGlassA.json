@@ -1,0 +1,132 @@
+{
+    "DistortionMaterial": "/EE/Materials/FX/FireDistortionTile",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "WindowBreakGlassB",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "WindowBreakGlassC",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "LifeSpan": 10,
+    "Life": [
+        2,
+        3
+    ],
+    "Size": [
+        0.2,
+        0.69999999
+    ],
+    "Aspect": [
+        0.89999998,
+        1.1
+    ],
+    "SpawnDelay": [
+        0,
+        0.029999999
+    ],
+    "InitialCount": [
+        60,
+        60
+    ],
+    "Shape": "SH_SPIN_SPRITE",
+    "Material": "/EE/Materials/FX/GlassShardB",
+    "ColorMin": [
+        255,
+        255,
+        255,
+        192
+    ],
+    "ColorMax": [
+        160,
+        160,
+        160,
+        96
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -1,
+        1
+    ],
+    "FadeInOut": [
+        0.0099999998,
+        0.89999998
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 0.60000002,
+    "NozzleBox": [
+        1.1,
+        3,
+        0
+    ],
+    "Speed": [
+        0.5,
+        5
+    ],
+    "Drag": 0.2,
+    "Mass": [
+        0.40000001,
+        1
+    ],
+    "PushVector": [
+        1,
+        0.30000001,
+        0.5
+    ],
+    "PushMass": [
+        -0.80000001,
+        1
+    ]
+}

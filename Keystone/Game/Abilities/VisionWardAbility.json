@@ -1,0 +1,89 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/VisionWard",
+    "LocDesc": "/Keystone/Language/Abilities/VisionWard",
+    "LocLongDesc": "/Keystone/Language/Abilities/VisionWard_Desc",
+    "AppendedPhraseFilter": "VisionWard",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPVisionWardAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneHuntersTrapAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Niia/Vision.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "BuffType": [
+        "/Keystone/CardSet/Niia/Buff/VisionWard/VisionWardBuff"
+    ],
+    "AddBuffsOnAnimEvent": 1,
+    "AuxilleryAbilityDecorations": [
+        {
+            "Decoration": {
+                "LocalPosition": [
+                    0,
+                    0.039999999,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "GAME_L1_WEAPON1",
+                "Type": "/Keystone/Objects/GreatPlains/Props/VisionWardDeco",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "FirstPerson": 0,
+            "SwapHands": 0,
+            "OffHandBone": "",
+            "OffHandOffset": [
+                0,
+                0,
+                0
+            ],
+            "OffHandRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "CreateEvent": "ShowTrap",
+            "DestroyEvent": "HideTrap",
+            "ShowEvent": "",
+            "HideEvent": "",
+            "LookAtEnabled": 0,
+            "LookAtId": 0,
+            "EnableLookAtEvent": "",
+            "DisableLookAtEvent": "",
+            "LookAtBone": "",
+            "LookAtOffset": [
+                0,
+                0,
+                0
+            ],
+            "OffHandLookAtBone": "",
+            "OffHandLookAtOffset": [
+                0,
+                0,
+                0
+            ],
+            "VisibleWhenHidden": 0,
+            "VisibleWhenGrabbed": 1,
+            "VisibleWhenOffhand": 1,
+            "VisibleWhenHolstered": 1
+        }
+    ]
+}

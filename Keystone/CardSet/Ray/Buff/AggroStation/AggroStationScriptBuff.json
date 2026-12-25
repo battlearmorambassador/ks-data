@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsColony/AGGRO_STATION",
+    "Description": "/Keystone/Language/CardsColony/AGGRO_STATION_DESC",
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Colony/AggroStsation.lua",
+        "Function": "Initialize",
+        "_projectileType": "/EE/Types/Engine/Projectile",
+        "_effectOnAdd": "",
+        "_radius": 10
+    }
+}

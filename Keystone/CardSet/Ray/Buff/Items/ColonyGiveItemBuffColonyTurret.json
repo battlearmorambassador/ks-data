@@ -1,0 +1,8 @@
+{
+    "PersistsAfterDeath": 0,
+    "EvaluationScript": {
+        "Script": "/Keystone/Scripts/Buffs/AiEvaluationScripts/ShouldUseTurret.lua",
+        "Function": "Evaluate"
+    },
+    "ItemType": "/Keystone/CardSet/Ray/Pickup/Turrets/ColonyTurretItem"
+}

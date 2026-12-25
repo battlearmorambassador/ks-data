@@ -1,0 +1,7 @@
+{
+    "DeadParentInheritanceRule": "NONE",
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "/Keystone/Fx/Projectors/AllyGlowInverted",
+    "LifeSpan": -1,
+    "Fadeup": 0
+}

@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_BATTLE_SCARRED",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_BATTLE_SCARRED_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/BUFF_BATTLE_SCARRED_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "Rarity": "UncommonRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantBuffsCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/BattleScarred/BattleScarredBuff"
+}

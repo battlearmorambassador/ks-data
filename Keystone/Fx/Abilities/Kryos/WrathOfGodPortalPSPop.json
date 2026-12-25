@@ -1,0 +1,58 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 30
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.69999999,
+        0.69999999
+    ],
+    "Size": [
+        30,
+        30
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1.6
+        }
+    ],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Material": "WrathOfGodPortalShinePMat",
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            45,
+            121,
+            228,
+            120
+        ],
+        [
+            0,
+            36,
+            88,
+            255
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.1
+    ]
+}

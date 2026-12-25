@@ -1,0 +1,15 @@
+{
+    "LocalRotation": [
+        1,
+        0,
+        0,
+        0
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "IgnoreParentRotation": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "IsCenterBaseOriented": 1,
+    "Radius": 5,
+    "AcceptType": "/Keystone/Game/KeystoneAvatar",
+    "TriggerUsesOnlyApplyToEnemy": 0
+}

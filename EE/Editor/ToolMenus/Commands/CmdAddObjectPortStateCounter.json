@@ -1,0 +1,4 @@
+{
+    "Label": "Port State Counter",
+    "BaseType": "/EE/Types/Effects/PortStateCounter"
+}

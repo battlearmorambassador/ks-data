@@ -1,0 +1,14 @@
+{
+    "Blend": "BLEND_ADD",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/EE/Shaders/Particles/LensFlare.hlsl",
+    "CAMERA_DIRT": 0,
+    "COLOR_MAP": 1,
+    "RGBM_MAP": 0,
+    "ALPHA_CONVERT": 0,
+    "CLIPPING": 0,
+    "TX:DiffuseMap": "",
+    "DepthTest": 0,
+    "AlphaTest": 1,
+    "AlphaTestValue": 1
+}

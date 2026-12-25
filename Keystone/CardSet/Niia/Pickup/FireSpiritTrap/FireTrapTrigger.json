@@ -1,0 +1,92 @@
+{
+    "DeadParentInheritanceRule": "COPY",
+    "AttachmentDeformerType": "CULL",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Abilities/Wraith/FireSpiritTrap/FireSpiritTrapTubesDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "IgnoreParentScale": 1,
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/NiiaEffects.lua",
+        "Function": "TriggerSetChildProperties",
+        "_Timelength": 1,
+        "_Delay": 0,
+        "_StartValue": 0,
+        "_EndValue": 1,
+        "_AttachmentScaleMultiplier": 0.2,
+        "_SpewCountBase": 1,
+        "_SetRadius": 1,
+        "_SetScale": 0,
+        "_SetColor": 0,
+        "_HideIfEnemy": 1,
+        "_HideTotemEffectsForAllies": 0,
+        "_IsTrueAttachment": 1,
+        "_trapTrigger": "",
+        "_trapOffset": 0.5,
+        "_trapBone": "GAME_C1_ROOT",
+        "_DecalFadeTime": 0.60000002,
+        "_TrapDuration": 5,
+        "_attachUs": [
+            "/Keystone/Fx/Abilities/Wraith/SpiritTrap/SpiritTrapRadiusIndicator"
+        ],
+        "_HideTotemEffectsForAlliesAttachment": "",
+        "_DoScaleLerp": 1,
+        "_totemMaxScale": 5
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicateCreator": 1,
+    "Enabled": 0,
+    "Spherical": 1,
+    "Radius": 3,
+    "ReplicateDimensions": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Triggers/FireSpiritTrigger.lua",
+        "Function": "Initialize",
+        "_createdOnTrigger": "FireSpiritGhostlyFirePlaced",
+        "_scaleToRadius": 1,
+        "_setOwner": 1,
+        "_triggerType": "",
+        "_hostileBuff": "/Keystone/CardSet/Niia/Buff/FireSpiritTrap/FireSpiritTrapExplosionBuff",
+        "_hitTrapType": "FireTrapPlaced"
+    },
+    "RequiresEnabledParent": 1,
+    "HostileBuff": "/Keystone/CardSet/Niia/Buff/FireSpiritTrap/FireSpiritTrapExplosionBuff",
+    "TriggerUses": 1,
+    "ArmingDelay": 2,
+    "TriggerUsesOnlyApplyToPlayers": 1,
+    "DestroyParentOnDeath": 1,
+    "RemoveBuffOnExit": 0,
+    "PushAcceleration": 0,
+    "PushDeceleration": 0,
+    "PushMaxVelocity": 0,
+    "PushVelocityMultiplier": 0,
+    "ApplyBuffsOnParentDeath": 1
+}

@@ -1,0 +1,77 @@
+{
+    "DefaultTransition": {
+        "CrossFadeInTime": 7,
+        "CrossFadeOutTime": 7
+    },
+    "MusicQueries": [
+        {
+            "PresetName": "Leaderboards",
+            "Sequencer": "",
+            "MultiTrackMusic": "TAEMainMenuC",
+            "MixEffect": "/Keystone/Music/FullMixes/FPS/SnapshotMainMenuMusic",
+            "FaderPresets": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "RandomizeFaderTime": [
+                30,
+                90
+            ],
+            "Intensity": [
+                0,
+                100
+            ],
+            "AlertedAgents": [
+                0,
+                100
+            ],
+            "LocallyTargetingAgents": [
+                0,
+                100
+            ],
+            "TotalTargetingAgents": [
+                0,
+                100
+            ],
+            "PerformDistanceChecks": 0,
+            "NearbyAgents": [
+                0,
+                100
+            ],
+            "NearbyAllyAgents": [
+                0,
+                100
+            ],
+            "NearbyEnemyPlayers": [
+                0,
+                100
+            ],
+            "NearbyAllyPlayers": [
+                0,
+                100
+            ],
+            "NearnessThreshold": [
+                0,
+                100
+            ],
+            "DistanceToObjective": [
+                0,
+                0
+            ],
+            "ValidTimeInState": [
+                300,
+                300
+            ],
+            "MinReevalDelay": 0,
+            "MinTimePostStateFail": 0,
+            "ChanceToPlay": 1,
+            "ValidPreviousStates": [],
+            "VariableLinks": []
+        }
+    ]
+}

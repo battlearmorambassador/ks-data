@@ -1,0 +1,23 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_THORNY",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_THORNY",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "DamageDesc": "/Keystone/DamageDesc/Bristle/MeleeDamageDesc",
+    "Duration": 20,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/Bristle/BristleThornyActivate"
+    },
+    "PersistsAfterDeath": 0,
+    "FirstPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/ThornyAttachFP",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/ThornyAttachTP",
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Bristle/Thorny.lua",
+        "Function": "Initialize",
+        "_mDamage": 50,
+        "_mDamageRange": 7,
+        "_damageReceivedToTrigger": 50,
+        "_secondsBetweenBursts": 0.2,
+        "_burstEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/ThornyBurstEffect"
+    }
+}

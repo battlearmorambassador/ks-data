@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsHouseOfBlades/SERRATED_BLADES",
+    "Description": "/Keystone/Language/CardsHouseOfBlades/SERRATED_BLADES_DESC",
+    "Duration": 10,
+    "HostileBuff": 1,
+    "DurationMax": 10,
+    "ExtendsBuffTypes": [
+        "SerratedBladesBleedBuff"
+    ],
+    "HealthPerSecond": -5
+}

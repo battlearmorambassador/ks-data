@@ -1,0 +1,9 @@
+{
+    "Label": "AI &Navmesh",
+    "KeyBinding": "CTRL+KEY_8",
+    "KeyBindingLabel": "Ctrl+8",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "View": 0
+}

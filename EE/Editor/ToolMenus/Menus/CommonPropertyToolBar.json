@@ -1,0 +1,15 @@
+{
+    "Label": "PropertyMenu",
+    "Icon": "/EE/Editor/Darkitect/Icons/ComPropBackground.ico",
+    "Commands": [
+        "TranslateTransformationModeSubMenu",
+        "ScaleTransformationModeSubMenu",
+        "RotateTransformationModeSubMenu",
+        "ScaleTransformationUVModeSubMenu",
+        "TranslateTransformationUVModeSubMenu",
+        "RotateTransformationUVModeSubMenu",
+        "TerrainModeSubMenu",
+        "VertexPaintingSubMenu",
+        "ConnectiveTriggerModeSubMenu"
+    ]
+}

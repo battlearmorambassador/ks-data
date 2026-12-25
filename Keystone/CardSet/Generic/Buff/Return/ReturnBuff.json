@@ -1,0 +1,16 @@
+{
+    "Name": "Return",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericPowerUps.png",
+    "Duration": 0,
+    "DisableOnCharacterChange": 1,
+    "StackMax": 100,
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Generic/Card/BuffReturn",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/Teleport.lua",
+        "Function": "OnActivate",
+        "_teleportTarget": "",
+        "_effectOut": "/Keystone/Fx/Spawn/TeleportOut",
+        "_effectIn": "/Keystone/Fx/Spawn/TeleportIn"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Ray/Character/RayProtoTurret"
+    ],
+    "MarketName": "/Keystone/Language/Characters/RayProtoTurret",
+    "MarketDescription": "/Keystone/Language/Characters/RayProtoTurret",
+    "MarketCategory": "/Keystone/Skus/Categories/Test",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/RayOfHopeSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "GameCredits": 1,
+    "DevClusterOnly": 1
+}

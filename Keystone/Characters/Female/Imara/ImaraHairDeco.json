@@ -1,0 +1,6 @@
+{
+    "Mesh": "ImaraHair_skel.fbx",
+    "LitTransparency": 1,
+    "UseParentAnimState": 1,
+    "NavMeshInfluence": "NMI_NONE"
+}

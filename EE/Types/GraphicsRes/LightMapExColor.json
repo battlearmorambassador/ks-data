@@ -1,0 +1,5 @@
+{
+    "MaxResolution": "MR_2048",
+    "Filter": "TRILINEAR",
+    "Clamp": "CLAMP"
+}

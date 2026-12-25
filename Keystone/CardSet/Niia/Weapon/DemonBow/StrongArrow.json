@@ -1,0 +1,107 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "DemonBowStrongArrowVisualization",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "AttackData": {
+        "Type": "DT_IMPACT",
+        "Amount": 100,
+        "ProcChance": 0
+    },
+    "NotifyImpactBehavior": 1,
+    "CriticalMultiplier": 1.5,
+    "HitEffect": "/Keystone/Fx/HitEffects/ArrowHitEffect",
+    "MaxLife": 6,
+    "WhizzBySound": "/Keystone/Sounds/Weapons/Impacts/Ballistic/Whizzby/ArrowProjectileWhizzby",
+    "WhizzByRadius": 5,
+    "VerticalImpulse": 35,
+    "HorizontalImpulse": 35,
+    "BasePunctureDepth": 0.1,
+    "SpikeAttack": {
+        "Type": "DT_IMPACT"
+    },
+    "EmbedAttack": {
+        "Type": "DT_IMPACT",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        10,
+        10
+    ],
+    "DisableAutoSimChildrenOnEmbedAgainstAvatar": 1,
+    "KinematicMovement": 1,
+    "KinematicPostCollisionsSpeedFactor": 0.15000001,
+    "KinematicInitialSpeed": 180,
+    "KinematicMaxSpeed": 180,
+    "KinematicGravity": 1,
+    "KinematicBulletRaycast": 0,
+    "OnReleaseOverrides": [
+        {
+            "Property": "PO_DAMAGE",
+            "Value": {
+                "Range": [
+                    25,
+                    85
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_LERP"
+            }
+        },
+        {
+            "Property": "PO_VELOCITY",
+            "Value": {
+                "Range": [
+                    20,
+                    200
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_SQUARE"
+            }
+        },
+        {
+            "Property": "PO_KIN_GRAVITY",
+            "Value": {
+                "Range": [
+                    0,
+                    1
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_REVERSE_SQUARE"
+            }
+        }
+    ],
+    "SilentProjectile": 1,
+    "ApplyColorCustomization": 1,
+    "FlightUpVector": [
+        1,
+        0,
+        0
+    ]
+}

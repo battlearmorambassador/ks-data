@@ -1,0 +1,108 @@
+{
+    "HasLifeSpan": 0,
+    "LifeSpan": 0,
+    "Life": [
+        1.6,
+        2.5999999
+    ],
+    "Size": [
+        0.0060000001,
+        0.0099999998
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.5
+        }
+    ],
+    "DistanceScale": 0.2,
+    "SpawnDelay": [
+        0,
+        0.30000001
+    ],
+    "SpewCount": [
+        8,
+        16
+    ],
+    "Shape": "SH_SPIN_SPRITE",
+    "Material": "/Keystone/Fx/Common/BasicGlowMat",
+    "AnimateTiles": 1,
+    "ColorMax": [
+        255,
+        255,
+        255,
+        0
+    ],
+    "ColorKeys": [
+        [
+            236,
+            237,
+            77,
+            255
+        ],
+        [
+            94,
+            94,
+            29,
+            230
+        ],
+        [
+            23,
+            0,
+            26,
+            255
+        ]
+    ],
+    "RandOrientation": 1,
+    "Pivot": [
+        0,
+        0.30000001,
+        0
+    ],
+    "Spin": [
+        -1,
+        1
+    ],
+    "SpinNormalized": 1,
+    "OrbitOffset": 0.2,
+    "FadeInOut": [
+        0,
+        1
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        0.69999999,
+        0.69999999,
+        1
+    ],
+    "Speed": [
+        1,
+        3
+    ],
+    "Drag": 1,
+    "Mass": [
+        -0.1,
+        0
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocityEndLife": [
+        8,
+        8,
+        8
+    ],
+    "FlowScale": [
+        0.30000001,
+        1,
+        0.30000001
+    ],
+    "FlowOffsetRate": [
+        0.2,
+        0.1,
+        0
+    ]
+}

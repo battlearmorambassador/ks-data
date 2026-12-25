@@ -1,0 +1,40 @@
+{
+    "HasLifeSpan": 0,
+    "FreezeParticles": 1,
+    "Life": [
+        0.44999999,
+        0.60000002
+    ],
+    "Size": [
+        0.5,
+        0.60000002
+    ],
+    "InitialCount": [
+        4,
+        6
+    ],
+    "Material": "/Keystone/Fx/HitEffects/SnowSprayMat",
+    "ColorMin": [
+        227,
+        228,
+        231,
+        255
+    ],
+    "ColorMax": [
+        220,
+        225,
+        229,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.40000001
+    ],
+    "NozzleDev": 0.85256398,
+    "Speed": [
+        0.2,
+        1.5
+    ],
+    "Drag": 5
+}

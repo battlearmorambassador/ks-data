@@ -1,0 +1,14 @@
+{
+    "cameraImpactStrength": [
+        1.5,
+        2
+    ],
+    "cameraImpactRecoveryTime": [
+        0.15000001,
+        0.2
+    ],
+    "cameraImpactOffset": [
+        0.15000001,
+        0.30000001
+    ]
+}

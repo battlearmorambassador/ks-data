@@ -1,0 +1,11 @@
+{
+    "AttackTime": 0.2,
+    "DecayTime": 0.5,
+    "EarlyDecayTime": 1.62,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Sfx",
+            "gainAdjust": -9
+        }
+    ]
+}

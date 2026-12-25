@@ -1,0 +1,6 @@
+{
+    "Label": "Add To Sound Bank...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlySamplesSelected"
+    ]
+}

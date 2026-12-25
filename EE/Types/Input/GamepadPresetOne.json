@@ -1,0 +1,22 @@
+{
+    "PresetLocTag": "Preset1",
+    "Bindings": [
+        {
+            "input": "JUMP",
+            "binds": [
+                {
+                    "key": "EN_GAMEPAD_R2",
+                    "inputMode": "IM_NORMAL",
+                    "invert": 0,
+                    "deadzone": 0,
+                    "scale": 1,
+                    "povAxis": "PAT_UNUSED",
+                    "inputFilter": "",
+                    "strictFiltering": 0,
+                    "slot": 0
+                }
+            ]
+        }
+    ],
+    "IgnorePcBinds": 1
+}

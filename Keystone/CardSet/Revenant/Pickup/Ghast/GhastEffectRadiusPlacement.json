@@ -1,0 +1,9 @@
+{
+    "Mesh": "/Keystone/Fx/Menus/MenuSinkHole.fbx",
+    "MeshScale": 2,
+    "CollisionVolume": [
+        0,
+        0,
+        0
+    ]
+}

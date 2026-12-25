@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_VENGEFUL_RESURGENCE",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_VENGEFUL_RESURGENCE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaPowerUps.png",
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/GreatPlains/GrPlVengefulResurgenceDeactivate"
+    },
+    "PersistsAfterDeath": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/GreatPlains/VengefulResurgence.lua",
+        "Function": "Update",
+        "_spiritFormHandler": "VengefulResurgenceSpiritHandler"
+    }
+}

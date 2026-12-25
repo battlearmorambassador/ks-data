@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "ProgressionWinterCardPack"
+    ],
+    "MarketName": "/Keystone/Language/Progression/WinterCardPackOne",
+    "MarketDescription": "/Keystone/Language/Progression/WinterCardPackOne_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/BoosterPack.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_MAD_MORTAR",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_MAD_MORTAR",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "Duration": 30,
+    "PersistsAfterDeath": 0,
+    "WeaponReloadSpeedModifier": 0.60000002
+}

@@ -1,0 +1,5 @@
+{
+    "InputFilter": "/EE/Types/Input/MenuInputFilter",
+    "MouseCursor": "/EE/Interface/Graphics/Cursors/CursorDefault",
+    "ViewportBehaviour": "VB_ProportionalScale"
+}

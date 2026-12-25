@@ -1,0 +1,23 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Vegetation",
+    "NORMALS": "NONE",
+    "EMISSIVE_FX": "NONE",
+    "ROUGHNESS_MAP": 0,
+    "SPECULAR_MAP": 0,
+    "SPECULARMAP_IS_METALMAP": 0,
+    "TINT_MASK_AFFECTS_SPECULAR": 0,
+    "OPACITY": 1,
+    "SHEER_FROM_WIND": 1,
+    "PS:SpecularColor": [
+        0.0049999999,
+        0.0049999999,
+        0.0049999999,
+        1
+    ],
+    "PS:Roughness": 0.75,
+    "TX:DiffuseMap": "GrPlGrassCardA_d.png",
+    "AlphaTest": 1,
+    "AlphaTestValue": 160,
+    "DoubleSided": 1
+}

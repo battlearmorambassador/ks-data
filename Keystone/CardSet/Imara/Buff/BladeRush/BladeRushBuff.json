@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/Abilities/BladeRush",
+    "Description": "/Keystone/Language/Abilities/BladeRush_Desc",
+    "Duration": 7,
+    "BuffElements": [
+        "BladeRushScriptBuff"
+    ],
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/HouseOfBlades/ImaraRangeDisable"
+    }
+}

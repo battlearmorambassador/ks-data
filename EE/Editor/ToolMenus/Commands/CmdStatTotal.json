@@ -1,0 +1,7 @@
+{
+    "Label": "&Total",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Mode": "TOTAL"
+}

@@ -1,0 +1,23 @@
+{
+    "MarketName": "/Keystone/Language/Progression/PuffOs100Xfor7Matches",
+    "MarketDescription": "/Keystone/Language/Progression/RidgeOs100Xfor7Matches_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/PuffOs100Xfor7Matches",
+    "ProgressionDescription": "/Keystone/Language/Progression/RidgeOs100Xfor7Matches_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/LoginRewards",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GameBoardItems/ChipsC.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GameBoardItems/ChipsCSmall.png",
+    "BoostMatchCount": 7,
+    "BoostXPMultiplierPercent": 100,
+    "BoostDeco": "/Keystone/Objects/Generic/Props/ChipBagPuffOsDeco",
+    "BoostDecoPosition": [
+        1.274798,
+        0.000132827,
+        -0.145835
+    ],
+    "BoostDecoRotation": [
+        25,
+        0,
+        0
+    ],
+    "ShouldDisplayItems": 0
+}

@@ -1,0 +1,17 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_BURNED",
+    "Description": "BURN!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/BurnDamage.png",
+    "DamageDesc": "/Keystone/DamageDesc/ColonyDamageDesc/RepairToolDamageDesc",
+    "Duration": 2,
+    "DisplayMarkerOnAvatarOwner": 1,
+    "Indestructable": 1,
+    "BuffElements": [
+        "BurnedVictimHealthBuff"
+    ],
+    "HostileBuff": 1,
+    "DurationMax": 5,
+    "ExtendsBuffTypes": [
+        "BurnedVictimBuff"
+    ]
+}

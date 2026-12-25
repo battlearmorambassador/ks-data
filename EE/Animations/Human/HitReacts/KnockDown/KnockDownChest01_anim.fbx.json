@@ -1,0 +1,25 @@
+{
+    "Attribs": {
+        "TransitionType": "TT_ADDITIVE"
+    },
+    "Events": [
+        {
+            "Time": 0.31182799,
+            "Event": "DeathFall3D",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.30000001,
+            "Event": "LightBodyfall",
+            "Param": 0,
+            "Direction": "BOTH"
+        },
+        {
+            "Time": 0.40000001,
+            "Event": "GrineerHeavyBodyFall",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ]
+}

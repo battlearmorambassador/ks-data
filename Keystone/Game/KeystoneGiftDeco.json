@@ -1,0 +1,9 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere1mRadius.fbx",
+    "OverrideMaterial": [
+        "/Keystone/Objects/Generic/Materials/Swatches/EmissiveRedBright"
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "ReplicationOverride": "RO_ALWAYS",
+    "ReplicateCreator": 1
+}

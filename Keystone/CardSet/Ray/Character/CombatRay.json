@@ -1,0 +1,16 @@
+{
+    "Name": "/Keystone/Language/Characters/CombatRay",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayCombatEngineerCardArt",
+    "CharacterName": "/Keystone/Language/Characters/Ray",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/PlaceholderClassName",
+    "Avatar": "/Keystone/CardSet/Ray/Avatar/CombatRay",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Ray/Avatar/RayBase",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayCombatEngineer.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayCombatEngineer.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Ray/RayCombatEngineer.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/RaySurvivalistDeck_d.png",
+    "UsableCardSets": [
+        "/Keystone/CardSet/Ray/Ray",
+        "/Keystone/CardSet/GenericControl/GenericControl"
+    ]
+}

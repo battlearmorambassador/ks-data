@@ -1,0 +1,10 @@
+{
+    "Label": "ScriptCommands",
+    "Commands": [
+        "CmdShowScriptConsole",
+        "CmdShowScriptConsoleDeleteText",
+        "CmdRunBroadcastScriptSample",
+        "CmdRunDamageMultScriptSample",
+        "CmdGraphVizScript"
+    ]
+}

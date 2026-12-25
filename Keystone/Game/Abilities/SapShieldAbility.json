@@ -1,0 +1,18 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/SapShield",
+    "LocDesc": "/Keystone/Language/Abilities/SapShield",
+    "LocLongDesc": "/Keystone/Language/Abilities/SapShield_Desc",
+    "AppendedPhraseFilter": "SapShield",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPBarkWallAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/Keystone3PBarkWallAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Bristle/SapShield.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 15,
+    "ModCard": {
+        "resource": "/Keystone/CardSet/Bristle/Card/BristleSapShield"
+    },
+    "CooldownBlockedByPlaceableItemType": "/Keystone/CardSet/Bristle/PickUp/SapShield/SapShieldItem"
+}

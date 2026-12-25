@@ -1,0 +1,58 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/Desolation/DesoSoulDrainContactSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "SoulDrainBeamMat",
+    "TexturePanRateV": 0.2,
+    "TextureScaleV": 0.050000001,
+    "NumPlanes": 2,
+    "Radius": 0.025,
+    "SectionLength": 0.050000001,
+    "SectionRotationMax": 90,
+    "MaxSections": 128,
+    "Waves": [
+        {
+            "Frequency": 1,
+            "Amplitude": [
+                0.30000001,
+                0.30000001,
+                0.30000001
+            ],
+            "RadiusAmplitude": 0,
+            "PhaseShift": 1
+        }
+    ],
+    "WaveTaperDistance": 0.80000001,
+    "WaveTaperExponent": 2,
+    "MaxLength": 40,
+    "GrowthRate": 200
+}

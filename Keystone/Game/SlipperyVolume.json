@@ -1,0 +1,8 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Triggers/SlipperyVolume.lua",
+        "Function": "Initialize",
+        "_frictionFactor": 0.1,
+        "_playerCanJump": 1
+    }
+}

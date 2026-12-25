@@ -1,0 +1,70 @@
+{
+    "SurfaceSensitiveEffects": [
+        {
+            "AnimEventSymbols": [
+                "StepL"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "GrPlFootstepWalkEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/GreatPlains/Foley/Footsteps/Crouch/GrPlFootstepCrouchEnemy"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "StepR"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "GrPlFootstepWalkEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/GreatPlains/Foley/Footsteps/Crouch/GrPlFootstepCrouchEnemy"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "LandSoft"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "Land/GrPlFootstepLandEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        },
+        {
+            "AnimEventSymbols": [
+                "LandHeavy"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "Land/GrPlFootstepLandEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        }
+    ]
+}

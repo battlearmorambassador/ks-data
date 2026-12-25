@@ -1,0 +1,6 @@
+{
+    "Label": "Always On Top",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

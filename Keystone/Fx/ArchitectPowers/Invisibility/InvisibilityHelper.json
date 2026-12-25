@@ -1,0 +1,15 @@
+{
+    "ScriptInstance": {
+        "Script": "/Keystone/Game/Abilities/Invisibility.lua",
+        "Function": "AvatarSpeedAtten",
+        "_firstPersonOverrideMat": "",
+        "_thirdPersonOverrideMat": "",
+        "_buffToRemoveOnWeaponFire": "",
+        "_projType": "",
+        "_burstEffect": "",
+        "_deactivateSound": "",
+        "_speedTracker": ""
+    },
+    "ReplicationOverride": "RO_NEVER",
+    "WaitOnScriptToAutoDestroy": 1
+}

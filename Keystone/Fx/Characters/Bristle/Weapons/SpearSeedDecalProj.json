@@ -1,0 +1,16 @@
+{
+    "DepthSortBias": 200,
+    "DissolveOverride": "/Keystone/Fx/Common/CloudWrapA_d.png",
+    "IgnoreParentRotation": 1,
+    "IgnoreParentScale": 1,
+    "LifeSpan": 15,
+    "FadeParameter": "UnlitAtten",
+    "RequiresTarget": 0,
+    "Material": "SpearSeedDecalMat",
+    "Width": 8.6000004,
+    "Height": 8.6000004,
+    "Length": 2,
+    "ScaleU": 0.66000003,
+    "PolygonOffset": 0.050000001,
+    "UseDiscardAngle": 1
+}

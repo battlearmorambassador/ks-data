@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_BOTTOMLESS_CLIP",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_BOTTOMLESS_CLIP_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/BUFF_BOTTOMLESS_CLIP_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterPowerUpsCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Winter/Buff/BottomlessClip/BottomlessClipWeaponBuff",
+    "CooldownEventsRequired": 0
+}

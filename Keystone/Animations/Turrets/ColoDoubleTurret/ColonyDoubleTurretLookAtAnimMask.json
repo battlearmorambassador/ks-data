@@ -1,0 +1,19 @@
+{
+    "Masks": [
+        {
+            "Name": "",
+            "Weight": 1,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_C1_BASETURRET",
+            "Weight": 0,
+            "Additive": 1
+        },
+        {
+            "Name": "GAME_C1_MAINBODY2",
+            "Weight": 0,
+            "Additive": 1
+        }
+    ]
+}

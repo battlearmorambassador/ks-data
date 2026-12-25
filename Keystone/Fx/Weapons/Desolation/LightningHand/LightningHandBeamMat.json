@@ -1,0 +1,21 @@
+{
+    "EXTRA_EFFECT": "FADE_FROM_CENTRE",
+    "COLOR_MAPPING": 1,
+    "VS:FadeParams": [
+        0.050000001,
+        0.16
+    ],
+    "VS:EmitterWorldPos": [
+        0,
+        0,
+        0
+    ],
+    "VS:tileX": 4,
+    "VS:tileY": 2,
+    "PS:yValue": 0,
+    "PS:UnlitAtten": 2,
+    "TX:DiffuseMap": "/Keystone/Fx/Electrical/LightningBeamFlip_d.png",
+    "TX:ColorMap": "/Keystone/Fx/Decks/Desolation/DesolationColorMap_d.png",
+    "AlphaTestValue": 1,
+    "DoubleSided": 1
+}

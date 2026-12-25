@@ -1,0 +1,6 @@
+{
+    "Label": "Bait &Watchdog",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

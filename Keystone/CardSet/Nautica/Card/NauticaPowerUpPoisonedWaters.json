@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_POISONED_WATERS",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_POISONED_WATERS_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/POWERUP_POISONED_WATERS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "Rarity": "RareRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaPowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Nautica/Buff/PoisonedWaters/PoisonedWatersDamageBuff",
+    "CooldownEventsRequired": 0
+}

@@ -1,0 +1,20 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Revenant/Charms/DreadBulbCharmUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/DreadBulbCharm",
+    "MarketDescription": "/Keystone/Language/Market/DreadBulbCharm",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Charms/RevenantCharmA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Charms/RevenantCharmASmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 380,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Revenant/Character/RevenantHavocBag"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Revenant/Charms/DreadBulbCharmUpgrade",
+        "DreadBulbCharm"
+    ]
+}

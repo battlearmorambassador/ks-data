@@ -1,0 +1,30 @@
+{
+    "Cards": [
+        "/Keystone/CardSet/Niia/Card/GpPickUpSpecterAlt",
+        "/Keystone/CardSet/Niia/Card/GpPickUpSpecterUpgrade",
+        "/Keystone/CardSet/Niia/Card/GpPickUpSpecter",
+        "/Keystone/CardSet/Niia/Card/GpBuffVenomousBite",
+        "/Keystone/CardSet/Niia/Card/GpPowerUpPoisonMelee",
+        "/Keystone/CardSet/Niia/Card/GpPowerUpPoisonBoost",
+        "/Keystone/CardSet/Niia/Card/GpBuffBroadheadArrows",
+        "/Keystone/CardSet/Niia/Card/GpBuffTrapRange",
+        "/Keystone/CardSet/Niia/Card/GpPickUpFireTrap",
+        "/Keystone/CardSet/Niia/Card/GpBuffCriticalFinesse",
+        "/Keystone/CardSet/Niia/Card/GpBuffCriticalSuccess",
+        "/Keystone/CardSet/Niia/Card/PowerUpAdditionalTrap",
+        "/Keystone/CardSet/Niia/Card/GpBuffHauntDuration",
+        "/Keystone/CardSet/Niia/Card/GpBuffVexingHaunt",
+        "/Keystone/CardSet/Niia/Card/GpPickUpWindSpiritTrap",
+        "/Keystone/CardSet/Niia/Card/GpBuffTrapShot",
+        "/Keystone/CardSet/Niia/Card/GpBuffVengefulResurgence",
+        "/Keystone/CardSet/Niia/Card/GpBuffQuickPull",
+        "/Keystone/CardSet/Niia/Card/GpBuffSniperFocus",
+        "/Keystone/CardSet/Generic/Card/BuffTrailBlazer",
+        "/Keystone/CardSet/Generic/Card/BuffVeiledReturn",
+        "/Keystone/CardSet/Niia/Card/NiiaPlacementGroundingTotem",
+        "/Keystone/CardSet/GenericControl/Card/BuffChampionAbilityFocus",
+        "/Keystone/CardSet/GenericControl/Card/BuffChampionPowerFocus",
+        "/Keystone/CardSet/GenericControl/Card/PowerUpCardFocus",
+        "/Keystone/CardSet/GenericControl/Card/UpgradeCardFocus"
+    ]
+}

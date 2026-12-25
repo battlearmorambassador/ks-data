@@ -1,0 +1,19 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_POISONED",
+    "Description": "Poisoned",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericDebuffs.png",
+    "DamageDesc": "/Keystone/DamageDesc/PoisonDamageDesc",
+    "Duration": 5,
+    "DisplayInUI": 0,
+    "DisplayMarkerOnAvatarOwner": 1,
+    "Indestructable": 1,
+    "BuffElements": [
+        "PoisonedVictimHealthBuff",
+        ""
+    ],
+    "HostileBuff": 1,
+    "DurationMax": 5,
+    "ExtendsBuffTypes": [
+        "PoisonedVictimBuff"
+    ]
+}

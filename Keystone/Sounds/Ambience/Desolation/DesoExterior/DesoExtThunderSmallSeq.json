@@ -1,0 +1,25 @@
+{
+    "Channels": [
+        {
+            "LoopCount": 0,
+            "Startup": [],
+            "Events": [
+                {
+                    "Sound": "DesoExtThunderSmall",
+                    "Parameter": [
+                        0,
+                        0
+                    ],
+                    "Latency": [
+                        10,
+                        30
+                    ],
+                    "Duration": 0,
+                    "FadeTime": 0,
+                    "FadeAmount": 1
+                }
+            ],
+            "Shutdown": []
+        }
+    ]
+}

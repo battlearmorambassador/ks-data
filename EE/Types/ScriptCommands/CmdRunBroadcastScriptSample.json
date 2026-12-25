@@ -1,0 +1,8 @@
+{
+    "Label": "BroadcastSample",
+    "ScriptInstance": {
+        "Script": "SampleScripts.lua",
+        "Function": "BroadcastWithStars",
+        "_damageMult": 0
+    }
+}

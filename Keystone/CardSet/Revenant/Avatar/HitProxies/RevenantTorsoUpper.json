@@ -1,0 +1,14 @@
+{
+    "Shape": "CAPSULE",
+    "Length": 0.80000001,
+    "Width": 0.60000002,
+    "Height": 0.2,
+    "Radius": 0.27000001,
+    "DebugColor": [
+        255,
+        0,
+        0,
+        96
+    ],
+    "CanBeAutoTargeted": 1
+}

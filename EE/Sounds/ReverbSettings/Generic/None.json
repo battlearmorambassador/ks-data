@@ -1,0 +1,16 @@
+{
+    "Room": -10000,
+    "RoomHF": -10000,
+    "DecayTime": 0.1,
+    "DecayHFRatio": 0.1,
+    "Reflections": -10000,
+    "ReflectionsDelay": 0,
+    "Reverb": -10000,
+    "ReverbDelay": 0,
+    "EnvironmentSize": 1,
+    "RoomLF": -10000,
+    "DecayLFRatio": 0.1,
+    "EchoTime": 0.075000003,
+    "ModulationTime": 0.039999999,
+    "AirAbsorptionHF": 0
+}

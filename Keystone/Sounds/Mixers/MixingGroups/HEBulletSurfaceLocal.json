@@ -1,0 +1,8 @@
+{
+    "Link": "Sfx",
+    "Gain": -6,
+    "MaxInstancesPlaying": 6,
+    "Evict": 1,
+    "AllowDistanceFx": 0,
+    "AllowHeadOcclusion": 0
+}

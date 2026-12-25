@@ -1,0 +1,106 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 10
+        }
+    ],
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        0.60000002,
+        0.80000001
+    ],
+    "Size": [
+        2,
+        4
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 0.69999999
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "GrowthRate": [
+        0.30000001,
+        1
+    ],
+    "SpawnDelay": [
+        0,
+        0.2
+    ],
+    "EmissionTime": [
+        0.40000001,
+        0.40000001
+    ],
+    "InitialCount": [
+        24,
+        24
+    ],
+    "SpewCount": [
+        80,
+        80
+    ],
+    "Material": "/Keystone/Fx/Characters/Nautica/NauticaSplashPMat",
+    "ColorMin": [
+        255,
+        255,
+        255,
+        200
+    ],
+    "ColorMax": [
+        135,
+        219,
+        255,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.60000002
+    ],
+    "EyeFadeDist": 1.6,
+    "Nozzle": "MESH",
+    "NozzleMesh": "/Keystone/Fx/Common/CylinderB.fbx",
+    "NozzleMeshScale": [
+        0.2,
+        0.2,
+        0.2
+    ],
+    "NozzleBox": [
+        1.5,
+        0.5,
+        0.5
+    ],
+    "NozzleSize": 1,
+    "Speed": [
+        8,
+        16
+    ],
+    "Drag": 2,
+    "Mass": [
+        1,
+        1
+    ],
+    "PushVector": [
+        0,
+        2,
+        0
+    ],
+    "PushMass": [
+        1,
+        1
+    ]
+}

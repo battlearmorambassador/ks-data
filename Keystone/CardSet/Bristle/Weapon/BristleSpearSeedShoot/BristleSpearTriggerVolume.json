@@ -1,0 +1,50 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Weapons/Bristle/SpearSeed/BristleSpearSeedRootsLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ReplicationOverride": "RO_NEVER",
+    "Enabled": 0,
+    "IsCenterBaseOriented": 1,
+    "Dimensions": [
+        0.16,
+        0.80000001,
+        0.16
+    ],
+    "TouchSound": "/Keystone/Sounds/Weapons/Bristle/SpearSeed/BristleSpearSeedHit",
+    "Script": {
+        "Script": "/Keystone/CardSet/Bristle/Weapon/SpearSeed/SpearSeedTrigger.lua",
+        "Function": "Initialize",
+        "_spearDamageHitSound": "/Keystone/Sounds/Weapons/Bristle/SpearSeed/BristleSpearSeedHit",
+        "_damage": 20,
+        "_damageDesc": "/Keystone/DamageDesc/Bristle/SpearSeedDamageDesc"
+    },
+    "DestroyParentOnDeath": 1
+}

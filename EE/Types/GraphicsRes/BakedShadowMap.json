@@ -1,0 +1,8 @@
+{
+    "MaxResolution": "MR_4096",
+    "EnableMips": 0,
+    "EnableStreaming": 0,
+    "Compression": "TWO_COMPONENT",
+    "Filter": "POINT",
+    "Clamp": "CLAMP"
+}

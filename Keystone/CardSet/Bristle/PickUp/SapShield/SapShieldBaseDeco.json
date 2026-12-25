@@ -1,0 +1,23 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "Health": 1,
+    "RemoveOnDestroy": 1,
+    "LifeSpan": 15,
+    "MaxHealth": 51,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Bristle/BaseWallDeco.lua",
+        "Function": "Initialize",
+        "_burstEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/ThornyBurstEffect",
+        "_thornyBuffType": "/Keystone/CardSet/Bristle/Buff/ThornyWalls/ThornyWallsScriptBuff",
+        "_thornyIndicatorEffectType": "/Keystone/Fx/Characters/Bristle/PowerUps/ThornyWallsAttach",
+        "_primaryPillarType": "SapShieldPrimaryPillar",
+        "_indicatorEffectHeightOffset": 1.8,
+        "_indicatorEffectMeshScale": 1,
+        "_damageTypeInteger": 7,
+        "_triggerHealth": 50,
+        "_sharedHealthpool": 1,
+        "_damageDistance": 20,
+        "_damageAmount": 25,
+        "_onHitSFX": ""
+    }
+}

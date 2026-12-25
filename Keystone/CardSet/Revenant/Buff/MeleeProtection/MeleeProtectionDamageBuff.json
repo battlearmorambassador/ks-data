@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_MELEE_PROTECTION",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_MELEE_PROTECTION",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericPowerUps.png",
+    "Duration": 45,
+    "Card": "/Keystone/CardSet/Revenant/Card/DesoPowerUpMeleeProtection",
+    "DamageMultiplier": 0.5,
+    "ApplyWhenOwnerIsVictim": 1,
+    "ApplyToRanged": 0
+}

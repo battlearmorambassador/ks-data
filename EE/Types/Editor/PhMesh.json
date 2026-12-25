@@ -1,0 +1,6 @@
+{
+    "ToolBarMenu": "/EE/Editor/ToolMenus/Menus/PreviewWindowMeshToolbar",
+    "VisMaterial": "/EE/Editor/Darkitect/Materials/MeshPreview",
+    "VisOverlapA": "/EE/Editor/Darkitect/Materials/MeshOverlapPreviewA",
+    "RefReflectionMap": "/EE/Editor/Darkitect/Materials/IBL/BusGarage_cross.hdr"
+}

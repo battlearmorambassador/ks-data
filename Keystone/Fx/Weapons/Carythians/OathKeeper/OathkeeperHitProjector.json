@@ -1,0 +1,23 @@
+{
+    "IrradianceVolumeGain": 1.5,
+    "LightMapAmbient": [
+        136,
+        136,
+        136,
+        255
+    ],
+    "LifeSpan": 6,
+    "FadeParameter": "UnlitAtten",
+    "InvisibleLifeSpan": 0,
+    "Material": "OathkeeperHitDecalMat",
+    "MaterialLowSpec": "OathkeeperHitDecalMat",
+    "Width": 0.050000001,
+    "Height": 0.050000001,
+    "Length": 0.2,
+    "ScaleDeviation": [
+        0.5,
+        3
+    ],
+    "PolygonOffset": 0.02,
+    "UseHash": 1
+}

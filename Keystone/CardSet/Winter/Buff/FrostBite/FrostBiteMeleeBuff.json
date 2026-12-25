@@ -1,0 +1,24 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/POWERUP_FROSTBITE",
+    "Description": "/Keystone/Language/CardsCarythia/POWERUP_FROSTBITE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterPowerUps.png",
+    "Duration": 30,
+    "WeaponBuff": 1,
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Imara/Card/HoBSerratedBlades",
+    "HitTypes": {
+        "DHT_NONE": 0,
+        "DHT_TRACE": 0,
+        "DHT_PROJECTILE": 0,
+        "DHT_RADIAL": 0,
+        "DHT_SCRIPT": 0,
+        "DHT_LINK": 0,
+        "DHT_DOT": 0
+    },
+    "BaseAmountAdjustment": 10,
+    "ApplyToRanged": 0,
+    "ApplyToWeaponSlot": "SLOT_3",
+    "BuffsAppliedOnDamage": [
+        "FrostBiteVictimBuff"
+    ]
+}

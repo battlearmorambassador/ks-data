@@ -1,0 +1,49 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/SpiritDash",
+    "AbilityType": "ModifierAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPModifierAbilitySubTree.animtree",
+    "Inputs": [
+        "POWER_TAPPED"
+    ],
+    "CooldownDuration": 10,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/GreatPlains/GrPlSpiritDash"
+    },
+    "Script": {
+        "Script": "SpiritDash.lua",
+        "Function": "ActivateAbility",
+        "_damage": 0,
+        "_radius": 3,
+        "_frequencyMultiplier": 0.5,
+        "_speed": 80,
+        "_dashDistance": 8,
+        "_commonDash": "/Keystone/CardSet/Niia/Buff/DashDistance/Dash1mBuff",
+        "_uncommonDash": "/Keystone/CardSet/Niia/Buff/DashDistance/Dash30mBuff",
+        "_doubleDashBuff": "/Keystone/CardSet/Niia/Buff/DashDistance/DoubleDashBuff",
+        "_doubleDashBuffAbility": "SpiritDashAbility",
+        "_commonDashDistance": 1.5,
+        "_uncommonDashDistance": 30,
+        "_secondDashCooldown": 0,
+        "_resetVelocity": 1,
+        "_damageType": "DT_SLASH",
+        "_damageInLineEffect": "/Keystone/Fx/Abilities/Wraith/SpiritStrikeDamagePoint",
+        "_swingEffect": "/Keystone/Fx/Abilities/Wraith/SpiritStrikeSwing",
+        "_teleportStartEffect": "/Keystone/Fx/Abilities/Wraith/SpiritStrikeTeleportOut",
+        "_teleportEndEffect": "/Keystone/Fx/Abilities/Wraith/SpiritStrikeTeleportIn",
+        "_colorCorrection": "/Keystone/Materials/PostFX/WF_v.png",
+        "_travelDeco": "/Keystone/Fx/Abilities/Wraith/SpiritStrikeTravelMeshDeco",
+        "_autoAttackRadius": 3,
+        "_autoAttackBuffs": [
+            "/Keystone/CardSet/Niia/Buff/DashStrike/DashStrikeBuff"
+        ],
+        "_activeAnim": "",
+        "_avatarType": "/Keystone/Game/KeystoneAvatar",
+        "_targetableTypes": [
+            "/Keystone/Game/KeystoneAvatar",
+            "/Keystone/Game/KeystoneDestroyObjective",
+            "/Keystone/Game/KeystoneModDecoration"
+        ],
+        "_playImpactSounds": 1,
+        "_impactSound": "/Keystone/Sounds/Powers/GreatPlains/GrPlSpiritStrikePlayerImpact"
+    }
+}

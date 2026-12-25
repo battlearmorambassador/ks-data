@@ -1,0 +1,6 @@
+{
+    "Label": "Debug Mode",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

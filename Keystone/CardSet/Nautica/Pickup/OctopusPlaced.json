@@ -1,0 +1,72 @@
+{
+    "Mesh": "KrakenTentacle/KrakenTentacle_skel.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "OctopusWaterPlane",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "OctopusTriggerVolume",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ReplicationOverride": "RO_ALWAYS",
+    "Health": 100,
+    "AlwaysShowHealth": 1,
+    "AcceptedDamageTypes": [],
+    "DestructionDelay": 2,
+    "RemoveOnDestroy": 1,
+    "LifeSpan": 3,
+    "MaxHealth": 100,
+    "InWorldInfoType": "/Keystone/Game/Avatars/Other/TurretInWorldInfo"
+}

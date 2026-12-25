@@ -1,0 +1,47 @@
+{
+    "Mesh": "/Keystone/Fx/Weapons/MeleeStraight.fbx",
+    "MeshScale": 0.60000002,
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        0,
+        -360,
+        0
+    ],
+    "MaterialFade": [
+        {
+            "Parameter": "Scalar2",
+            "TimeLength": 0.2,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.1,
+                0.1
+            ],
+            "BaseValue": 0.2,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.1,
+                0.1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

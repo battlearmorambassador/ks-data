@@ -1,0 +1,10 @@
+{
+    "Link": "Sfx",
+    "Gain": -6,
+    "ReverbAtten": 1.5,
+    "UseOverrideAttenuationRadii": 1,
+    "OverrideAttenuationRadii": [
+        2,
+        40
+    ]
+}

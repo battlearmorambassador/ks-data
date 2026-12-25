@@ -1,0 +1,17 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_SPINES_OF_THE_DEEP",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_SPINES_OF_THE_DEEP",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaBuffs.png",
+    "StackMax": 100,
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Nautica/NauticaSpinesOfTheDeepActivate",
+        "ReplicationMode": "SR_REMOTE_AND_LOCAL"
+    },
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/SpinesOfTheDeep.lua",
+        "Function": "Initialize",
+        "_SwordfishAttachments": "/Keystone/Fx/Characters/Nautica/Abilities/SpinesOfDeep/SpinesSwordfishDeco",
+        "_OctopusAttachments": "",
+        "_buffType": "/Keystone/CardSet/Nautica/Buff/PoisonedWaters/PoisonedWatersHealthBuff"
+    }
+}

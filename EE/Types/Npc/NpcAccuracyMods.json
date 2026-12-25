@@ -1,0 +1,14 @@
+{
+    "WallrunAdjust": 0.44999999,
+    "DodgeAirAdjust": 0.60000002,
+    "CloakAdjust": 0.30000001,
+    "CrouchAdjust": 0.050000001,
+    "SlideAdjust": 0.30000001,
+    "VelocityMaxAdjust": 0.5,
+    "VelocityAdjustRange": [
+        8.25,
+        12
+    ],
+    "SimpleSpeedMod": 1,
+    "SumMods": 0
+}

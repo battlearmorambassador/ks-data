@@ -1,0 +1,57 @@
+{
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.079999998,
+        0.12
+    ],
+    "Size": [
+        1.4,
+        1.88
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "DistanceScale": 2,
+    "BurstCount": [
+        1,
+        1
+    ],
+    "Shape": "SH_MESH",
+    "Material": "TyphonMuzzleFlashMeshAMat",
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            233,
+            143,
+            26,
+            230
+        ],
+        [
+            0,
+            0,
+            0,
+            255
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.2
+    ],
+    "DrawRelative": 1,
+    "ParticleMeshes": [
+        "/Keystone/Fx/Weapons/MuzzleFlashes/MuzzleFlashMeshA.fbx"
+    ],
+    "MeshUsesColor": 1
+}

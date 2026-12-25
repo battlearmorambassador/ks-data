@@ -1,0 +1,21 @@
+{
+    "Name": "Shield",
+    "Duration": 10,
+    "ChampionAbilityBuff": 1,
+    "Script": {
+        "Script": "Shield.lua",
+        "Function": "OnActivate",
+        "_castEffect": "/Keystone/Fx/Abilities/Revenant/SoulDrainCast3P",
+        "_shieldType": "/Keystone/Objects/Temporary/Shield",
+        "_shieldOffset": [
+            0,
+            0.2,
+            1.5
+        ],
+        "_shieldRotation": [
+            180,
+            0,
+            0
+        ]
+    }
+}

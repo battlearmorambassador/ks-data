@@ -1,0 +1,22 @@
+{
+    "LanguageTTF": [
+        {
+            "Language": "en",
+            "TTF": "ArialUnicode.ttf",
+            "FaceName": "Arial Unicode MS",
+            "MaxPointSize": 0
+        },
+        {
+            "Language": "zh",
+            "TTF": "Simhei.ttf",
+            "FaceName": "SimHei",
+            "MaxPointSize": 60
+        }
+    ],
+    "SizesUsedForInputFields": [
+        12,
+        16,
+        18
+    ],
+    "AntiAliasSize": 12
+}

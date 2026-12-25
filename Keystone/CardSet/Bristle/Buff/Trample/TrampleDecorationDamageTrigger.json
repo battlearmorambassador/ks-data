@@ -1,0 +1,21 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "IsCenterBaseOriented": 1,
+    "Spherical": 1,
+    "Radius": 2,
+    "DebugColor": [
+        255,
+        0,
+        239,
+        255
+    ],
+    "AcceptType": "/Keystone/Game/KeystoneDecoration",
+    "AttackData": {
+        "Amount": 40
+    },
+    "DamageOnEnter": 1,
+    "AvatarsOnly": 0,
+    "DamageSource": "ATTACHED_PARENT",
+    "DamageDesc": "/Keystone/DamageDesc/Bristle/TrampleDamageDesc",
+    "DamageAttachedParent": 0
+}

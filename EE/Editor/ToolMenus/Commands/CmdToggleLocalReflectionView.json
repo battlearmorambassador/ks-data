@@ -1,0 +1,8 @@
+{
+    "Label": "Local Reflection View",
+    "KeyBinding": "CTRL+ALT+KEY_R",
+    "KeyBindingLabel": "Ctrl+Alt+R",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

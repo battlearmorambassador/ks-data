@@ -1,0 +1,10 @@
+{
+    "Spherical": 1,
+    "Radius": 1.75,
+    "Script": {
+        "Script": "/Keystone/Scripts/Triggers/SlipperyVolume.lua",
+        "Function": "Initialize",
+        "_frictionFactor": 0,
+        "_playerCanJump": 1
+    }
+}

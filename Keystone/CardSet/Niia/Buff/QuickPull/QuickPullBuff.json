@@ -1,0 +1,16 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_QUICK_PULL",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_QUICK_PULL",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaBuffs.png",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffQuickPull",
+    "Weapons": [
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/DemonBowWeapon"
+    ],
+    "ApplyToWeaponSlot": "SLOT_1",
+    "WeaponChargeModifier": 0.15000001,
+    "Recoil Reduction": {
+        "HIP_CAMERA_RECOIL": 0.69999999,
+        "AIMED_CAMERA_RECOIL": 0.69999999
+    }
+}

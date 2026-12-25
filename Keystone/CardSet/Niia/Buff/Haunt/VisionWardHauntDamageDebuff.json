@@ -1,0 +1,8 @@
+{
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "FirstPersonBuffEffect": "/Keystone/Fx/Abilities/Wraith/Haunt/HauntTargetScreenOverlaySpawner",
+    "UniqueStatOnDeath": "HauntedTargetKills",
+    "DamageMultiplier": 1.1,
+    "ApplyWhenOwnerIsVictim": 1
+}

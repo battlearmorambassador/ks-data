@@ -1,0 +1,19 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/WhiteNoise",
+    "LocDesc": "/Keystone/Language/Abilities/WhiteNoise",
+    "LocLongDesc": "/Keystone/Language/Abilities/WhiteNoise_Desc",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPWhiteNoiseAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneWhiteNoiseAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Winter/WhiteNoise.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "BuffType": [
+        "/Keystone/CardSet/Winter/Buff/WhiteNoise/WinterWhiteNoiseBuff"
+    ],
+    "CastSound": {
+        "SoundResource": ""
+    }
+}

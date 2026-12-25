@@ -1,0 +1,18 @@
+{
+    "PostProcess": {
+        "dynamicExposure": [
+            0.25,
+            1.5
+        ],
+        "motionBlurStrength": 0,
+        "bloom": 0.2,
+        "skyBloom": 0.2,
+        "focalBlur": 0,
+        "radialBlurScale": [
+            1,
+            1
+        ],
+        "postFXMaterial": "/Keystone/Materials/PostFX/Standard",
+        "colorCorrection": "/Keystone/Materials/PostFX/KS_v.png"
+    }
+}

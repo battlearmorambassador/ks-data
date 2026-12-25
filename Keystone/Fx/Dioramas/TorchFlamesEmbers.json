@@ -1,0 +1,108 @@
+{
+    "IgnoreParentScale": 1,
+    "AutoKill": 0,
+    "FreezeParticles": 1,
+    "Life": [
+        0.60000002,
+        3
+    ],
+    "Size": [
+        0.012,
+        0.017999999
+    ],
+    "Aspect": [
+        0.80000001,
+        1.2
+    ],
+    "DistanceScale": 0.1,
+    "InitialCount": [
+        32,
+        32
+    ],
+    "SpewCount": [
+        4,
+        8
+    ],
+    "Shape": "SH_SPIN_SPRITE",
+    "Material": "/Lotus/Fx/Fire/EmberSinglePMCM",
+    "ColorKeys": [
+        [
+            255,
+            218,
+            148,
+            255
+        ],
+        [
+            255,
+            107,
+            18,
+            255
+        ],
+        [
+            25,
+            0,
+            0,
+            0
+        ]
+    ],
+    "Pivot": [
+        0,
+        0.5,
+        0
+    ],
+    "Spin": [
+        -0.0099999998,
+        0.050000001
+    ],
+    "FadeInOut": [
+        0.1,
+        0.5
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleDev": 0.1,
+    "NozzleBox": [
+        0.1,
+        0.1,
+        0.40000001
+    ],
+    "NozzleSize": 0.60000002,
+    "Speed": [
+        0.5,
+        0.80000001
+    ],
+    "Drag": 3,
+    "Mass": [
+        -0.2,
+        -0.1
+    ],
+    "PushVector": [
+        0,
+        2,
+        0
+    ],
+    "PushMass": [
+        0.30000001,
+        1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocity": [
+        8,
+        0,
+        8
+    ],
+    "FlowVelocityEndLife": [
+        1,
+        0,
+        1
+    ],
+    "FlowScale": [
+        0.1,
+        1,
+        0.1
+    ],
+    "FlowOffsetRate": [
+        1,
+        0,
+        0.30000001
+    ]
+}

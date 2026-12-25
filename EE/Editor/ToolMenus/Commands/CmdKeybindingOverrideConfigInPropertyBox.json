@@ -1,0 +1,6 @@
+{
+    "Label": "Show Keybinding Override Config...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

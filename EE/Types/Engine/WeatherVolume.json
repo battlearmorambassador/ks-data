@@ -1,0 +1,7 @@
+{
+    "Enabled": 0,
+    "AcceptType": "/Keystone/Game/KeystoneAvatar",
+    "EffectsTags": [
+        "WeatherEffect"
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.5,
+        1.2
+    ],
+    "Size": [
+        2,
+        2.5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.40000001
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "InitialCount": [
+        6,
+        6
+    ],
+    "Material": "/Lotus/Fx/Explosions/ExplosionFlipSmokeBillowBlue",
+    "AnimateTiles": 1,
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        1
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleMeshScale": [
+        0,
+        0,
+        0
+    ],
+    "NozzleDev": 1,
+    "NozzleSize": 0.5,
+    "SpreadRate": 0.0099999998,
+    "SpreadTriBurnTime": 0.1,
+    "SpreadSinglePoint": 0,
+    "Speed": [
+        4,
+        8
+    ],
+    "Drag": 6
+}

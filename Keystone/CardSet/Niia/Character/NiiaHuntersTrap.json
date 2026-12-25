@@ -1,0 +1,21 @@
+{
+    "Name": "/Keystone/Language/Characters/NiiaHuntersTrap",
+    "Description": "/Keystone/Language/Characters/NiiaHuntersTrapCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/ControlClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaHunterCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/NiiaHunter.png",
+    "CharacterName": "/Keystone/Language/Characters/Niia",
+    "CharacterClassDesc": "/Keystone/Language/Characters/WraithA_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/WraithA_Desc",
+    "Avatar": "/Keystone/CardSet/Niia/Avatar/NiiaHuntersTrap",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Niia/Avatar/NiiaHuntersTrapCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Niia/NiiaHunter.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Niia/NiiaHunter.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Niia/NiiaHunter.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Niia/NiiaHunter.png",
+    "Diorama": "/Keystone/Levels/Dioramas/Niia/NiiaA.level",
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowArcticFeatherUpgrade",
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowWoodlandUpgrade"
+    ]
+}

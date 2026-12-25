@@ -1,0 +1,6 @@
+{
+    "Label": "&Particles",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdResetParticleSystems"
+    ]
+}

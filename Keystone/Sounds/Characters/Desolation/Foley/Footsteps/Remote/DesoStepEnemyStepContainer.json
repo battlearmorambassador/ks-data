@@ -1,0 +1,70 @@
+{
+    "SurfaceSensitiveEffects": [
+        {
+            "AnimEventSymbols": [
+                "StepL"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Desolation/Foley/Footsteps/DesoFootstepWalkEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "RUN",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Desolation/Foley/Footsteps/DesoFootstepRunEnemy"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "StepR"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Desolation/Foley/Footsteps/DesoFootstepWalkEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "RUN",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Desolation/Foley/Footsteps/DesoFootstepRunEnemy"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "LandSoft"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Desolation/Foley/Landings/DesoFootstepLandEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        },
+        {
+            "AnimEventSymbols": [
+                "LandHeavy"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Desolation/Foley/Landings/DesoFootstepLandEnemy",
+            "Context": "SSHC_REMOTE_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": []
+        }
+    ]
+}

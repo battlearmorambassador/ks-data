@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/PICKUP_MARIDITE_MORTAR",
+    "Description": "/Keystone/Language/CardsCarythia/PICKUP_MARIDITE_MORTAR_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/PICKUP_MARIDITE_MORTAR_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "Rarity": "UncommonRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/MariditeMortarCardArt",
+    "DrawCostA": 40,
+    "Buff": "/Keystone/CardSet/Winter/Buff/Items/CaryGiveItemBuffMariditeMortar"
+}

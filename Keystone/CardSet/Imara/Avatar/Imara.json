@@ -1,0 +1,192 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HIP1",
+            "Type": "/Keystone/Characters/Female/Imara/Cloth/ImaraSkirtFull2SkeletalCloth",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Characters/Female/Imara/ImaraHairDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneImaraWalk",
+    "EyeOffset": [
+        0,
+        1.05,
+        0
+    ],
+    "CrouchOffset": [
+        0,
+        0.55000001,
+        0
+    ],
+    "MaxHealth": 250,
+    "AnimControllerType": "/Keystone/AnimTree/ImaraAnimTreeController",
+    "ParticleEvents": [
+        {
+            "EventName": "ImaraMeleeAFxFp",
+            "ParticleSys": "/Keystone/Fx/Weapons/HouseOfBlades/MageDagger/MageDaggerMeleeASpawn",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_C1_ROOT",
+            "LocalPosition": [
+                0,
+                -1,
+                -0.1
+            ],
+            "LocalRotation": [
+                0.75162601,
+                -0.60124201,
+                0.101242,
+                0.25162601
+            ],
+            "Context": "PEC_ALL"
+        },
+        {
+            "EventName": "ImaraMeleeBFxFp",
+            "ParticleSys": "/Keystone/Fx/Weapons/HouseOfBlades/MageDagger/MageDaggerMeleeASpawn",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_C1_ROOT",
+            "LocalPosition": [
+                0,
+                -1,
+                0
+            ],
+            "LocalRotation": [
+                0.68301302,
+                0.68301302,
+                -0.18301301,
+                0.18301301
+            ],
+            "Context": "PEC_ALL"
+        },
+        {
+            "EventName": "ImaraMeleeCFxFp",
+            "ParticleSys": "/Keystone/Fx/Weapons/HouseOfBlades/MageDagger/MageDaggerMeleeASpawnStraight",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_C1_ROOT",
+            "LocalPosition": [
+                0,
+                0.2,
+                2
+            ],
+            "LocalRotation": [
+                0.148453,
+                0.79123998,
+                -0.21201199,
+                0.55403203
+            ],
+            "Context": "PEC_ALL"
+        },
+        {
+            "EventName": "SabreThrowRight",
+            "ParticleSys": "/Keystone/Fx/Abilities/Imara/SabreThrowAttach",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_R1_ARM3",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_ALL"
+        },
+        {
+            "EventName": "SabreThrowLeft",
+            "ParticleSys": "/Keystone/Fx/Abilities/Imara/SabreThrowAttach",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_L1_ARM3",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_ALL"
+        }
+    ],
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FPImara"
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/ImaraFPAnimTreeController",
+    "MaxShield": 250,
+    "MaxArmor": 250,
+    "Abilities": [
+        "/Keystone/Game/Abilities/ProtectiveBladesAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/ImaraDartMobilityAbility"
+    ],
+    "AvatarName": "Imara Bot",
+    "ActivateUltimateEffect": ""
+}

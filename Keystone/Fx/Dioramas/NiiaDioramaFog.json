@@ -1,0 +1,37 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "CanLight": 0,
+    "Shader0": "/Keystone/Fx/Shaders/FakeDepth.hlsl",
+    "DISTANCE_FADE": "NONE",
+    "DEPTH_TEXTURE": 0,
+    "RED_VERT_MULT": 0,
+    "GENERATE_PROCEDURAL_UVS": 0,
+    "USE_DIFFUSE_MAP": 0,
+    "NOISE": 0,
+    "FRESNEL": 0,
+    "DISTORT_COORDS": 0,
+    "GRADIENT_MAP": 0,
+    "USE_LEVEL_FOG_VALUES": 0,
+    "SCALE_DEEP_BY_FRESNEL": 0,
+    "VOLUMETRIC_CLOUDS": 0,
+    "INVERT_FOG_CHECK": 0,
+    "INVERT_FRESNEL": 0,
+    "IGNORE_MESH_VERTEX_POSITION": 0,
+    "ADDITIVE_MATERIAL": 0,
+    "VS:DiffusePanScale": [
+        0,
+        0,
+        1,
+        1
+    ],
+    "PS:TintColor": [
+        0.33000001,
+        0.25,
+        0.16,
+        1
+    ],
+    "PS:multiplier": 1,
+    "PS:howDeep": 40,
+    "PS:Scalar2": 0
+}

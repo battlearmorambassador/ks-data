@@ -1,0 +1,8 @@
+{
+    "Label": "Force Independant Camera",
+    "KeyBinding": "KEY_NUMPAD0",
+    "KeyBindingLabel": "Numpad 0",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "Label": "&Poly Count View",
+    "KeyBinding": "CTRL+KEY_4",
+    "KeyBindingLabel": "Ctrl+4",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

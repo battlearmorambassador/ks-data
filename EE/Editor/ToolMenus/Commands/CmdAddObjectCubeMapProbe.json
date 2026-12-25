@@ -1,0 +1,4 @@
+{
+    "Label": "CubeMap Probe",
+    "BaseType": "/EE/Types/Engine/CubeMapProbe"
+}

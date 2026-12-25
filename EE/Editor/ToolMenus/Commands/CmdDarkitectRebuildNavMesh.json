@@ -1,0 +1,8 @@
+{
+    "Label": "Rebuild Navigation Mesh",
+    "Icon": "/EE/Editor/Darkitect/Icons/RebuildNavMeshOff.ico",
+    "IconPressed": "/EE/Editor/Darkitect/Icons/RebuildNavMesh.ico",
+    "IconHot": "/EE/Editor/Darkitect/Icons/RebuildNavMesh.ico",
+    "Index": 2,
+    "Count": 2
+}

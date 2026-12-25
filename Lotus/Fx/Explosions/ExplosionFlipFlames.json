@@ -1,0 +1,10 @@
+{
+    "COLOR_MAP_CHANNEL": "CM_USE_ALPHA",
+    "COLOR_MAPPING": 1,
+    "COLOR_MAPPING_FADE": 1,
+    "PS:yValue": 0.2,
+    "TX:DiffuseMap": "ExplosionFlip_d.png",
+    "TX:ColorMap": "/Lotus/Fx/Common/ExplosionColorMapGrad_d.png",
+    "AlphaTest": 1,
+    "AlphaTestValue": 1
+}

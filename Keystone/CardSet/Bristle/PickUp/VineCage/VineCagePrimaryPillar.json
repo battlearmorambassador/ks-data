@@ -1,0 +1,90 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/Bristle/BristleVineCageDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Bristle/Abilities/VineCageSpawnEffect",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "LifeSpan": 8,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Bristle/BristleWalls.lua",
+        "Function": "Initialize",
+        "_pillarHealthBuff": "/Keystone/CardSet/Bristle/Buff/ImprovedWalls/ImprovedWallsBuff",
+        "_pillarDurationBuff": "/Keystone/CardSet/Bristle/Buff/LastingWalls/LastingWallsBuff",
+        "_pillarType": "VineCagePillar",
+        "_numPillarsToGrow": 0,
+        "_minObstructionAmountToCancelPillar": 0.95999998,
+        "_growDelayBetweenPillars": 0,
+        "_pillarSpacing": 0,
+        "_pillarSpawnEffect": "",
+        "_isStrongerEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/StrongerWallsWallAttach",
+        "_isWeakerEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/RecklessWallsWallAttach",
+        "_destroyActionType": "/Keystone/Game/KeystonePlacementDestroyAction",
+        "_wallPillarScale": [
+            1,
+            1,
+            1
+        ],
+        "_wallCircle": 1,
+        "_wallRadius": 4,
+        "_ignoreCollision": 0,
+        "_pushAvatars": 1,
+        "_pushForce": 6,
+        "_pushDebug": 0
+    },
+    "UniqueStatOnCreation": "WallsPlaced"
+}

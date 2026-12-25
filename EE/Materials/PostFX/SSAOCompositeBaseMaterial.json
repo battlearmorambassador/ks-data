@@ -1,0 +1,12 @@
+{
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "/EE/Shaders/PostFX/SSAOComposite.hlsl",
+    "VS:ViewportRatio": [
+        0,
+        0
+    ],
+    "TX:SSAOCompositeTexture": "",
+    "EdgeHighlight": 0,
+    "DepthTest": 0,
+    "AlphaWrite": 0
+}

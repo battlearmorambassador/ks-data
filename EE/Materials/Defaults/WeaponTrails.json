@@ -1,0 +1,40 @@
+{
+    "Blend": "BLEND_PREMULT_ALPHA",
+    "Shader0": "/EE/Shaders/Particles/ProceduralWeaponTrails.hlsl",
+    "SOFTEN_ALPHA": 0,
+    "DISTANCE_FADE": 0,
+    "USE_TEXTURE_ALPHA": 0,
+    "FLIPBOOK": 0,
+    "UV_DISTORT": 0,
+    "SECOND_TEXTURE": 0,
+    "ADD_SECOND": 0,
+    "INVERT_SOFTEN": 0,
+    "FADE_AT_LEAD_IN": 0,
+    "ROTATE_UV_NINETY": 0,
+    "FADEYEDGE": 0,
+    "USE_TEXTURE_COLOR": 0,
+    "VS:uvScale": [
+        1,
+        1
+    ],
+    "PS:UnlitAtten": 1,
+    "PS:AlphaAtten": 0.5,
+    "PS:LowColor": [
+        0,
+        0,
+        0,
+        1
+    ],
+    "PS:HighColor": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "PS:FrontGlow": [
+        1.2,
+        4
+    ],
+    "TX:DiffuseMap": "/EE/Materials/Basic/White_d.png",
+    "CastShadow": 0
+}

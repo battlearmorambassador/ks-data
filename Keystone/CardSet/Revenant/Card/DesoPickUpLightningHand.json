@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/PICKUP_LIGHTNINGHAND",
+    "Description": "/Keystone/Language/CardsDesolation/PICKUP_LIGHTNINGHAND_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/PICKUP_LIGHTNINGHAND_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "Rarity": "UncommonRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/ElectroShockCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/Items/DesoGiveItemBuffLightningHand"
+}

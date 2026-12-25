@@ -1,0 +1,8 @@
+{
+    "Attacks": [
+        "/Keystone/Weapon/Melee/Attacks/LogClubQuickA",
+        "/Keystone/Weapon/Melee/Attacks/LogClubQuickB",
+        "/Keystone/Weapon/Melee/Attacks/LogClubQuickALoop"
+    ],
+    "LocTag": "/Keystone/Language/Melee/HeavyHandsPrimaryQuick"
+}

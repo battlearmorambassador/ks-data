@@ -1,0 +1,94 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.30000001,
+        0.69999999
+    ],
+    "Size": [
+        0.1,
+        0.2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.30000001
+        }
+    ],
+    "SpawnDelay": [
+        0,
+        0.2
+    ],
+    "InitialCount": [
+        80,
+        80
+    ],
+    "Material": "SeaStarDropsPMat",
+    "RandomStartFrame": 1,
+    "ColorKeys": [
+        [
+            190,
+            126,
+            126,
+            255
+        ],
+        [
+            161,
+            194,
+            186,
+            255
+        ],
+        [
+            196,
+            255,
+            240,
+            32
+        ]
+    ],
+    "RandOrientation": 1,
+    "Nozzle": "RING",
+    "NozzleMesh": "SeaStarEmitter.fbx",
+    "NozzleMeshScale": [
+        2,
+        2,
+        2
+    ],
+    "NozzleDev": 0.30000001,
+    "NozzleSize": 1,
+    "Speed": [
+        5,
+        8
+    ],
+    "Drag": 1,
+    "Mass": [
+        1,
+        1
+    ],
+    "PushVector": [
+        0,
+        1,
+        0
+    ],
+    "PushMass": [
+        -1,
+        -1
+    ],
+    "FlowVelocity": [
+        5,
+        1,
+        5
+    ],
+    "FlowScale": [
+        -1,
+        1,
+        1
+    ]
+}

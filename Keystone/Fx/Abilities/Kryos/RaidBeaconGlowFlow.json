@@ -1,0 +1,85 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        2,
+        5
+    ],
+    "Size": [
+        0.0080000004,
+        0.012
+    ],
+    "Aspect": [
+        1.4,
+        3
+    ],
+    "DistanceScale": 1,
+    "SpewCount": [
+        24,
+        24
+    ],
+    "Shape": "SH_LINE",
+    "Material": "/Keystone/Fx/Decks/GreatPlains/GreatPlainsSparksMat",
+    "ColorMin": [
+        122,
+        195,
+        202,
+        255
+    ],
+    "ColorMax": [
+        93,
+        173,
+        181,
+        255
+    ],
+    "FadeInOut": [
+        0.30000001,
+        0.30000001
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 1,
+    "NozzleBox": [
+        0.02,
+        0.40000001,
+        0.02
+    ],
+    "NozzleSize": 0.1,
+    "Speed": [
+        -1,
+        1
+    ],
+    "Drag": 16,
+    "Mass": [
+        -1,
+        -0.80000001
+    ],
+    "PushMass": [
+        1,
+        1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/VortexFlowVolume",
+    "FlowVelocity": [
+        12,
+        0,
+        12
+    ],
+    "FlowVelocityEndLife": [
+        12,
+        0,
+        12
+    ],
+    "FlowOffsetRate": [
+        0,
+        0.2,
+        0
+    ],
+    "FlowVolumeLocal": 1
+}

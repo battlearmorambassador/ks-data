@@ -1,0 +1,19 @@
+{
+    "Material": "NiiaVRProjMat",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 1.3,
+            "Multiplier": 1.3,
+            "FadeRange": [
+                0.1,
+                0.1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "IsDissolve": 0,
+            "DestroyWhenComplete": 1,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

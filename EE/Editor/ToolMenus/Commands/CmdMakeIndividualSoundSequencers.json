@@ -1,0 +1,6 @@
+{
+    "Label": "Make Individual Sound Sequencers...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyBanksSelected"
+    ]
+}

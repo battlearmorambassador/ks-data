@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_EXPLOSIVEFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_EXPLOSIVEFOCUS_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/BUFF_EXPLOSIVEFOCUS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/GenericAssault/GenericAssault",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Class/AssaultClassCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/GenericAssault/Buff/ExplosiveFocus/ExplosiveFocusBaseBuff",
+    "CooldownEventsRequired": 0
+}

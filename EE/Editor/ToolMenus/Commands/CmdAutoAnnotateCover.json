@@ -1,0 +1,9 @@
+{
+    "Label": "AutoAnnotateCover",
+    "LateralDistance": 1,
+    "ForwardDistance": 2.5,
+    "DebugDraw": 0,
+    "IgnoreTypes": [
+        "/EE/Types/Engine/VolumeEntity"
+    ]
+}

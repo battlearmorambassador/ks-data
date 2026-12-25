@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade"
+    ],
+    "MarketName": "Traveler",
+    "MarketDescription": "Traveler Founders Pack",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/FounderTier4.png",
+    "AwardedGameCredits": 40424,
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Ray/Character/RayProtoTurret",
+    "ShouldDisplayItems": 0,
+    "AutoConsume": 1,
+    "ExternalWeb": "gamelogin?redirect=founders"
+}

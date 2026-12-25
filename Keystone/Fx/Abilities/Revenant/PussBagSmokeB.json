@@ -1,0 +1,87 @@
+{
+    "UseLightProbes": 1,
+    "MaterialParams": [
+        {
+            "name": "AlphaAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1.5
+        },
+        {
+            "name": "DiffuseBase",
+            "type": "Float",
+            "slot": -1,
+            "value": 0.25
+        },
+        {
+            "name": "LightingAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 0.64999998
+        }
+    ],
+    "VisibilityObscuringRadius": 4.5,
+    "VisibilityObscuringDensity": 4.5,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        5,
+        6
+    ],
+    "Size": [
+        7,
+        9
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "EmissionTime": [
+        20,
+        20
+    ],
+    "InitialCount": [
+        5,
+        5
+    ],
+    "SpewCount": [
+        10,
+        10
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "AnimatePower": [
+        1,
+        2
+    ],
+    "ColorMin": [
+        111,
+        144,
+        83,
+        186
+    ],
+    "ColorMax": [
+        128,
+        156,
+        104,
+        222
+    ],
+    "DepthSort": 1,
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.30000001,
+        0.80000001
+    ],
+    "EyeFadeDist": 0.2,
+    "Nozzle": "SPHERE",
+    "NozzleSize": 5.5,
+    "Speed": [
+        0.2,
+        0.60000002
+    ],
+    "Drag": 1
+}

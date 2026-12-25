@@ -1,0 +1,12 @@
+{
+    "Link": "Dialog",
+    "Gain": -2.5,
+    "ReverbAtten": 1.5,
+    "UseOverrideAttenuationRadii": 1,
+    "OverrideAttenuationRadii": [
+        2,
+        140
+    ],
+    "AllowDistanceFx": 0,
+    "AllowHeadOcclusion": 0
+}

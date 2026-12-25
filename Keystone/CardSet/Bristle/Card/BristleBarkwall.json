@@ -1,0 +1,6 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/ABILITY_BARKWALL",
+    "Description": "/Keystone/Language/CardsNautica/ABILITY_BARKWALL_DESC",
+    "CardType": "Placeable",
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Item/GiveItemBristleBarkwall"
+}

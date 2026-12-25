@@ -1,0 +1,92 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/HealthSerum",
+    "LocDesc": "/Keystone/Language/Abilities/HealthSerum",
+    "LocLongDesc": "/Keystone/Language/Abilities/HealthSerum_Desc",
+    "AppendedPhraseFilter": "HealthSerum",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPRedVoraAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneRedVoraAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Winter/HealthSerum.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "BuffType": [
+        "/Keystone/CardSet/Winter/Buff/RedVora/HealthSerumBuff"
+    ],
+    "AddBuffsOnAnimEvent": 1,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Carythian/CarythKryosRedVoraCast"
+    },
+    "AuxilleryAbilityDecorations": [
+        {
+            "Decoration": {
+                "LocalPosition": [
+                    0,
+                    -0.07,
+                    -0.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "BoneName": "GAME_R1_WEAPON3",
+                "Type": "/Keystone/Objects/Carythian/Props/RedVoraSyringeDeco",
+                "Chance": 1,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0
+            },
+            "FirstPerson": 0,
+            "SwapHands": 0,
+            "OffHandBone": "",
+            "OffHandOffset": [
+                0,
+                0,
+                0
+            ],
+            "OffHandRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "CreateEvent": "ShowSyringe",
+            "DestroyEvent": "HideSyringe",
+            "ShowEvent": "",
+            "HideEvent": "",
+            "LookAtEnabled": 0,
+            "LookAtId": 0,
+            "EnableLookAtEvent": "",
+            "DisableLookAtEvent": "",
+            "LookAtBone": "",
+            "LookAtOffset": [
+                0,
+                0,
+                0
+            ],
+            "OffHandLookAtBone": "",
+            "OffHandLookAtOffset": [
+                0,
+                0,
+                0
+            ],
+            "VisibleWhenHidden": 0,
+            "VisibleWhenGrabbed": 1,
+            "VisibleWhenOffhand": 1,
+            "VisibleWhenHolstered": 1
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "Bitmap": "SplashScreen.jpg",
+    "WinClass": "SplashWindowClass",
+    "ProgressBarX": 350,
+    "ProgressBarY": 185,
+    "ProgressBarW": 185,
+    "ProgressBarH": 5
+}

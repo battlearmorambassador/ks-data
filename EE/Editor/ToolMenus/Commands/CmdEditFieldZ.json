@@ -1,0 +1,8 @@
+{
+    "Label": "EditFieldZ",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSomethingSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndSelectedIsEditable"
+    ],
+    "WhichXYZ": 2
+}

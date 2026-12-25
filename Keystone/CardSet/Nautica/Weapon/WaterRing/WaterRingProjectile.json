@@ -1,0 +1,146 @@
+{
+    "LocalPosition": [
+        0,
+        0,
+        1.6
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Nautica/Weapons/WaterRing/WaterRingProjectileVisualization",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "ReplicationOverride": "RO_NEVER",
+    "AttackData": {
+        "Type": "DT_IMPACT",
+        "ProcChance": 0
+    },
+    "ExplosiveAttack": {
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_FIRE",
+        "DT_ELECTRICITY",
+        "DT_EXPLOSION",
+        "DT_PHYSICAL"
+    ],
+    "HitEffect": "WaterRingHitEffect",
+    "DieEffect": "/Keystone/Fx/Characters/Nautica/Weapons/WaterRing/WaterRingImpact",
+    "DieEffectOffset": [
+        0,
+        0,
+        0.1
+    ],
+    "SetAutoChildThrower": 1,
+    "MaxLife": 1,
+    "MaxLifeVariance": 0.1,
+    "RaycastIgnoreTeam": 0,
+    "RayMoveTestRadius": 0.40000001,
+    "SweepRadius": 0.40000001,
+    "WhizzByRadius": 5,
+    "EmbedAttack": {
+        "Type": "DT_FIRE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "EmbedDeathAttack": {
+        "Amount": 90
+    },
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 20,
+    "KinematicMaxSpeed": 20,
+    "KinematicBulletRaycast": 0,
+    "OnReleaseOverrides": [
+        {
+            "Property": "PO_SIZE",
+            "Value": {
+                "Range": [
+                    0.1,
+                    0.40000001
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_LERP"
+            }
+        },
+        {
+            "Property": "PO_DAMAGE",
+            "Value": {
+                "Range": [
+                    10,
+                    35
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_LERP"
+            }
+        },
+        {
+            "Property": "PO_MAXLIFE",
+            "Value": {
+                "Range": [
+                    1,
+                    5
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_LERP"
+            }
+        },
+        {
+            "Property": "PO_HEAL",
+            "Value": {
+                "Range": [
+                    10,
+                    35
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_LERP"
+            }
+        }
+    ],
+    "OnAddingBuffOverides": [
+        {
+            "Property": "PO_DURATION",
+            "Value": {
+                "Range": [
+                    1,
+                    5
+                ],
+                "Condition": "WPC_CHARGE_AMOUNT",
+                "Evaluation": "WPE_LERP"
+            }
+        }
+    ],
+    "ApplyColorCustomization": 1
+}

@@ -1,0 +1,144 @@
+{
+    "UseLightProbes": 1,
+    "UseAmbient": 0,
+    "MaterialParams": [
+        {
+            "name": "AlphaAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 0.60000002
+        }
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "StoveSmokeDistortion",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "StoveSmokeEmbers",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "Life": [
+        2.2,
+        3
+    ],
+    "Size": [
+        0.80000001,
+        1
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.80000001
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "GrowthRate": [
+        0.2,
+        0.30000001
+    ],
+    "SpewCount": [
+        3,
+        3
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "ColorMin": [
+        63,
+        59,
+        53,
+        92
+    ],
+    "ColorMax": [
+        52,
+        42,
+        36,
+        107
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.30000001
+    ],
+    "LightingOffset": [
+        0,
+        0,
+        0
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 0.2,
+    "NozzleBox": [
+        1.2,
+        0.80000001,
+        0
+    ],
+    "NozzleSize": 0.15000001,
+    "Speed": [
+        0.1,
+        0.25
+    ],
+    "Drag": 0.5,
+    "Mass": [
+        -0.029999999,
+        -0.0099999998
+    ],
+    "PushVector": [
+        0,
+        0,
+        1
+    ]
+}

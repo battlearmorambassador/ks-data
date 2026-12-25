@@ -1,0 +1,9 @@
+{
+    "Script": {
+        "Script": ""
+    },
+    "DamageType": "DT_INVALID",
+    "GameTag": "MULTI_KILL_FOUR",
+    "XPReward": 15,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/KillingSpree.png"
+}

@@ -1,0 +1,188 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "UseAmbient": 0,
+    "SharpenSH": 1,
+    "Mesh": "/Keystone/Objects/Generic/Fragments/KeystoneFragment.fbx",
+    "MeshScale": 0.40000001,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                -10,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Desolation/KeystoneBeamDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                3,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "SlipperyVolumeSphereSmall",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "StartHidden": 1,
+    "TestRotate": 1,
+    "TestRotateMode": "TRM_AUTONOMOUS",
+    "TestRotateSpeed": [
+        10,
+        0,
+        0
+    ],
+    "AllowMantle": 0,
+    "Health": 500,
+    "DestroyOwnedOnDestroy": 0,
+    "NavMeshInfluence": "NMI_NONE",
+    "MaxHealth": 500,
+    "DisplayMarkerType": "ObjectiveMarkerInfo",
+    "MarkerTargetTeam": "FriendlyTeam",
+    "MarkerPulsesWhenDamaged": 1,
+    "DamagePulseColor": [
+        255,
+        255,
+        0,
+        255
+    ],
+    "MarkerTypeIcons": [
+        "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/KeystoneIcon.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/KeystoneSiphonIcon.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png",
+        "/Keystone/Menus/Graphics/Icons/Markers/MiniMapGenericWhite.png"
+    ],
+    "NeutralizedSound": "/Keystone/Sounds/Mods/Generic/ModNeutralize",
+    "TeamOverrideMaterial": "/Keystone/Objects/Generic/Fragments/KeystoneFragmentBlue",
+    "OpposingTeamOverrideMaterial": "/Keystone/Objects/Generic/Fragments/KeystoneFragmentRed",
+    "MarkerAttachPosition": [
+        0,
+        2,
+        0
+    ],
+    "MarkerOverrideAttachPosition": [
+        0,
+        -3,
+        0
+    ],
+    "ScoreEffectParams": [
+        {
+            "name": "EmissiveMapAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 8
+        },
+        {
+            "name": "EmissiveClip_EmissiveClipSharpen",
+            "type": "Float4",
+            "slot": -1,
+            "value": -1,
+            "value1": 0,
+            "value2": -1,
+            "value3": -1
+        }
+    ],
+    "IsDemolitionObject": 0,
+    "TeamColor[0]": [
+        224,
+        234,
+        43,
+        255
+    ],
+    "TeamColor[1]": [
+        43,
+        64,
+        224,
+        255
+    ],
+    "TeamColor[2]": [
+        234,
+        164,
+        43,
+        255
+    ],
+    "AnnouncerPhrases": [
+        {
+            "phrase": "FRAGMENT_DESTROYED",
+            "finalPhrase": "KEYSTONE_DESTROYED",
+            "value": 0
+        },
+        {
+            "phrase": "FRAGMENT_NEARLY_DESTROYED",
+            "finalPhrase": "KEYSTONE_NEARLY_DESTROYED",
+            "value": 25
+        },
+        {
+            "phrase": "FRAGMENT_FAILING",
+            "finalPhrase": "KEYSTONE_FAILING",
+            "value": 15
+        },
+        {
+            "phrase": "FRAGMENT_ASSISTANCE",
+            "finalPhrase": "KEYSTONE_ASSISTANCE",
+            "value": 50
+        },
+        {
+            "phrase": "FRAGMENT_UNDER_ATTACK",
+            "finalPhrase": "KEYSTONE_UNDER_ATTACK",
+            "value": 75
+        }
+    ],
+    "UltimatePointsRemaining": 2000,
+    "ActiveStateScript": {
+        "Script": "/Keystone/Scripts/ShardState.lua",
+        "Function": "Initialize",
+        "_fragmentRaiseSound": "",
+        "_fragmentLowerSound": "",
+        "_explosionEffect": "/Keystone/Fx/Gameplay/Fragments/FragmentExplosion",
+        "_phaseEffect": "/Keystone/Fx/Gameplay/Fragments/FragmentPhased"
+    },
+    "PlayerDamageAnnouncerDelay": 25,
+    "PlayerDamageAnnouncerSecondaryDelay": 25,
+    "EnvironmentDamageAnnouncerDelay": 25
+}

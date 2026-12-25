@@ -1,0 +1,10 @@
+{
+    "Offset": [
+        0,
+        0.25,
+        0
+    ],
+    "DistanceScale": 0.12,
+    "OffsetTowardsCamera": 3.4000001,
+    "MaxDistanceToOffsetTowardsCamera": 6
+}

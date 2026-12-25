@@ -1,0 +1,15 @@
+{
+    "Shape": "CAPSULE",
+    "Length": 0.80000001,
+    "Width": 0.80000001,
+    "Height": 0.40000001,
+    "Radius": 0.34999999,
+    "DebugColor": [
+        255,
+        2,
+        2,
+        96
+    ],
+    "CanBeAutoTargeted": 1,
+    "CriticalMultiplier": 1
+}

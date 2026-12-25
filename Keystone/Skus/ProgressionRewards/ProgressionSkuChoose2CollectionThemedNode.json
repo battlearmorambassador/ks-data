@@ -1,0 +1,14 @@
+{
+    "GuaranteedItems": [
+        "ProgressionSkuChoose2CollectionThemedReward"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionCollectionTheme2Choice",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionCollectionTheme2Choice_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CardPack_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardChampion.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

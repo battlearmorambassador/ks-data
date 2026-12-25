@@ -1,0 +1,83 @@
+{
+    "FirstPersonSubTree": {
+        "SubTree": "/Keystone/AnimTree/KeystoneFPConchOfTheFallenHeroesAbilitySubTree.animtree",
+        "Handler:KeystoneAnimNotifyHandler": {
+            "Notifies": [
+                {
+                    "EventName": "ExecuteConchScript",
+                    "TargetContext": "All",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionAddBuff",
+                            "Action:KeystoneAnimNotifyActionAddBuff": {
+                                "Buff": "/Keystone/CardSet/Nautica/Buff/ConchOfFallenHeroes/ConchOfFallenHeroesScriptBuff"
+                            }
+                        },
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionAddBuff",
+                            "Action:KeystoneAnimNotifyActionAddBuff": {
+                                "Buff": "/Keystone/CardSet/Nautica/Buff/TidesReturn/TidesReturnDamageBuff"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "EventName": "RemoveInvulnBuff",
+                    "TargetContext": "All",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionRemoveBuff",
+                            "Action:KeystoneAnimNotifyActionRemoveBuff": {
+                                "Buff": "/Keystone/CardSet/Nautica/Buff/TidesReturn/TidesReturnDamageBuff"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "EventName": "ShowConchDecoration",
+                    "TargetContext": "All",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionCreateDecoration",
+                            "Action:KeystoneAnimNotifyActionCreateDecoration": {
+                                "Decoration": {
+                                    "EntityType": "/Keystone/CardSet/Nautica/Buff/ConchOfFallenHeroes/ConchShellDeco",
+                                    "Name": "ConchShell",
+                                    "Attach": 1,
+                                    "AttachBoneName": "GAME_L1_WEAPON1",
+                                    "Position:Type": "/Keystone/AnimNotifies/KeystoneVectorBinding",
+                                    "Position:KeystoneVectorBinding": [],
+                                    "Rotation:Type": "/Keystone/AnimNotifies/KeystoneRotationBinding",
+                                    "Rotation:KeystoneRotationBinding": []
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "EventName": "RemoveConchDecoration",
+                    "TargetContext": "All",
+                    "Condition:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyCondition",
+                    "Condition:KeystoneAnimNotifyCondition": [],
+                    "Actions": [
+                        {
+                            "Action:Type": "/Keystone/AnimNotifies/KeystoneAnimNotifyActionDestroyEntity",
+                            "Action:KeystoneAnimNotifyActionDestroyEntity": {
+                                "EntityName": "ConchShell"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "ThirdPersonSubTree": {
+        "SubTree": "/Keystone/AnimTree/KeystoneConchOfTheFallenHeroesAbilitySubTree.animtree"
+    }
+}

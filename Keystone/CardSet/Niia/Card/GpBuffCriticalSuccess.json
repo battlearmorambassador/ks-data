@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_CRITICAL_SUCCESS",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_CRITICAL_SUCCESS_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_CRITICAL_SUCCESS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "UncommonRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaPowerUpCardArt",
+    "Buff": "/Keystone/CardSet/Niia/Buff/CriticalSuccess/CriticalSuccessBuff",
+    "CooldownEventsRequired": 0
+}

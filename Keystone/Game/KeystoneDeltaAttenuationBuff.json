@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/Abilities/Stasis",
+    "Description": "SLOWED!",
+    "AppliedDescription": "SLOWED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/SpeedReduction.png",
+    "Duration": 5,
+    "HostileBuff": 1,
+    "FirstPersonBuffEffect": "/Keystone/Fx/Weapons/Colony/RayGun/StasisAttach",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Weapons/Colony/RayGun/StasisAttachTP"
+}

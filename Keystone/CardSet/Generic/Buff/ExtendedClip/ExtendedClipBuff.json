@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_EXTENDED_CLIP",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_EXTENDED_CLIP",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterBuffs.png",
+    "BuffElements": [
+        "ExtendedClipWeaponBuff"
+    ],
+    "WeaponBuff": 1,
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Generic/Card/BuffExtendedClip"
+}

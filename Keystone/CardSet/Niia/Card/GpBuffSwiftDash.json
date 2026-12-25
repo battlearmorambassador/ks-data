@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_SWIFT_DASH",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_SWIFT_DASH_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_SWIFT_DASH_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "Rarity": "UncommonRarity",
+    "CardType": "Buff",
+    "Buff": "/Keystone/CardSet/Niia/Buff/DashDistance/SwiftDashBuff"
+}

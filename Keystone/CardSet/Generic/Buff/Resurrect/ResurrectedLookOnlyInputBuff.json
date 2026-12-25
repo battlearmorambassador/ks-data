@@ -1,0 +1,9 @@
+{
+    "Description": "",
+    "DisplayInUI": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Generic/SwitchInputFilter.lua",
+        "Function": "Initialize",
+        "_activatedInputFilter": "/Keystone/Input/KeystoneLookOnlyInputFilter"
+    }
+}

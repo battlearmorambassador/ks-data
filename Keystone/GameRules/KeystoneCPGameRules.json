@@ -1,0 +1,8 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/KeystoneAreaControlGameRules.lua"
+    },
+    "RoundDuration": 720,
+    "RotateFactor": 3,
+    "KeystoneGameType": "CAPTURE_POINT"
+}

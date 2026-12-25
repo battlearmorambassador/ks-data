@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_ENERGYFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_ENERGYFOCUS_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/BUFF_ENERGYFOCUS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/GenericAssault/GenericAssault",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Class/AssaultClassCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/GenericAssault/Buff/EnergyFocus/EnergyFocusBaseBuff",
+    "CooldownEventsRequired": 0
+}

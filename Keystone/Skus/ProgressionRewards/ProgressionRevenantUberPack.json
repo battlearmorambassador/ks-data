@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/ItemLists/RevenantCardList"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionRevUberPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionRevUberPack_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/CardPacks",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CardPack_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterRevenant.png",
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

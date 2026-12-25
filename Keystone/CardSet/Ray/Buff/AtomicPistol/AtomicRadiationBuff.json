@@ -1,0 +1,16 @@
+{
+    "Name": "RADIATION!",
+    "Description": "RADIATION!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericDebuffs.png",
+    "DamageDesc": "/Keystone/DamageDesc/ColonyDamageDesc/RayGunSlowFireDamageDesc",
+    "Duration": 4,
+    "Indestructable": 1,
+    "BuffElements": [
+        "AtomicRadiationHealthBuff"
+    ],
+    "HostileBuff": 1,
+    "DurationMax": 4,
+    "ExtendsBuffTypes": [
+        "AtomicRadiationHealthBuff"
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneGoliathWalk",
+    "EyeOffset": [
+        0,
+        1,
+        0
+    ],
+    "CrouchOffset": [
+        0,
+        0.64999998,
+        0
+    ],
+    "Icon": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar8.png",
+    "MaxHealth": 150,
+    "DamageControllerType": "GoliathDamageController",
+    "RaycastProxy": {
+        "Type": "GoliathFullBody"
+    },
+    "NumJumps": 2,
+    "AirJumpHeightMultiplier": 3,
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FPGoliath"
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/GoliathFPAnimTreeController",
+    "MaxShield": 150,
+    "MaxArmor": 150,
+    "AvatarName": "Goliath Bot"
+}

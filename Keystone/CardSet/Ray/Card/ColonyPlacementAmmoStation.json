@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PLACEMENT_AMMO_STATION",
+    "Description": "/Keystone/Language/CardsColony/PLACEMENT_AMMO_STATION_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/PLACEMENT_AMMO_STATION_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "Rarity": "RareRarity",
+    "CardType": "Placeable",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/AmmoStationCardArt",
+    "DrawCostA": 20,
+    "Buff": "/Keystone/CardSet/Ray/Buff/Items/ColonyGiveItemBuffAmmoStation",
+    "CooldownEventsRequired": 0
+}

@@ -1,0 +1,129 @@
+{
+    "AvatarTypes": {
+        "STANDARD": "/Keystone/CardSet/Bristle/Avatar/HiveSwarm/HiveSwarm"
+    },
+    "BehaviorDatabase": [
+        "/EE/Types/Npc/KeepIdealDistanceBehavior",
+        "/EE/Types/Npc/RadialPatrolBehavior"
+    ],
+    "KeepIdealDistanceBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "RandomizeRange": 1,
+        "UseWeaponRange": 0,
+        "IdealDistance": [
+            0,
+            0.40000001
+        ],
+        "EvaluateDistance": [
+            0,
+            100
+        ],
+        "MaxMovementDistance": 100,
+        "AllowRetreat": 1,
+        "AllowRun": 1,
+        "AllowChase": 0,
+        "WalkRange": [
+            0,
+            0
+        ],
+        "RequireTeamMeleeLock": 0,
+        "ReleaseTeamMeleeLock": 1,
+        "AimWhileMoving": 0,
+        "StopRadius": 0.1,
+        "RunWhenShocked": 0,
+        "OnlyTravelWhenVisible": 1,
+        "TravelDuringStruggle": 1,
+        "AllowPartialPath": 0,
+        "UpdateDestinationInterval": 0.5,
+        "UpdateDestinationDistance": 0,
+        "OffNavRadius": 0,
+        "OffNavHeight": 0,
+        "RequiresClearNavTrace": 0,
+        "AvoidTargetLineOfSight": 0,
+        "AvoidanceBias": 10,
+        "LockTarget": 0,
+        "LookAtTarget": 0,
+        "DistanceToShoot": -1,
+        "WalkWhileShooting": 0,
+        "AimOnFire": 0,
+        "AllowReload": 0,
+        "ChangeWeapons": 0,
+        "WeaponSlot": "SLOT_1",
+        "WeaponHand": "MAIN_HAND",
+        "EquipStyle": "ES_PLAY_EQUIP_ANIM",
+        "PlayPhrase": 0,
+        "Bark": "IDLE",
+        "BarkFilter": "",
+        "BarkInterval": [
+            0,
+            0
+        ],
+        "ReportUnreachableOnFailedMove": 0,
+        "ReportUnreachableOffNav": 0,
+        "TimeOffNav": 2
+    },
+    "RadialPatrolBehavior": {
+        "Enabled": 1,
+        "OnStartScript": {
+            "Script": ""
+        },
+        "OnDamagedScript": {
+            "Script": ""
+        },
+        "DefaultReevaluationDelay": 0,
+        "StopRadius": 0.1,
+        "NearDistance": 1,
+        "SpeedMultiplier": 1,
+        "AlertSpeedMultiplier": 1,
+        "MinPlayerDist": [
+            0,
+            0
+        ],
+        "MinPlayerFov": 60,
+        "NumPoints": 8,
+        "PatrolRadius": 1,
+        "WaitTIme": [
+            0.1,
+            0.40000001
+        ],
+        "ExitBehaviorInsteadOfWaiting": 0,
+        "CanExecuteWithValidTarget": 1,
+        "CanExecuteWhileAiming": 0,
+        "UseRunPostureIfTargetIsValid": 1
+    },
+    "LocomotionController:OffPathTolerance": 2,
+    "LocomotionController:TryRecoverToNav": 1,
+    "PathingPreferences": {
+        "maxHeight": 20,
+        "minHeight": 0,
+        "preferredHeight": 1,
+        "offNavRadius": 5,
+        "useAvoidance": 0
+    },
+    "RegisterAvoidance": 0,
+    "ViewFov": 360,
+    "ViewDistance": 10,
+    "ViewIdleFov": 360,
+    "IdleVerticalFov": 90,
+    "ViewIdleDistance": 10,
+    "DarkVisionSensitivity": [
+        0,
+        1
+    ],
+    "ViewCenteredOnAvatar": 1,
+    "HearingSensitivity": 36,
+    "AlertRadiusBounds": [
+        0,
+        40
+    ],
+    "AlertUpdateInterval": 0.5,
+    "ReactionControllerType": "HiveSwarmReactionControllerImpl",
+    "PerceiverType": "/Keystone/Npc/KeystoneBaseNpcPerceiver"
+}

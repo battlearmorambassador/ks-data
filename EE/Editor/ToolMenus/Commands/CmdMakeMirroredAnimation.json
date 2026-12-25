@@ -1,0 +1,6 @@
+{
+    "Label": "Make Mirrored Animation...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyAnimationsSelected"
+    ]
+}

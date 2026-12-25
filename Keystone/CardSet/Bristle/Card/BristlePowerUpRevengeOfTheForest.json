@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_REVENGE_OF_THE_FOREST",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_REVENGE_OF_THE_FOREST_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/POWERUP_REVENGE_OF_THE_FOREST_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "Rarity": "UncommonRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristlePowerUpsCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Bristle/Buff/RevengeOfTheForest/RevengeOfTheForestScriptBuff",
+    "CooldownEventsRequired": 0
+}

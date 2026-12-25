@@ -1,0 +1,40 @@
+{
+    "HasLifeSpan": 0,
+    "FreezeParticles": 1,
+    "Life": [
+        1,
+        1
+    ],
+    "Size": [
+        0.5,
+        1
+    ],
+    "InitialCount": [
+        10,
+        10
+    ],
+    "Material": "NiiaWaterfallSplashPMat",
+    "ColorMin": [
+        155,
+        182,
+        180,
+        255
+    ],
+    "ColorMax": [
+        207,
+        244,
+        241,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        1
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        0.80000001,
+        0,
+        0.30000001
+    ]
+}

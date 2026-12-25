@@ -1,0 +1,4 @@
+{
+    "UnregisterCollisionOnDeath": 1,
+    "UnregisterRaycastOnDeath": 1
+}

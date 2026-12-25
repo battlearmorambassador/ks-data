@@ -1,0 +1,73 @@
+{
+    "Mesh": "/Keystone/Fx/Abilities/Wraith/SpiritTrap/SpiritTrapTubes.fbx",
+    "MeshScale": 3.3,
+    "OverrideMaterial": [
+        "FireSpiritTrapTubesCMat",
+        ""
+    ],
+    "MaterialParams": [
+        {
+            "name": "vScales",
+            "type": "Float4",
+            "slot": -1,
+            "value": 1,
+            "value1": 0.60000002,
+            "value2": 1,
+            "value3": 1
+        },
+        {
+            "name": "TintColor",
+            "type": "Float4",
+            "slot": -1,
+            "value": 1,
+            "value1": 0.23999999,
+            "value2": 0.043000001,
+            "value3": 1
+        }
+    ],
+    "UseParentVisibility": 0,
+    "UseParentAnimState": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        20,
+        0,
+        0
+    ],
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 2,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 2,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ],
+    "TriggeredMaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 2,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

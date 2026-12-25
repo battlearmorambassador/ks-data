@@ -1,0 +1,44 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere10Invert.fbx",
+    "OverrideMaterial": [
+        "MortarAimDecoBMat"
+    ],
+    "DepthSortBias": 10,
+    "DistortionMaterial": "/Keystone/Fx/Weapons/Riptide/RiptideExplosionDecoDistortMat",
+    "IgnoreParentScale": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 1,
+            "Multiplier": 2,
+            "FadeRange": [
+                0.80000001,
+                0.89999998
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 1,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 1,
+            "Multiplier": 0.40000001,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0.1,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 1,
+            "IsRepeating": 1,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

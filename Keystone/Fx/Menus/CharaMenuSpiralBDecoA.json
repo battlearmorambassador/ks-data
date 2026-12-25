@@ -1,0 +1,35 @@
+{
+    "Mesh": "CharaMenuSpiralB.fbx",
+    "MeshScale": 1.5,
+    "MaterialParams": [
+        {
+            "name": "vScales",
+            "type": "Float4",
+            "slot": -1,
+            "value": 1,
+            "value1": 0.40000001,
+            "value2": 1,
+            "value3": 1
+        }
+    ],
+    "UseParentVisibility": 0,
+    "IgnoreParentRotation": 1,
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        -20,
+        0,
+        0
+    ],
+    "ReplicaPositionNoise": [
+        0.02,
+        0.02,
+        0.02,
+        0.029999999
+    ],
+    "ReplicaRotationNoise": [
+        30,
+        30,
+        30,
+        0.0099999998
+    ]
+}

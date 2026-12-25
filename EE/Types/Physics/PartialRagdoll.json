@@ -1,0 +1,5 @@
+{
+    "MotionBlurred": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "AttachmentJointType": "Joints/PartialRagdollAnchorJoint"
+}

@@ -1,0 +1,6 @@
+{
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyCsgResultSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndCsgHasValidReference"
+    ]
+}

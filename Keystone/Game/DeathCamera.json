@@ -1,0 +1,18 @@
+{
+    "CamStartInFirstPerson": 0,
+    "SpectatePitchClamp": [
+        -30,
+        63
+    ],
+    "SpectateCameraOffset": [
+        0,
+        1,
+        2
+    ],
+    "CameraTargetMode": "KILLER",
+    "CameraTargetTime": [
+        2,
+        2
+    ],
+    "UseObservingCorpseViewOverride": 0
+}

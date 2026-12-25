@@ -1,0 +1,7 @@
+{
+    "Density": 25,
+    "SurfaceType": "ST_METAL",
+    "RestitutionCombineMode": "Maximum",
+    "Restitution": 1,
+    "FrictionCombineMode": "Minimum"
+}

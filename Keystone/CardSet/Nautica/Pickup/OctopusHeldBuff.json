@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/BUFF_OCTOPUS_TENTACLE_HELD",
+    "Description": "ROOTED ! ",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/Rooted.png",
+    "DisplayMarkerOnAvatarOwner": 1,
+    "HostileBuff": 1,
+    "SetSpeed": 0.0099999998
+}

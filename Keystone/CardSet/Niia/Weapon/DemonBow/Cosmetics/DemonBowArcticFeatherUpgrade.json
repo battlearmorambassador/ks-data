@@ -1,0 +1,7 @@
+{
+    "Weapon": "/Keystone/CardSet/Niia/Weapon/DemonBow/DemonBowWeapon",
+    "UpgradeSkinOverride": "DemonBowArcticFeatherSkin",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/BowB.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/BowBSmall.png",
+    "MarketName": "/Keystone/Language/Market/DemonBowArcticFeatherSkin"
+}

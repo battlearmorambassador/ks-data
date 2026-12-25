@@ -1,0 +1,35 @@
+{
+    "HasLifeSpan": 0,
+    "FreezeParticles": 1,
+    "Life": [
+        1,
+        1
+    ],
+    "Size": [
+        3,
+        3
+    ],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Material": "/Keystone/Fx/Common/CurvedBasicGlowMat",
+    "ColorKeys": [
+        [
+            128,
+            99,
+            38,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "FadeInOut": [
+        0,
+        1
+    ]
+}

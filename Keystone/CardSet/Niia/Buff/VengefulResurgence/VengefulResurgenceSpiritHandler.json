@@ -1,0 +1,20 @@
+{
+    "UsePostureModifier": 1,
+    "PostureModifier": "PM_GROUNDFIRE",
+    "EndAnimEvent": "",
+    "PlayPhrase": 0,
+    "SpiritFormDuration": 8,
+    "CountAmmoLeftInWeapon": 0,
+    "FirstPersonSubTree": "/Keystone/AnimTree/KeystoneGroundFireSubTree.animtree",
+    "ThirdPersonSubTree": "/Keystone/AnimTree/KeystoneGroundFireSubTree.animtree",
+    "SpiritAvatarType": "VengefulResurgenceAvatar",
+    "SpiritSpawnOffset": 0,
+    "SpiritAvatarBuffs": [
+        "SpiritAvatarOnKillProxyScriptBuff"
+    ],
+    "SpiritAvatarDurationOverrideBuffs": [
+        "SpiritAvatarTimerBuff"
+    ],
+    "RevivedDescription": "/Keystone/Language/CardsGreatPlains/BUFF_VENGEFUL_RESURGENCE_REVIVED",
+    "RevivedSubDescription": "/Keystone/Language/CardsGreatPlains/BUFF_VENGEFUL_RESURGENCE_COMPLETED"
+}

@@ -1,0 +1,4 @@
+{
+    "Label": "Damage Trigger",
+    "BaseType": "/EE/Types/Game/DamageTrigger"
+}

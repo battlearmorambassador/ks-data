@@ -1,0 +1,18 @@
+{
+    "Duration": 0,
+    "DisplayInUI": 0,
+    "Indestructable": 1,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/ThrowSwordfish.lua",
+        "Function": "Initialize",
+        "_projectileType": "SwordfishProjectile",
+        "_handBone": "GAME_L1_ARM3",
+        "_projectileOffset": [
+            0,
+            0,
+            0
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterNiia.png",
+    "Cards": [
+        "/Keystone/CardSet/Niia/Card/GpBuffVenomousBite",
+        "/Keystone/CardSet/Niia/Card/GpPickUpFireTrap",
+        "/Keystone/CardSet/Niia/Card/GpBuffHauntDuration",
+        "/Keystone/CardSet/Niia/Card/GpBuffVexingHaunt",
+        "/Keystone/CardSet/Niia/Card/GpPickUpSpecter",
+        "/Keystone/CardSet/Generic/Card/BuffTrailBlazer",
+        "/Keystone/CardSet/Niia/Card/GpBuffVenomousBite",
+        "/Keystone/CardSet/Niia/Card/GpPickUpFireTrap",
+        "/Keystone/CardSet/Niia/Card/GpBuffHauntDuration",
+        "/Keystone/CardSet/Niia/Card/GpBuffVexingHaunt",
+        "/Keystone/CardSet/Niia/Card/GpPickUpSpecter",
+        "/Keystone/CardSet/Generic/Card/BuffTrailBlazer"
+    ],
+    "DeckName": "/Keystone/Language/DeckInfo/DECK_NIIA_STARTER_NAME",
+    "MarketDescription": "/Keystone/Language/DeckInfo/DECK_NIIA_STARTER_DESC",
+    "Character": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+    "Locked": 1,
+    "DeckType": "DECK_PROGRESSION"
+}

@@ -1,0 +1,53 @@
+{
+    "Mesh": "/Keystone/Characters/Male/RaySpace/RaySpace_skel.fbx",
+    "OverrideMaterial": [
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat",
+        "DimensionShiftRayDecoMat"
+    ],
+    "DepthSortBias": 50,
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "DistortionMaterial": "/Keystone/Fx/Weapons/Riptide/RiptideExplosionDecoDistortMat",
+    "TriggeredAnimation": "/Keystone/Animations/ThirdPerson/Melee/Sword/MeleeA_anim.fbx",
+    "PlayTriggeredAnimOnStart": 1,
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.2,
+                0.5
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        },
+        {
+            "Parameter": "DistortAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.30000001,
+                0.30000001
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_PROTECTION",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_PROTECTION",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaBuffs.png",
+    "BuffElements": [
+        "SniperProtectionDamageBuff"
+    ],
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Niia/Card/BuffSniperProtection"
+}

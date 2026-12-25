@@ -1,0 +1,26 @@
+{
+    "Attack": {
+        "Animation": "/Keystone/Animations/ThirdPerson/Melee/WaterPunch/WaterPunchAttack_anim.fbx"
+    },
+    "UnequippedHolster": {
+        "Animation": "/Keystone/Animations/ThirdPerson/Melee/WaterPunch/WaterPunchRecovery_anim.fbx"
+    },
+    "Recovery": {
+        "Animation": "/Keystone/Animations/ThirdPerson/Melee/WaterPunch/WaterPunchRecovery_anim.fbx"
+    },
+    "Dash": {
+        "Animation": "/Keystone/Animations/ThirdPerson/Melee/WaterPunch/WaterPunchDash_anim.fbx"
+    },
+    "FirstPersonAttack": {
+        "Animation": "/Keystone/Animations/FirstPerson/Melee/WaterPunch/WaterPunchAttack_anim.fbx"
+    },
+    "FirstPersonUnequippedHolster": {
+        "Animation": "/Keystone/Animations/FirstPerson/Melee/WaterPunch/WaterPunchUnequip_anim.fbx"
+    },
+    "FirstPersonRecovery": {
+        "Animation": "/Keystone/Animations/FirstPerson/Melee/WaterPunch/WaterPunchRecovery_anim.fbx"
+    },
+    "FirstPersonDash": {
+        "Animation": "/Keystone/Animations/FirstPerson/Melee/WaterPunch/WaterPunchDash_anim.fbx"
+    }
+}

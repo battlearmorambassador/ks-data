@@ -1,0 +1,15 @@
+{
+    "MaterialParams": [
+        {
+            "name": "TintColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.38,
+                0.061000001,
+                0.58999997,
+                1
+            ]
+        }
+    ]
+}

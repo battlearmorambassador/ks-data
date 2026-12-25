@@ -1,0 +1,7 @@
+{
+    "Label": "Static",
+    "Icon": "/EE/Editor/Darkitect/Icons/StaticTab.ico",
+    "IconPressed": "/EE/Editor/Darkitect/Icons/StaticTabPressed.ico",
+    "IconHot": "/EE/Editor/Darkitect/Icons/StaticTabHot.ico",
+    "IconDisabled": "/EE/Editor/Darkitect/Icons/StaticTabDisabled.ico"
+}

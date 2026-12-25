@@ -1,0 +1,14 @@
+{
+    "Label": "Effects/Audio",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectSpawner",
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectParticleSys",
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectMusicSequencer",
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectSequencer",
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectDecalProjector",
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectDynamicDecalProjector",
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectApexParticleSys",
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectApexTurbulence",
+        "/EE/Editor/ToolMenus/Commands/CmdAddObjectApexAttractor"
+    ]
+}

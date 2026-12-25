@@ -1,0 +1,12 @@
+{
+    "NodeRes": "KeystoneProgressionBoardNodeStart",
+    "NSF_OFF": [
+        "/Keystone/Menus/Graphics/Background/NodeStart"
+    ],
+    "NSF_ON": [
+        "/Keystone/Menus/Graphics/Background/NodeStart"
+    ],
+    "NSF_COMPLETED": [
+        "/Keystone/Menus/Graphics/Background/NodeStart"
+    ]
+}

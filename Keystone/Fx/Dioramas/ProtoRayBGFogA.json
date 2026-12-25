@@ -1,0 +1,98 @@
+{
+    "OverrideMaterial": [
+        ""
+    ],
+    "DepthSortBias": 10,
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1
+        },
+        {
+            "name": "DetailPanX_DetailPanY_DetailUvScale_DetailAtten",
+            "type": "Float4",
+            "slot": -1,
+            "value": 0,
+            "value1": 0,
+            "value2": 0.5,
+            "value3": 1.5
+        },
+        {
+            "name": "",
+            "type": "Float",
+            "slot": -1,
+            "value": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "FreezeParticles": 1,
+    "Life": [
+        0.60000002,
+        1.6
+    ],
+    "Size": [
+        12,
+        18
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "InitialCount": [
+        12,
+        12
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "RandomStartFrame": 1,
+    "ColorMin": [
+        148,
+        130,
+        102,
+        60
+    ],
+    "ColorMax": [
+        109,
+        85,
+        80,
+        85
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.5
+    ],
+    "EyeFadeDist": 3,
+    "Nozzle": "SPHERE",
+    "NozzleBox": [
+        12,
+        0,
+        12
+    ],
+    "NozzleSize": 8,
+    "Speed": [
+        2,
+        2.5
+    ],
+    "Drag": 0.2,
+    "Mass": [
+        -0.1,
+        -0.029999999
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocity": [
+        5,
+        5,
+        5
+    ],
+    "FlowOffsetRate": [
+        0,
+        0,
+        0.1
+    ]
+}

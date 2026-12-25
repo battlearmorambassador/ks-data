@@ -1,0 +1,17 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_DEATH_SHOTS",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_DEATH_SHOTS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterBuffs.png",
+    "WeaponBuff": 1,
+    "StackMax": 100,
+    "OnDamagedSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Generic/DeathShotsImpact"
+    },
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Decks/Carythia/Powerups/FrostAndFuryAttach",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Decks/Carythia/Powerups/FrostAndFuryAttachTP",
+    "Card": "/Keystone/CardSet/Winter/Card/CaryBuffDeathShots",
+    "DamageMultiplier": 1.1,
+    "ApplyToMelee": 0,
+    "ApplyToWeaponSlot": "SLOT_1"
+}

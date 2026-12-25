@@ -1,0 +1,67 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Gameplay/EndOfMatch/KeystoneDestroyedExplosionSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        5,
+        6
+    ],
+    "Size": [
+        25,
+        30
+    ],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Material": "ExplosionLarge",
+    "AnimateTiles": 1,
+    "AnimatePower": [
+        4,
+        5
+    ],
+    "FadeInOut": [
+        0.1,
+        0.75
+    ],
+    "Nozzle": "PLANE",
+    "Speed": [
+        1.2,
+        1.6
+    ],
+    "Drag": 2,
+    "Mass": [
+        -0.039999999,
+        -0.039999999
+    ]
+}

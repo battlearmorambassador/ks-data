@@ -1,0 +1,221 @@
+{
+    "AnimTree": "RayFPAnimTree.animtree",
+    "SoundEvents": [
+        {
+            "EventName": "SFXChampionBodyfall",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionBodyfall",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionClamberFoley",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionMantleFoley",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionJumpFoley",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Foley/ColnyFoleyJumpLift",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXColnyRayUltimateCast",
+            "Sound": "/Keystone/Sounds/Powers/Colony/ColnyRayUltimateCastLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXColnyRayUltimateImpact",
+            "Sound": "/Keystone/Sounds/Powers/Colony/ColnyRayUltimateImpactLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "RayJetpackJumpThurster",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackThrusterJumpLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "ChampionSiphonCast",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionSiphonCastLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXRayJetpackLandDeactivate",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackWindDown",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyStepSlow",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Foley/ColnyFoleyStepSlow",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyStep",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Foley/ColnyFoleyStep",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyWeaponEquip",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Foley/ColnyFoleyWeaponEquip",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyJumpLanding",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Foley/ColnyFoleyJumpLanding",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyMeleeRetract",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Foley/ColnyFoleyMeleeRetract",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyJumpLift",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Foley/ColnyFoleyJumpLift",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXRayPlacementTurretStartFoley",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Foley/ColnyFoleyPlacementTurret",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXRayPlacementTurretButtonPush",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Foley/Misc/ColnyRayAmrButtonPush",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyWeaponAim",
+            "Sound": "/Keystone/Sounds/Characters/Colony/Foley/ColnyFoleyWeaponAim",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        }
+    ],
+    "SurfaceSensitiveEffects": [
+        {
+            "AnimEventSymbols": [
+                "FPStepL"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Colony/Foley/Footsteps/Walk/ColnyFootstepWalk",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Colony/Foley/Footsteps/Walk/ColnyFootstepCrouch"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPStepR"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Colony/Foley/Footsteps/Walk/ColnyFootstepWalk",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/Colony/Foley/Footsteps/Walk/ColnyFootstepCrouch"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 1,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPLandSoft"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Colony/Foley/Footsteps/Land/ColnyFootstepLand",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPLandHeavy"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/Colony/Foley/Footsteps/LandHeavy/ColnyFootstepLandHeavy",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        }
+    ]
+}

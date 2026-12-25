@@ -1,0 +1,11 @@
+{
+    "HideChallenge": 1,
+    "UltimateReward": 1,
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "CD_DEATH",
+    "SimpleCheck": 1,
+    "Title": "Death"
+}

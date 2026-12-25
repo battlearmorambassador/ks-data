@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_SEAS_BOUNTY",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_SEAS_BOUNTY",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaPowerUps.png",
+    "Duration": 25,
+    "PersistsAfterDeath": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Nautica/SeasBounty.lua",
+        "Function": "Initialize",
+        "_healingTarget": 50,
+        "_itemToDrop": "/Keystone/CardSet/Nautica/Pickup/SeasBounty/SeasBountyHealthPickup"
+    }
+}

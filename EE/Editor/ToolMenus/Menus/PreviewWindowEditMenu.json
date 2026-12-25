@@ -1,0 +1,7 @@
+{
+    "Label": "&Edit",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdWindowCopy",
+        "/EE/Editor/ToolMenus/Commands/CmdWindowPaste"
+    ]
+}

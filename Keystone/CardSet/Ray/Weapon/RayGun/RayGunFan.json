@@ -1,0 +1,8 @@
+{
+    "PhysicsSleep": 0,
+    "UseLightMap": 0,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "Mesh": "RayGunFan.fbx",
+    "PhysicsBehavior": ""
+}

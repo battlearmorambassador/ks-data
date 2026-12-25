@@ -1,0 +1,9 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/GamePieces/WinterGamePieceC"
+    ],
+    "MarketName": "Winter Gold Game Piece",
+    "MarketDescription": "A golden game piece for Winter",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceWinterGold.png",
+    "ShouldDisplayItems": 0
+}

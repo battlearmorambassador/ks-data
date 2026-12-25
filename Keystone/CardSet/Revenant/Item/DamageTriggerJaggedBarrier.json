@@ -1,0 +1,16 @@
+{
+    "IsCenterBaseOriented": 1,
+    "Dimensions": [
+        2.0999999,
+        3.5,
+        3.25
+    ],
+    "AttackData": {
+        "Type": "DT_PUNCTURE",
+        "Amount": 4,
+        "HitType": "DHT_RADIAL"
+    },
+    "DamageOnEnter": 1,
+    "DamageOverTimeInterval": 0.1,
+    "DamageSource": "PLAYER_AVATAR"
+}

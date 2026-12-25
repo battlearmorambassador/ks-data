@@ -1,0 +1,13 @@
+{
+    "MarketName": "Level Up Token",
+    "MarketDescription": "Level Up Token",
+    "IsLevelUpToken": 1,
+    "MarketCategory": "Categories/System",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/Token_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/NodeProgression/NodeProgressionSingleSmall.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/GreatPlains/Props/Vegetation/GrPlGrassCardSingleAlt.fbx",
+    "LevelUpsAwarded": 1,
+    "GameCredits": 1,
+    "DevClusterOnly": 1
+}

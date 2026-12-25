@@ -1,0 +1,32 @@
+{
+    "PhysicsSleep": 1,
+    "UseLightMap": 1,
+    "CastsShadows": 0,
+    "LightMap": [
+        "",
+        ""
+    ],
+    "LightMapCoords": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "LightMapNormalize": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "LightMapNormalize1": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "IndexedLightMaps": [],
+    "DeadParentInheritanceRule": "COPY",
+    "AttachmentDeformerType": "CULL",
+    "PhysicsBehavior": "/EE/Types/Physics/Static",
+    "ContactExplicitDamage": 120
+}

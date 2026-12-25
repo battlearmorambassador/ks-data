@@ -1,0 +1,21 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowArcticFeatherUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/DemonBowArcticFeatherSkin",
+    "MarketDescription": "/Keystone/Language/Market/DemonBowArcticFeatherSkin",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/BowB.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/BowBSmall.png",
+    "Purchasable": 1,
+    "GameCredits": 290,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+        "/Keystone/CardSet/Niia/Character/NiiaSpiritTrap",
+        "/Keystone/CardSet/Niia/Character/NiiaVisionWard"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowArcticFeatherUpgrade",
+        "DemonBowArcticFeather"
+    ]
+}

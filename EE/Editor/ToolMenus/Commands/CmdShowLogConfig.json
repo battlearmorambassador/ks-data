@@ -1,0 +1,6 @@
+{
+    "Label": "Show Log Config...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

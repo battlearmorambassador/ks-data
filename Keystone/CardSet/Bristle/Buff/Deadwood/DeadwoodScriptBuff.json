@@ -1,0 +1,20 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/BUFF_DEADWOOD",
+    "Description": "/Keystone/Language/CardsBristle/BUFF_DEADWOOD",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristleBuffs.png",
+    "Singleton": 1,
+    "StackMax": 100,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Bristle/Deadwood.lua",
+        "Function": "Initialize",
+        "_debris": "DeadwoodDebrisDeco",
+        "_deathEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/DeadwoodSpawnEffect",
+        "_deathAnimation": "/Lotus/Animations/Tenno/Movement/Bristle/Death01_anim.fbx",
+        "_buffToCount": "DeadwoodScriptBuff",
+        "_additionalScalePerStack": 0.25,
+        "_groundEffectScalePerStackModifier": 0.75,
+        "_triggerScalePerStackModifier": 0.64999998,
+        "_improvedLeachPilesType": "/Keystone/CardSet/Bristle/Buff/DebrisBoost/DebrisBoostBuff",
+        "_improvedLeachPilesDurationMultiplier": 1.2
+    }
+}

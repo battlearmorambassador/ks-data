@@ -1,0 +1,15 @@
+{
+    "OverrideMaterial": [
+        "/Keystone/Characters/Male/Winter/WinterRaidbeacon/WinterHelmetRaidBeacon",
+        "/Keystone/Characters/Male/Winter/WinterRaidbeacon/WinterlegsRaidBeacon",
+        "/Keystone/Characters/Male/Winter/WinterRaidbeacon/WinterTorsoRaidBeacon"
+    ],
+    "Abilities": [
+        "/Keystone/Game/Abilities/RaidBeaconAbility",
+        "/Keystone/Game/Abilities/WinterIceSlideMobilityAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability"
+    ],
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnInCharacterSelect"
+}

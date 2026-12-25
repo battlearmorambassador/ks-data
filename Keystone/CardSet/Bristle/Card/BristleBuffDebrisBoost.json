@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/BUFF_DEBRISBOOST",
+    "Description": "/Keystone/Language/CardsBristle/BUFF_DEBRISBOOST_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/BUFF_DEBRISBOOST_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristleBuffsCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/Bristle/Buff/DebrisBoost/DebrisBoostBuff"
+}

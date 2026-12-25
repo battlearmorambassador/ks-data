@@ -1,0 +1,5 @@
+{
+    "Pain Handler": "InjuryHandlers/PainHandler",
+    "PreDeath Handler": "InjuryHandlers/PreDeathHandler",
+    "Death Handler": "InjuryHandlers/StandardDeathHandler"
+}

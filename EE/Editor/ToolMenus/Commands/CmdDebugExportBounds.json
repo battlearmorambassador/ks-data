@@ -1,0 +1,6 @@
+{
+    "Label": "Export Bounding Boxes",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

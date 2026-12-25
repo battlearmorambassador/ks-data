@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/POWERUP_ICEDAMMO",
+    "Description": "/Keystone/Language/CardsCarythia/POWERUP_ICEDAMMO_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/POWERUP_ICEDAMMO_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "Rarity": "RareRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterPowerUpsCardArt",
+    "Buff": "/Keystone/CardSet/Winter/Buff/IcedAmmo/IcedAmmoDamageBuff",
+    "CooldownEventsRequired": 0
+}

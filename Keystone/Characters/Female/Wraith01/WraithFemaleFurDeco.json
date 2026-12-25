@@ -1,0 +1,10 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "ReceivesShadows": 1,
+    "CastsShadows": 1,
+    "Mesh": "WraithFemaleFur_skel.fbx",
+    "LitTransparency": 1,
+    "UseParentAnimState": 1,
+    "NavMeshInfluence": "NMI_NONE"
+}

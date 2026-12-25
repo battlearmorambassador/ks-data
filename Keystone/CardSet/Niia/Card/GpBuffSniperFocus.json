@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_FOCUS",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_FOCUS_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_FOCUS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaPowerUpCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Niia/Buff/SniperFocus/SniperFocusScriptBuff",
+    "CooldownEventsRequired": 0
+}

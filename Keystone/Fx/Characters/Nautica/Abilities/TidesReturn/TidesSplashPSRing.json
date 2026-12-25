@@ -1,0 +1,87 @@
+{
+    "UseAmbient": 0,
+    "IrradianceVolumeGain": 3,
+    "MaterialParams": [
+        {
+            "name": "Hardness",
+            "type": "Float",
+            "slot": -1,
+            "value": 3
+        }
+    ],
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        0.60000002,
+        0.80000001
+    ],
+    "Size": [
+        0.60000002,
+        1
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 0.69999999
+        },
+        {
+            "Value": 0.89999998
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.89999998
+        }
+    ],
+    "DistanceScale": 2,
+    "SpawnDelay": [
+        0,
+        0.1
+    ],
+    "InitialCount": [
+        12,
+        12
+    ],
+    "Material": "/Keystone/Fx/Characters/Nautica/NauticaSplashPMat",
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            255,
+            255,
+            255,
+            255
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.059999999,
+        0.30000001
+    ],
+    "Nozzle": "MESH",
+    "NozzleMesh": "/Keystone/Fx/Common/TruncConeEmitter.fbx",
+    "NozzleMeshScale": [
+        0.1,
+        0.1,
+        1
+    ],
+    "NozzleSize": 0.60000002,
+    "Speed": [
+        2,
+        4
+    ],
+    "Drag": 0.5,
+    "Mass": [
+        0.69999999,
+        1
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/TeamEffects.lua",
+        "Function": "ColorWhenUnfriendly",
+        "_applyToAttachedEffects": 1,
+        "_friendlyEntitiesToHide": [],
+        "_enemyEntitiesToHide": [],
+        "_newColor": [
+            187,
+            68,
+            16,
+            255
+        ],
+        "_isAttachedToAvatar": 1
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "ThornyAttachTPDecoProjMat",
+    "UseAttachRoot": 0,
+    "CloneOnParentAnimStateSiblings": 0,
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 1,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "IsDissolve": 0,
+            "DestroyWhenComplete": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ],
+    "TriggeredFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.25,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "IsDissolve": 0,
+            "DestroyWhenComplete": 1,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

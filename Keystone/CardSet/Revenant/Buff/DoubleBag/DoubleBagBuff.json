@@ -1,0 +1,16 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_DOUBLE_BAG",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_DOUBLE_BAG",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantPowerUps.png",
+    "Duration": 20,
+    "BuffElements": [
+        "DoubleBagCooldownBuff"
+    ],
+    "PersistsAfterDeath": 0,
+    "BlackboardModifiers": [
+        {
+            "symbol": "ThrowBagCount",
+            "modifier": 1
+        }
+    ]
+}

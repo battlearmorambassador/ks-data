@@ -1,0 +1,6 @@
+{
+    "Label": "Rotate each selected object around own pivot",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

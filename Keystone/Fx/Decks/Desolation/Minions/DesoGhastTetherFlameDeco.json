@@ -1,0 +1,38 @@
+{
+    "UseLightMap": 1,
+    "BakeShadowsOnLightMaps": 1,
+    "UseLightProbes": 1,
+    "LightMap": [
+        "",
+        ""
+    ],
+    "LightMapCoords": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "LightMapNormalize": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "LightMapNormalize1": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "IndexedLightMaps": [],
+    "Mesh": "/Keystone/Fx/Environments/Desolation/DesoCauldronFlame.fbx",
+    "MeshScale": 1.2,
+    "OverrideMaterial": [
+        "DesoGhastTetherFlameCMat",
+        "DesoGhastTetherFlameCMatEdge",
+        "DesoGhastTetherFlameCMatBase"
+    ],
+    "DepthSortBias": -10,
+    "PhysicsBehavior": "/EE/Types/Physics/Static",
+    "RemoveOnDestroy": 0
+}

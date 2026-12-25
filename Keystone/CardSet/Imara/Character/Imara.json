@@ -1,0 +1,14 @@
+{
+    "KeystoneCardSet": "/Keystone/CardSet/Imara/Imara",
+    "CharacterName": "/Keystone/Language/Characters/Imara",
+    "Avatar": "/Keystone/CardSet/Imara/Avatar/Imara",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Imara/Avatar/ImaraBase",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Special/Empty.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Special/Empty.png",
+    "UIIcon": "<IMARA>",
+    "Diorama": "/Keystone/Levels/Dioramas/Imara/ImaraA.level",
+    "UsableCardSets": [
+        "/Keystone/CardSet/Imara/Imara",
+        "/Keystone/CardSet/GenericSupport/GenericSupport"
+    ]
+}

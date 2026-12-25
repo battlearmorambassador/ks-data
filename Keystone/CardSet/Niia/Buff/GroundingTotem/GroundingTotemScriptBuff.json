@@ -1,0 +1,11 @@
+{
+    "HostileBuff": 1,
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/GreatPlains/GroundingTotemBuffScript.lua",
+        "Function": "Initialize",
+        "_triggerType": "/Keystone/CardSet/Niia/Pickup/GroundingTotem/GroundingTotemTrigger",
+        "_slideTriggerType": "/Keystone/CardSet/Winter/Buff/IceSlide/IceSlideTriggerVolume",
+        "_speed": 35
+    }
+}

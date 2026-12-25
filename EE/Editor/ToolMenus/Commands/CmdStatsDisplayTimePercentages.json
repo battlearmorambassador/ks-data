@@ -1,0 +1,7 @@
+{
+    "Label": "&Percentages",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Mode": "PERCENTAGE"
+}

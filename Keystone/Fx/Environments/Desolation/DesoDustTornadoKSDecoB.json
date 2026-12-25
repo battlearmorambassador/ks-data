@@ -1,0 +1,67 @@
+{
+    "Mesh": "/Keystone/Fx/Common/ShockwaveRing.fbx",
+    "OverrideMaterial": [
+        "/EE/Materials/Hidden"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "DesoDustTornadoPS",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/Static",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        32,
+        0,
+        0
+    ],
+    "RemoveOnDestroy": 0,
+    "RandomMeshScale": [
+        0.60000002,
+        1.2
+    ],
+    "MaterialFade": [
+        {
+            "Parameter": "3itAtten",
+            "TimeLength": 1,
+            "Multiplier": 0.40000001,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 1.6,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 1,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

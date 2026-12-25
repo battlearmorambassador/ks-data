@@ -1,0 +1,7 @@
+{
+    "Weapon": "/Keystone/CardSet/Winter/Weapon/Typhon/TyphonAlt",
+    "UpgradeSkinOverride": "TyphonAltStormtrooperSkin",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/MariditeTyphonA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/MariditeTyphonASmall.png",
+    "MarketName": "/Keystone/Language/Market/TyphonAltStormSkin"
+}

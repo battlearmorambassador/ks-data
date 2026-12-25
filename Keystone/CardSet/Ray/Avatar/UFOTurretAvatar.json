@@ -1,0 +1,161 @@
+{
+    "Mesh": "/Keystone/Weapons/Turrets/UFOTurret_skel.fbx",
+    "MeshScale": 1.5,
+    "MaterialParams": [
+        {
+            "name": "EmissiveMapAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 0
+        }
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Weapons/Colony/UFOTurret/ColnyUFOTurretDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Weapons/Colony/UFOTurret/ColnyUFOTurretIdleLoopSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Ray/Objects/RayUfoBeamDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/TurretScripts/UFOTurret.lua",
+        "Function": "Initialize",
+        "_height": 8,
+        "_offsetFromCeiling": 1.5,
+        "_flyUpSpeed": 5,
+        "_pointToCreateBeam": 0.2,
+        "_dontAscendWhileAlert": 0,
+        "_beamTopDistanceToUFO": 2.8,
+        "_tractorBeamVelocity": 15,
+        "_tractorBeamTopVelocity": -1,
+        "_tractorBeamDistPowBot": 0.2,
+        "_tractorBeamDistPowTop": 0.60000002,
+        "_minDistanceToUpdateBeamDim": 0.2,
+        "_minTimeToUpdateBeamDim": 0.2,
+        "_downPhaseTime": 0.80000001,
+        "_downPhaseBlanket": 0.2,
+        "_upPhaseBlanket": 0.60000002,
+        "_ascendingSeqType": "/Keystone/Sounds/Weapons/Colony/UFOTurret/ColnyUFOTurretPlaceAscendSeq",
+        "_beamingAvatarSeqType": "/Keystone/Sounds/Weapons/Colony/UFOTurret/ColnyUFOTurretBeamUpSeq",
+        "_deadPhysicsBehavior": "/Keystone/Physics/KeystoneWalk",
+        "_buffResToDisablePush": "/Keystone/CardSet/Ray/Buff/JetBoost/JetBoostScriptBuff"
+    },
+    "EyeOffset": [
+        0,
+        0,
+        0
+    ],
+    "AnimControllerType": "/Keystone/AnimTree/Turrets/UFOTurretAnimTreeController",
+    "DamageControllerType": "UFOTurretDamageController",
+    "InventoryControllerType": "/Keystone/Game/KeystoneTurretInventoryController",
+    "RaycastProxy": {
+        "LocalPosition": [
+            0,
+            0,
+            0
+        ],
+        "BoneName": "GAME_C1_ROOT",
+        "Type": "UFOFullBody"
+    },
+    "CollisionProxy": {
+        "LocalPosition": [
+            0,
+            0,
+            0
+        ],
+        "BoneName": "GAME_C1_ROOT",
+        "Type": "UFOFullBodyCollision"
+    },
+    "CollisionGroupBasedOnTeam": 0,
+    "MaxArmor": 150,
+    "HealEffectAttachBone": "GAME_C1_GUN01",
+    "InWorldInfoType": "/Keystone/Game/Avatars/Other/UFOTurretInWorldInfo",
+    "InWorldInfoUseOverrides": 1,
+    "InWorldInfoOffset": [
+        0,
+        0,
+        0
+    ],
+    "AvatarName": "/Keystone/Language/CardsColony/PLACEMENT_UFO_TURRET"
+}

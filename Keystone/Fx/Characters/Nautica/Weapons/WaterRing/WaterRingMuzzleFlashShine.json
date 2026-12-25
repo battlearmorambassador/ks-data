@@ -1,0 +1,61 @@
+{
+    "OverrideMaterial": [
+        "",
+        ""
+    ],
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.30000001,
+        0.30000001
+    ],
+    "Size": [
+        0.60000002,
+        0.60000002
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.30000001
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "BurstCount": [
+        1,
+        1
+    ],
+    "Material": "/Keystone/Fx/Water/WaterfallsBaseSplashPMat",
+    "ColorMin": [
+        56,
+        201,
+        237,
+        255
+    ],
+    "ColorMax": [
+        81,
+        196,
+        231,
+        255
+    ],
+    "ColorKeys": [
+        [
+            175,
+            238,
+            235,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.059999999,
+        0.059999999
+    ],
+    "DrawRelative": 1
+}

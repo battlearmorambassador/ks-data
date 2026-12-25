@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/POWERUP_TRAMPLE",
+    "Description": "/Keystone/Language/CardsBristle/POWERUP_TRAMPLE",
+    "DamageDesc": "/Keystone/DamageDesc/Bristle/TrampleDamageDesc",
+    "Duration": 1,
+    "CreditOwnerOnVictimSuicide": 1,
+    "HostileBuff": 1,
+    "Health": -20,
+    "DamageType": "DT_IMPACT"
+}

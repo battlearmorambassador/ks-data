@@ -1,0 +1,6 @@
+{
+    "Label": "Make Individual Sound Banks...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlySamplesSelected"
+    ]
+}

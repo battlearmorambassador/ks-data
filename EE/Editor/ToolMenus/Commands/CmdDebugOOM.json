@@ -1,0 +1,6 @@
+{
+    "Label": "Exhaust Memory",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

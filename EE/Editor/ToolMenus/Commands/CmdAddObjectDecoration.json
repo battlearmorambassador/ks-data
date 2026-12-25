@@ -1,0 +1,6 @@
+{
+    "Label": "Decoration...",
+    "BaseType": "/EE/Types/Engine/Decoration",
+    "Pick": "/EE/Types/GraphicsRes/Mesh",
+    "Parameter": "Mesh"
+}

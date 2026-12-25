@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/WRACK_AND_RUIN",
+    "Description": "/Keystone/Language/CardsDesolation/ULTIMATE_WRACK_AND_RUIN_DESC",
+    "Duration": 0,
+    "DisplayInUI": 0,
+    "Indestructable": 1,
+    "BuffElements": [
+        "WrackAndRuinScriptBuff"
+    ],
+    "Card": "/Keystone/CardSet/Revenant/Ultimate/DesoUltimateWrackAndRuin"
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Dependency Graph",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

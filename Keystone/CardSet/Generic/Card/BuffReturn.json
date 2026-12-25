@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/POWERUP_RETURN",
+    "Description": "/Keystone/Language/CardsGeneric/POWERUP_RETURN_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/POWERUP_RETURN_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Generic/Generic",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Generic/GenericPowerUps",
+    "IsResurrectionCard": 1,
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Generic/Buff/Return/ReturnBuff"
+}

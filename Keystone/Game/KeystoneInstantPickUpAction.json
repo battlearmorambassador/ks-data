@@ -1,0 +1,13 @@
+{
+    "Dimensions": [
+        4,
+        4,
+        4
+    ],
+    "ActionSound": "/Keystone/Sounds/Gameplay/Pickups/Buffs/GenericBuffActivate",
+    "IsAutoActivated": 1,
+    "CylinderRadius": 4,
+    "CylinderOffset": 0,
+    "InstantPickUp": 1,
+    "BlockingAction": 0
+}

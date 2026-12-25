@@ -1,0 +1,44 @@
+{
+    "UseLightProbes": 1,
+    "Mesh": "Thorny_skel.fbx",
+    "MeshScale": 4.6500001,
+    "ReplicationOverride": "RO_NEVER",
+    "AmbientAnimation": "ThornyAmbient_anim.fbx",
+    "AmbientAnimationRate": 0.40000001,
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.30000001,
+            "Multiplier": 1,
+            "FadeRange": [
+                1,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 1,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ],
+    "TriggeredMaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 0.25,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                0
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 1,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

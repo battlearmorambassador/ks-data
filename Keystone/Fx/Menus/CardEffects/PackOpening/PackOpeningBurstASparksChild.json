@@ -1,0 +1,118 @@
+{
+    "IgnoreParentRotation": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "InheritVelocity": [
+        1,
+        1
+    ],
+    "Life": [
+        0.60000002,
+        1.6
+    ],
+    "Size": [
+        0.0099999998,
+        0.039999999
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.1
+        },
+        {
+            "Value": 1
+        },
+        {
+            "Value": 0.1
+        }
+    ],
+    "EmissionTime": [
+        1,
+        1
+    ],
+    "DecayRegenByEmission": 1,
+    "SpewCount": [
+        20,
+        32
+    ],
+    "Shape": "SH_SPIN_SPRITE",
+    "Material": "/Keystone/Fx/Common/BasicSquareMat",
+    "ColorKeys": [
+        [
+            255,
+            255,
+            255,
+            255
+        ],
+        [
+            233,
+            143,
+            26,
+            230
+        ],
+        [
+            180,
+            106,
+            11,
+            230
+        ],
+        [
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0060000001,
+        0.0060000001
+    ],
+    "Nozzle": "PLANE",
+    "NozzleBox": [
+        0,
+        1.5,
+        0.5
+    ],
+    "NozzleSize": 0.1,
+    "Speed": [
+        0.1,
+        1
+    ],
+    "Mass": [
+        0.0099999998,
+        0.1
+    ],
+    "PushVector": [
+        0,
+        1,
+        0
+    ],
+    "PushMass": [
+        0.1,
+        0.1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocity": [
+        0.1,
+        0.1,
+        0.1
+    ]
+}

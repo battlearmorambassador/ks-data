@@ -1,0 +1,18 @@
+{
+    "ShortRange": 6,
+    "MediumRangeScore": 0.75,
+    "LongRangeScore": 1,
+    "RangeBandFactor": 3,
+    "DistanceRange": [
+        5,
+        50
+    ],
+    "ExponentialDistance": 1,
+    "VisibleFactor": 0.5,
+    "LastAttackerFactor": 0.60000002,
+    "ThreatFactor": 2.5,
+    "PriorityZoneFactor": 0.1,
+    "InvalidTargetTypes": [
+        "/Keystone/CardSet/Generic/Avatar/TeamHealthDepotCrystalPlaced"
+    ]
+}

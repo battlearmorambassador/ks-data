@@ -1,0 +1,90 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 5
+        }
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "RayGunMuzzleFlashC",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.12,
+        0.22
+    ],
+    "Size": [
+        0.14,
+        0.18000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.40000001
+        },
+        {
+            "Value": 2
+        }
+    ],
+    "Aspect": [
+        0.5,
+        0.80000001
+    ],
+    "DistanceScale": 4,
+    "BurstCount": [
+        1,
+        2
+    ],
+    "Material": "/Keystone/Fx/Common/EnergyBasic",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        56,
+        201,
+        237,
+        255
+    ],
+    "ColorMax": [
+        81,
+        196,
+        231,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.5
+    ],
+    "DrawRelative": 1,
+    "NozzleDev": 0.25,
+    "Drag": 5
+}

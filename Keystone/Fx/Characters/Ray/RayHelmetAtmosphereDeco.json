@@ -1,0 +1,18 @@
+{
+    "Mesh": "RayVisorEffectMesh.fbx",
+    "OverrideMaterial": [
+        "RayHelmetAtmosphereMat"
+    ],
+    "ReplicationOverride": "RO_NEVER",
+    "TestRotateSpeed": [
+        0,
+        0,
+        0
+    ],
+    "ReplicaPositionNoise": [
+        0,
+        0.5,
+        0,
+        0.1
+    ]
+}

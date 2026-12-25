@@ -1,0 +1,12 @@
+{
+    "ReplicationOverride": "RO_ALWAYS",
+    "DisplayRange": [
+        5,
+        5000
+    ],
+    "Icon": "/Keystone/Menus/Graphics/Icons/Generic/HauntIcon.png",
+    "IconScale": 2,
+    "IconBackerScale": 2,
+    "MarkerType": "MMMT_OBJECTIVE",
+    "IgnoreParent": 1
+}

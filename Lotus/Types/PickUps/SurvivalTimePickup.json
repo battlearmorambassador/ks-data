@@ -1,0 +1,7 @@
+{
+    "Mesh": "/Lotus/Objects/Tenno/Props/OxygenPickup/OxygenGamePlayPickup.fbx",
+    "MeshScale": 1,
+    "DestroyWhenItemTaken": 1,
+    "AutonomousPickup": 0,
+    "PickUpActionType": "/Lotus/Types/Items/MiscItems/SurvivalTimeItemAutoPickup"
+}

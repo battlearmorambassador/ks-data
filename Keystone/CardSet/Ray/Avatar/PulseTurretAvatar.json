@@ -1,0 +1,105 @@
+{
+    "Mesh": "/Keystone/Weapons/Turrets/ColorRayGunTurret_skel.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/Colony/ColnyRayRobotTurretDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ServerChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/CreatorPlacementDestroyAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Game/KeystoneRepairContextAction",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 1,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "HeadBone": "GAME_C1_BODY02",
+    "WeaponBone": "GAME_C1_GUN03",
+    "MaxHealth": 150,
+    "VoiceBox": "/Keystone/Sounds/Weapons/Colony/RayTurret/RayTurret",
+    "DamageControllerType": "PulseTurretDamageController",
+    "InventoryControllerType": "/Keystone/Game/KeystoneTurretInventoryController",
+    "FirstPersonAnimControllerType": "",
+    "MaxArmor": 150,
+    "HealEffectAttachBone": "GAME_C1_GUN01",
+    "InWorldInfoType": "/Keystone/Game/Avatars/Other/TurretInWorldInfo",
+    "AvatarName": "/Keystone/Language/CardsColony/PLACEMENT_RAY_TURRET"
+}

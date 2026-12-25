@@ -1,0 +1,19 @@
+{
+    "Label": "&Level",
+    "Commands": [
+        "MainRebuild",
+        "/EE/Editor/ToolMenus/Commands/CmdBatchLevelRebuild",
+        "LevelCheck",
+        "MainCleanup",
+        "",
+        "AddCommon",
+        "AddEffect",
+        "AddGameplay",
+        "",
+        "MainTransformation",
+        "",
+        "MainLayer",
+        "",
+        "SetGameRules"
+    ]
+}

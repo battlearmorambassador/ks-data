@@ -1,0 +1,15 @@
+{
+    "Frames": [
+        {
+            "Texture": "PS3Cross_d.png",
+            "Time": 0.25,
+            "NumFrames": 1
+        },
+        {
+            "Texture": "PS3CrossPressed_d.png",
+            "Time": 0.25,
+            "NumFrames": 1
+        }
+    ],
+    "TimeScale": 5
+}

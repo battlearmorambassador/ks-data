@@ -1,0 +1,23 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_FOCUS",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_FOCUS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaPowerUps.png",
+    "Duration": 25,
+    "PersistsAfterDeath": 0,
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/SniperFocus/SniperFocusProj",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/SniperFocus/SniperFocusProj3p",
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffSniperFocus",
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Menus/Weapons/SniperFocus/SniperFocusBuff.lua",
+        "Function": "Initialize",
+        "_buff": "SniperFocusDamageBuff",
+        "_duration": 1,
+        "_validWeaponTypes": [
+            "/Keystone/CardSet/Niia/Weapon/Specter/SpecterBase",
+            "/Keystone/CardSet/Niia/Weapon/Specter/SpecterSharpShooter",
+            "/Keystone/CardSet/Niia/Weapon/Specter/SpecterSharpShooterUpgrade"
+        ]
+    },
+    "BuffMovie": "/Keystone/Menus/Weapons/SniperFocus/SniperFocus.swf"
+}

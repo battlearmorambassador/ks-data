@@ -1,0 +1,7 @@
+{
+    "Mesh": "/Keystone/Fx/Common/Sphere1mRadius.fbx",
+    "MeshScale": 0.5,
+    "OverrideMaterial": [
+        "MeteorSmokeDecoMatA"
+    ]
+}

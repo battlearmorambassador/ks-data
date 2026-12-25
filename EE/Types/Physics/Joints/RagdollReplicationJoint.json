@@ -1,0 +1,66 @@
+{
+    "XDrive": {
+        "DriveType": "DT_ACCELERATION",
+        "Damping": 50,
+        "ForceLimit": 25000,
+        "Spring": 1500
+    },
+    "YDrive": {
+        "DriveType": "DT_ACCELERATION",
+        "Damping": 50,
+        "ForceLimit": 25000,
+        "Spring": 1500
+    },
+    "ZDrive": {
+        "DriveType": "DT_ACCELERATION",
+        "Damping": 50,
+        "ForceLimit": 25000,
+        "Spring": 250
+    },
+    "S1S2DriveDesc": {
+        "DriveType": "DT_ACCELERATION",
+        "ForceLimit": 25000,
+        "Spring": 1500
+    },
+    "TwistDrive": {
+        "DriveType": "DT_ACCELERATION",
+        "ForceLimit": 25000,
+        "Spring": 1500
+    },
+    "XMotion": "JM_FREE",
+    "YMotion": "JM_FREE",
+    "ZMotion": "JM_FREE",
+    "MaxForce": 5000,
+    "MaxTorque": 3000,
+    "SolverIterations": 32,
+    "JointRotation[0]": [
+        90,
+        0,
+        90
+    ],
+    "JointRotation[1]": [
+        90,
+        0,
+        90
+    ],
+    "LocalAxis[0]": [
+        0.99999988,
+        0,
+        0
+    ],
+    "LocalAxis[1]": [
+        0.99999988,
+        0,
+        0
+    ],
+    "LocalNormal[0]": [
+        0,
+        0.99999988,
+        0
+    ],
+    "LocalNormal[1]": [
+        0,
+        0.99999988,
+        0
+    ]
+}

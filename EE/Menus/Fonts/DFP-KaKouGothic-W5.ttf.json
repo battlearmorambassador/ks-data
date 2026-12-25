@@ -1,0 +1,16 @@
+{
+    "LanguageTTF": [
+        {
+            "Language": "en",
+            "TTF": "DFP-KaKouGothic-W5.ttf",
+            "FaceName": "DFPGothicP-W5",
+            "MaxPointSize": 30
+        },
+        {
+            "Language": "ja",
+            "TTF": "DFP-KaKouGothic-W5.ttf",
+            "FaceName": "DFPGothicP-W5",
+            "MaxPointSize": 30
+        }
+    ]
+}

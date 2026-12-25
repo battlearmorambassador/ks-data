@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PICKUP_RAY_GUN_SLOW_FIRE",
+    "Description": "/Keystone/Language/CardsColony/PICKUP_RAY_GUN_SLOW_FIRE_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/PICKUP_RAY_GUN_SLOW_FIRE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "Rarity": "UncommonRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/AtomicPistolCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Ray/Buff/Items/ColonyGiveItemBuffRayGunSlowFire",
+    "CooldownReductionAmount": 100,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdAssist"
+}

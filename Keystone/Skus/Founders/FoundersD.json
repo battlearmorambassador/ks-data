@@ -1,0 +1,28 @@
+{
+    "GuaranteedItems": [
+        "FoundersDItems",
+        "FoundersCItems",
+        "FoundersBItems",
+        "FoundersAItems"
+    ],
+    "MarketName": "Legend",
+    "MarketDescription": "Legend Founders Pack",
+    "FoundersLevelConferred": 4,
+    "MarketCategory": "/Keystone/Skus/Categories/Founders",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/FounderTier4.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Bundles/FounderTier4Small.png",
+    "Purchasable": 1,
+    "BetaKeys": 16,
+    "FoundersKeysA": 1,
+    "RequisiteFoundersLevel": 0,
+    "Price[USD]": 24999,
+    "Price[GBP]": 18999,
+    "Price[EUR]": 22799,
+    "Price[RUB]": 4209,
+    "Price[BRL]": 41999,
+    "Price[JPY]": 22580,
+    "Price[KRW]": 270000,
+    "Price[CAD]": 27499,
+    "ShouldDisplayItems": 0,
+    "ExternalWeb": "gamelogin?redirect=founders"
+}

@@ -1,0 +1,6 @@
+{
+    "AcceptedDamageTypes": [
+        "DT_INVALID"
+    ],
+    "RemoveOnDestroy": 1
+}

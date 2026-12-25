@@ -1,0 +1,8 @@
+{
+    "Mesh": "/Keystone/Fx/Decks/GreatPlains/KeystoneBeamMesh.fbx",
+    "MeshScale": 4,
+    "OverrideMaterial": [
+        "KeystoneBeamMat"
+    ],
+    "IgnoreParentScale": 1
+}

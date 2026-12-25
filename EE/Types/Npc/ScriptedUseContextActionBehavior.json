@@ -1,0 +1,133 @@
+{
+    "ShouldRun": 1,
+    "KeepTrying": 1,
+    "MoveAction:Type": "AdvancedMoveBehavior",
+    "MoveAction:DefaultReevaluationDelay": 0,
+    "MoveAction:OffNavRadius": 4,
+    "MoveAction:UseBridgeEnablingActions": 1,
+    "MoveAction:CheckForBlockedBridges": 0,
+    "MoveAction:MoveAction:Type": "LocomotionFollowPath",
+    "MoveAction:MoveAction:Enabled": 1,
+    "MoveAction:MoveAction:OnStartScript": {
+        "Script": ""
+    },
+    "MoveAction:MoveAction:OnDamagedScript": {
+        "Script": ""
+    },
+    "MoveAction:MoveAction:TrackEntity": 0,
+    "MoveAction:MoveAction:TrackingRate": 0.5,
+    "MoveAction:MoveAction:FaceTarget": 0,
+    "MoveAction:MoveAction:SucceedEarly": 0,
+    "MoveAction:MoveAction:SuccessRadius": 0.5,
+    "MoveAction:MoveAction:SucceedImmediately": 0,
+    "MoveAction:MoveAction:SucceedOnAbort": 0,
+    "MoveAction:UseContextActionBehavior:Type": "UseContextActionBehavior",
+    "MoveAction:UseContextActionBehavior:Enabled": 1,
+    "MoveAction:UseContextActionBehavior:OnStartScript": {
+        "Script": ""
+    },
+    "MoveAction:UseContextActionBehavior:OnDamagedScript": {
+        "Script": ""
+    },
+    "MoveAction:UseContextActionBehavior:DefaultReevaluationDelay": 0,
+    "MoveAction:UseContextActionBehavior:StopOnDamage": 0,
+    "MoveAction:UseContextActionBehavior:SkipMoveActionIfInRange": 1,
+    "MoveAction:UseContextActionBehavior:DamageThresholdToStop": 0.25,
+    "MoveAction:UseContextActionBehavior:SearchRadius": 20,
+    "MoveAction:UseContextActionBehavior:CombatOnly": 0,
+    "MoveAction:UseContextActionBehavior:ShouldRun": 0,
+    "MoveAction:UseContextActionBehavior:FindAnimations": 1,
+    "MoveAction:UseContextActionBehavior:ActionInterval": 0,
+    "MoveAction:UseContextActionBehavior:GlobalActionCooldown": 0,
+    "MoveAction:UseContextActionBehavior:ValidActionTags": [],
+    "MoveAction:UseContextActionBehavior:ValidActionTypes": [],
+    "MoveAction:UseContextActionBehavior:KeepTrying": 0,
+    "MoveAction:UseContextActionBehavior:DrawDest": 0,
+    "MoveAction:UseContextActionBehavior:MoveAction:Type": "LocomotionFollowPath",
+    "MoveAction:UseContextActionBehavior:MoveAction:Enabled": 1,
+    "MoveAction:UseContextActionBehavior:MoveAction:OnStartScript": {
+        "Script": ""
+    },
+    "MoveAction:UseContextActionBehavior:MoveAction:OnDamagedScript": {
+        "Script": ""
+    },
+    "MoveAction:UseContextActionBehavior:MoveAction:TrackEntity": 0,
+    "MoveAction:UseContextActionBehavior:MoveAction:TrackingRate": 0.5,
+    "MoveAction:UseContextActionBehavior:MoveAction:FaceTarget": 0,
+    "MoveAction:UseContextActionBehavior:MoveAction:SucceedEarly": 0,
+    "MoveAction:UseContextActionBehavior:MoveAction:SuccessRadius": 0.5,
+    "MoveAction:UseContextActionBehavior:MoveAction:SucceedImmediately": 0,
+    "MoveAction:UseContextActionBehavior:MoveAction:SucceedOnAbort": 0,
+    "MoveAction:UseContextActionBehavior:AlignToAction:Type": "AlignToAction",
+    "MoveAction:UseContextActionBehavior:AlignToAction:Enabled": 1,
+    "MoveAction:UseContextActionBehavior:AlignToAction:OnStartScript": {
+        "Script": ""
+    },
+    "MoveAction:UseContextActionBehavior:AlignToAction:OnDamagedScript": {
+        "Script": ""
+    },
+    "MoveAction:UseContextActionBehavior:AlignToAction:AlignAngleThreshold": 10,
+    "MoveAction:UseContextActionBehavior:MinDistFromEnemy": 10,
+    "MoveAction:UseContextActionBehavior:EvaluationDelayOnEnemyToClose": 5,
+    "MoveAction:AttackAction:Type": "SmashDecorationBehavior",
+    "MoveAction:AttackAction:Enabled": 1,
+    "MoveAction:AttackAction:OnStartScript": {
+        "Script": ""
+    },
+    "MoveAction:AttackAction:OnDamagedScript": {
+        "Script": ""
+    },
+    "MoveAction:AttackAction:DefaultReevaluationDelay": 0,
+    "MoveAction:AttackAction:DesiredOffset": [
+        0,
+        0,
+        0
+    ],
+    "MoveAction:AttackAction:ReserveDistance": 3,
+    "MoveAction:AttackAction:AttackRange": 4,
+    "MoveAction:AttackAction:MaxMovementDistance": 100,
+    "MoveAction:AttackAction:StopRadius": 3,
+    "MoveAction:AttackAction:TreeVariable": "IV_ACTION",
+    "MoveAction:AttackAction:TreeVariableValue": 0,
+    "MoveAction:AttackAction:MoveAction:Type": "LocomotionFollowPath",
+    "MoveAction:AttackAction:MoveAction:Enabled": 1,
+    "MoveAction:AttackAction:MoveAction:OnStartScript": {
+        "Script": ""
+    },
+    "MoveAction:AttackAction:MoveAction:OnDamagedScript": {
+        "Script": ""
+    },
+    "MoveAction:AttackAction:MoveAction:TrackEntity": 0,
+    "MoveAction:AttackAction:MoveAction:TrackingRate": 0.5,
+    "MoveAction:AttackAction:MoveAction:FaceTarget": 0,
+    "MoveAction:AttackAction:MoveAction:SucceedEarly": 0,
+    "MoveAction:AttackAction:MoveAction:SuccessRadius": 0.5,
+    "MoveAction:AttackAction:MoveAction:SucceedImmediately": 0,
+    "MoveAction:AttackAction:MoveAction:SucceedOnAbort": 0,
+    "MoveAction:AttackAction:AttackAction:Type": "ShootAction",
+    "MoveAction:AttackAction:AttackAction:Enabled": 1,
+    "MoveAction:AttackAction:AttackAction:OnStartScript": {
+        "Script": ""
+    },
+    "MoveAction:AttackAction:AttackAction:OnDamagedScript": {
+        "Script": ""
+    },
+    "MoveAction:AttackAction:AttackAction:DefaultTimer": 20,
+    "MoveAction:AttackAction:AttackAction:GoodTargetTimeout": 0.2,
+    "MoveAction:AttackAction:AttackAction:SetAimTarget": 1,
+    "MoveAction:AttackAction:AttackAction:ChargedAttack": 0,
+    "MoveAction:AttackAction:AttackAction:ShootAtCoverEnabled": 1,
+    "MoveAction:AttackAction:AttackAction:WeaponFireDelayRange": [
+        0,
+        0
+    ],
+    "MoveAction:AttackAction:AttackAction:FireBursts": 0,
+    "MoveAction:AttackAction:AttackAction:BurstTime": [
+        0.5,
+        1
+    ],
+    "MoveAction:AttackAction:AttackAction:PauseTime": [
+        0.5,
+        1
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/NiiaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NiiaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NiiaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NiiaCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/NiiaCardsUnCommonOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/NiiaCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/NiiaCardPack_Desc",
+    "IsCardPack": 1,
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/CardPacks",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterNiia.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/PreConstructedDecks/StarterNiiaSmall.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack",
+    "GameCredits": 320
+}

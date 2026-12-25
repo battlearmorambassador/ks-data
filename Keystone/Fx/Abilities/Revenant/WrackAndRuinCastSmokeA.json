@@ -1,0 +1,72 @@
+{
+    "MaterialParams": [
+        {
+            "name": "AlphaAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 1.6
+        }
+    ],
+    "ReplicationOverride": "RO_NEVER",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 0,
+    "Life": [
+        0.80000001,
+        2.2
+    ],
+    "Size": [
+        0.5,
+        0.66000003
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.5
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "GrowthRate": [
+        0.30000001,
+        0.60000002
+    ],
+    "EmissionTime": [
+        3,
+        3
+    ],
+    "SpewCount": [
+        24,
+        24
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "ColorMin": [
+        20,
+        18,
+        18,
+        255
+    ],
+    "ColorMax": [
+        49,
+        41,
+        41,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.60000002
+    ],
+    "NozzleDev": 0.2,
+    "Speed": [
+        3,
+        6
+    ],
+    "Drag": 3,
+    "Mass": [
+        -0.12,
+        -0.059999999
+    ]
+}

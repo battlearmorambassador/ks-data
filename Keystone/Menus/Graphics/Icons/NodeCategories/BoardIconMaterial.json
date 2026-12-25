@@ -1,0 +1,24 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "NORMALS": "NONE",
+    "DETAILING": "DETAIL_NORMAL",
+    "OPACITY": 1,
+    "VS:DetailScale": [
+        10,
+        10,
+        0,
+        0
+    ],
+    "PS:DetailNormalStrength": 2.5,
+    "PS:DetailScale": [
+        0.44999999,
+        0.44999999,
+        0,
+        0
+    ],
+    "TX:DiffuseMap": "/Keystone/Menus/Graphics/Icons/Factions/AllFactionsIcon.png",
+    "TX:DetailNormalMap": "/Keystone/Menus/Graphics/Background/PaperAltDetail_n.png",
+    "CastShadow": 0,
+    "AlphaTest": 1,
+    "AlphaTestValue": 100
+}

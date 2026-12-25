@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/PICKUP_DEFILER",
+    "Description": "/Keystone/Language/CardsDesolation/PICKUP_DEFILER_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/PICKUP_DEFILER_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/Defiler",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/Items/DesoGiveItemBuffDefiler",
+    "CooldownEventsRequired": 0
+}

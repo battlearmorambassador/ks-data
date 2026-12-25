@@ -1,0 +1,6 @@
+{
+    "Label": "Open Flash Movie...",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

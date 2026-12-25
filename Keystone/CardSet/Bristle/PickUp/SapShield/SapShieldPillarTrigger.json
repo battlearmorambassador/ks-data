@@ -1,0 +1,20 @@
+{
+    "Tag": "SapShieldTrigger",
+    "ReplicationOverride": "RO_NEVER",
+    "Enabled": 0,
+    "IsCenterBaseOriented": 1,
+    "TouchSound": "/Keystone/Sounds/Powers/Bristle/BristleSapShieldPassThrough",
+    "TouchSoundReplication": "SR_REMOTE_AND_LOCAL",
+    "TouchSoundUseEntityAsEmitter": 1,
+    "Script": {
+        "Script": "/Keystone/CardSet/Bristle/Buff/SapShield/SapShieldTrigger.lua",
+        "Function": "OnAvatarEntered",
+        "_hostileBuff": "/Keystone/CardSet/Bristle/Buff/SapShield/SapShieldBuff"
+    },
+    "HostileBuff": "/Keystone/CardSet/Bristle/Buff/SapShield/SapShieldBuff",
+    "TriggerUsesOnlyApplyToEnemy": 0,
+    "TriggerUsesOnlyApplyToPlayers": 1,
+    "RemoveBuffOnExit": 0,
+    "StartTimerAfterExit": 1,
+    "BuffTimerAfterExit": 0.1
+}

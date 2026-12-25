@@ -1,0 +1,8 @@
+{
+    "Label": "Browser",
+    "KeyBinding": "KEY_F2",
+    "KeyBindingLabel": "F2",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

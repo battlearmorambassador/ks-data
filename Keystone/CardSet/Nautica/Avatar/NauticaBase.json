@@ -1,0 +1,230 @@
+{
+    "Mesh": "/Keystone/Characters/Female/Nautica/Nautica_skel.fbx",
+    "MeshScale": 1.1,
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Characters/Female/Nautica/NauticaHair_skelDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HIP1",
+            "Type": "/Keystone/Characters/Female/Nautica/Cloth/NauticaSkirtSkeletalCloth",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneNauticaWalk",
+    "EyeOffset": [
+        0,
+        1.24,
+        0
+    ],
+    "CrouchOffset": [
+        0,
+        0.89999998,
+        0
+    ],
+    "MaxHealth": 200,
+    "AnimControllerType": "/Keystone/AnimTree/NauticaBaseAnimTreeController",
+    "CameraControllerType": "NauticaCamera",
+    "DamageControllerType": "NauticaDamage",
+    "InventoryControllerType": "NauticaInventoryController",
+    "MaxStamina": 75,
+    "StaminaRechargeRate": 25,
+    "StaminaRechargeDelay": 1,
+    "StaminaFullyDrainedRechargeDelay": 2,
+    "RunRequiresMovement": 0,
+    "ParticleEvents": [
+        {
+            "EventName": "WaterPunchFx",
+            "ParticleSys": "/Keystone/Fx/Characters/Nautica/Abilities/WaterPunch/WaterPunchSpawnerFP",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_ALL"
+        },
+        {
+            "EventName": "WaterPunchFx3P",
+            "ParticleSys": "/Keystone/Fx/Characters/Nautica/Abilities/WaterPunch/WaterPunchSpawner3P",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_ALL"
+        },
+        {
+            "EventName": "IdleNoTargetFX",
+            "ParticleSys": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/BlobNoTarget",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_L1_WEAPON1",
+            "LocalPosition": [
+                0.0099999998,
+                -0.025,
+                -0.050000001
+            ],
+            "LocalRotation": [
+                0,
+                -0.25881901,
+                0,
+                0.96592599
+            ],
+            "Context": "PEC_ALL"
+        },
+        {
+            "EventName": "IdleNoTargetFXDamage",
+            "ParticleSys": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/BlobNoTargetDamage",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_L1_WEAPON1",
+            "LocalPosition": [
+                0.0099999998,
+                -0.025,
+                -0.050000001
+            ],
+            "LocalRotation": [
+                0,
+                -0.25881901,
+                0,
+                0.96592599
+            ],
+            "Context": "PEC_ALL"
+        },
+        {
+            "EventName": "HealBlobFX",
+            "ParticleSys": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/BlobHealGlow",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_L1_WEAPON1",
+            "LocalPosition": [
+                0.0099999998,
+                -0.025,
+                -0.050000001
+            ],
+            "LocalRotation": [
+                0,
+                -0.25881901,
+                0,
+                0.96592599
+            ],
+            "Context": "PEC_REMOTE_ONLY"
+        },
+        {
+            "EventName": "DamageBlobFX",
+            "ParticleSys": "/Keystone/Fx/Characters/Nautica/Abilities/WaterBeam/BlobDamGlow",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_L1_WEAPON1",
+            "LocalPosition": [
+                0.0099999998,
+                -0.025,
+                -0.050000001
+            ],
+            "LocalRotation": [
+                0,
+                -0.25881901,
+                0,
+                0.96592599
+            ],
+            "Context": "PEC_REMOTE_ONLY"
+        }
+    ],
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FirstPersonArms/NauticaFirstPerson/FPNautica"
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/NauticaFPAnimTreeController",
+    "UseLegacyCameraCorrection": 1,
+    "UseStamina": 1,
+    "MaxShield": 250,
+    "MaxArmor": 250,
+    "Abilities": [
+        "",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/NauticaSprintMobilityAbility"
+    ],
+    "CharacterSelectSpawnAnimation": "/Keystone/Animations/Dioramas/Nautica/SelectionScreenSpawn_anim.fbx",
+    "CharacterSelectIdleAnimation": "/Keystone/Animations/Dioramas/Nautica/SelectionScreenSpawnIdle_anim.fbx",
+    "CharacterSelectedAnimation": "/Keystone/Animations/Dioramas/Nautica/SelectionScreenSpawnIdle_anim.fbx",
+    "CharacterSelectedIdleAnimation": "/Keystone/Animations/Dioramas/Nautica/SelectionScreenSpawnIdle_anim.fbx",
+    "InWorldInfoAlwaysShowFriendlyHealth": 1,
+    "AvatarName": "Healer",
+    "ActivateUltimateEffect": "",
+    "IsAHealer": 1
+}

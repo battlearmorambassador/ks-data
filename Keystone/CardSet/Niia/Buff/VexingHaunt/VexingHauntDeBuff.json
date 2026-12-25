@@ -1,0 +1,15 @@
+{
+    "Name": "Vexing Haunt Debuff",
+    "Description": "VEXED!",
+    "AppliedDescription": "VEXED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericDebuffs.png",
+    "Duration": 10,
+    "HostileBuff": 1,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "FirstPersonBuffEffect": "/Keystone/Fx/Abilities/Wraith/Haunt/VexHauntTargetScreenOverlaySpawner",
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Abilities/Wraith/Haunt/VexHauntTargetAttachFXSpawner",
+    "DamageMultiplier": 1.2,
+    "ApplyWhenOwnerIsVictim": 1,
+    "CreateEffectOnModifiedDamageHit": 0
+}

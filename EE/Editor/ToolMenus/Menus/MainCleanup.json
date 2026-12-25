@@ -1,0 +1,6 @@
+{
+    "Label": "Cleanup",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdPurgeBrokenLinks"
+    ]
+}

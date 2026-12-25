@@ -1,0 +1,28 @@
+{
+    "GuaranteedItems": [
+        "FoundersEItems",
+        "FoundersDItems",
+        "FoundersCItems",
+        "FoundersBItems"
+    ],
+    "MarketName": "Immortal Upgrade",
+    "MarketDescription": "Upgrade to Immortal Founders Pack",
+    "FoundersLevelConferred": 5,
+    "MarketCategory": "/Keystone/Skus/Categories/Founders",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Bundles/FounderTier5.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Bundles/FounderTier5Small.png",
+    "Purchasable": 1,
+    "BetaKeys": 25,
+    "FoundersKeysA": 5,
+    "RequisiteFoundersLevel": 1,
+    "Price[USD]": 98000,
+    "Price[GBP]": 73999,
+    "Price[EUR]": 88999,
+    "Price[RUB]": 16389,
+    "Price[BRL]": 162999,
+    "Price[JPY]": 100380,
+    "Price[KRW]": 1060000,
+    "Price[CAD]": 107999,
+    "ShouldDisplayItems": 0,
+    "ExternalWeb": "gamelogin?redirect=founders"
+}

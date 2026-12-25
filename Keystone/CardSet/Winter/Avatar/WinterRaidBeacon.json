@@ -1,0 +1,24 @@
+{
+    "OverrideMaterial": [
+        "/Keystone/Characters/Male/Winter/WinterRaidbeacon/WinterHelmetRaidBeacon",
+        "/Keystone/Characters/Male/Winter/WinterRaidbeacon/WinterlegsRaidBeacon",
+        "/Keystone/Characters/Male/Winter/WinterRaidbeacon/WinterTorsoRaidBeacon"
+    ],
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Kryos/WinterInfiltratorVoicebox",
+    "AnimControllerType": "/Keystone/AnimTree/CarythianAnimTreeController",
+    "CameraControllerType": "WinterCamera",
+    "DamageControllerType": "WinterDamageController",
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FirstPersonArms/WinterFirstPerson/FPWinterRaidBeacon"
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/CarythianFPAnimTreeController",
+    "Abilities": [
+        "/Keystone/Game/Abilities/RaidBeaconAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/WinterIceSlideMobilityAbility"
+    ],
+    "AvatarName": "WinterRaidBeacon Bot",
+    "PrimaryPlacementType": "PLACEMENT"
+}

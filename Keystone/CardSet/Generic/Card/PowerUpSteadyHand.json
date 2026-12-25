@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/POWERUP_STEADY_HAND",
+    "Description": "/Keystone/Language/CardsDesolation/POWERUP_STEADY_HAND_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/POWERUP_STEADY_HAND_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "Rarity": "UncommonRarity",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantPowerUpsCardArt",
+    "IsResurrectionCard": 1,
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Generic/Buff/SteadyHand/SteadyHandBuff",
+    "CooldownEventsRequired": 0
+}

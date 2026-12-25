@@ -1,0 +1,9 @@
+{
+    "Mesh": "/Keystone/Menus/Graphics/Background/NodeSpaceRectangleV.fbx",
+    "MeshScale": 0.07,
+    "OverrideMaterial": [
+        "/EE/Materials/Hidden",
+        "/Keystone/Menus/Graphics/Background/NodeSpaceExteriorGreen",
+        "/Keystone/Menus/Graphics/Background/NodeSpaceExteriorGreen"
+    ]
+}

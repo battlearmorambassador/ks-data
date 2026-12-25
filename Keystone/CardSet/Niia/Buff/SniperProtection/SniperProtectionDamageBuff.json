@@ -1,0 +1,9 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_PROTECTION",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_SNIPER_PROTECTION_DESC",
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Niia/Card/BuffSniperProtection",
+    "DamageMultiplier": 0.89999998,
+    "ApplyWhenAiming": 1,
+    "ApplyWhenOwnerIsVictim": 1
+}

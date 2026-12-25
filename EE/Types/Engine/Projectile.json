@@ -1,0 +1,16 @@
+{
+    "OnlyRegisterBounds": 1,
+    "SaveFlags": "SF_NEVER_SAVE",
+    "ForceZeroDamageAttack": 1,
+    "IgnoreTypes": [
+        "/Keystone/Game/KeystoneEffectDecoration"
+    ],
+    "RayMoveTestRadius": 0.1,
+    "SweepRadius": 0.1,
+    "VerticalImpulse": 0,
+    "HorizontalImpulse": 0,
+    "SpikeCritical": 0,
+    "EmbedDeathAttack": {
+        "Type": "DT_EXPLOSION"
+    }
+}

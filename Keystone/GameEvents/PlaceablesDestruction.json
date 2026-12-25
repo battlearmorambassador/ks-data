@@ -1,0 +1,19 @@
+{
+    "ShowProgressOnFirstCount": 0,
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/ObjectDestruction.lua",
+        "Function": "MatchAttackEvent",
+        "_objectType": "/Keystone/CardSet/Generic/Avatar/KeystoneTurretAvatar",
+        "_objectSecondaryType": "/Keystone/Game/KeystoneDecoration",
+        "_destroyNotification": "TURRET_DESTRUCTION",
+        "_assistNotification": ""
+    },
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "TURRET_DESTRUCTION",
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Demolition.png",
+    "SimpleCheck": 1
+}

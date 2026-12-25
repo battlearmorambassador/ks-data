@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_LIFESTEAL",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_LIFESTEAL",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Bristle/BristlePowerUps.png",
+    "Duration": 1,
+    "FirstPersonActivatedEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "ThirdPersonActivatedEffect": ""
+}

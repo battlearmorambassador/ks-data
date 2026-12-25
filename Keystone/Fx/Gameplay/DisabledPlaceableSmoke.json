@@ -1,0 +1,64 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.80000001,
+        2
+    ],
+    "Size": [
+        0.44999999,
+        0.60000002
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 2.5
+        }
+    ],
+    "SpewCount": [
+        24,
+        24
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlipHard",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "ColorMin": [
+        98,
+        106,
+        113,
+        32
+    ],
+    "ColorMax": [
+        207,
+        216,
+        218,
+        64
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.60000002
+    ],
+    "Nozzle": "PARENT_SKELETON",
+    "NozzleSize": 0.1,
+    "Speed": [
+        0.1,
+        0.2
+    ],
+    "Drag": 3,
+    "Mass": [
+        -0.12,
+        -0.050000001
+    ],
+    "PushVector": [
+        0,
+        1,
+        0
+    ],
+    "PushMass": [
+        1,
+        1
+    ]
+}

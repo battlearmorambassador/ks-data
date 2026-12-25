@@ -1,0 +1,6 @@
+{
+    "Label": "Disconnect",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyConnectiveTriggersSelected"
+    ]
+}

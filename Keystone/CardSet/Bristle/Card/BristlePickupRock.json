@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/PICKUP_ROCK",
+    "Description": "/Keystone/Language/CardsBristle/PICKUP_ROCK_DESC",
+    "Blurb": "/Keystone/Language/CardsBristle/PICKUP_ROCK_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Bristle/Bristle",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BoulderCardArt",
+    "DrawCostA": 25,
+    "Buff": "/Keystone/CardSet/Bristle/Buff/Item/GiveItemRock",
+    "CooldownEventsRequired": 0
+}

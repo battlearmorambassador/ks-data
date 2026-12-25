@@ -1,0 +1,38 @@
+{
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 0,
+    "Life": [
+        0.25,
+        0.28
+    ],
+    "Size": [
+        1,
+        2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.5
+        },
+        {
+            "Value": 12
+        }
+    ],
+    "InitialCount": [
+        1,
+        2
+    ],
+    "Shape": "SH_PLANE",
+    "Material": "/Lotus/Fx/Common/ShockwaveBlue",
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0099999998,
+        0.0099999998
+    ],
+    "FadeInOut": [
+        0,
+        0.60000002
+    ],
+    "EyeFadeDist": 0.2,
+    "Nozzle": "DISC"
+}

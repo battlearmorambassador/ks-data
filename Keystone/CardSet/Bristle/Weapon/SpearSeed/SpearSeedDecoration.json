@@ -1,0 +1,89 @@
+{
+    "Mesh": "SpearSeed_skel.fbx",
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0.60000002,
+                0
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Bristle/Weapons/SpearSeedDecalProj",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Bristle/Weapons/SpearSeedAmbientSmoke",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/Static",
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/WeaponAttachments/SpearSeed.lua",
+        "Function": "Initialize",
+        "_spearType": "/Keystone/CardSet/Bristle/Weapon/BristleSpearSeedShoot/BristleSpear",
+        "_spearTriggerType": "/Keystone/CardSet/Bristle/Weapon/BristleSpearSeedShoot/BristleSpearTriggerVolume",
+        "_lifetime": 10,
+        "_numSpearsInCircles": [
+            10,
+            10,
+            10,
+            10
+        ],
+        "_radiusOfFirstSpearSet": 0.5,
+        "_radiusIncBetweenSpears": 0.40000001,
+        "_timeOffsetBetweenSpearCircles": 0.25999999,
+        "_spearAnimationSpeed": 5,
+        "_spearRaiseLowerAmount": 1
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "Health": 50,
+    "AcceptedDamageTypes": [
+        "DT_ANY"
+    ],
+    "RemoveOnDestroy": 1
+}

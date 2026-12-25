@@ -1,0 +1,6 @@
+{
+    "Density": 1000,
+    "SurfaceType": "ST_FLUID",
+    "BulletRayPassable": 1,
+    "VisibilityRayPassable": 1
+}

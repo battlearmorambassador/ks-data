@@ -1,0 +1,5 @@
+{
+    "Label": "Procedural Level Portal...",
+    "BaseType": "/EE/Types/Framework/LevelPortal",
+    "Pick": "/EE/Types/Framework/LevelPortal"
+}

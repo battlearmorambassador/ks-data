@@ -1,0 +1,92 @@
+{
+    "DepthSortBias": -10,
+    "MaterialParams": [
+        {
+            "name": "yMapping",
+            "type": "Float4",
+            "slot": -1,
+            "value": 0.1,
+            "value1": 0.34999999,
+            "value2": 0,
+            "value3": 0
+        },
+        {
+            "name": "DetailPanX_DetailPanY_DetailUvScale_DetailAtten",
+            "type": "Float4",
+            "slot": -1,
+            "value": 0,
+            "value1": 0,
+            "value2": 1,
+            "value3": 0.30000001
+        },
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 5
+        },
+        {
+            "name": "Hardness",
+            "type": "Float",
+            "slot": -1,
+            "value": 4
+        }
+    ],
+    "HasLifeSpan": 0,
+    "FreezeParticles": 1,
+    "Life": [
+        2,
+        3.2
+    ],
+    "Size": [
+        1.2,
+        1.8
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "InitialCount": [
+        20,
+        20
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "RandomStartFrame": 1,
+    "ColorMin": [
+        53,
+        49,
+        49,
+        48
+    ],
+    "ColorMax": [
+        57,
+        53,
+        53,
+        32
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.75
+    ],
+    "Nozzle": "DISC",
+    "NozzleDev": 1,
+    "NozzleBox": [
+        0.5,
+        0.5,
+        1
+    ],
+    "NozzleSize": 2,
+    "Speed": [
+        2,
+        6
+    ],
+    "Drag": 3,
+    "WindAffected": 1,
+    "WindDragIncrease": 4,
+    "WindAlphaDispersion": 0
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Show/Hide Grass",
+    "Icon": "/EE/Editor/Darkitect/Icons/NotVisible.ico",
+    "IconPressed": "/EE/Editor/Darkitect/Icons/Visible.ico",
+    "IconHot": "/EE/Editor/Darkitect/Icons/VisibleHot.ico"
+}

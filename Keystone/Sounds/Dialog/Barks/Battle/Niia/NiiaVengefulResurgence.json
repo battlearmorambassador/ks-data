@@ -1,0 +1,3254 @@
+{
+    "Phrases": {
+        "ON_GAME_START": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "GameStart/BbGameStartNiia00010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartNiia00020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartNiia00030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartNiia00040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartNiia00050_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartNiia00060_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartNiia00070_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartNiia00080_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartNiia00090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStart/BbGameStartNiia00100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00130_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00140_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00170_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00180_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00190_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00200_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartRem/BbGameStartRemNiia00270_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "GameStartResp/BbGameStartRespNiia00210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartResp/BbGameStartRespNiia00220_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartResp/BbGameStartRespNiia00230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartResp/BbGameStartRespNiia00240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartResp/BbGameStartRespNiia00250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartResp/BbGameStartRespNiia00260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartResp/BbGameStartRespNiia00270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartResp/BbGameStartRespNiia00280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GameStartResp/BbGameStartRespNiia00290_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.69999999,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_KILL": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/NiiaSpirit/OpponentKilled/BbOpponentKilledNiiaSpirit03460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/NiiaSpirit/OpponentKilled/BbOpponentKilledNiiaSpirit03470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/NiiaSpirit/OpponentKilled/BbOpponentKilledNiiaSpirit03480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/NiiaSpirit/OpponentKilled/BbOpponentKilledNiiaSpirit03490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/NiiaSpirit/OpponentKilled/BbOpponentKilledNiiaSpirit03500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/NiiaSpirit/OpponentKilled/BbOpponentKilledNiiaSpirit03510_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 1,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_KILL_MELEE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemNiia02770_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemNiia02780_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemNiia02790_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemNiia02800_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemNiia02810_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillRem/BbOnMeleeKillRemNiia02820_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnMeleeKill/BbOnMeleeKillNiia02710_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKill/BbOnMeleeKillNiia02720_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKill/BbOnMeleeKillNiia02730_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKill/BbOnMeleeKillNiia02740_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKill/BbOnMeleeKillNiia02750_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "OnMeleeKillResp/BbOnMeleeKillRespNiia02830_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillResp/BbOnMeleeKillRespNiia02840_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillResp/BbOnMeleeKillRespNiia02850_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillResp/BbOnMeleeKillRespNiia02860_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillResp/BbOnMeleeKillRespNiia02870_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeKillResp/BbOnMeleeKillRespNiia02880_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 1.9,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_KILL_SECONDARY_WEAPON": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemNiia00370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemNiia00380_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemNiia00390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemNiia00400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemNiia00410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledRem/BbOpponentKilledRemNiia00420_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledNiia00310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledNiia00320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledNiia00330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledNiia00340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledNiia00350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilled/BbOpponentKilledNiia00360_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "OpponentKilledResp/BbOpponentKilledRespNiia00430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledResp/BbOpponentKilledRespNiia00440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledResp/BbOpponentKilledRespNiia00450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledResp/BbOpponentKilledRespNiia00460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledResp/BbOpponentKilledRespNiia00470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OpponentKilledResp/BbOpponentKilledRespNiia00480_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "speakChance": 0.5,
+            "delay": 1.9,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_DEATH": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "PainGruntRem/BbPainGruntRemNiiaDeath",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1
+        },
+        "ON_RESPAWN": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnRespawnRem/BbOnRespawnRemNiia02950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawnRem/BbOnRespawnRemNiia02960_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawnRem/BbOnRespawnRemNiia02970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawnRem/BbOnRespawnRemNiia02980_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawnRem/BbOnRespawnRemNiia02990_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawnRem/BbOnRespawnRemNiia03000_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnRespawn/BbOnRespawnNiia02890_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawn/BbOnRespawnNiia02900_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawn/BbOnRespawnNiia02910_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawn/BbOnRespawnNiia02920_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawn/BbOnRespawnNiia02930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawn/BbOnRespawnNiia02940_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "OnRespawnResp/BbOnRespawnRespNiia03010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawnResp/BbOnRespawnRespNiia03020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawnResp/BbOnRespawnRespNiia03030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawnResp/BbOnRespawnRespNiia03040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawnResp/BbOnRespawnRespNiia03050_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRespawnResp/BbOnRespawnRespNiia03060_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 1.1,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_TEAMMATE_KILL_PROXIMITY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "TeamatesKillInProximityRem/BbTeamatesKillInProximityRemNiia00490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximityRem/BbTeamatesKillInProximityRemNiia00500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximityRem/BbTeamatesKillInProximityRemNiia00510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximityRem/BbTeamatesKillInProximityRemNiia00520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximityRem/BbTeamatesKillInProximityRemNiia00530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximityRem/BbTeamatesKillInProximityRemNiia00540_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "TeamatesKillInProximity/BbTeamatesKillInProximityNiia00430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximity/BbTeamatesKillInProximityNiia00440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximity/BbTeamatesKillInProximityNiia00450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximity/BbTeamatesKillInProximityNiia00460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximity/BbTeamatesKillInProximityNiia00470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximity/BbTeamatesKillInProximityNiia00480_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "TeamatesKillInProximityResp/BbTeamatesKillInProximityRespNiia00550_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximityResp/BbTeamatesKillInProximityRespNiia00560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximityResp/BbTeamatesKillInProximityRespNiia00570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximityResp/BbTeamatesKillInProximityRespNiia00580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximityResp/BbTeamatesKillInProximityRespNiia00590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesKillInProximityResp/BbTeamatesKillInProximityRespNiia00600_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "speakChance": 0.60000002,
+            "delay": 0.5,
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_TEAMMATE_DEATH_PROXIMITY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "TeamatesDeathInProximityRem/BbTeamatesDeathInProximityRemNiia00670_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityRem/BbTeamatesDeathInProximityRemNiia00680_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityRem/BbTeamatesDeathInProximityRemNiia00690_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityRem/BbTeamatesDeathInProximityRemNiia00700_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityRem/BbTeamatesDeathInProximityRemNiia00710_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityRem/BbTeamatesDeathInProximityRemNiia00720_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "TeamatesDeathInProximity/BbTeamatesDeathInProximityNiia00610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximity/BbTeamatesDeathInProximityNiia00620_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximity/BbTeamatesDeathInProximityNiia00630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximity/BbTeamatesDeathInProximityNiia00640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximity/BbTeamatesDeathInProximityNiia00650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximity/BbTeamatesDeathInProximityNiia00660_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "TeamatesDeathInProximityResp/BbTeamatesDeathInProximityRespNiia00730_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityResp/BbTeamatesDeathInProximityRespNiia00740_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityResp/BbTeamatesDeathInProximityRespNiia00750_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityResp/BbTeamatesDeathInProximityRespNiia00760_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityResp/BbTeamatesDeathInProximityRespNiia00770_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "TeamatesDeathInProximityResp/BbTeamatesDeathInProximityRespNiia00780_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "speakChance": 0.60000002,
+            "delay": 0.5,
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_HEALTH_FULLY_REGENERATED": {
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_DAMAGED_INITIAL": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "PainGruntRem/BbPainGruntRemNiia02470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGruntRem/BbPainGruntRemNiia02480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGruntRem/BbPainGruntRemNiia02490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGruntRem/BbPainGruntRemNiia02500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGruntRem/BbPainGruntRemNiia02510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGruntRem/BbPainGruntRemNiia02520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGruntRem/BbPainGruntRemNiia02530_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "PainGrunt/BbPainGruntNiia02410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGrunt/BbPainGruntNiia02420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGrunt/BbPainGruntNiia02430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGrunt/BbPainGruntNiia02440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGrunt/BbPainGruntNiia02450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGrunt/BbPainGruntNiia02460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PainGrunt/BbPainGruntNiia02470_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "speakChance": 0.75,
+            "delay": 0.1,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_DAMAGED_NOT_KILLED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "DamageTakenRem/BbDamageTakenRemNiia00850_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTakenRem/BbDamageTakenRemNiia00860_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTakenRem/BbDamageTakenRemNiia00870_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTakenRem/BbDamageTakenRemNiia00880_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTakenRem/BbDamageTakenRemNiia00890_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTakenRem/BbDamageTakenRemNiia00900_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "DamageTaken/BbDamageTakenNiia00820_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTaken/BbDamageTakenNiia00830_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTaken/BbDamageTakenNiia00840_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTaken/BbDamageTakenNiia03350_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "DamageTakenResp/BbDamageTakenRespNiia00910_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTakenResp/BbDamageTakenRespNiia00920_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTakenResp/BbDamageTakenRespNiia00930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTakenResp/BbDamageTakenRespNiia00940_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTakenResp/BbDamageTakenRespNiia00950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DamageTakenResp/BbDamageTakenRespNiia00960_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "speakChance": 0.75,
+            "delay": 0.1,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_EQUIP_SECONDARY_WEAPON": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_PICKUP_WEAPON": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "PickUpWeaponRem/BbPickUpWeaponRemNiia01030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeaponRem/BbPickUpWeaponRemNiia01040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeaponRem/BbPickUpWeaponRemNiia01050_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeaponRem/BbPickUpWeaponRemNiia01060_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeaponRem/BbPickUpWeaponRemNiia01070_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeaponRem/BbPickUpWeaponRemNiia01080_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "PickUpWeapon/BbPickUpWeaponNiia00970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeapon/BbPickUpWeaponNiia00980_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeapon/BbPickUpWeaponNiia00990_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeapon/BbPickUpWeaponNiia01000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeapon/BbPickUpWeaponNiia01010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeapon/BbPickUpWeaponNiia01020_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "PickUpWeaponResp/BbPickUpWeaponRespNiia01090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeaponResp/BbPickUpWeaponRespNiia01100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeaponResp/BbPickUpWeaponRespNiia01110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeaponResp/BbPickUpWeaponRespNiia01120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeaponResp/BbPickUpWeaponRespNiia01130_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpWeaponResp/BbPickUpWeaponRespNiia01140_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "delay": 0.5,
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_PICKUP_POWER": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "PickUpPowerUpRem/BbPickUpPowerUpRemNiia01210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUpRem/BbPickUpPowerUpRemNiia01220_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUpRem/BbPickUpPowerUpRemNiia01230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUpRem/BbPickUpPowerUpRemNiia01240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUpRem/BbPickUpPowerUpRemNiia01250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUpRem/BbPickUpPowerUpRemNiia01260_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "PickUpPowerUp/BbPickUpPowerUpNiia01150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUp/BbPickUpPowerUpNiia01160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUp/BbPickUpPowerUpNiia01170_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUp/BbPickUpPowerUpNiia01180_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUp/BbPickUpPowerUpNiia01190_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUp/BbPickUpPowerUpNiia01200_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "PickUpPowerUpResp/BbPickUpPowerUpRespNiia01270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUpResp/BbPickUpPowerUpRespNiia01280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUpResp/BbPickUpPowerUpRespNiia01290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUpResp/BbPickUpPowerUpRespNiia01300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUpResp/BbPickUpPowerUpRespNiia01310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "PickUpPowerUpResp/BbPickUpPowerUpRespNiia01320_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "delay": 0.5,
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_PICKUP_PLACEABLE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemNiia01570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemNiia01580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemNiia01590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemNiia01600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemNiia01610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemNiia01620_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemNiia01630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemNiia01640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemNiia01650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpRem/BbOnPlaceablePickedUpRemNiia01660_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpNiia01510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpNiia01520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpNiia01530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpNiia01540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpNiia01550_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpNiia01560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpNiia01570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpNiia01580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpNiia01590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUp/BbOnPlaceablePickedUpNiia01600_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "OnPlaceablePickedUpResp/BbOnPlaceablePickedUpRespNiia01630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpResp/BbOnPlaceablePickedUpRespNiia01640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpResp/BbOnPlaceablePickedUpRespNiia01650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpResp/BbOnPlaceablePickedUpRespNiia01660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpResp/BbOnPlaceablePickedUpRespNiia01670_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnPlaceablePickedUpResp/BbOnPlaceablePickedUpRespNiia01680_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                2
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_PLACE_PLACEABLE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03550_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03610_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03510_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03620_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03670_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 1.3,
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_KEYSTONE_DAMAGE": {
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_KEYSTONE_DESTROY": {
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_FRAGMENT_DAMAGE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnSiphonRem/BbOnSiphonRemNiia01210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonRem/BbOnSiphonRemNiia01220_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonRem/BbOnSiphonRemNiia01230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonRem/BbOnSiphonRemNiia01240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonRem/BbOnSiphonRemNiia01250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonRem/BbOnSiphonRemNiia01260_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnSiphon/BbOnSiphonNiia01150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphon/BbOnSiphonNiia01160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphon/BbOnSiphonNiia01170_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphon/BbOnSiphonNiia01180_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphon/BbOnSiphonNiia01190_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphon/BbOnSiphonNiia01200_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "OnSiphonResp/BbOnSiphonRespNiia01270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonResp/BbOnSiphonRespNiia01280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonResp/BbOnSiphonRespNiia01290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonResp/BbOnSiphonRespNiia01300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonResp/BbOnSiphonRespNiia01310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonResp/BbOnSiphonRespNiia01320_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "delay": 2.5,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_FRAGMENT_DESTROY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnSiphonSuccessRem/BbOnSiphonSuccessRemNiia01390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccessRem/BbOnSiphonSuccessRemNiia01400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccessRem/BbOnSiphonSuccessRemNiia01410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccessRem/BbOnSiphonSuccessRemNiia01420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccessRem/BbOnSiphonSuccessRemNiia01430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccessRem/BbOnSiphonSuccessRemNiia01440_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnSiphonSuccess/BbOnSiphonSuccessNiia01330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccess/BbOnSiphonSuccessNiia01340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccess/BbOnSiphonSuccessNiia01350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccess/BbOnSiphonSuccessNiia01360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccess/BbOnSiphonSuccessNiia01370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccess/BbOnSiphonSuccessNiia01380_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "OnSiphonSuccessResp/BbOnSiphonSuccessRespNiia01450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccessResp/BbOnSiphonSuccessRespNiia01460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccessResp/BbOnSiphonSuccessRespNiia01470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccessResp/BbOnSiphonSuccessRespNiia01480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccessResp/BbOnSiphonSuccessRespNiia01490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnSiphonSuccessResp/BbOnSiphonSuccessRespNiia01500_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 1.5,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_JUMP": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "ExertJumpGrunt/BbExertJumpGruntNiiaLocal",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Walk"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "ExertJumpGrunt/BbExertJumpGruntNiiaLocal",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Run"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakChance": 0.75,
+            "delay": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_MELEE": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnMeleeRem/BbOnMeleeRemNiia02410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeRem/BbOnMeleeRemNiia02420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeRem/BbOnMeleeRemNiia02430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeRem/BbOnMeleeRemNiia02440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeRem/BbOnMeleeRemNiia02450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeRem/BbOnMeleeRemNiia02460_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnMelee/BbOnMeleeNiia02350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMelee/BbOnMeleeNiia02360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMelee/BbOnMeleeNiia02370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMelee/BbOnMeleeNiia02380_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMelee/BbOnMeleeNiia02390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMelee/BbOnMeleeNiia02400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "MeleeGrunt/BbMeleeGruntNiia02410_en.wav",
+                            "likelihood": 8
+                        },
+                        {
+                            "bark": "MeleeGrunt/BbMeleeGruntNiia02420_en.wav",
+                            "likelihood": 8
+                        },
+                        {
+                            "bark": "MeleeGrunt/BbMeleeGruntNiia02440_en.wav",
+                            "likelihood": 8
+                        },
+                        {
+                            "bark": "MeleeGrunt/BbMeleeGruntNiia02450_en.wav",
+                            "likelihood": 8
+                        },
+                        {
+                            "bark": "MeleeGrunt/BbMeleeGruntNiia02460_en.wav",
+                            "likelihood": 8
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "OnMeleeResp/BbOnMeleeRespNiia02470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeResp/BbOnMeleeRespNiia02480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeResp/BbOnMeleeRespNiia02490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeResp/BbOnMeleeRespNiia02500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeResp/BbOnMeleeRespNiia02510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeResp/BbOnMeleeRespNiia02520_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakChance": 0.89999998,
+            "delay": 0.15000001,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_MELEE_HIT": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnMeleeHitRem/BbOnMeleeHitRemNiia02590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHitRem/BbOnMeleeHitRemNiia02600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHitRem/BbOnMeleeHitRemNiia02610_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHitRem/BbOnMeleeHitRemNiia02620_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHitRem/BbOnMeleeHitRemNiia02630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHitRem/BbOnMeleeHitRemNiia02640_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnMeleeHit/BbOnMeleeHitNiia02530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHit/BbOnMeleeHitNiia02540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHit/BbOnMeleeHitNiia02550_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHit/BbOnMeleeHitNiia02560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHit/BbOnMeleeHitNiia02570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHit/BbOnMeleeHitNiia02580_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "OnMeleeHitResp/BbOnMeleeHitRespNiia02650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHitResp/BbOnMeleeHitRespNiia02660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHitResp/BbOnMeleeHitRespNiia02670_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHitResp/BbOnMeleeHitRespNiia02680_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHitResp/BbOnMeleeHitRespNiia02690_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnMeleeHitResp/BbOnMeleeHitRespNiia02700_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                2,
+                5
+            ],
+            "speakChance": 0.98648602,
+            "delay": 0.1,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_SECONDARY_HIT": {
+            "speakInterval": [
+                2,
+                5
+            ],
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_SPRINT": {
+            "speakChance": 0.85000002,
+            "delay": 4,
+            "listeners": "TEAM"
+        },
+        "ON_SPRINT_LOW_HEALTH": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "BreathingContinuous/BbBreathingContinuousNiiaLocal",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "delay": 2,
+            "listeners": "TEAM"
+        },
+        "ON_SPRINT_END": {
+            "barkSelectors": [],
+            "delay": 0.30000001,
+            "listeners": "TEAM"
+        },
+        "ON_CAST_ABILITY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01940_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01960_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01980_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01990_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02050_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02060_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01870_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01880_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01890_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01900_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01910_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01920_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01940_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01960_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01980_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03070_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03080_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03130_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03140_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03170_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03180_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03190_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03200_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03220_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03290_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "HeroPowerAbility"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "OnUsingUltimateRem/BbOnUsingUltimateRemNiia01750_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimateRem/BbOnUsingUltimateRemNiia01760_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimateRem/BbOnUsingUltimateRemNiia01770_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimateRem/BbOnUsingUltimateRemNiia01780_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimateRem/BbOnUsingUltimateRemNiia01790_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimateRem/BbOnUsingUltimateRemNiia01800_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnUsingUltimate/BbOnUsingUltimateNiia01690_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimate/BbOnUsingUltimateNiia01700_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimate/BbOnUsingUltimateNiia01710_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimate/BbOnUsingUltimateNiia01720_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimate/BbOnUsingUltimateNiia01730_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimate/BbOnUsingUltimateNiia01740_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "OnUsingUltimateResp/BbOnUsingUltimateRespNiia01810_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimateResp/BbOnUsingUltimateRespNiia01820_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimateResp/BbOnUsingUltimateRespNiia01830_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimateResp/BbOnUsingUltimateRespNiia01840_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimateResp/BbOnUsingUltimateRespNiia01850_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingUltimateResp/BbOnUsingUltimateRespNiia01860_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "UltimateAbility"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01940_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01960_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01980_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01990_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02050_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02060_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01870_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01880_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01890_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01900_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01910_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01920_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01940_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01960_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01980_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "ModifierAbility"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia00430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia00440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia00450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia00460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia00470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia00480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03550_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03610_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNiia02280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNiia02290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNiia02300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNiia02310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastQAbilityC/BbOnCastQAbilityCNiia02320_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00510_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia00540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03620_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03670_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "HeroPowerAbility_VisionWard"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01940_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01960_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01980_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia01990_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02000_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02010_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02020_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02030_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02040_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02050_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPowerRem/BbOnUsingPowerRemNiia02060_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01870_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01880_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01890_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01900_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01910_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01920_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01930_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01940_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01950_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01960_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01970_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnUsingPower/BbOnUsingPowerNiia01980_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03070_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03080_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03090_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03100_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03110_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03120_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03130_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03140_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03150_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03180_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03190_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03200_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "GenericResp/BbGenericRespNiia03280_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "ModifierAbility_Haunt"
+                },
+                {
+                    "barks": [
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03520_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03530_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03540_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03550_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03560_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03570_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03580_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03590_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03600_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableRem/BbDropPlaceableRemNiia03610_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia00370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia00380_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia00390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia00400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia00410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia00420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03490_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03500_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceble/BbDropPlacebleNiia03510_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03620_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03630_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03640_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03650_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03660_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "DropPlaceableResp/BbDropPlaceableRespNiia03670_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "HeroPowerAbility_SpiritTrap"
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 1.7,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_CAST_ABILITY_FAILED": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "OnCastAbilityFailed/BbOnCastAbilityFailedNiia02280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastAbilityFailed/BbOnCastAbilityFailedNiia02290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastAbilityFailed/BbOnCastAbilityFailedNiia02300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastAbilityFailed/BbOnCastAbilityFailedNiia02310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastAbilityFailed/BbOnCastAbilityFailedNiia02320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnCastAbilityFailed/BbOnCastAbilityFailedNiia02330_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                1
+            ],
+            "delay": 0.5,
+            "playWhileBlocking": 1,
+            "listeners": "LOCAL_PLAYER"
+        },
+        "ON_BURN_CARD": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "delay": 0.44999999,
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_ENEMY_BEHIND_FRIENDLY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemNiia01210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemNiia01220_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemNiia01230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemNiia01240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemNiia01250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "BehindYouRem/BbBehindYouRemNiia01260_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                3
+            ],
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_ENEMY_SPOTTED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03380_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpottedRem/BbEnemySpottedRemNiia03450_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemySpotted/BbEnemySpottedNiia02380_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00160_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00170_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00180_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00190_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00200_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00210_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00220_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00280_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00340_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/GenericResponse/BbGenericRespRay00360_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                3
+            ],
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_ENEMY_DEFENSE_SPOTTED": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemNiia03420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemNiia03430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemNiia03440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemNiia03450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemNiia03460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpottedRem/BbEnemyDefSpottedRemNiia03470_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedNiia03420_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedNiia03430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedNiia03440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedNiia03450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedNiia03460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "EnemyDefSpotted/BbEnemyDefSpottedNiia03470_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                3
+            ],
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_FRIENDLY_DEFENSE_KILLED_ENEMY": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemNiia03390_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemNiia03400_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemNiia03410_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemNiia03430_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemNiia03440_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemNiia03450_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemNiia03460_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemNiia03470_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKillRem/BbOnFriendlyPlaceableKillRemNiia03480_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillNiia03350_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillNiia03360_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillNiia03370_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillNiia03380_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillNiia03480_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnFriendlyPlaceableKill/BbOnFriendlyPlaceableKillNiia03490_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                1,
+                3
+            ],
+            "playWhileBlocking": 1,
+            "listeners": "TEAM"
+        },
+        "ON_CUSTOM_EVENT": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [
+                        {
+                            "bark": "OnRepairDevResp/BbOnRepairDevRespNiia02230_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRepairDevResp/BbOnRepairDevRespNiia02240_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRepairDevResp/BbOnRepairDevRespNiia02250_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRepairDevResp/BbOnRepairDevRespNiia02260_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRepairDevResp/BbOnRepairDevRespNiia02270_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRepairDevResp/BbOnRepairDevRespNiia02280_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "StartRepair"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [
+                        {
+                            "bark": "OnRepairedResp/BbOnRepairedRespNiia02290_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRepairedResp/BbOnRepairedRespNiia02300_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRepairedResp/BbOnRepairedRespNiia02310_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRepairedResp/BbOnRepairedRespNiia02320_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRepairedResp/BbOnRepairedRespNiia02330_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "OnRepairedResp/BbOnRepairedRespNiia02340_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "FinishRepair"
+                }
+            ],
+            "speakInterval": [
+                2,
+                4
+            ],
+            "delay": 0.2,
+            "useGlobalThrottle": 0,
+            "listeners": "TEAM"
+        },
+        "ON_CHAMPION_SELECT": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 1,
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1,
+            "listeners": "LOCAL_PLAYER"
+        }
+    }
+}

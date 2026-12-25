@@ -1,0 +1,70 @@
+{
+    "MaterialParams": [
+        {
+            "name": "HighColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.62,
+                0.28999999,
+                0.80000001,
+                1
+            ]
+        },
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 2
+        }
+    ],
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "SleepOffscreen": 0,
+    "Life": [
+        0.2,
+        0.30000001
+    ],
+    "Size": [
+        0.60000002,
+        0.80000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.60000002
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "DistanceScale": 1,
+    "BurstCount": [
+        2,
+        4
+    ],
+    "Material": "/Keystone/Fx/Explosions/ExplosionEnergyFlipFlamesEnergyColor",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        164,
+        72,
+        201,
+        255
+    ],
+    "ColorMax": [
+        97,
+        34,
+        123,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.80000001
+    ],
+    "NozzleDev": 0.25,
+    "Speed": [
+        3,
+        6
+    ],
+    "Drag": 2
+}

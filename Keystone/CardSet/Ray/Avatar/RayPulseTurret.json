@@ -1,0 +1,72 @@
+{
+    "OverrideMaterial": [
+        "",
+        "",
+        "",
+        "",
+        "/Keystone/Characters/Male/RaySpace/RaySpaceEngineer/RaySpaceHelmetEngineerMAT",
+        "/Keystone/Characters/Male/RaySpace/VisorOpaqueMat",
+        "/Keystone/Characters/Male/RaySpace/RaySpaceEngineer/RayJetPackEngineerMAT",
+        "/Keystone/Characters/Male/RaySpace/RaySpaceEngineer/RaySpaceEngineerMAT"
+    ],
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneRayWalk",
+    "EyeOffset": [
+        0,
+        1.2,
+        0
+    ],
+    "CrouchOffset": [
+        0,
+        0.73000002,
+        0
+    ],
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Ray/RayCombatEngineer",
+    "AnimControllerType": "/Keystone/AnimTree/RayAnimTreeController",
+    "AllowJumpingWhileMeleeing": 1,
+    "ParticleEvents": [
+        {
+            "EventName": "LandSoftEffect",
+            "ParticleSys": "/Keystone/Fx/Characters/Ray/RayJetEffectLanding",
+            "Attached": 1,
+            "OwnedByAvatar": 0,
+            "UseOtherEntity": 0,
+            "Bone": "GAME_C1_JPFX",
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "Context": "PEC_ALL"
+        }
+    ],
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FirstPersonArms/RayFirstPerson/FPRay"
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/RayFPAnimTreeController",
+    "Abilities": [
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard01Ability",
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard02Ability",
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/RayJetPackAbility",
+        "/Keystone/Game/Abilities/RobbyAbility"
+    ],
+    "Custom Sprint Sounds": {
+        "SprintStartSound": "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackThrusterIgnite",
+        "SprintStopSound": "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackWindDown",
+        "SprintForwardSound": "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackForwardLoop",
+        "SprintTurnLeftSound": "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackTurnLoop",
+        "SprintTurnRightSound": "/Keystone/Sounds/Characters/Colony/Jetpack/RayJetpackTurnLoop",
+        "SprintSoundTurnThreshold": 10,
+        "SprintSoundTurnCooldown": 0.2
+    },
+    "Fall Sound": {
+        "FallSoundTriggerSpeed": 15
+    },
+    "AvatarName": "RayPulseTurret Bot"
+}

@@ -1,0 +1,31 @@
+{
+    "Mesh": "/Keystone/Fx/Characters/Ray/RayJetEffectMesh.fbx",
+    "MeshScale": 2,
+    "MaterialParams": [
+        {
+            "name": "Pan",
+            "type": "Float",
+            "slot": -1,
+            "value": 0
+        },
+        {
+            "name": "PanSecond",
+            "type": "Float",
+            "slot": -1,
+            "value": 0
+        }
+    ],
+    "UseParentVisibility": 0,
+    "ReplicationOverride": "RO_NEVER",
+    "TestRotateSpeed": [
+        0,
+        0,
+        0
+    ],
+    "ReplicaPositionNoise": [
+        0,
+        0.5,
+        0,
+        0.1
+    ]
+}

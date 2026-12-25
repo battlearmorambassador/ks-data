@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_COOLING_WINDS",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_COOLING_WINDS_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/BUFF_COOLING_WINDS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "Rarity": "UncommonRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterBuffsCardArt",
+    "DrawCostA": 40,
+    "Buff": "/Keystone/CardSet/Winter/Buff/CoolingWinds/CoolingWindsBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

@@ -1,0 +1,6 @@
+{
+    "ProcInjuryType": "PRE_DEATH",
+    "EndAnimEvent": "EndPreDeath",
+    "Bark": "PREDEATH",
+    "DeathInjuryType": "PRE_DEATH"
+}

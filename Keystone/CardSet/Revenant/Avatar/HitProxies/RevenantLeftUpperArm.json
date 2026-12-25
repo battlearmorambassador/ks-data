@@ -1,0 +1,12 @@
+{
+    "Shape": "CAPSULE",
+    "Height": 0.30000001,
+    "Radius": 0.14,
+    "DebugColor": [
+        250,
+        241,
+        9,
+        96
+    ],
+    "Part": "ARM_LEFT"
+}

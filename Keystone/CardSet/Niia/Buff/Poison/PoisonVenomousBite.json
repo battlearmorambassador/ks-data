@@ -1,0 +1,25 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_VENOMOUS_BITE",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_VENOMOUS_BITE",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaPowerUps.png",
+    "Duration": 20,
+    "WeaponBuff": 1,
+    "OnRemovedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/GreatPlains/GrPlVenomousBiteDeactivate"
+    },
+    "OnActivatedSound": {
+        "SoundResource": "/Keystone/Sounds/Mods/GreatPlains/GrPlVenomousBiteActivate"
+    },
+    "PersistsAfterDeath": 0,
+    "ThirdPersonBuffEffect": "/Keystone/Fx/Gameplay/PoweredUpAttach",
+    "FirstPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/Venomous/VenomousProj",
+    "ThirdPersonWeaponBuffEffect": "/Keystone/Fx/Abilities/Wraith/Venomous/VenomousProjTp",
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffVenomousBite",
+    "HitTypes": {
+        "DHT_DOT": 0
+    },
+    "ApplyToMelee": 0,
+    "BuffsAppliedOnDamage": [
+        "/Keystone/CardSet/Generic/Buff/Poisoned/VenomousBitePoisonHealthBuff"
+    ]
+}

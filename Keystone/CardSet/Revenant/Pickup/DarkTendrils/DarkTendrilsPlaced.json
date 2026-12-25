@@ -1,0 +1,137 @@
+{
+    "Mesh": "/Keystone/Objects/Desolation/Props/DesoGhastTetherBase.fbx",
+    "OverrideMaterial": [
+        "",
+        "/Keystone/Objects/Desolation/Props/DesoCauldronLrgApurple"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0.80000001,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Desolation/Objects/DesoDarkTenticleFlameDecoTmp",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0.30000001,
+                0
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Desolation/Objects/DesoDarkTenticlesFlamesPSTmp",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Desolation/Objects/DesoDarkTenticleEyeFlamesPSTmp",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Decks/Desolation/Powerups/DarkTendrilsDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "ShouldReplicateLocalPositionRotation": 1,
+    "Health": 1000,
+    "AssistDamageValue": 600,
+    "Script": {
+        "Script": "/Keystone/Scripts/TurretScripts/DarkTendrils.lua",
+        "Function": "Initialize",
+        "_damageTriggerResource": "/Keystone/Weapon/Turrets/DarkTendrils/DarkTendrilsDamageTrigger",
+        "_growScaleSpeed": 0.0099999998,
+        "_growScaleMax": 10,
+        "_growthEffect": "/Keystone/Fx/Decks/Desolation/Objects/DesoDarkTenticleEyeFlamesPSTmp"
+    },
+    "InWorldInfoType": "DarkTendrilsPlacedInfo"
+}

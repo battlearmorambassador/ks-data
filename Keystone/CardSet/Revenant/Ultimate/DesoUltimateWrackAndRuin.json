@@ -1,0 +1,8 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/ULTIMATE_WRACK_AND_RUIN",
+    "Description": "/Keystone/Language/CardsDesolation/ULTIMATE_WRACK_AND_RUIN_DESC",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "Rarity": "LegendaryRarity",
+    "CardType": "Buff",
+    "Buff": "/Keystone/CardSet/Revenant/Buff/WrackAndRuin/WrackAndRuinScriptBuff"
+}

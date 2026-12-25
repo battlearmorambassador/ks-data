@@ -1,0 +1,14 @@
+{
+    "Shape": "CAPSULE",
+    "Length": 1.5,
+    "Height": 0.80000001,
+    "Radius": 0.1,
+    "DebugColor": [
+        50,
+        50,
+        50,
+        100
+    ],
+    "DebugDrawWireFrame": 0,
+    "CriticalMultiplier": 2
+}

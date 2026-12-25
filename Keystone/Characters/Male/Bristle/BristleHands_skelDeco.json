@@ -1,0 +1,9 @@
+{
+    "UseLightMap": 0,
+    "LightMapSize": "LM_1024x1024",
+    "ReceivesShadows": 1,
+    "CastsShadows": 1,
+    "ShadowLightmaps": 1,
+    "Mesh": "BristleHands_skel.fbx",
+    "UseParentAnimState": 1
+}

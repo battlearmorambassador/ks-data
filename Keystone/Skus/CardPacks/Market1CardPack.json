@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "MarketCardPackFive"
+    ],
+    "MarketName": "/Keystone/Language/Market/MarketCardPack5CPlus",
+    "MarketDescription": "/Keystone/Language/Market/MarketCardPack5CPlus_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/CardPacks",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/CardPacks/PackOneSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/CardPacks/KeystoneCardPackDeco",
+    "UseConvertedCurrencies": 1,
+    "GameCredits": 290
+}

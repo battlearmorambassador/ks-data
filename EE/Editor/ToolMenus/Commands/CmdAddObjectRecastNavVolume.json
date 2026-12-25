@@ -1,0 +1,4 @@
+{
+    "Label": "Recast Nav Volume",
+    "BaseType": "/EE/Types/Navigation/RecastNavVolume"
+}

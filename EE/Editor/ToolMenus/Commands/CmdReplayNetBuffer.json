@@ -1,0 +1,6 @@
+{
+    "Label": "Replay Net Buffer",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

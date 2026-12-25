@@ -1,0 +1,6 @@
+{
+    "Label": "Log Stats",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

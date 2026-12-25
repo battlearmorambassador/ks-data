@@ -1,0 +1,9 @@
+{
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_TIDES_RETURN_INVULN",
+    "Duration": 5,
+    "DisplayInUI": 0,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "DamageMultiplier": 0,
+    "ApplyWhenOwnerIsVictim": 1
+}

@@ -1,0 +1,26 @@
+{
+    "MarketName": "/Keystone/Language/Progression/Cherry100Xfor1Matches",
+    "MarketDescription": "/Keystone/Language/Progression/Cherry100Xfor1Matches_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/Cherry100Xfor1Matches",
+    "ProgressionDescription": "/Keystone/Language/Progression/Cherry100Xfor1Matches_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GameBoardItems/PopH.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GameBoardItems/PopHSmall.png",
+    "Purchasable": 1,
+    "BoostMatchCount": 1,
+    "BoostXPMultiplierPercent": 100,
+    "BoostSlot": 1,
+    "BoostDeco": "/Keystone/Objects/Generic/Props/SodaCanCherryDeco",
+    "BoostDecoPosition": [
+        0.97000003,
+        0.100133,
+        0.145835
+    ],
+    "BoostDecoRotation": [
+        -90,
+        0,
+        0
+    ],
+    "GameCredits": 40,
+    "ShouldDisplayItems": 0
+}

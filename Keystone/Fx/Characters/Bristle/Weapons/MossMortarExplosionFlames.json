@@ -1,0 +1,71 @@
+{
+    "UseLightProbes": 1,
+    "IrradianceVolumeGain": 2,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.80000001,
+        1.6
+    ],
+    "Size": [
+        1.8,
+        2.4000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "InitialCount": [
+        3,
+        3
+    ],
+    "Material": "/Keystone/Fx/Explosions/ExplosionLargeEnergyColor",
+    "AnimateTiles": 1,
+    "AnimatePower": [
+        1,
+        1.6
+    ],
+    "ColorMin": [
+        26,
+        134,
+        18,
+        255
+    ],
+    "ColorMax": [
+        31,
+        158,
+        24,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.75
+    ],
+    "LightingOffset": [
+        0,
+        0,
+        1
+    ],
+    "Nozzle": "DISC",
+    "NozzleDev": 1,
+    "NozzleBox": [
+        0.5,
+        0,
+        0.5
+    ],
+    "NozzleSize": 0.40000001,
+    "Speed": [
+        2,
+        5
+    ],
+    "Drag": 3,
+    "WindAffected": 1,
+    "WindDragIncrease": 3,
+    "WindAlphaDispersion": 0,
+    "WindSizeGrowth": 0.2
+}

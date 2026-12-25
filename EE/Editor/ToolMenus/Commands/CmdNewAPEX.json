@@ -1,0 +1,16 @@
+{
+    "Label": "New APEX Asset...",
+    "Types": [
+        "/EE/Types/Physics/ApexGroundEmitterAsset",
+        "/EE/Types/Physics/ApexAttractorAsset",
+        "/EE/Types/Physics/ApexTurbulenceAsset",
+        "/EE/Types/Physics/ApexEmitterAsset",
+        "/EE/Types/Physics/ApexSpriteIofxAsset",
+        "",
+        "/EE/Types/Physics/ApexParticleIosAsset",
+        "/EE/Types/Physics/ApexBasicIosAsset",
+        "/EE/Types/Physics/ApexIofxAsset",
+        "/EE/Types/Physics/ApexIosAsset"
+    ],
+    "FileResource": 1
+}

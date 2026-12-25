@@ -1,0 +1,9 @@
+{
+    "RunTurnRate": 120,
+    "CalculateRealVelocityDelay": 0.2,
+    "ImpactDamageThreshold": 9999,
+    "ImpactSpeedOverride": 4,
+    "ImpactRecoveryDelay": 0.40000001,
+    "LeftRotateAnim": "/Lotus/Animations/Tenno/Movement/Revenant/Rifle/RotateL45_anim.fbx",
+    "RightRotateAnim": "/Lotus/Animations/Tenno/Movement/Revenant/Rifle/RotateR45_anim.fbx"
+}

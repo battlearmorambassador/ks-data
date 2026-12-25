@@ -1,0 +1,257 @@
+{
+    "AnimTree": "NauticaFPAnimTree.animtree",
+    "SoundEvents": [
+        {
+            "EventName": "SFXChampionBodyfall",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionBodyfall",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionClamberFoley",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionMantleFoley",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionJumpFoley",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/GrPlFoleyJumpLift",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "WraithSummonAbilityStart",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlWraithSummonAbilityStart",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "WraithSummonAbilityRise",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlWraithSummonAbilityRise",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "WraithSummonAbilityHit",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlWraithSummonAbilityHit",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "ChampionSiphonCast",
+            "Sound": "/Keystone/Sounds/Characters/Generic/ChampionSiphonCastLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyMeleeSwing",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/GrPlFoleyMeleeSwing",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyWeaponEquip",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/GrPlFoleyWeaponEquip",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyWeaponAim",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/GrPlFoleyWeaponAim",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyJumpLanding",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/GrPlFoleyJumpLanding",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyStep",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/GrPlFoleyStep",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyRun",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/GrPlFoleyRun",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyMeleeRetract",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/GrPlFoleyMeleeRetract",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXNiiaVisionWardThrow",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlVisionWardThrowWhooshLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyCardEquip",
+            "Sound": "/Keystone/Sounds/Characters/GreatPlains/Foley/GrPlFoleyCardEquip",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXNauticaMantaRaySurfBank",
+            "Sound": "/Keystone/Sounds/Powers/Nautica/NauticaMantaRaySurfBankLeftRightLocal",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": "SFXNauticaMantaRaySurfBankCancel"
+        },
+        {
+            "EventName": "SFXChampionFoleyRaiseHand",
+            "Sound": "/Keystone/Sounds/Characters/Nautica/Foley/NauticaFoleyRaiseHand",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXChampionFoleyRaiseHandCancel",
+            "Sound": "/Keystone/Sounds/Characters/Nautica/Foley/NauticaFoleyRaiseHandRetract",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_LOCAL_ONLY",
+            "CancelEventName": ""
+        }
+    ],
+    "VoiceBoxEvents": [
+        {
+            "EventName": "NiiaMeleeGrunt",
+            "Phrase": "ON_MELEE",
+            "Filter": "NiiaMeleeGrunt"
+        },
+        {
+            "EventName": "NiiaOnCastUltimateVocal",
+            "Phrase": "INVALID_PHRASE",
+            "Filter": "NiiaOnCastUltimateVocal"
+        }
+    ],
+    "SurfaceSensitiveEffects": [
+        {
+            "AnimEventSymbols": [
+                "FPStepL"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/GreatPlains/Foley/Footsteps/Walk/GrPlFootstepWalk",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "RUN",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/GreatPlains/Foley/Footsteps/Run/GrPlFootstepRun"
+                },
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/GreatPlains/Foley/Footsteps/Crouch/GrPlFootstepCrouch"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPStepR"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/GreatPlains/Foley/Footsteps/Walk/GrPlFootstepWalk",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [
+                {
+                    "Posture": "RUN",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/GreatPlains/Foley/Footsteps/Run/GrPlFootstepRun"
+                },
+                {
+                    "Posture": "CROUCH",
+                    "OverrideHitEffect": "/Keystone/Sounds/Characters/GreatPlains/Foley/Footsteps/Crouch/GrPlFootstepCrouch"
+                }
+            ],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 1,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPLandSoft"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/GreatPlains/Foley/Footsteps/Land/GrPlFootstepLand",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        },
+        {
+            "AnimEventSymbols": [
+                "FPLandHeavy"
+            ],
+            "RaycasterBoneName": "",
+            "HitEffect": "/Keystone/Sounds/Characters/GreatPlains/Foley/Footsteps/Land/GrPlFootstepLand",
+            "Context": "SSHC_LOCAL_ONLY",
+            "OverridePostures": [],
+            "ExclusiveFxDuration": 1,
+            "AnimTreeVarsToSet": [
+                {
+                    "Type": "IV_FOOT_FALL",
+                    "Value": 0,
+                    "Style": "ATVU_NORMAL"
+                }
+            ]
+        }
+    ]
+}

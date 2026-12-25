@@ -1,0 +1,51 @@
+{
+    "Mesh": "/Keystone/Fx/Common/CylinderA.fbx",
+    "MeshScale": 2.5,
+    "OverrideMaterial": [
+        "WrackAndRuinCastCylMat"
+    ],
+    "MaterialParams": [
+        {
+            "name": "vScales",
+            "type": "Float4",
+            "slot": -1,
+            "value": 1.5,
+            "value1": 0.60000002,
+            "value2": 1.5,
+            "value3": 0
+        },
+        {
+            "name": "Pan",
+            "type": "Float4",
+            "slot": -1,
+            "value": -0.1,
+            "value1": -3,
+            "value2": 0,
+            "value3": 0
+        },
+        {
+            "name": "FresnelPower",
+            "type": "Float",
+            "slot": -1,
+            "value": 4
+        }
+    ],
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 3.2,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.94999999,
+                0.94999999
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

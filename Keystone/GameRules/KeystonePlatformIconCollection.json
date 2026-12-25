@@ -1,0 +1,3108 @@
+{
+    "Icons": [
+        {
+            "Name": "F12",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF12n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_LTHUMB",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4L3Press",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1LsPress",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1LsPress",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/SteamController/PadLeftClick",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_LTHUMB_PUSH",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4L3Press",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1LsPress",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1LsPress",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/SteamController/PadLeftClick",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_RTHUMB",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4R3Press",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsPress",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsPress",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/SteamController/PadRightClick",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_X",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4Cross",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1A",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1A",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/SteamController/ButtonA",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_X_TAP",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonCrossTap",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonATap",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_CIRCLE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4Circle",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1B",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1B",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/SteamController/ButtonB",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_SQUARE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4Square",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1X",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1X",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/SteamController/ButtonX",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_SQUARE_TAP",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonSquareTap",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/ButtonXTap",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_TRIANGLE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Y",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4Triangle",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Y",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/SteamController/ButtonY",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_L2",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4L1",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Lb",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Lb",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_R2",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4R1",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Rb",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Rb",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_L1",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4L2",
+                    "FitScaleX": 1.5,
+                    "FitScaleY": 1.5,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Lt",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Lt",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_R1",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4R2",
+                    "FitScaleX": 1.5,
+                    "FitScaleY": 1.5,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Rt",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Rt",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_RX",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsLeftRight",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsLeftRight",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_RY_TILT_DOWN",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4R3Down",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_RY_TILT_UD",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4R3UpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsUpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsUpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_RY_TILT_FOUR",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4L3Directional",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsDirectional",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsDirectional",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_LY",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4L3UpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1LsUpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1LsUpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/SteamController/PadLeft",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_RY",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4R3UpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsUpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsUpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_LX",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4L3LeftRight",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsLeftRight",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1RsLeftRight",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_START",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4Options",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Menu",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1Menu",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/SteamController/ButtonStart",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_SELECT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4TouchpadPress",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1View",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1View",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/SteamController/ButtonSelect",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_UP",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4DpadUp",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadUp",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadUp",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_DOWN",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PS3DPadDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_LEFT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4DpadLeft",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadLeft",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadLeft",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_RIGHT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4DpadRight",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadRight",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadRight",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_LR",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4DpadDirectional",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadDirectional",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadDirectional",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_UD",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Ps4DpadDirectional",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_XBONE",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadDirectional",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/Xb1DpadDirectional",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                },
+                {
+                    "IconPlatform": "DIT_STEAM",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "SPACE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcKeySpace",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "ESCAPE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBEsc",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "PRIOR",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBPageUp",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NEXT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBPageDown",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "RETURN",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/KeyboardEnter",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "BACK",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBBackspace",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMLOCK",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNumLock",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "KEY",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcKeySmall",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 0,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "KEY_BLACK",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcKeySmallBlack",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 0,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "KEYWIDE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcKeyLarge",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "KEYWIDE_BLACK",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcKeyLargeBlack",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "CIRCLE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcKeyCircle",
+                    "FitScaleX": 2.4000001,
+                    "FitScaleY": 2.4000001,
+                    "AdvancePosition": 0,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 1,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "MOUSE_B0",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcMouseClickLeft",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "MOUSE_B1",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcMouseClickRight",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "MOUSE_B2",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcMouseScrollPress",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "MOUSE_B3",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/Mouse02Button",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "UP",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBUpArrow",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "DOWN",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBDownArrow",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "LEFT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBLeftArrow",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "RIGHT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBRightArrow",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "TAB",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcKeyTab",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "DELETE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBDel",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "LSHIFT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcKeyLshift",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "RBRACKET",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/RBracket",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "LBRACKET",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/LBracket",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "MOUSE_X",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcMouseMoveLeftRight",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "MOUSE_Y",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcMouseMoveUpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "MOUSE_WHEELUP",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcMouseScrollUpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "MOUSE_WHEELDOWN",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PC",
+                    "Material": "/Keystone/Menus/Graphics/ButtonArt/PcMouseScrollUpDown",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "STICK_SWOOSH_CW",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/StickSwooshCW",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "STICK_SWOOSH_CCW",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/StickSwooshCCW",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "ARROW_RIGHT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/Chevron",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "REGISTERED_TRADEMARK",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/RegisteredTrademark",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "REGISTERED_TM_SMALL",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/RegisteredTMSmall",
+                    "FitScaleX": 2,
+                    "FitScaleY": 2,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "TM_SMALL",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/TrademarkSmall",
+                    "FitScaleX": 2,
+                    "FitScaleY": 2,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "SM_SMALL",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/ServicemarkSmall",
+                    "FitScaleX": 2,
+                    "FitScaleY": 2,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F1",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF1n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F2",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF2n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F3",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF3n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F4",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF4n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F5",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF5n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F6",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF6n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F7",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF7n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F8",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF8n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F9",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF9n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F10",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF10n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "F11",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBF11n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GRAVE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBGrave",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "MINUS",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBMinus",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "EQUALS",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBEquals",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "BACKSLASH",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBBackSlash",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "CAPITAL",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBCapsLock",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "RSHIFT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBRShift",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "COMMA",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBComma",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "PERIOD",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBPeriod",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "SLASH",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBForwardSlash",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "LCONTROL",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBLCtrl",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "LALT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBLAlt",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "RALT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBRAlt",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "APPS",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBApps",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "RCONTROL",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBRCtrl",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "SCROLL",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBScrollLk",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "PAUSE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBPause",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "END",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBEnd",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "DIVIDE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBDivide",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "MULTIPLY",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBMultiply",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "SUBTRACT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBSubtract",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "ADD",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBAdd",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "DECIMAL",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBDecimal",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPADENTER",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNumPadEnter",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPAD0",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNum0n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPAD1",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNum1n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPAD2",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNum2n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPAD3",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNum3n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPAD4",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNum4n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPAD5",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNum5n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPAD6",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNum6n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPAD7",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNum7n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPAD8",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNum8n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "NUMPAD9",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBNum9n",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "INSERT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBInsert",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "HOME",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBHome",
+                    "FitScaleX": 1.15,
+                    "FitScaleY": 1.15,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "APOSTROPHE",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBApostrophe",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "SEMICOLON",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBSemicolon",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "PLATINUM_CREDITS",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Lotus/Interface/Icons/PlatinumCreditsMaterial",
+                    "FitScaleX": 0.89999998,
+                    "FitScaleY": 0.89999998,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "CREDITS",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Keystone/Menus/Graphics/Icons/Generic/CurrencyMaterial",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "PROGRESSION_TOKEN",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Keystone/Menus/Graphics/Icons/Generic/TokenIcon",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "COUPON",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Lotus/Interface/Icons/CouponMaterial",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "BIO_HEALTH",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Keystone/Menus/Graphics/Icons/Generic/Health",
+                    "FitScaleX": 1.4,
+                    "FitScaleY": 1.4,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "SESSION_INDICATOR",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Lotus/Interface/Icons/SessionIndicatorMaterial",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "PAGINATION_LAST",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Lotus/Interface/Graphics/PaginationLast",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "PAGINATION_FIRST",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Lotus/Interface/Graphics/PaginationFirst",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "PAGINATION_NEXT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Lotus/Interface/Graphics/PaginationNext",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "PAGINATION_PREVIOUS",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Lotus/Interface/Graphics/PaginationPrevious",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_SWIPE_UP",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PS4ArrowUp",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_SWIPE_DOWN",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PS4ArrowDown",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_SWIPE_LEFT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PS4ArrowLeft",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "GAMEPAD_SWIPE_RIGHT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_PS4",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PS4ArrowRight",
+                    "FitScaleX": 1,
+                    "FitScaleY": 1,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "UPARROW",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Lotus/Interface/Graphics/StatArrowUp",
+                    "FitScaleX": 0.64999998,
+                    "FitScaleY": 0.89999998,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "DOWNARROW",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Lotus/Interface/Graphics/StatArrowDown",
+                    "FitScaleX": 0.64999998,
+                    "FitScaleY": 0.89999998,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "CONTROL",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PCKeyLabels/KBCtrl",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "TOUCHPAD_SWIPE_UP",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PS4SwipeUp",
+                    "FitScaleX": 2,
+                    "FitScaleY": 2,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "TOUCHPAD_SWIPE_DOWN",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PS4SwipeDown",
+                    "FitScaleX": 2,
+                    "FitScaleY": 2,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "TOUCHPAD_SWIPE_RIGHT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PS4SwipeRight",
+                    "FitScaleX": 2,
+                    "FitScaleY": 2,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "TOUCHPAD_SWIPE_LEFT",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PS4SwipeLeft",
+                    "FitScaleX": 2,
+                    "FitScaleY": 2,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "TOUCHPAD_MOTION_PRESS",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/EE/Interface/Graphics/PlatformKeys/PS4MotionPress",
+                    "FitScaleX": 2,
+                    "FitScaleY": 2,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "FLIP_CARD",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Keystone/Menus/Graphics/Icons/Generic/RefreshMaterial",
+                    "FitScaleX": 1.5,
+                    "FitScaleY": 1.5,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 0,
+                    "PcUseCircleBackground": 1,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "LOCKED",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "",
+                    "FitScaleX": 1.75,
+                    "FitScaleY": 1.75,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "COOLDOWN",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Keystone/Menus/Graphics/Icons/Generic/TimeReductionIcon",
+                    "FitScaleX": 1.2,
+                    "FitScaleY": 1.2,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        },
+        {
+            "Name": "CLOCK",
+            "Platforms": [
+                {
+                    "IconPlatform": "DIT_AUTO",
+                    "Material": "/Keystone/Menus/Graphics/Icons/Generic/TimerIcon",
+                    "FitScaleX": 1.2,
+                    "FitScaleY": 1.2,
+                    "AdvancePosition": 1,
+                    "UseIconProcedural": 0,
+                    "PcUseSquareBackground": 1,
+                    "PcUseCircleBackground": 0,
+                    "UseWithoutMaterialDefinition": 0
+                }
+            ]
+        }
+    ]
+}

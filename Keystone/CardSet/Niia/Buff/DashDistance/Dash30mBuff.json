@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_DASH_30M",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_DASH_30M_DESC",
+    "ChampionAbilityBuff": 1,
+    "Card": "/Keystone/CardSet/Niia/Card/GpBuffDash30m",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/CoolDownModifier.lua",
+        "Function": "Initialize",
+        "_timeToRemove": 100,
+        "_modifiesDefaultDuration": 0,
+        "_ability": "/Keystone/Game/Abilities/SpiritDashAbility"
+    }
+}

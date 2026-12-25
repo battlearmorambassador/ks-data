@@ -1,0 +1,19 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/Assist.lua",
+        "Function": "MatchAttackEvent",
+        "_minDamagePercent": 61,
+        "_maxDamagePercent": 99,
+        "_ASSIST_SYMBOL": "ASSIST_THREE",
+        "_CD_ASSIST_SYMBOL": "CD_ASSIST",
+        "_isCooldownEvent": 0
+    },
+    "Injury": "ANY",
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "ASSIST_THREE",
+    "XPReward": 8,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/Assist3.png"
+}

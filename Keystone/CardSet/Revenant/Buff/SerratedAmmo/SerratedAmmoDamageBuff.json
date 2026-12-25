@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_SERRATED_AMMO",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_SERRATED_AMMO",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantBuffs.png",
+    "WeaponBuff": 1,
+    "StackMax": 100,
+    "Card": "/Keystone/CardSet/Revenant/Card/DesoBuffSerratedAmmo",
+    "BaseAmountAdjustment": 1,
+    "ApplyToMelee": 0,
+    "ApplyToWeaponSlot": "SLOT_1"
+}

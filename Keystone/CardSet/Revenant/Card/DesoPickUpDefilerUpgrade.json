@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/PICKUP_DEFILER_UPGRADE",
+    "Description": "/Keystone/Language/CardsDesolation/PICKUP_DEFILER_UPGRADE_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/PICKUP_DEFILER_UPGRADE_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "Rarity": "RareRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/MadModDefilerCardArt",
+    "DrawCostA": 40,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/Items/DesoGiveItemBuffDefilerUpgrade",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

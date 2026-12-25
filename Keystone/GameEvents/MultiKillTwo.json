@@ -1,0 +1,17 @@
+{
+    "Script": {
+        "Script": "/Keystone/Scripts/Challenges/MultiKill.lua",
+        "Function": "MatchAttackEvent",
+        "_requiredMaxTime": 3
+    },
+    "DamageType": "DT_ANY",
+    "DamageSources": [
+        "/Keystone/Game/KeystoneAvatar"
+    ],
+    "GameTag": "MULTI_KILL_TWO",
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/DoubleKill.png",
+    "TagsToHide": [
+        "KILL"
+    ]
+}

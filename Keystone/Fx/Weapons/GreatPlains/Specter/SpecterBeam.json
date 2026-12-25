@@ -1,0 +1,22 @@
+{
+    "ReplicationOverride": "RO_NEVER",
+    "Material": "SpecterBeamMat",
+    "Tint": [
+        195,
+        255,
+        255,
+        255
+    ],
+    "TexturePanRateV": -0.029999999,
+    "TextureScaleV": 0.5,
+    "NumPlanes": 1,
+    "Radius": 0,
+    "RadiusTaper": 0,
+    "SectionLength": 1,
+    "SectionRotationMax": 90,
+    "MaxSections": 512,
+    "WaveTaperDistance": 1,
+    "MaxLength": 500,
+    "GrowthRate": 1000,
+    "RetractRate": 0
+}

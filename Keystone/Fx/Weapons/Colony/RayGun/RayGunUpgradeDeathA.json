@@ -1,0 +1,66 @@
+{
+    "MaterialParams": [
+        {
+            "name": "HighColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.57999998,
+                0.83999997,
+                0.92000002,
+                1
+            ]
+        }
+    ],
+    "ReplicationOverride": "RO_NEVER",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 8,
+    "Life": [
+        0.60000002,
+        1
+    ],
+    "Size": [
+        0.40000001,
+        0.5
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1.2
+        },
+        {
+            "Value": 1.6
+        }
+    ],
+    "EmissionTime": [
+        1.5,
+        1.5
+    ],
+    "DecayRegenByEmission": 1,
+    "SpewCount": [
+        32,
+        32
+    ],
+    "Material": "/Keystone/Fx/Explosions/ExplosionEnergyFlipFlamesEnergyColor",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        33,
+        138,
+        163,
+        255
+    ],
+    "ColorMax": [
+        49,
+        156,
+        209,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.1,
+        0.94999999
+    ],
+    "Nozzle": "PARENT_SKELETON",
+    "NozzleDev": 1,
+    "Drag": 8
+}

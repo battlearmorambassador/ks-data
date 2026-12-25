@@ -1,0 +1,6 @@
+{
+    "Label": "Check Localization",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

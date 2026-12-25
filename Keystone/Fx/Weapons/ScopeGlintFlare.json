@@ -1,0 +1,85 @@
+{
+    "DepthSortBias": 0,
+    "MirrorDraw": "MF_CULL_FROM_MIRRORS",
+    "UseOcclusionQuery": 0,
+    "UseParentVisibility": 0,
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/WeaponAttachments/ScopeGlint.lua",
+        "Function": "ScopeGlint",
+        "_sniperFovDotProduct": 0.70709997,
+        "_viewerFovDotProduct": 0
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_NEVER",
+    "Size": 2,
+    "AspectRatio": 1,
+    "Range": 0,
+    "FlareBoundsExpansion": 1,
+    "OpacityTime": 2,
+    "TileCount": 16,
+    "Tile": 15,
+    "Tint": [
+        80,
+        134,
+        40,
+        255
+    ],
+    "ScreenAspect": 0.85000002,
+    "GridX": 6,
+    "GridY": 6,
+    "AttenByParentDissolve": 0,
+    "FlareParams": [
+        {
+            "GridX": 4,
+            "GridY": 0,
+            "GridSizeX": 2,
+            "GridSizeY": 2,
+            "Tile": 0,
+            "Distance": 0,
+            "Size": 2,
+            "Aspect": 1,
+            "Tint": [
+                200,
+                255,
+                200,
+                255
+            ],
+            "Brightness": 1,
+            "Rotating": 1,
+            "Orientation": 45,
+            "SpinRate": 0,
+            "CenteringScale": 1,
+            "CenteringFade": 1,
+            "AxisConstraint": "AC_NONE",
+            "LensDirt": 0,
+            "LensDirtX": 0,
+            "LensDirtY": 0
+        },
+        {
+            "GridX": 4,
+            "GridY": 0,
+            "GridSizeX": 2,
+            "GridSizeY": 2,
+            "Tile": 0,
+            "Distance": 0,
+            "Size": 3,
+            "Aspect": 0.059999999,
+            "Tint": [
+                200,
+                255,
+                200,
+                255
+            ],
+            "Brightness": 1,
+            "Rotating": 1,
+            "Orientation": 0,
+            "SpinRate": 0,
+            "CenteringScale": 1,
+            "CenteringFade": 1,
+            "AxisConstraint": "AC_NONE",
+            "LensDirt": 0,
+            "LensDirtX": 0,
+            "LensDirtY": 0
+        }
+    ]
+}

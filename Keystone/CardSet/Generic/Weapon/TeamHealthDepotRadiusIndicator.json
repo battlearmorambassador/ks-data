@@ -1,0 +1,33 @@
+{
+    "Mesh": "/Keystone/Fx/Common/CylinderB.fbx",
+    "MeshScale": 0.55000001,
+    "OverrideMaterial": [
+        "/Keystone/Fx/Weapons/Colony/RayTurret/AmmoStationRingMat"
+    ],
+    "MaterialParams": [
+        {
+            "name": "TintColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.055,
+                0.44999999,
+                0.64999998,
+                1
+            ]
+        },
+        {
+            "name": "HighColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.0043000001,
+                0.79000002,
+                0.79000002,
+                1
+            ]
+        }
+    ],
+    "UseParentVisibility": 0,
+    "AcceptedDamageTypes": []
+}

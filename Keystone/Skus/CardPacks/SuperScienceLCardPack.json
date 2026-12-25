@@ -1,0 +1,12 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/SuperScienceCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/SuperScienceCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/SuperScienceCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/SuperScienceCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/SuperScienceCardsRareOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionSuperScienceLCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionSuperScienceLCardPack_Desc",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardPack.png"
+}

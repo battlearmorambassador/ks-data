@@ -1,0 +1,15 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Ray/Character/RayPhaseWalk"
+    ],
+    "MarketName": "/Keystone/Language/Characters/RayPhaseWalk",
+    "MarketDescription": "/Keystone/Language/Market/MarketChampionRayPhaseWalk_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/RayPhaseWalkSmall.png",
+    "IsUnique": 1,
+    "UseConvertedCurrencies": 1,
+    "GameCredits": 1730,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Ray/Character/RayPhaseWalk"
+    ]
+}

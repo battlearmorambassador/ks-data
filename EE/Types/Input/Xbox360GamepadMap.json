@@ -1,0 +1,64 @@
+{
+    "Up": {
+        "key": "EN_GAMEPAD_UP"
+    },
+    "Down": {
+        "key": "EN_GAMEPAD_DOWN"
+    },
+    "Left": {
+        "key": "EN_GAMEPAD_LEFT"
+    },
+    "Right": {
+        "key": "EN_GAMEPAD_RIGHT"
+    },
+    "LeftAnalogX": {
+        "key": "EN_GAMEPAD_LX",
+        "deadzone": 0.2
+    },
+    "LeftAnalogY": {
+        "key": "EN_GAMEPAD_LY",
+        "deadzone": 0.2
+    },
+    "RightAnalogX": {
+        "key": "EN_GAMEPAD_RX"
+    },
+    "RightAnalogY": {
+        "key": "EN_GAMEPAD_RY"
+    },
+    "LeftThumb": {
+        "key": "EN_GAMEPAD_LTHUMB"
+    },
+    "RightThumb": {
+        "key": "EN_GAMEPAD_RTHUMB"
+    },
+    "Start": {
+        "key": "EN_GAMEPAD_START"
+    },
+    "Select": {
+        "key": "EN_GAMEPAD_SELECT"
+    },
+    "L1": {
+        "key": "EN_GAMEPAD_L1"
+    },
+    "L2": {
+        "key": "EN_GAMEPAD_L2"
+    },
+    "R1": {
+        "key": "EN_GAMEPAD_R1"
+    },
+    "R2": {
+        "key": "EN_GAMEPAD_R2"
+    },
+    "ButtonTop": {
+        "key": "EN_GAMEPAD_BUTTON_TOP"
+    },
+    "ButtonRight": {
+        "key": "EN_GAMEPAD_BUTTON_RIGHT"
+    },
+    "ButtonBottom": {
+        "key": "EN_GAMEPAD_BUTTON_BOTTOM"
+    },
+    "ButtonLeft": {
+        "key": "EN_GAMEPAD_BUTTON_LEFT"
+    }
+}

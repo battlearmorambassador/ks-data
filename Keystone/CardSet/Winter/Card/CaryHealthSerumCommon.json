@@ -1,0 +1,15 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/HEALTH_SERUM_COMMON",
+    "Description": "/Keystone/Language/CardsCarythia/HEALTH_SERUM_COMMON_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/HEALTH_SERUM_COMMON_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "RestrictedVariants": [
+        "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+        "/Keystone/CardSet/Winter/Character/WinterWhiteNoise"
+    ],
+    "Rarity": "UncommonRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterBuffsCardArt",
+    "DrawCostA": 20,
+    "Buff": "/Keystone/CardSet/Winter/Buff/BuffedHealthSerum/BuffedHealthSerumModifierAbilityBuff"
+}

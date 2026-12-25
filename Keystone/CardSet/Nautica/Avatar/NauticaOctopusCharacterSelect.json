@@ -1,0 +1,76 @@
+{
+    "OverrideMaterial": [
+        "",
+        "/Keystone/Characters/Female/Nautica/NauticaOctopus/NauticaEyesOctopus",
+        "/Keystone/Characters/Female/Nautica/NauticaOctopus/NauticaGemsOctopus",
+        "/Keystone/Characters/Female/Nautica/NauticaOctopus/NauticaHairOctopus",
+        "/Keystone/Characters/Female/Nautica/NauticaOctopus/NauticaHeadOctopus",
+        "/Keystone/Characters/Female/Nautica/NauticaOctopus/NauticaLegsOctopus",
+        "/Keystone/Characters/Female/Nautica/NauticaOctopus/NauticaTorsoOctopus",
+        "/Keystone/Characters/Female/Nautica/NauticaOctopus/NauticaTorsoScalesOctopus"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Characters/Female/Nautica/NauticaOctopus/NauticaHairOctopusSkelDeco",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HIP1",
+            "Type": "/Keystone/Characters/Female/Nautica/NauticaOctopus/NauticaSkirtSkeletalClothOctopus",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "FirstPersonProxy": {
+        "Type": "/Keystone/FirstPersonArms/NauticaFirstPerson/FPNauticaOctopus"
+    },
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnInCharacterSelect"
+}

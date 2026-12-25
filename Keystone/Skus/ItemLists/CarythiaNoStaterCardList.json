@@ -1,0 +1,19 @@
+{
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterWinter.png",
+    "Cards": [
+        "/Keystone/CardSet/Winter/Card/CaryBuffDeathShots",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonUpgrade",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpSiegeRail",
+        "/Keystone/CardSet/Winter/Card/CaryBuffCryoShots",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpCryoGun",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonMarksman",
+        "/Keystone/CardSet/Winter/Card/CaryPowerUpBombRun",
+        "/Keystone/CardSet/Winter/Card/CaryPowerUpFrostBite",
+        "/Keystone/CardSet/Winter/Card/CaryBuffIceStrike",
+        "/Keystone/CardSet/Winter/Card/CaryPowerUpIcedAmmo",
+        "/Keystone/CardSet/Winter/Card/CaryPowerUpPrecisionStrike",
+        "/Keystone/CardSet/Winter/Card/CaryBuffSlider",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonBurstFire",
+        "/Keystone/CardSet/Winter/Card/CaryPickUpHeater"
+    ]
+}

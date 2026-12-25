@@ -1,0 +1,15 @@
+{
+    "Name": "/Keystone/Language/Characters/BristleSapShield",
+    "Description": "/Keystone/Language/Characters/BristleSapShieldCard_Desc",
+    "Rarity": "CommonRarity",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Bristle/BristleSapShieldCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/BristleSapShield.png",
+    "CharacterClassDesc": "/Keystone/Language/Characters/BristleSapShield_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/BristleB_Desc",
+    "Avatar": "/Keystone/CardSet/Bristle/Avatar/BristleSapShield",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Bristle/Avatar/BristleSapShieldCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Bristle/BristleSapShield.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Bristle/BristleSapShield.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Bristle/BristleSapShield.png",
+    "BoardPieceMesh": ""
+}

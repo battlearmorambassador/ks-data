@@ -1,0 +1,16 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Revenant/Character/RevenantSmogBag"
+    ],
+    "MarketName": "/Keystone/Language/Characters/RevenantSmogBag",
+    "MarketDescription": "/Keystone/Language/Market/MarketChampionRevenantSmogBag_Desc",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/ChampionCards/RevenantSmogBombSmall.png",
+    "IsUnique": 1,
+    "UseConvertedCurrencies": 1,
+    "GameCredits": 1700,
+    "DevClusterOnly": 1,
+    "StoreRestriction": [
+        "/Keystone/CardSet/Revenant/Character/RevenantSmogBag"
+    ]
+}

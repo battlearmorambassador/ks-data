@@ -1,0 +1,127 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 30
+        }
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "InGameModCardDisFirePSGold",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 0,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 1
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "InheritVelocity": [
+        1,
+        1
+    ],
+    "Life": [
+        0.80000001,
+        1
+    ],
+    "Size": [
+        0.001,
+        0.003
+    ],
+    "SpawnDelay": [
+        0,
+        0.2
+    ],
+    "EmissionTime": [
+        0.33000001,
+        0.33000001
+    ],
+    "SpewCount": [
+        1024,
+        1024
+    ],
+    "Shape": "SH_SPIN_SPRITE",
+    "Material": "/Keystone/Fx/Common/BasicSquareMat",
+    "ColorKeys": [
+        [
+            255,
+            164,
+            36,
+            255
+        ],
+        [
+            126,
+            70,
+            21,
+            255
+        ],
+        [
+            27,
+            17,
+            0,
+            64
+        ],
+        [
+            22,
+            4,
+            4,
+            0
+        ]
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.003,
+        0.003
+    ],
+    "FadeInOut": [
+        0.2,
+        0.60000002
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 0.5,
+    "NozzleBox": [
+        0.14,
+        0.0099999998,
+        0
+    ],
+    "Speed": [
+        -0.30000001,
+        0.30000001
+    ],
+    "VelocityStretch": 5,
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowScale": [
+        5,
+        5,
+        5
+    ],
+    "FlowOffsetRate": [
+        0,
+        0.2,
+        0
+    ]
+}

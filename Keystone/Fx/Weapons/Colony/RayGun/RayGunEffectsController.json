@@ -1,0 +1,38 @@
+{
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/WeaponAttachments/RayGun.lua",
+        "Function": "RayGunFanSpin",
+        "_spinMinVelocity": 32,
+        "_spinMaxVelocity": 800,
+        "_spinAcceleration": 360,
+        "_spinDecceleration": 300,
+        "_fanDecoType": "/Keystone/CardSet/Ray/Weapon/RayGun/RayGunFan",
+        "_defaultRotation": [
+            0,
+            0,
+            0
+        ],
+        "_fanSmokeType": "RayGunOverHeatFanSmoke",
+        "_fanSparksType": "RayGunOverHeatFanSparks",
+        "_jetDecoType": "RayGunFanGlowProj",
+        "_muzzleEffectAType": "RayGunMuzzleFlash",
+        "_muzzleEffectBType": "RayGunMuzzleFlashC",
+        "_muzzleLightType": "RayGunMuzzleFlashLight",
+        "_muzzleFlareType": "RayGunMuzzleFlare",
+        "_unChargedColor": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "_chargedColor": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "_isProto": 0
+    },
+    "ReplicaRunScriptInstance": 1,
+    "ReplicationOverride": "RO_NEVER"
+}

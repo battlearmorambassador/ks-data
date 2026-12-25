@@ -1,0 +1,16 @@
+{
+    "RandomCards": [
+        "/Keystone/Skus/RandomCards/RayCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/RayCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/RayCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/RayCardsCommonOrBetter",
+        "/Keystone/Skus/RandomCards/RayCardsRareOrBetter"
+    ],
+    "MarketName": "/Keystone/Language/Progression/LegendaryRayCardPack",
+    "MarketDescription": "/Keystone/Language/Progression/LegendaryRayCardPack_Desc",
+    "IsCardPack": 1,
+    "MarketCategory": "/Keystone/Skus/Categories/CardPacks",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterRay.png",
+    "IsUnique": 0,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/CardPack"
+}

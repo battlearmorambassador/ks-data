@@ -1,0 +1,81 @@
+{
+    "OverrideMaterial": [
+        "/EE/Materials/Hidden",
+        "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyCMatVResurge",
+        "/EE/Materials/Hidden",
+        "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyCMatVResurge",
+        "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyCMatVResurge",
+        "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyCMatVResurge",
+        "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyCMatVResurge",
+        "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyCMatVResurge"
+    ],
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "DistortionMaterial": "/Keystone/Fx/Abilities/Wraith/VengefulResurgence/NiiaSpiritBodyDMatVResurge",
+    "UseOcclusionQuery": 0,
+    "AutoSimChildren": [],
+    "PhysicsBehavior": "/Keystone/Physics/KeystoneWraithWalk",
+    "EyeOffset": [
+        0,
+        1.14,
+        0
+    ],
+    "CrouchOffset": [
+        0,
+        0.64999998,
+        0
+    ],
+    "InputFilter": "VengefulResurgenceInputFilter",
+    "MaxHealth": 250,
+    "VoiceBox": "/Keystone/Sounds/Dialog/Barks/Battle/Niia/NiiaVengefulResurgence",
+    "AnimControllerType": "/Keystone/AnimTree/WraithAnimTreeController",
+    "CameraControllerType": "/Keystone/CardSet/Niia/Avatar/NiiaCamera",
+    "InventoryControllerType": "VengefulResurgenceInventoryController",
+    "SoundEvents": [
+        {
+            "EventName": "SFXSummonStart",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlWraithSummonAbilityStart",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXSummonRise",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlWraithSummonAbilityRise",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        },
+        {
+            "EventName": "SFXSummonHit",
+            "Sound": "/Keystone/Sounds/Powers/GreatPlains/GrPlWraithSummonAbilityHit",
+            "Chance": 1,
+            "Period": 1,
+            "Context": "PEC_ALL",
+            "CancelEventName": ""
+        }
+    ],
+    "FirstPersonProxy": {
+        "Type": "FPVengefulResurgenceAvatar"
+    },
+    "FirstPersonAnimControllerType": "/Keystone/AnimTree/WraithFPAnimTreeController",
+    "MaxShield": 250,
+    "MaxArmor": 250,
+    "Abilities": [
+        "/Keystone/Game/Abilities/NiiaHauntAbility",
+        "/Keystone/Game/Abilities/ActivateActionCard01Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard02Ability",
+        "/Keystone/Game/Abilities/ActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/HuntersTrapAbility"
+    ],
+    "IgnoreBuffs": [
+        "/Keystone/CardSet/Niia/Buff/WindSpiritTrap/WindSpiritTrapVictimBuff"
+    ],
+    "SpawnSound": "/Keystone/Sounds/Mods/GreatPlains/GrPlVengefulResurgenceActivate",
+    "InWorldInfoType": "",
+    "AvatarName": "Niia Bot",
+    "BeginUltimateEffect": "/Keystone/Fx/Abilities/Wraith/SummonCast",
+    "ActivateUltimateEffect": "/Keystone/Fx/Abilities/Wraith/SummonBurst"
+}

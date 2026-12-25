@@ -1,0 +1,20 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Winter/Weapon/OathKeeper/Cosmetics/OathkeeperJungleUpgrade"
+    ],
+    "MarketName": "/Keystone/Language/Market/OathkeeperJungleSkin",
+    "MarketDescription": "/Keystone/Language/Market/OathkeeperJungleSkin",
+    "MarketCategory": "/Keystone/Skus/Categories/Cosmetics",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Cosmetics/OathkeeperA.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/WeaponSkins/OathkeeperASmall.png",
+    "Purchasable": 1,
+    "SubstituteProgressionItem": "",
+    "GameCredits": 290,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Winter/Character/WinterHealthSerum"
+    ],
+    "StoreRestriction": [
+        "/Keystone/CardSet/Winter/Weapon/OathKeeper/Cosmetics/OathkeeperJungleUpgrade",
+        "OathkeeperJungle"
+    ]
+}

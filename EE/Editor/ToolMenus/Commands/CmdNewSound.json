@@ -1,0 +1,11 @@
+{
+    "Label": "New Sound...",
+    "Types": [
+        "/EE/Types/Sound/Bank",
+        "/EE/Types/Engine/Sequencer",
+        "/EE/Types/Sound/MixEffect",
+        "/EE/Types/Sound/MixingGroup",
+        "/EE/Types/Sound/ReverbSetting",
+        "/EE/Types/Connectivity/OcclusionSetting"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Save Resource",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndResourceDirty"
+    ]
+}

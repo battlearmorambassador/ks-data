@@ -1,0 +1,59 @@
+{
+    "IgnoreParentRotation": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.60000002,
+        1
+    ],
+    "Size": [
+        0.059999999,
+        0.30000001
+    ],
+    "SpewCount": [
+        12,
+        16
+    ],
+    "Material": "VexHauntSwirlPMat",
+    "ColorKeys": [
+        [
+            74,
+            39,
+            101,
+            0
+        ],
+        [
+            20,
+            16,
+            38,
+            0
+        ]
+    ],
+    "Spin": [
+        0.30000001,
+        0.60000002
+    ],
+    "Nozzle": "SPHERE",
+    "NozzleSize": 0.80000001,
+    "Speed": [
+        1,
+        1
+    ],
+    "Drag": 5,
+    "PushVector": [
+        0,
+        2,
+        0
+    ],
+    "PushMass": [
+        0.30000001,
+        1
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/VortexFlowVolume",
+    "FlowVelocity": [
+        -15,
+        1,
+        -15
+    ],
+    "FlowVolumeLocal": 1
+}

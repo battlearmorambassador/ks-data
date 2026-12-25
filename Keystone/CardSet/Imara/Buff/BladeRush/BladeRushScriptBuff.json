@@ -1,0 +1,17 @@
+{
+    "Name": "/Keystone/Language/Abilities/BladeRush",
+    "Description": "/Keystone/Language/Abilities/BladeRush_Desc",
+    "DisplayInUI": 0,
+    "ExtendsBuffTypes": [
+        "",
+        ""
+    ],
+    "RequiresUpdate": 1,
+    "Script": {
+        "Script": "/Keystone/Game/Abilities/BladeRush.lua",
+        "Function": "Initialize",
+        "_effectToAttach": "/Keystone/Fx/Abilities/Imara/BladeRushAttach",
+        "_effectToAttachThirdPerson": "/Keystone/Fx/Abilities/Imara/BladeRushAttachThird",
+        "_newAutoTargetDistance": 6
+    }
+}

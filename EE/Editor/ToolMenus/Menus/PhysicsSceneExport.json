@@ -1,0 +1,8 @@
+{
+    "Label": "Export",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdRagdollRebuildDamageControllerHitProxies",
+        "/EE/Editor/ToolMenus/Commands/CmdRagdollRebuildAvatarMovers",
+        "/EE/Editor/ToolMenus/Commands/CmdRagdollPushAvatarMovers"
+    ]
+}

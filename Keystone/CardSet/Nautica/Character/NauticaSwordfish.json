@@ -1,0 +1,99 @@
+{
+    "Name": "/Keystone/Language/Characters/NauticaSwordfish",
+    "Description": "/Keystone/Language/Characters/NauticaSwordfishCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/SupportClass_Tag",
+    "Rarity": "CommonRarity",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaSwordfishCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/NauticaSwordfish.png",
+    "CharacterClassDesc": "/Keystone/Language/Characters/NauticaSwordfish_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/NauticaB_Desc",
+    "Avatar": "/Keystone/CardSet/Nautica/Avatar/NauticaSwordfish",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Nautica/Avatar/NauticaSwordfishCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Nautica/NauticaSwordfish.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Nautica/NauticaSwordfish.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Nautica/NauticaSwordfish.png",
+    "BoardPieceMesh": "",
+    "GamePieceColors": [
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePiecePewter",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceGunPewter",
+            "Color": [
+                186,
+                178,
+                158,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceBronze",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceGunBronze",
+            "Color": [
+                143,
+                111,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceSilver",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceGunSilver",
+            "Color": [
+                196,
+                208,
+                204,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceGold",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceGunGold",
+            "Color": [
+                236,
+                176,
+                71,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePiecePlatinum",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceGunGunPlatinum",
+            "Color": [
+                168,
+                166,
+                184,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceEmerald",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceGunEmerald",
+            "Color": [
+                40,
+                148,
+                32,
+                0
+            ]
+        },
+        {
+            "CharacterMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceRuby",
+            "BaseMaterial": "/Keystone/Objects/Generic/GamePieces/GamePieceBasePlasticBlack",
+            "WeaponMaterial": "/Keystone/Characters/Female/Nautica/GamePiece/NauticaGamePieceGunRuby",
+            "Color": [
+                186,
+                38,
+                38,
+                0
+            ]
+        }
+    ],
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Nautica/Weapon/Trident/Cosmetics/TridentDevilUpgrade",
+        "/Keystone/CardSet/Nautica/Weapon/Trident/Cosmetics/TridentRiptideUpgrade"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_HAUNT_DURATION",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_HAUNT_DURATION_DESC",
+    "Blurb": "/Keystone/Language/CardsGreatPlains/BUFF_HAUNT_DURATION_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Niia/Niia",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Niia/NiiaBuffCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Niia/Buff/HauntDuration/BuffHauntDuration",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdAssistSupport"
+}

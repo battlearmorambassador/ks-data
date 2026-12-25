@@ -1,0 +1,21 @@
+{
+    "OverrideMaterial": [
+        "",
+        "/Keystone/Characters/Female/Niaa/NiaaSpiritTracker/NiaaDownSpiritTracker",
+        "",
+        "/Keystone/Characters/Female/Niaa/NiaaEyes",
+        "/Keystone/Characters/Female/Niaa/NiaaHead",
+        "/Keystone/Characters/Female/Niaa/NiaaSpiritTracker/NiaaTopSpiritTracker",
+        "/Keystone/Characters/Female/Wraith01/WraithSpiritTrap/WraithHeadGear2SpiritTrapMAT",
+        ""
+    ],
+    "InventoryControllerType": "NiiaInventoryControllerCharacterSelect",
+    "Abilities": [
+        "/Keystone/Game/Abilities/NiiaHauntAbility",
+        "/Keystone/Game/Abilities/SpiritTrapAbility",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard01Ability",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard02Ability",
+        "/Keystone/CardSet/Niia/Abilities/NiiaActivateActionCard03Ability"
+    ],
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnInCharacterSelect"
+}

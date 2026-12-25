@@ -1,0 +1,55 @@
+{
+    "PhysicsSleep": 0,
+    "UseLightMap": 0,
+    "ShadowLightmaps": 1,
+    "ShadowDynamics": 1,
+    "Mesh": "/Keystone/CardSet/Imara/Weapon/SaberShot/SaberShot.fbx",
+    "MeshScale": 0.5,
+    "OverrideMaterial": [
+        "/Keystone/CardSet/Imara/Weapon/SaberShot/MageBladeMark2Material"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                -0.1,
+                0.02
+            ],
+            "LocalRotation": [
+                -0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Weapons/HouseOfBlades/MageDagger/BladeSpinnerEnergyA",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "",
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/WeaponAttachments/MageBlades.lua",
+        "Function": "MageBladesSpin",
+        "_defaultRotation": [
+            90,
+            0,
+            0
+        ],
+        "_spinVelocity": 180
+    },
+    "ReplicaRunScriptInstance": 1,
+    "NavMeshInfluence": "NMI_NONE"
+}

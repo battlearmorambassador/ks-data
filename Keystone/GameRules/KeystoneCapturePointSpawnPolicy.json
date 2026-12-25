@@ -1,0 +1,19 @@
+{
+    "ForceOnlyIntitalSpawn": 1,
+    "FriendWeight": 2.5,
+    "MinFriendDistance": 0.80000001,
+    "MaxFriendDistance": 200,
+    "EnemyDistanceWeight": -50,
+    "MinEnemyDistance": 25,
+    "MaxEnemyDistance": 29,
+    "EnemyLookDistanceWeight": -50,
+    "MaxEnemyLookDistance": 111,
+    "DeathRange": 34,
+    "DeathWeight": -4,
+    "FriendlyObjectiveWeight": 2.2,
+    "EnemyObjectiveWeight": -10,
+    "NearObjectiveDistance": 9,
+    "FarObjectiveDistance": 160,
+    "EnemyObjectiveNegationRadius": 10,
+    "FriendlyObjectiveNegationRadius": 10
+}

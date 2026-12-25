@@ -1,0 +1,10 @@
+{
+    "BuffGraphic": "/Keystone/Menus/Graphics/CardArt/Winter/TyphonMarksman_d.png",
+    "PersistsAfterDeath": 0,
+    "EvaluationScript": {
+        "Script": "/Keystone/Scripts/Buffs/AiEvaluationScripts/ShouldEquipItem.lua",
+        "Function": "Evaluate",
+        "_inventorySlot": "SLOT_2"
+    },
+    "ItemType": "/Keystone/CardSet/Winter/Weapon/Typhon/TyphonMarksman"
+}

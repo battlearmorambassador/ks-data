@@ -1,0 +1,53 @@
+{
+    "UseLightProbes": 1,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        1.2,
+        3.2
+    ],
+    "Size": [
+        1.4,
+        2.4000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 1
+        },
+        {
+            "Value": 1.2
+        }
+    ],
+    "InitialCount": [
+        3,
+        4
+    ],
+    "Material": "/Keystone/Fx/Explosions/ExplosionLarge",
+    "AnimateTiles": 1,
+    "AnimatePower": [
+        2,
+        3
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.75
+    ],
+    "Nozzle": "PLANE",
+    "NozzleDev": 0.2,
+    "NozzleBox": [
+        0.5,
+        0.5,
+        0.2
+    ],
+    "NozzleSize": 0.40000001,
+    "Speed": [
+        2,
+        5
+    ],
+    "Drag": 3,
+    "WindAffected": 1,
+    "WindDragIncrease": 3,
+    "WindAlphaDispersion": 0,
+    "WindSizeGrowth": 0.25
+}

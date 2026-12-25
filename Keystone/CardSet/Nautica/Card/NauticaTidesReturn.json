@@ -1,0 +1,12 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_TIDES_RETURN",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_TIDES_RETURN_DESC",
+    "Blurb": "/Keystone/Language/CardsNautica/POWERUP_TIDES_RETURN_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Nautica/Nautica",
+    "CardType": "Animation",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Nautica/NauticaPowerUpsCardArt",
+    "DrawCostA": 5,
+    "Buff": "/Keystone/CardSet/Nautica/Buff/TidesReturn/TidesReturnBuff",
+    "CooldownEventsRequired": 0,
+    "AnimSequence": "/Keystone/AnimNotifies/TidesReturn/TidesReturnAnimSequence"
+}

@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_BOTTOMLESS_CLIP",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_BOTTOMLESS_CLIP",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Winter/WinterPowerUps.png",
+    "Duration": 20,
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Winter/Card/BuffBottomlessClip",
+    "Weapons": [
+        "/Keystone/CardSet/Winter/Weapon/CarythianPistol/CarythianPistol",
+        "/Keystone/CardSet/Winter/Weapon/PenetratorOathkeeper/PenetratorOathkeeper"
+    ],
+    "ApplyToWeaponSlot": "SLOT_1",
+    "PrimaryWeaponInfiniteClip": 1
+}

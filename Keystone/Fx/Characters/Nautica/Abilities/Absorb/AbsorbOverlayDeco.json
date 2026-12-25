@@ -1,0 +1,31 @@
+{
+    "Mesh": "/Keystone/Fx/Abilities/Wraith/SpiritVoice/SpiritScreenOverlayDome.fbx",
+    "OverrideMaterial": [
+        "AbsorbFpOverlayCMat"
+    ],
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "DistortionMaterial": "AbsorbFpOverlayDistortCMat",
+    "UseOcclusionQuery": 0,
+    "UseParentVisibility": 0,
+    "LocalReflections": 0,
+    "ReplicationOverride": "RO_NEVER",
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 1,
+            "Multiplier": 1,
+            "FadeRange": [
+                0,
+                1
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 0,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

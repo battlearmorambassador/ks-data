@@ -1,0 +1,13 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/ItemLists/ColonyCardList"
+    ],
+    "MarketName": "/Keystone/Language/Progression/ProgressionRayUberPack",
+    "MarketDescription": "/Keystone/Language/Progression/ProgressionRayUberPack_Desc",
+    "ProgressionTitle": "/Keystone/Language/Progression/LevelUp",
+    "ProgressionDescription": "/Keystone/Language/Progression/LevelUpCongratulation",
+    "MarketCategory": "/Keystone/Skus/Categories/CardPacks",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CardPack_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterRay.png",
+    "DisplayDeco": "/Keystone/Objects/CardPacks/KeystoneCardPackDeco"
+}

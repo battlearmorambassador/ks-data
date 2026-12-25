@@ -1,0 +1,6 @@
+{
+    "Label": "&Show Floaters",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

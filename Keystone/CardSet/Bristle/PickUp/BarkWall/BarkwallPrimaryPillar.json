@@ -1,0 +1,119 @@
+{
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Powers/Bristle/BristleBarkWallDeploySeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Bristle/Abilities/BarkWallSpawnEffect",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        },
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Fx/Characters/Bristle/Abilities/BarkWallSpawnDecoA",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 0,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "LifeSpan": 8,
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/Bristle/BristleWalls.lua",
+        "Function": "Initialize",
+        "_pillarHealthBuff": "/Keystone/CardSet/Bristle/Buff/ImprovedWalls/ImprovedWallsBuff",
+        "_pillarDurationBuff": "/Keystone/CardSet/Bristle/Buff/LastingWalls/LastingWallsBuff",
+        "_pillarType": "BarkwallPillar",
+        "_numPillarsToGrow": 5,
+        "_minObstructionAmountToCancelPillar": 0.60000002,
+        "_growDelayBetweenPillars": 0.02,
+        "_pillarSpacing": -0.13,
+        "_pillarSpawnEffect": "/Keystone/Fx/Characters/Bristle/Abilities/BarkWallSpawnDecoA",
+        "_isStrongerEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/StrongerWallsWallAttach",
+        "_isWeakerEffect": "/Keystone/Fx/Characters/Bristle/PowerUps/RecklessWallsWallAttach",
+        "_destroyActionType": "/Keystone/Game/KeystonePlacementDestroyAction",
+        "_wallPillarScale": [
+            1,
+            1,
+            1
+        ],
+        "_wallCircle": 0,
+        "_wallRadius": 10,
+        "_ignoreCollision": 0,
+        "_pushAvatars": 1,
+        "_pushForce": 6,
+        "_pushDebug": 0
+    },
+    "UniqueStatOnCreation": "WallsPlaced"
+}

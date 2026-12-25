@@ -1,0 +1,10 @@
+{
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndAllSelectedIsInPrefab"
+    ],
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdRevertObjectInPrefab",
+        ""
+    ],
+    "Expand": 1
+}

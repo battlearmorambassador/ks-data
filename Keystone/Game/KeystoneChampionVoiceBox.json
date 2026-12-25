@@ -1,0 +1,70 @@
+{
+    "Phrases": {
+        "ON_HEALTH_FULLY_REGENERATED": {
+            "speakInterval": [
+                1,
+                1
+            ]
+        },
+        "ON_DAMAGED_INITIAL": {
+            "speakInterval": [
+                1,
+                1
+            ]
+        },
+        "ON_JUMP": {
+            "speakInterval": [
+                0,
+                0
+            ],
+            "delay": 0.5,
+            "useGlobalThrottle": 0
+        },
+        "ON_MELEE": {
+            "speakInterval": [
+                1,
+                1
+            ],
+            "useGlobalThrottle": 0
+        },
+        "ON_SPRINT": {
+            "speakInterval": [
+                0,
+                0
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1
+        },
+        "ON_SPRINT_LOW_HEALTH": {
+            "speakInterval": [
+                0,
+                0
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1
+        },
+        "ON_SPRINT_END": {
+            "barkSelectors": [
+                {
+                    "barks": [
+                        {
+                            "bark": "",
+                            "likelihood": 1
+                        }
+                    ],
+                    "localBarks": [],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Walk_NotTired"
+                }
+            ],
+            "speakInterval": [
+                0,
+                0
+            ],
+            "useGlobalThrottle": 0,
+            "playWhileBlocking": 1
+        }
+    }
+}

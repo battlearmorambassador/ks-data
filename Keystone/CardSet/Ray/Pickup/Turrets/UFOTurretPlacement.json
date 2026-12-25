@@ -1,0 +1,16 @@
+{
+    "Mesh": "/Keystone/Weapons/Turrets/UFOTurret.fbx",
+    "MeshScale": 1.5,
+    "PhysicsBehavior": "",
+    "LandingCollisionVolume": [
+        2,
+        1,
+        3
+    ],
+    "LandingCollisionOffset": [
+        0,
+        1.5,
+        -1.5
+    ],
+    "VerticalOffset": -2
+}

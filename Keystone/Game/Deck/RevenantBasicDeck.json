@@ -1,0 +1,22 @@
+{
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/PreConstructedDecks/StarterRevenant.png",
+    "Cards": [
+        "/Keystone/CardSet/Revenant/Card/DesoBuffHighPowerDentistRounds",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpDefiler",
+        "/Keystone/CardSet/Generic/Card/BuffRapidReload",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffShotgunRange",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpRiptide",
+        "/Keystone/CardSet/Revenant/Card/DesoPowerUpInstantBag",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffHighPowerDentistRounds",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpDefiler",
+        "/Keystone/CardSet/Generic/Card/BuffRapidReload",
+        "/Keystone/CardSet/Revenant/Card/DesoBuffShotgunRange",
+        "/Keystone/CardSet/Revenant/Card/DesoPickUpRiptide",
+        "/Keystone/CardSet/Revenant/Card/DesoPowerUpInstantBag"
+    ],
+    "DeckName": "/Keystone/Language/DeckInfo/DECK_REVENANT_STARTER_NAME",
+    "MarketDescription": "/Keystone/Language/DeckInfo/DECK_REVENANT_STARTER_DESC",
+    "Character": "/Keystone/CardSet/Revenant/Character/RevenantHavocBag",
+    "Locked": 1,
+    "DeckType": "DECK_STARTER"
+}

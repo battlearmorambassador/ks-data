@@ -1,0 +1,62 @@
+{
+    "MaterialParams": [
+        {
+            "name": "HighColor",
+            "type": "Color",
+            "slot": -1,
+            "value": [
+                0.86000001,
+                0.55000001,
+                0.1,
+                1
+            ]
+        }
+    ],
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "Life": [
+        0.34999999,
+        0.69999999
+    ],
+    "Size": [
+        0.2,
+        0.31999999
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 3
+        }
+    ],
+    "InitialCount": [
+        3,
+        4
+    ],
+    "Material": "/Keystone/Fx/Explosions/ExplosionEnergyFlipFlamesEnergyColor",
+    "AnimateTiles": 1,
+    "ColorMin": [
+        182,
+        79,
+        16,
+        255
+    ],
+    "ColorMax": [
+        203,
+        117,
+        26,
+        255
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0,
+        0.40000001
+    ],
+    "NozzleDev": 0.85256398,
+    "Speed": [
+        0.2,
+        1
+    ],
+    "Drag": 5
+}

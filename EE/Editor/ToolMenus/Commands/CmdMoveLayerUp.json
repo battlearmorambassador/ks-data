@@ -1,0 +1,11 @@
+{
+    "Label": "Move Layer Up",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ],
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewLocked",
+        "/EE/Editor/ToolMenus/Conditions/CndLevelLayerSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndLastLayerSelected"
+    ]
+}

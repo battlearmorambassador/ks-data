@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_INSTANT_BAG",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_INSTANT_BAG_DESC",
+    "Blurb": "/Keystone/Language/CardsDesolation/BUFF_INSTANT_BAG_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Revenant/Revenant",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantPowerUpsCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Revenant/Buff/InstantBag/InstantBagScriptBuff",
+    "CooldownEventsRequired": 0
+}

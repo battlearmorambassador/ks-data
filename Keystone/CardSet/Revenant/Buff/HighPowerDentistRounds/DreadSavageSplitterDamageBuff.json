@@ -1,0 +1,14 @@
+{
+    "Name": "/Keystone/Language/CardsDesolation/BUFF_HIGH_POWER_DENTIST_ROUNDS",
+    "Description": "/Keystone/Language/CardsDesolation/BUFF_HIGH_POWER_DENTIST_ROUNDS",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Revenant/RevenantPowerUps.png",
+    "Duration": 20,
+    "PersistsAfterDeath": 0,
+    "Card": "/Keystone/CardSet/Revenant/Card/DesoBuffHighPowerDentistRounds",
+    "BaseAmountAdjustment": 10,
+    "ApplyToMelee": 0,
+    "StackNumShots": 1,
+    "ApplyWithSource": [
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Splitter"
+    ]
+}

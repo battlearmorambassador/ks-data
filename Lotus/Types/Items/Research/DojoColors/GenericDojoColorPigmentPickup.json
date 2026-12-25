@@ -1,0 +1,10 @@
+{
+    "Mesh": "/Lotus/Objects/Gameplay/PaintChipFuel.fbx",
+    "ReplicaRunScriptInstance": 1,
+    "Torque": [
+        -50,
+        50
+    ],
+    "PickUpActionType": "/Lotus/Types/PickUps/PigmentAutoPickUp",
+    "SleepAngularVelocity": 0
+}

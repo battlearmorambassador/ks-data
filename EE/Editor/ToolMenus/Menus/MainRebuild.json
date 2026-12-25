@@ -1,0 +1,22 @@
+{
+    "Label": "Rebuild",
+    "Icon": "/EE/Editor/Darkitect/Icons/RebuildAll.ico",
+    "IconPressed": "/EE/Editor/Darkitect/Icons/RebuildAllPressed.ico",
+    "IconHot": "/EE/Editor/Darkitect/Icons/RebuildAllHot.ico",
+    "IconDisabled": "/EE/Editor/Darkitect/Icons/RebuildAllDisabled.ico",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildAll",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildCSG",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildDecals",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildCommon",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildMeshAggregation",
+        "/EE/Editor/ToolMenus/Commands/CmdRebuildNav",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildTacticalMap",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildLighting",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildLightProbes",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildCompactLightProbes",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildMiniMap",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildReflectionProbes",
+        "/EE/Editor/ToolMenus/Commands/CmdDarkitectRebuildVolumetricShadows"
+    ]
+}

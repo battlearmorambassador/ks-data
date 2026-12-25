@@ -1,0 +1,10 @@
+{
+    "Duration": 1,
+    "DisplayInUI": 0,
+    "ExtendsBuffTypes": [
+        "/Keystone/CardSet/Winter/Buff/RedVora/HealthSerumBuff",
+        "/Keystone/CardSet/Winter/Buff/BuffedHealthSerum/BuffedHealthSerumHealthBuff"
+    ],
+    "ExtendAndAdd": 1,
+    "TimerTickRate": 0.2
+}

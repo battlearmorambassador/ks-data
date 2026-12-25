@@ -1,0 +1,35 @@
+{
+    "Blend": "BLEND_TRANSLUCENT",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Glass",
+    "NORMALS": "NONE",
+    "SPECULAR_MASK": "NONE",
+    "CUBEMAP": "ZONE_MAP",
+    "DIFFUSE": "DIFFUSE_MAP",
+    "OPACITY": 1,
+    "LOCAL_REFLECTION": 1,
+    "PS:Gloss": 61.04533,
+    "PS:Shine": 0.75697201,
+    "PS:ReflectionParams": [
+        0.1,
+        0.1,
+        0.1,
+        0
+    ],
+    "PS:RimLightTintColor": [
+        0.059999999,
+        0.037999999,
+        0.037999999,
+        1
+    ],
+    "PS:LocalReflectionParams": [
+        0.1,
+        0.1,
+        0.1,
+        0.5
+    ],
+    "PS:LocalReflectionNoiseFrequency": 8.366539,
+    "PS:LocalReflectionNoiseSpread": 0.0015936299,
+    "TX:DiffuseMap": "/Sandbox/Mario/DefaultScene/Materials/Gray3_d.png",
+    "CastShadow": 0,
+    "DepthWrite": 0
+}

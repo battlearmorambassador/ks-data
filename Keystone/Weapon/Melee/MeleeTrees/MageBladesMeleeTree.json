@@ -1,0 +1,25 @@
+{
+    "LocalizeTag": "",
+    "LocalizeDescTag": "",
+    "UnequippedAttackSets": {
+        "CC_GROUND": "/Keystone/Weapon/Melee/AttackSets/MageBladesQuick",
+        "CC_GROUND_BRANCH_A": "/Keystone/Weapon/Melee/AttackSets/MageBladesQuick",
+        "CC_GROUND_HEAVY": "/Keystone/Weapon/Melee/AttackSets/MageBladesQuick",
+        "CC_AIR": "/Keystone/Weapon/Melee/AttackSets/MageBladesQuick"
+    },
+    "EquippedAttackSets": {
+        "CC_GROUND": "/Keystone/Weapon/Melee/AttackSets/MageBladesQuick",
+        "CC_GROUND_BRANCH_A": "/Keystone/Weapon/Melee/AttackSets/MageBladesQuick",
+        "CC_GROUND_HEAVY": "/Keystone/Weapon/Melee/AttackSets/MageBladesQuick",
+        "CC_AIR": "/Keystone/Weapon/Melee/AttackSets/MageBladesQuick"
+    },
+    "AerialAttacks": {
+        "BP_UP": "/Keystone/Weapon/Melee/Attacks/HatchetQuickJumpA",
+        "BP_DOWN": "/Keystone/Weapon/Melee/Attacks/HatchetQuickJumpA",
+        "BP_RIGHT": "/Keystone/Weapon/Melee/Attacks/HatchetQuickJumpA",
+        "BP_LEFT": "/Keystone/Weapon/Melee/Attacks/HatchetQuickJumpA",
+        "BP_JUMP": "/Keystone/Weapon/Melee/Attacks/HatchetQuickJumpA",
+        "BP_CROUCH": "/Keystone/Weapon/Melee/Attacks/HatchetQuickJumpA"
+    },
+    "AvatarDamageFalloff": 0.60000002
+}

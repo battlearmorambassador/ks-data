@@ -1,0 +1,22 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/MeatBag",
+    "LocDesc": "/Keystone/Language/Abilities/MeatBag",
+    "LocLongDesc": "/Keystone/Language/Abilities/MeatBag_Desc",
+    "AppendedPhraseFilter": "MeatBag",
+    "UniqueStatOnActivate": "BagsUsed",
+    "AbilityType": "HeroPowerAbility",
+    "FPAbilitySubTree": "/Keystone/AnimTree/KeystoneFPSmokeGrenadeAbilitySubTree.animtree",
+    "ThirdPersonAbilitySubTree": "/Keystone/AnimTree/KeystoneSmokeGrenadeAbilitySubTree.animtree",
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Revenant/Meatbag.png",
+    "Inputs": [
+        "UBER_ATTACK"
+    ],
+    "CooldownDuration": 20,
+    "BuffType": [
+        "/Keystone/CardSet/Revenant/Buff/MeatBag/MeatBagScriptBuff"
+    ],
+    "AddBuffsOnAnimEvent": 1,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Desolation/DesoSmokeGrenadeThrow"
+    }
+}

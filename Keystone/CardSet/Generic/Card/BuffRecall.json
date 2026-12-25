@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/POWERUP_RECALL",
+    "Description": "/Keystone/Language/CardsGeneric/POWERUP_RECALL_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/POWERUP_RECALL_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "CardType": "Powerup",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayPowerUpsCardArt",
+    "DrawCostA": 10,
+    "Buff": "/Keystone/CardSet/Generic/Buff/Recall/RecallBuff",
+    "CooldownEventsRequired": 0
+}

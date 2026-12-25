@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/PICKUP_SIEGE_RAIL",
+    "Description": "/Keystone/Language/CardsCarythia/PICKUP_SIEGE_RAIL_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/PICKUP_SIEGE_RAIL_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "Rarity": "UncommonRarity",
+    "CardType": "Weapon",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/SiegeRailCardArt",
+    "DrawCostA": 60,
+    "Buff": "/Keystone/CardSet/Winter/Buff/Items/CaryGiveItemBuffSiegeRail",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

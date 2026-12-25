@@ -1,0 +1,8 @@
+{
+    "DefaultInv": [
+        "KeystoneEmptyWeapon"
+    ],
+    "MainHandBone": "GAME_C1_GUN03",
+    "OffHandBone": "GAME_C1_GUN03",
+    "OffHandBoneFP": "GAME_C1_GUN03"
+}

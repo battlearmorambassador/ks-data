@@ -1,0 +1,6 @@
+{
+    "Label": "Reset Graphics",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

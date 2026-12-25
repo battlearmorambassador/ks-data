@@ -1,0 +1,92 @@
+{
+    "Mesh": "/Keystone/CardSet/Niia/Weapon/Crossbow/CrossbowArrow.fbx",
+    "LocalPosition": [
+        0,
+        0,
+        1.6
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/CardSet/Niia/Weapon/Crossbow/CrossBowArrowVisualization",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "ReplicationOverride": "RO_ALWAYS",
+    "AttackData": {
+        "Type": "DT_IMPACT",
+        "Amount": 18,
+        "ProcChance": 0
+    },
+    "NotifyImpactBehavior": 1,
+    "ExplosiveAttack": {
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_FIRE",
+        "DT_ELECTRICITY",
+        "DT_EXPLOSION",
+        "DT_PHYSICAL"
+    ],
+    "HitEffect": "/Keystone/Fx/HitEffects/PoisonDartHitEffect",
+    "SetAutoChildThrower": 1,
+    "MaxLife": 1,
+    "MaxLifeVariance": 0.1,
+    "RayMoveTestRadius": 0.40000001,
+    "SweepRadius": 0.40000001,
+    "WhizzBySound": "/Keystone/Sounds/Weapons/Nautica/SeaUrchin/NauticaSeaUrchinProjectile",
+    "WhizzByRadius": 5,
+    "WhizzByLocal": 1,
+    "EmbedAttack": {
+        "Type": "DT_FIRE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "EmbedDeathAttack": {
+        "Amount": 90
+    },
+    "KinematicMovement": 1,
+    "KinematicInitialSpeed": 40,
+    "KinematicMaxSpeed": 40,
+    "KinematicBulletRaycast": 0,
+    "ProjectileReplication": "SYNCED_AUTONOMOUS",
+    "ApplyColorCustomization": 1,
+    "DamageFalloff": 1,
+    "DamageRange": [
+        10,
+        20
+    ],
+    "DamageAtFarDistance": 5
+}

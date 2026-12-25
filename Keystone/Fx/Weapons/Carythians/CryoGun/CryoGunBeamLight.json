@@ -1,0 +1,16 @@
+{
+    "Color": [
+        0,
+        147,
+        255,
+        255
+    ],
+    "Brightness": 0.80000001,
+    "Radius": 3.5,
+    "LightEffect": "FLICKER_PERLIN",
+    "EffectRate": 2,
+    "EffectSecondary": 3,
+    "WarmUpTime": 0.1,
+    "CoolDownTime": 1,
+    "FlashDuration": 0.02
+}

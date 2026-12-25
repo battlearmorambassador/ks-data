@@ -1,0 +1,16 @@
+{
+    "RootMotion": 1,
+    "Color": [
+        198,
+        115,
+        232,
+        255
+    ],
+    "Brightness": 3,
+    "Radius": 3,
+    "LightEffect": "FLICKER",
+    "EffectRate": 0.2,
+    "EffectSecondary": 0.1,
+    "WarmUpTime": 10,
+    "FlashDuration": 0
+}

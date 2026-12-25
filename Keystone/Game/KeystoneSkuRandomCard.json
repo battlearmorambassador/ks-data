@@ -1,0 +1,12 @@
+{
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CardPack_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Misc/CardChampion.png",
+    "MarketName": "/Keystone/Language/Menus/RandomCard",
+    "MarketDescription": "/Keystone/Language/Menus/RandomCardDesc",
+    "AttributeProbabilities": [
+        97,
+        0,
+        0,
+        3
+    ]
+}

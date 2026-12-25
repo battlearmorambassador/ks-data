@@ -1,0 +1,11 @@
+{
+    "IgnoreParentRotation": 1,
+    "IgnoreParentScale": 1,
+    "Movie": "/Keystone/Menus/NewInWorldInfo.swf",
+    "Offset": [
+        0,
+        0.30000001,
+        0
+    ],
+    "DistanceScale": 0.2
+}

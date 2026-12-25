@@ -1,0 +1,8 @@
+{
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "Script": {
+        "Script": "/Keystone/Scripts/Buffs/GreatPlains/HuntersTrapDisableMobilityAbilities.lua",
+        "Function": "Initialize"
+    }
+}

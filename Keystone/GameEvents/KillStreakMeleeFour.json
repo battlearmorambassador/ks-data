@@ -1,0 +1,10 @@
+{
+    "ShowProgressOnFirstCount": 0,
+    "GameTag": "KILL_STREAK_MELEE_FOUR",
+    "XPReward": 5,
+    "ChallengeGraphic": "/Keystone/Menus/Graphics/Icons/Medals/MeleeMassacre.png",
+    "TagsToHide": [
+        "KILL",
+        "MELEE_KILL"
+    ]
+}

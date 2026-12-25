@@ -1,0 +1,75 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 0.60000002
+        }
+    ],
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "Life": [
+        0.30000001,
+        0.5
+    ],
+    "Size": [
+        0.0049999999,
+        0.0080000004
+    ],
+    "BurstCount": [
+        12,
+        12
+    ],
+    "Shape": "SH_LINE",
+    "Material": "SpecterSSUpSparksMat",
+    "ColorKeys": [
+        [
+            255,
+            236,
+            170,
+            255
+        ],
+        [
+            114,
+            41,
+            12,
+            255
+        ]
+    ],
+    "FadeInOut": [
+        0,
+        0.5
+    ],
+    "NozzleDev": 0.30000001,
+    "Speed": [
+        4,
+        10
+    ],
+    "Drag": 4,
+    "Mass": [
+        -0.40000001,
+        0
+    ],
+    "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+    "FlowVelocity": [
+        2,
+        2,
+        2
+    ],
+    "FlowVelocityEndLife": [
+        16,
+        16,
+        16
+    ],
+    "FlowScale": [
+        0.40000001,
+        0.40000001,
+        0.40000001
+    ],
+    "FlowOffsetRate": [
+        0.30000001,
+        0.2,
+        0.30000001
+    ]
+}

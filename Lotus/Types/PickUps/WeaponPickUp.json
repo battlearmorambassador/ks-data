@@ -1,0 +1,5 @@
+{
+    "PositionBehavior": "PB_AUTONOMOUS",
+    "ImmediateCreate": 0,
+    "PickUpActionType": "/Lotus/Types/Game/PickUpActions/LotusPickupAction"
+}

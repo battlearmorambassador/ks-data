@@ -1,0 +1,11 @@
+{
+    "Label": "Quick Zoom...",
+    "Commands": [
+        "/EE/Editor/ToolMenus/Commands/CmdFrameSelectionActiveView",
+        "/EE/Editor/ToolMenus/Commands/CmdFrameSelectionAllViews",
+        "/EE/Editor/ToolMenus/Commands/CmdFrameSceneActiveView",
+        "/EE/Editor/ToolMenus/Commands/CmdFrameSceneAllViews",
+        "",
+        "/EE/Editor/ToolMenus/Commands/CmdCameraJump"
+    ]
+}

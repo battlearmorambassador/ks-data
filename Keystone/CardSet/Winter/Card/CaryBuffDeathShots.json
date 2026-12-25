@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsCarythia/BUFF_DEATH_SHOTS",
+    "Description": "/Keystone/Language/CardsCarythia/BUFF_DEATH_SHOTS_DESC",
+    "Blurb": "/Keystone/Language/CardsCarythia/BUFF_DEATH_SHOTS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Winter/Winter",
+    "Rarity": "RareRarity",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Winter/WinterBuffsCardArt",
+    "DrawCostA": 50,
+    "Buff": "/Keystone/CardSet/Winter/Buff/FrostAndFury/FrostAndFuryDamageBuff",
+    "CooldownReductionAmount": 200,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdKill"
+}

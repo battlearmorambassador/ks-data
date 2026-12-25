@@ -1,0 +1,10 @@
+{
+    "Mesh": "/Keystone/Objects/Desolation/Props/PlaceableJaggedBarrierA.fbx",
+    "PhysicsBehavior": "",
+    "CollisionVolume": [
+        0.80000001,
+        2.5,
+        2.8
+    ],
+    "VerticalOffset": 0.30000001
+}

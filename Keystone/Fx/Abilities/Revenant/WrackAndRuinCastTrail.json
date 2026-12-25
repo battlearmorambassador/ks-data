@@ -1,0 +1,18 @@
+{
+    "ReplicateCreator": 1,
+    "Active": 1,
+    "EdgeTime": 0.60000002,
+    "Length": 0.050000001,
+    "Subdivision": 6,
+    "Material": "/Keystone/Fx/Decks/Desolation/Powerups/MeleeMonsterTrailMat",
+    "Tint": [
+        224,
+        234,
+        43,
+        255
+    ],
+    "Lifespan": [
+        3,
+        3
+    ]
+}

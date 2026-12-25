@@ -1,0 +1,11 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/CardSet/Nautica/Character/NauticaSeaStar"
+    ],
+    "MarketName": "Healer Test",
+    "MarketDescription": "it heals ",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/Special/PlaceholderSmall.png",
+    "GameCredits": 10,
+    "DevClusterOnly": 1
+}

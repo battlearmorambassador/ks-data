@@ -1,0 +1,351 @@
+{
+    "Phrases": {
+        "START_MATCH": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03890Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03900Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "KeystoneCPGameRules"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03890Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03900Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "KeystoneNodeModeGameRules"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03890Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03900Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "KeystoneSOGameRules"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03890Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Generic/DGeneric03900Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "KeystoneModeGameRules"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM00770Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM00780Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM00790Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "KeystoneTDMGameRules"
+                }
+            ]
+        },
+        "GAME_OVER": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/Victory/DVictory03920Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/Victory/DVictory03970Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/Victory/DVictory03990Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/Victory/DVictory04010Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00360Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00370Annoucner_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00380Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00390Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/RedTeam/DSpectatorRed03420Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamRed"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Spectator/BlueTeam/DSpectatorBlue03430Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TeamBlue"
+                }
+            ]
+        },
+        "GAINED_LEAD": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00040Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Friendly"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/Generic/DGeneric00050Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "Hostile"
+                }
+            ]
+        },
+        "TWENTY_FIVE_KILLS_TO_WIN": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM04090Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TwentyFiveKills_Winning"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM04130Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TwentyFiveKills_Losing"
+                }
+            ]
+        },
+        "TEN_KILLS_TO_WIN": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM04100Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TenKills_Winning"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM04140Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "TenKills_Losing"
+                }
+            ]
+        },
+        "FIVE_KILLS_TO_WIN": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM04110Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "FiveKills_Winning"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM04150Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "FiveKills_Losing"
+                }
+            ]
+        },
+        "ONE_KILL_TO_WIN": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM04120Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "OneKill_Winning"
+                },
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/TeamDeathMatch/TDM/DTDM04160Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": "OneKill_Losing"
+                }
+            ]
+        },
+        "SUDDEN_DEATH": {
+            "barkSelectors": [
+                {
+                    "barks": [],
+                    "localBarks": [
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Overtime/DOvertime04040Announcer_en.wav",
+                            "likelihood": 1
+                        },
+                        {
+                            "bark": "/Keystone/Sounds/Dialog/KeystoneMode/Overtime/DOvertime04050Announcer_en.wav",
+                            "likelihood": 1
+                        }
+                    ],
+                    "replies": [],
+                    "localReplies": [],
+                    "targetType": "",
+                    "filter": ""
+                }
+            ]
+        },
+        "FINISH_UP": {
+            "barkSelectors": []
+        }
+    }
+}

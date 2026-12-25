@@ -1,0 +1,1286 @@
+{
+    "TILT_YAW": [
+        {
+            "key": "EN_MOUSE_B1",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_R2",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "TOGGLE_CHAT_WINDOW": [
+        {
+            "key": "EN_ENTER",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_KP_ENTER",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "SHOW_LEVEL_MAP": [
+        {
+            "key": "EN_M",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "SHOW_SPECTATOR_MENU": [
+        {
+            "key": "EN_R",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "TOGGLE_NAMES": [
+        {
+            "key": "EN_N",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "SHOW_BACK_OF_CARDS": [
+        {
+            "key": "EN_Z",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "SHOW_CHAMPION_HELP": [
+        {
+            "key": "EN_X",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_DOWN",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "SHOW_SECRET_1": [
+        {
+            "key": "EN_G",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_INVALID",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "PRE_ATTACK": [
+        {
+            "key": "EN_MOUSE_B0",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_R1",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "UBER_ATTACK": [
+        {
+            "key": "EN_Q",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_L2",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "RUN": [
+        {
+            "key": "EN_LSHIFT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "TOGGLE_RUN": [
+        {
+            "key": "EN_INVALID",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "PRE_RUN": [
+        {
+            "key": "EN_INVALID",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_INVALID",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "PRE_CROUCH": [
+        {
+            "key": "EN_GAMEPAD_BUTTON_RIGHT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "AIM_WEAPON": [
+        {
+            "key": "EN_MOUSE_B1",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_L1",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "AIM_POWER": [
+        {
+            "key": "EN_L",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "TROOPER_POWER": [],
+    "PLANT_MINE": [],
+    "SECONDARY_FIRE": [
+        {
+            "key": "EN_MOUSE_B1",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_L1",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "JUMP": [
+        {
+            "key": "EN_SPACE",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_BOTTOM",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "USE": [
+        {
+            "key": "EN_G",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_LEFT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "DISARM": [
+        {
+            "key": "EN_G",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_LEFT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "PLANT": [
+        {
+            "key": "EN_G",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_LEFT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "SPAWN": [
+        {
+            "key": "EN_MOUSE_B0",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_BOTTOM",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "POWER_MODIFIER": [
+        {
+            "key": "EN_MOUSE_B2",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "MENU_SELECT": [
+        {
+            "key": "EN_ENTER",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_KP_ENTER",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_SPACE",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_BOTTOM",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "MENU_CANCEL": [
+        {
+            "key": "EN_ESCAPE",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_RIGHT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "MENU_CANCEL_ALT": [
+        {
+            "key": "EN_MOUSE_B3",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "MENU_GENERIC1": [
+        {
+            "key": "EN_GAMEPAD_BUTTON_LEFT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "MENU_GENERIC2": [
+        {
+            "key": "EN_GAMEPAD_BUTTON_TOP",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "VIEW_MISSION_PROGRESS": [
+        {
+            "key": "EN_TAB",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_SELECT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "CYCLE_CAMERA_NEXT": [
+        {
+            "key": "EN_P",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "CYCLE_CAMERA_PREV": [
+        {
+            "key": "EN_O",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "REVERSE_CAMERA_OFFSET": [
+        {
+            "key": "EN_H",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "ACTION": [
+        {
+            "key": "EN_MOUSE_B2",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "PICKUP": [
+        {
+            "key": "EN_G",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_LEFT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "CONTEXT_POWER": [],
+    "NEXT_INV": [
+        {
+            "key": "EN_GAMEPAD_BUTTON_TOP",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "NEXT_INV_ALT": [],
+    "SWITCH_GUN": [
+        {
+            "key": "EN_F",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_4",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_TOP",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "INV_SLOT_0": [
+        {
+            "key": "EN_4",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "INV_SLOT_1": [
+        {
+            "key": "EN_2",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "INV_SLOT_2": [
+        {
+            "key": "EN_3",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "INV_SLOT_3": [
+        {
+            "key": "EN_4",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "SUMMON_SLOT_0": [],
+    "SUMMON_SLOT_1": [],
+    "SUMMON_SLOT_2": [],
+    "SUMMON_SLOT_3": [],
+    "PRIME_GRENADE": [],
+    "FLASHLIGHT": [],
+    "CROUCH": [
+        {
+            "key": "EN_C",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_RIGHT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "HOLD_CROUCH": [
+        {
+            "key": "EN_LCONTROL",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "MELEE": [
+        {
+            "key": "EN_E",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_R2",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "MELEE_ACTION": [
+        {
+            "key": "EN_MOUSE_B3",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "MELEE_PARRY": [
+        {
+            "key": "EN_INVALID",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "RELOAD": [
+        {
+            "key": "EN_R",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_LEFT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "FIRE_FLARE": [],
+    "MINI_INVENTORY_HOLD": [],
+    "GLANCE_CAMERA": [
+        {
+            "key": "EN_Q",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_RTHUMB",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "GRENADE_THROW": [
+        {
+            "key": "EN_B",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "ACTIVATE_ABILITY_0": [
+        {
+            "key": "EN_1",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_KP_1",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_LEFT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "ACTIVATE_ABILITY_1": [
+        {
+            "key": "EN_2",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_KP_2",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_UP",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "ACTIVATE_ABILITY_2": [
+        {
+            "key": "EN_3",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_KP_3",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_RIGHT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "ACTIVATE_ABILITY_3": [
+        {
+            "key": "EN_5",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_KP_5",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_UP",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "GRAPPLINGHOOK": [
+        {
+            "key": "EN_I",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "SHOW_INVENTORY": [],
+    "SHOW_CHARACTER_SELECT": [
+        {
+            "key": "EN_H",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_TOP",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "POWER_TAPPED": [
+        {
+            "key": "EN_LSHIFT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_LTHUMB",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "SKIP_ROCKETING": [
+        {
+            "key": "EN_SPACE",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_BOTTOM",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "PUSH_TO_TALK": [
+        {
+            "key": "EN_V",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "DOJO_SELECTION_PLACE": [
+        {
+            "key": "EN_MOUSE_B0",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_BOTTOM",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "DOJO_SELECTION_ROTATE": [
+        {
+            "key": "EN_MOUSE_B1",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_R2",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "DOJO_SELECTION_SCALE": [
+        {
+            "key": "EN_MOUSE_B2",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "DOJO_SELECTION_SNAP": [
+        {
+            "key": "EN_LSHIFT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_L1",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "DOJO_SELECTION_EXIT": [
+        {
+            "key": "EN_ESCAPE",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        },
+        {
+            "key": "EN_GAMEPAD_BUTTON_RIGHT",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ],
+    "SHOW_HELP": [],
+    "INSPECT": [
+        {
+            "key": "EN_P",
+            "inputMode": "IM_NORMAL",
+            "invert": 0,
+            "deadzone": 0,
+            "scale": 1,
+            "povAxis": "PAT_UNUSED",
+            "inputFilter": "",
+            "strictFiltering": 0,
+            "slot": 0
+        }
+    ]
+}

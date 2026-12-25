@@ -1,0 +1,52 @@
+{
+    "Elements": [
+        {
+            "bone": "GAME_L1_CLAV1",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "boneB": "GAME_L1_ARM1",
+            "offsetB": [
+                0,
+                0,
+                0.1
+            ],
+            "radius": 0.13,
+            "tag": ""
+        },
+        {
+            "bone": "GAME_L1_ARM1",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "boneB": "GAME_L1_ARM2",
+            "offsetB": [
+                0,
+                0,
+                0
+            ],
+            "radius": 0.079999998,
+            "tag": ""
+        },
+        {
+            "bone": "GAME_L1_ARM2",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "boneB": "GAME_L1_ARM3",
+            "offsetB": [
+                0,
+                0,
+                0
+            ],
+            "radius": 0.079999998,
+            "tag": ""
+        }
+    ]
+}

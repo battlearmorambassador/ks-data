@@ -1,0 +1,16 @@
+{
+    "Name": "Stunned",
+    "Description": "STUNNED!",
+    "AppliedDescription": "STUNNED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/StatusEffects/SpeedReduction.png",
+    "Duration": 0.5,
+    "BuffElements": [
+        "/Keystone/CardSet/Niia/Buff/HuntersTrap/HuntersTrapDisableMobilityAbilities"
+    ],
+    "HostileBuff": 1,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "SetSpeed": 0.0099999998,
+    "JumpHeightMultiplier": 0,
+    "FrictionMultiplier": 100
+}

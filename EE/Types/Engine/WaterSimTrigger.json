@@ -1,0 +1,15 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+    "IgnoreParentRotation": 1,
+    "Dimensions": [
+        32,
+        10,
+        32
+    ],
+    "PingPongRenderTarget": "/EE/Types/GraphicsRes/FluidHeightFieldPingPong",
+    "SimMaterial0": "/EE/Materials/RippleSimulation0",
+    "SimMaterial1": "/EE/Materials/RippleSimulation1",
+    "DisplacementMaterial": "/EE/Materials/Defaults/WaterDisplacement",
+    "SnowDisplacementMaterial": "/EE/Materials/Defaults/SnowDisplacement",
+    "FXThreshold": 0.80000001
+}

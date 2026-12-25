@@ -1,0 +1,13 @@
+{
+    "Name": "/Keystone/Language/CardsColony/PLACEMENT_UFO_TURRET",
+    "Description": "/Keystone/Language/CardsColony/PLACEMENT_UFO_TURRET_DESC",
+    "Blurb": "/Keystone/Language/CardsColony/PLACEMENT_UFO_TURRET_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/Ray/Ray",
+    "Rarity": "RareRarity",
+    "CardType": "Placeable",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/UFOCardArt",
+    "DrawCostA": 35,
+    "Buff": "/Keystone/CardSet/Ray/Buff/Items/ColonyGiveItemBuffUFOTurret",
+    "CooldownReductionAmount": 100,
+    "KeystoneCooldownEvent": "/Keystone/GameEvents/CardCdAssist"
+}

@@ -1,0 +1,12 @@
+{
+    "AttackTime": 2,
+    "DecayTime": 2,
+    "EarlyDecayTime": 1,
+    "MinimumGainForDucking": -15,
+    "Duckings": [
+        {
+            "mixGroup": "/Keystone/Sounds/Mixers/MixingGroups/Ambience/WesternTown/WestTownAmbientBackgroundExt",
+            "gainAdjust": -48
+        }
+    ]
+}

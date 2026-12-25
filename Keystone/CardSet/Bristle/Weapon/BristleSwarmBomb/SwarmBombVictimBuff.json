@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsBristle/PICKUP_SWARMBOMB_SWARM",
+    "Description": "/Keystone/Language/CardsBristle/PICKUP_SWARMBOMB_SWARM",
+    "AppliedDescription": "SWARMED!",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Generic/GenericDebuffs.png",
+    "Duration": 1,
+    "HostileBuff": 1,
+    "ExtendsBuffTypes": [
+        ""
+    ]
+}

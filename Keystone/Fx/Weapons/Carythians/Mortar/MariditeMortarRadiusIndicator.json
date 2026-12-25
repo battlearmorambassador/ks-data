@@ -1,0 +1,61 @@
+{
+    "Mesh": "/Keystone/Fx/Common/CylinderB.fbx",
+    "MeshScale": 1.6,
+    "OverrideMaterial": [
+        "MariditeMortalRadiusMat"
+    ],
+    "AutoSimChildren": [
+        {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "PositionDeviation": [
+                0,
+                0
+            ],
+            "RotationDeviation": [
+                0,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Keystone/Sounds/Weapons/Carythian/MariditeMortar/MariditeMortarChargeCompleteSeq",
+            "Chance": 1,
+            "RelativeToBounds": 0,
+            "Attach": 1,
+            "DestroyWithOwner": 1,
+            "DestroyParentOnDeath": 0,
+            "FadeOutOnDestruction": 0
+        }
+    ],
+    "IgnoreParentRotation": 1,
+    "AcceptedDamageTypes": [
+        "DT_INVALID"
+    ],
+    "Invulnerable": 1,
+    "MaterialFade": [
+        {
+            "Parameter": "UnlitAtten",
+            "TimeLength": 8,
+            "Multiplier": 1,
+            "FadeRange": [
+                0.1,
+                0.60000002
+            ],
+            "BaseValue": 0,
+            "Delay": 0,
+            "DestroyWhenComplete": 1,
+            "IsDissolve": 0,
+            "IsMeshScale": 0,
+            "IsRepeating": 0,
+            "IsWorldPosUpdate": 0
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "SchematicViewType": "DefaultSchematicView",
+    "NodeStyle": "DefaultNodeStyle",
+    "InstanceNodeStyle": "InstanceNodeStyle",
+    "InputSocketStyle": "DepGraphInputPortStyle",
+    "OutputSocketStyle": "DepGraphOutputPortStyle",
+    "EdgeStyle": "DefaultEdgeStyle",
+    "HoverEdgeStyle": "DefaultHoverEdgeStyle",
+    "ToolBar": "/EE/Editor/ToolMenus/Menus/DependencyGraphViewToolBar"
+}

@@ -1,0 +1,28 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "UseLightProbes": 0,
+    "UseAmbient": 0,
+    "Mesh": "KSCard.fbx",
+    "DrawPostUI3D": 0,
+    "ScreenSpace": 0,
+    "DrawOnTop": 0,
+    "OverlayMovie": "/Keystone/Menus/CardOverlay.swf",
+    "OverlayAttachmentScale": [
+        1,
+        1,
+        1
+    ],
+    "AttachmentScale": [
+        1.6,
+        1.6,
+        1.6
+    ],
+    "FactionIconOffset": [
+        18,
+        36,
+        0
+    ],
+    "DrawMovieInPortraitRegion": 1,
+    "IsHUDcard": 1
+}

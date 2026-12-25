@@ -1,0 +1,11 @@
+{
+    "Mesh": "/Lotus/Fx/PowersuitAbilities/BuildUpMesh.fbx",
+    "OverrideMaterial": [
+        "PlasmaEnergyDecoMat"
+    ],
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "VisibleDistortion": 1,
+    "PhysicsBehavior": "",
+    "RemoveOnDestroy": 1
+}

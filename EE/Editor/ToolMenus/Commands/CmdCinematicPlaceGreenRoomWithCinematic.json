@@ -1,0 +1,6 @@
+{
+    "Label": "Lock GreenRoom-entities postion to cinematic",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndCinematicSelected"
+    ]
+}

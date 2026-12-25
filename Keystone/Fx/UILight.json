@@ -1,0 +1,10 @@
+{
+    "CullDistance": 25,
+    "RootMotion": 1,
+    "Radius": 1,
+    "LightEffect": "FLICKER_PERLIN",
+    "EffectRate": 0.5,
+    "EffectSecondary": 0.2,
+    "WarmUpTime": 10,
+    "FlashDuration": 0
+}

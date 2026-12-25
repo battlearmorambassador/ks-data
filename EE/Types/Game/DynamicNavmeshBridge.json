@@ -1,0 +1,8 @@
+{
+    "PhysicsBehavior": "",
+    "SaveFlags": "SF_ALWAYS_SAVE",
+    "ReplicationOverride": "RO_NEVER",
+    "ShouldAddToNav": 1,
+    "ActionText": "",
+    "MinimapMarkerCanStopHere": 0
+}

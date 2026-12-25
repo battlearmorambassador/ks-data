@@ -1,0 +1,10 @@
+{
+    "DepthSortBias": 30,
+    "UseParentVisibility": 0,
+    "IgnoreParentRotation": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "Material": "PuddleDynaDecalProjOMat",
+    "Width": 3,
+    "Height": 3,
+    "Length": 30
+}

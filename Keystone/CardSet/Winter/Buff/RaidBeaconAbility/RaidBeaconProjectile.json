@@ -1,0 +1,75 @@
+{
+    "Mesh": "/Keystone/Objects/Carythian/Props/CaryRaidBeacon_skel.fbx",
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+    "UseCollisionShapesForRaycast": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "AttackData": {
+        "Type": "DT_IMPACT",
+        "Amount": 0,
+        "ProcChance": 0
+    },
+    "ExplosiveAttack": {
+        "Type": "DT_FREEZE",
+        "ProcChance": 0
+    },
+    "ExplosionIgnoreSource": 1,
+    "ExplosionIgnoreCover": 0,
+    "GrenadeShootPermissions": [],
+    "GrenadeShootDamageMultiplier": 1,
+    "GrenadeShootRadiusMultiplier": 1,
+    "AllowedDamageTypes": [
+        "DT_IMPACT",
+        "DT_PHYSICAL"
+    ],
+    "DamageRadius": 2,
+    "DamageRadiusFalloffStart": 4,
+    "DieEffectOffset": [
+        0,
+        0,
+        0
+    ],
+    "Toughness": 100,
+    "MaxLife": 10,
+    "BounceOnHostileAvatars": 0,
+    "StopBounceHitNormal": [
+        0,
+        1,
+        0
+    ],
+    "BounceOutsideHitNormalAllowance": 1,
+    "HitNormalAllowance": 0.94,
+    "SetLifeOnImpact": 1,
+    "Health": 5,
+    "AngleSpeed": [
+        10,
+        10
+    ],
+    "AllowPuncture": 0,
+    "CanBeAttracted": 0,
+    "EmbedAttack": {
+        "Type": "DT_FREEZE",
+        "Amount": 0
+    },
+    "EmbedTime": [
+        0,
+        0
+    ],
+    "EmbedDeathAttack": {
+        "Type": "DT_IMPACT"
+    },
+    "KinematicMovement": 1,
+    "KinematicPostCollisionsSpeedFactor": 0.30000001,
+    "KinematicInitialSpeed": 1,
+    "KinematicMaxSpeed": 15,
+    "KinematicGravity": 1,
+    "KinematicGravityMultiplier": 2,
+    "KinematicRestitution": 1,
+    "KinematicRestitutionParallel": 1,
+    "KinematicBulletRaycast": 0,
+    "ProjectileReplication": "SYNCED_AUTONOMOUS",
+    "OnProjectileDeathScript": {
+        "Script": "/Keystone/Scripts/Abilities/HuntersTrapProjectile.lua",
+        "Function": "CreateTrap",
+        "_createEntityType": "/Keystone/CardSet/Winter/Pickup/RaidBeacon/RaidBeaconItem"
+    }
+}

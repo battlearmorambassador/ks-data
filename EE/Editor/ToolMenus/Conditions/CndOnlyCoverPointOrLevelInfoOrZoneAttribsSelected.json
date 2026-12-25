@@ -1,0 +1,7 @@
+{
+    "FilterTypes": [
+        "/EE/Types/Engine/LevelInfo",
+        "/EE/Types/Engine/CoverPoint",
+        "/EE/Types/Engine/ZoneAttribs"
+    ]
+}

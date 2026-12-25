@@ -1,0 +1,10 @@
+{
+    "Events": [
+        {
+            "Time": 0.1,
+            "Event": "SFXChampionClamberFoley",
+            "Param": 0,
+            "Direction": "BOTH"
+        }
+    ]
+}

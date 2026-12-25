@@ -1,0 +1,6 @@
+{
+    "Mesh": "GrPlVisionWard_skel.fbx",
+    "MeshScale": 0.34999999,
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+    "AmbientAnimation": "/Keystone/Animations/Traps/SpiritWard/Spawn_anim.fbx"
+}

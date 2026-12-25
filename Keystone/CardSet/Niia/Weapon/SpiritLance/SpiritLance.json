@@ -1,0 +1,389 @@
+{
+    "PickUpMesh": "/Keystone/Weapons/Neutral/KeystoneLongSword/CeramicSwordLong.fbx",
+    "FIRST_PERSON_ATTACHMENT": {
+        "MAIN_HAND": {
+            "LocalPosition": [
+                0,
+                0.34999999,
+                -0.079999998
+            ],
+            "BoneName": "GAME_R1_WEAPON1",
+            "Type": "SpiritLanceAttachment"
+        },
+        "EXTRA2": {
+            "BoneName": "GAME_R1_WEAPON1",
+            "Type": "SpiritLanceAttachment"
+        }
+    },
+    "THIRD_PERSON_ATTACHMENT": {
+        "MAIN_HAND": {
+            "BoneName": "GAME_R1_WEAPON1",
+            "Type": "SpiritLanceAttachment3D"
+        },
+        "EXTRA2": {
+            "LocalPosition": [
+                0,
+                0.34999999,
+                0
+            ],
+            "BoneName": "GAME_R1_WEAPON1",
+            "Type": "SpiritLanceAttachment3D"
+        }
+    },
+    "GripType": "MELEE_TWO_HAND",
+    "MarketMode": "MM_HIDDEN",
+    "RegularPrice": 20000,
+    "LocalizeTag": "/Keystone/Language/Weapons/SPIRIT_LANCE_NAME",
+    "LocalizeDescTag": "/Keystone/Language/Weapons/SPIRIT_LANCE_DESC",
+    "Behaviors": [
+        {
+            "fire:Type": "/Keystone/Game/KeystoneWeaponMeleeSweepFireBehavior",
+            "fire:KeystoneWeaponMeleeSweepFireBehavior": {
+                "DrawAttack": 0,
+                "DrawAttackTime": 4,
+                "AiUsageInfo": {
+                    "preferences": {
+                        "setAimTarget": 1,
+                        "setAimSource": 1,
+                        "ignoreNonVisible": 0,
+                        "shootAtCover": 1,
+                        "controlReload": 1,
+                        "allowFireWhileBlocking": 0,
+                        "reloadThreshold": 0,
+                        "controlAim": 0,
+                        "continuousAim": 0,
+                        "minimumAimMask": 0.89999998,
+                        "ShootOnStaggerProbability": 0.1,
+                        "StaggerTimeOut": 1,
+                        "minAngleToTurn": 0,
+                        "onlyFireWithinRangeMultiplier": 0,
+                        "aimAtPart": "TORSO",
+                        "firingPreferences": {
+                            "firingType": "FT_NORMAL",
+                            "burstTime": [
+                                0,
+                                0
+                            ],
+                            "burstPauseTime": [
+                                0,
+                                0
+                            ],
+                            "chargeTime": [
+                                0,
+                                0
+                            ],
+                            "fireRate": [
+                                0,
+                                0
+                            ]
+                        }
+                    },
+                    "aimError": [
+                        4,
+                        10
+                    ],
+                    "aimGraph": "",
+                    "desiredAttackState": "AS_SHORT_RANGE",
+                    "attackWeight": 1,
+                    "desiredAttackRange": [
+                        5,
+                        25
+                    ]
+                },
+                "IgnoreFireIterations": 0,
+                "IsSilenced": 0,
+                "DamageHandlerType": "",
+                "NotifyPotentialVictimsOfIncomingAttack": 0,
+                "MaxHitAvatarsPerAttack": 1,
+                "InterruptAttackOnMaxAvatarsHit": 0,
+                "DistanceBetweenHittingSameNonAvatar": 2,
+                "ammoRequirement": 0,
+                "ScaleAmmoRequirement": 0,
+                "RoundUpAmmoConsumption": 0,
+                "AmmoConsumptionDivisor": 0,
+                "ammoType": "",
+                "SweepRadius": 0.5,
+                "FirstPersonSweepRadius": 0.34,
+                "FirstPersonSweepCapsuleHalfHeight": 1.8,
+                "SweepVelocityOffsetEnable": 0,
+                "SweepVelocityOffsetPos": [
+                    0,
+                    0,
+                    0
+                ],
+                "SweepVelocityOffsetNeg": [
+                    0,
+                    0,
+                    0
+                ],
+                "SweepCapsuleHalfHeight": 0.1,
+                "FindTargetRadius": 0.1,
+                "DefaultMeleeProxies": {
+                    "MAIN_HAND": {
+                        "WeaponBone": "",
+                        "BoneName": "GAME_R1_WEAPON1",
+                        "LocalPosition": [
+                            0,
+                            1,
+                            0
+                        ],
+                        "LocalRotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "OFF_HAND": {
+                        "WeaponBone": "",
+                        "BoneName": "GAME_L1_WEAPON1",
+                        "LocalPosition": [
+                            0,
+                            1,
+                            0
+                        ],
+                        "LocalRotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "EXTRA1": {
+                        "WeaponBone": "",
+                        "BoneName": "GAME_R1_LEG2",
+                        "LocalPosition": [
+                            -1.5,
+                            0,
+                            0
+                        ],
+                        "LocalRotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    },
+                    "EXTRA2": {
+                        "WeaponBone": "",
+                        "BoneName": "GAME_L1_LEG2",
+                        "LocalPosition": [
+                            -1.5,
+                            0,
+                            0
+                        ],
+                        "LocalRotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ]
+                    }
+                },
+                "UseWeaponHandForHitEntitiesIndex": 0,
+                "RequireHitSubEntity": 1
+            },
+            "impact:Type": "/Keystone/Game/KeystoneMeleeImpactBehavior",
+            "impact:KeystoneMeleeImpactBehavior": {
+                "AttackData": {
+                    "Type": "DT_IMPACT",
+                    "Amount": 50,
+                    "ProcChance": 0,
+                    "ForcedProcs": [],
+                    "ForcedDeathProcs": [],
+                    "HitType": "DHT_NONE",
+                    "ProcExtraTime": 0
+                },
+                "PvpForcedProcs": [],
+                "PvpForcedDeathProcs": [],
+                "DamageUpgradeTypes": [
+                    "WEAPON_MELEE_DAMAGE"
+                ],
+                "damageFallOff": [
+                    0,
+                    0
+                ],
+                "damageFallOffMinDamage": 1,
+                "PlayerDamageMultiplier": 1,
+                "PvpDamageMultiplier": 1,
+                "PlayerScaleDamageMultiplierByMissionLevel": 0,
+                "UltimatePointsAmount": 0,
+                "GrantUltimatePoints": "DAMAGE_AND_HEAL",
+                "XPAmount": 0,
+                "GrantXP": "DAMAGE_AND_HEAL",
+                "instantImpulse": 250,
+                "additionalForce": [
+                    0,
+                    0,
+                    0
+                ],
+                "impulseFallOff": [
+                    10,
+                    1000
+                ],
+                "minImpulseFallOff": 1,
+                "applyPushVelocity": 1,
+                "pushMagnitude": [
+                    2,
+                    2
+                ],
+                "pushMagnitudeFallOff": [
+                    100,
+                    100
+                ],
+                "OverridePushAngle": 1,
+                "PushAngle": [
+                    45,
+                    45
+                ],
+                "hitEffect": "/Keystone/Fx/HitEffects/MeleeHitEffect",
+                "hitEffectAlt": "/Keystone/Fx/HitEffects/MeleeHitEffect",
+                "HealingAmount": 0,
+                "HealingTypes": [],
+                "HealingHealthTypes": [],
+                "AltEffectHands": [],
+                "ragdollChance": 0,
+                "criticalHitChance": 0,
+                "criticalHitDamageMultiplier": 1,
+                "ConsumeAmmoWhenDamageDealt": 0,
+                "AmmoConsumedWhenHitVulnerableTarget": 0,
+                "AmmoConsumedWhenHitInvulnerableTarget": 0,
+                "UseDeltaModifierOnAmmoConsumed": 1,
+                "HealOwnerWhenDamageDealt": 0,
+                "HealOwnerWhenHitVulnerableTarget": 0,
+                "BuffsToApply": [],
+                "cameraImpactStrength": [
+                    10,
+                    10
+                ],
+                "cameraImpactDisplaceTime": [
+                    0,
+                    0
+                ],
+                "cameraImpactRecoveryTime": [
+                    0.15000001,
+                    0.2
+                ],
+                "cameraImpactOffset": [
+                    1,
+                    1
+                ],
+                "fpCameraImpactStrength": [
+                    2,
+                    2
+                ],
+                "fpCameraImpactDisplaceTime": [
+                    0.02,
+                    0.02
+                ],
+                "fpCameraImpactRecoveryTime": [
+                    0.2,
+                    0.2
+                ],
+                "fpCameraImpactOffset": [
+                    0.15000001,
+                    0.30000001
+                ],
+                "UseNextShotDamageBonus": 1,
+                "SourceAvatarHealAmountOnImpact": 0,
+                "ConsumeDamageAmountAsAmmo": 0,
+                "ComboHitsAlwaysEnabled": 1,
+                "BaseHitCount": 5,
+                "BaseHitMultipler": 0,
+                "TimeBetweenHits": 3,
+                "ComboProcData": [],
+                "ComboForcedProcHitCountWrap": 0
+            },
+            "state:Type": "/Keystone/Game/KeystoneComboMeleeStateBehavior",
+            "state:KeystoneComboMeleeStateBehavior": {
+                "DamageDesc": "/Keystone/DamageDesc/GreatPlainsDamageDesc/SpiritLanceDamageDesc",
+                "reloadTime": 2,
+                "ModeSwitchTime": 1,
+                "fireRate": 60,
+                "autoReloadEmptyTime": 0,
+                "AmmoTakenPerReload": -1,
+                "DoPreFire": 0,
+                "EnableReloadEmpty": 0,
+                "AnimWeaponType": "WEAPONTYPE_NORMAL",
+                "CanFireWhileRunning": 0,
+                "UseReloadTimeBetweenShots": 0,
+                "WaitForFireAnimEvent": 0,
+                "OnlyGiveAmmoOnReloadCompleteEvent": 0,
+                "IsAlternateFire": 0,
+                "LocTag": "",
+                "BehaviorTag": "",
+                "TrackProjectiles": 0,
+                "MaxNumProjectiles": 0,
+                "PvpMaxNumProjectiles": 0,
+                "CooldownMaxTime": 0,
+                "OverheatMaxHeat": 0,
+                "OverheatTime": 0,
+                "OverheatHeatGainedOnFire": 0,
+                "OverheatCooldownModifier": 1,
+                "AmmoOverheatSound": "",
+                "OverheatSoundResetThreshold": 10,
+                "AllowReloadWhileRunning": 0,
+                "AllowModeSwitchWhileRunning": 0,
+                "ContinueRunningWhenAttacking": 0,
+                "CanAttackDuringEquip": 1,
+                "UseDirectionalInput": 0,
+                "ContinuousMelee": 0,
+                "CanDoFastMeleeCombos": 0,
+                "DefaultMeleeAction": "MELEE",
+                "DefaultOffhandMeleeAction": "MELEE_ALTERNATE",
+                "DefaultMeleeSwingAction": "MELEE_SWING",
+                "AttackSound": "",
+                "AttackEffect": {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "PositionDeviation": [
+                        0,
+                        0
+                    ],
+                    "RotationDeviation": [
+                        0,
+                        0
+                    ],
+                    "BoneName": "",
+                    "Type": "",
+                    "Chance": 1,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0
+                },
+                "SetToPreviousBehaviorWhenMeleeActionEnds": 1,
+                "RecordFireEvent": 1,
+                "CanAim": 0,
+                "Slams": [],
+                "ContinueAttackingOnHold": 0,
+                "DrawDashDistances": 0,
+                "PrimaryWeaponAmmoToConsumeOnFire": 0,
+                "PrimaryWeaponAmmoToConsumeOnHit": 0,
+                "PrimaryWeaponAmmoToConsumeOnAttackCount": [],
+                "PrimaryWeaponAmmoRequiredToAttack": 0
+            }
+        }
+    ],
+    "AmmoClipSize": 0,
+    "ReticleSlots": [],
+    "WeaponGraphic": "/Keystone/Menus/Graphics/Icons/KillMethods/Niia/SpiritLance.png",
+    "MeleeAutoTargetMaxAngle": 90,
+    "MeleeStyle": "MS_HEAVY_AXE",
+    "MeleeTreeType": "/Keystone/Weapon/Melee/MeleeTrees/SpiritLanceMeleeTree",
+    "ParryEnabled": 0,
+    "ParryDamageMultiplier": 0,
+    "ParryAngle": 180,
+    "InitialParryCost": 0,
+    "ParryMeleeCost": 0
+}

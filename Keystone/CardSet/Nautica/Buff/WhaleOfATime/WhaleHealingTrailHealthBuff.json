@@ -1,0 +1,10 @@
+{
+    "Name": "/Keystone/Language/CardsNautica/POWERUP_WHALE_OF_A_TIME",
+    "Description": "/Keystone/Language/CardsNautica/POWERUP_WHALE_OF_A_TIME",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Nautica/NauticaPowerUps.png",
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "HealthPerSecond": 15,
+    "DamageType": "DT_PHYSICAL",
+    "TimerTickRate": 0.2
+}

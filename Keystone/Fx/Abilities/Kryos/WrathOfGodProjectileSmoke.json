@@ -1,0 +1,86 @@
+{
+    "UseParentVisibility": 0,
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "DetailLevel": "PQ_MEDIUM",
+    "Life": [
+        0.80000001,
+        1
+    ],
+    "Size": [
+        1.25,
+        2
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.5
+        },
+        {
+            "Value": 1
+        }
+    ],
+    "GrowthRate": [
+        0.15000001,
+        0.5
+    ],
+    "EmissionTime": [
+        10,
+        10
+    ],
+    "SpewCount": [
+        20,
+        20
+    ],
+    "Material": "/Keystone/Fx/Smoke/SmokeLoopFlip",
+    "AnimateTiles": 1,
+    "RandomStartFrame": 1,
+    "AnimatePower": [
+        1,
+        2
+    ],
+    "AnimateRate": 0.80000001,
+    "ColorMin": [
+        95,
+        93,
+        92,
+        145
+    ],
+    "ColorMax": [
+        97,
+        95,
+        94,
+        150
+    ],
+    "ColorKeys": [
+        [
+            74,
+            136,
+            154,
+            143
+        ],
+        [
+            86,
+            86,
+            86,
+            154
+        ],
+        [
+            45,
+            48,
+            43,
+            154
+        ],
+        [
+            0,
+            0,
+            0,
+            154
+        ]
+    ],
+    "RandOrientation": 1,
+    "FadeInOut": [
+        0.2,
+        0.2
+    ],
+    "EyeFadeDist": 0.40000001
+}

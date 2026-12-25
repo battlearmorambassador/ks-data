@@ -1,0 +1,100 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Sludge",
+    "BakeEmissive": [
+        163,
+        134,
+        0,
+        255
+    ],
+    "Shader0": "/EE/Shaders/Ocean.hlsl",
+    "CUBE_MAPPING": "CUBE_MAP",
+    "INVERT_RED_VERT": 1,
+    "WAVES": 0,
+    "OFFSET_WAVES_ALONG_NORMAL": 0,
+    "USE_UV_FOR_WAVES": 0,
+    "EXTRUDE_BLUE_VERTEX": 0,
+    "CLAMP_NEGATIVE_Y": 0,
+    "SCALE_WAVES": 0,
+    "REFLECTED_WAVES": 0,
+    "USE_V_POSITION_FOR_BLUE_EXTRUDE": 0,
+    "SOFT_CLIP": 1,
+    "HEIGHT_FIELD_WATER": 0,
+    "SURFACE_SLUDGE": 1,
+    "TEXTURE_CLIP": 0,
+    "TINT_CUBE_MAP": 1,
+    "FOG": 0,
+    "SURFACE_FLOW": 1,
+    "AMBIENT_SPEC": 0,
+    "OPACITY": 1,
+    "VS:PanUV0": [
+        0.0020000001,
+        -0.0099999998,
+        0.5,
+        0.2
+    ],
+    "VS:PanUV1": [
+        -0.001,
+        -0.0099999998,
+        4,
+        4
+    ],
+    "VS:UVOffsets": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "VS:TintColor": [
+        0.63,
+        0.30000001,
+        0.88999999,
+        0.94999999
+    ],
+    "VS:BaseColor": [
+        0.064000003,
+        0.032000002,
+        0.093999997,
+        1
+    ],
+    "VS:Transition": 0.51010001,
+    "VS:PeakColor": [
+        1,
+        0,
+        0,
+        1
+    ],
+    "PS:EnviroAtten": 0.85000002,
+    "PS:Hardness": 10,
+    "PS:NormalStrength": 0.5,
+    "PS:SludgeParams": [
+        0.69999999,
+        0.1
+    ],
+    "PS:SludgeTintColor": [
+        0.63,
+        0.30000001,
+        0.88999999,
+        1
+    ],
+    "PS:EnvironmentTintColor": [
+        0.064000003,
+        0.032000002,
+        0.093999997,
+        1
+    ],
+    "PS:FlowAmount": 1,
+    "PS:FlowSpeed": 0.1,
+    "PS:FlowUV": 5,
+    "PS:FlowPan": 0,
+    "TX:NormalMap0": "/Keystone/Fx/Common/SmoothWrap_n.png",
+    "TX:NormalMap1": "/Keystone/Fx/Common/SmoothWrap_n.png",
+    "TX:CubeMap": "/Keystone/Levels/DesolationDeck/Desolation/0_pcube0.png",
+    "TX:SludgeMap": "DesoSludgeFoam_d.png",
+    "TX:FlowMap": "/Keystone/Fx/Common/FlowMapD_d.png",
+    "EdgeHighlight": 0,
+    "CastShadow": 0,
+    "AlphaTestValue": 56,
+    "AlphaWrite": 0,
+    "CullInMirrors": 1
+}

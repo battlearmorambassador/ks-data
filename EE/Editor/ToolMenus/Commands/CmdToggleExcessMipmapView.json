@@ -1,0 +1,8 @@
+{
+    "Label": "Excess Mipmap View",
+    "KeyBinding": "CTRL+KEY_2",
+    "KeyBindingLabel": "Ctrl+2",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

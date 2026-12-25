@@ -1,0 +1,21 @@
+{
+    "OverrideMaterial": [
+        "",
+        "",
+        "",
+        "",
+        "/Keystone/Characters/Male/RaySpace/RaySpaceMedic/RaySpaceHelmetMedicMAT",
+        "",
+        "/Keystone/Characters/Male/RaySpace/RaySpaceMedic/RayJetPackMedicMAT",
+        "/Keystone/Characters/Male/RaySpace/RaySpaceMedic/RaySpaceMedicMAT"
+    ],
+    "Abilities": [
+        "/Keystone/Game/Abilities/ColonyHealStationAbility",
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard01Ability",
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard02Ability",
+        "/Keystone/CardSet/Ray/Abilities/RayActivateActionCard03Ability",
+        "/Keystone/Game/Abilities/RayJetPackAbility"
+    ],
+    "SpawnSound": "/Keystone/Sounds/Gameplay/PlayerSpawnInCharacterSelect",
+    "AvatarName": "Ray Bot"
+}

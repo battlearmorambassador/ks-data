@@ -1,0 +1,10 @@
+{
+    "ForcePlayerSpawn": 0,
+    "HudMovie": "/Keystone/Menus/HUD2.swf",
+    "Script": {
+        "Script": "/Keystone/Scripts/KeystoneAreaControlGameRules.lua"
+    },
+    "TeamScoreMultiplierMedals": 1,
+    "TeamScoreMultiplierObjectiveDamage": 0,
+    "KeystoneGameType": "AREA_CONTROL"
+}

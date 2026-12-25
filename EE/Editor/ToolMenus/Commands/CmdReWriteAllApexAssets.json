@@ -1,0 +1,6 @@
+{
+    "Label": "Re-Writes all Apex assets - Useful for when a default value has changed",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDarkitectEnabled"
+    ]
+}

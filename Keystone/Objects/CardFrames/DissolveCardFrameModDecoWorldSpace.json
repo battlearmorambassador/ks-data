@@ -1,0 +1,9 @@
+{
+    "ScriptInstance": {
+        "Script": "/Keystone/Scripts/EffectScripts/CardBurnEffect.lua",
+        "Function": "BurnCard",
+        "_particleType": "/Keystone/Fx/Menus/CardEffects/InGameModCardDisBitsPSGold"
+    },
+    "ReplicaRunScriptInstance": 1,
+    "LifeSpan": 1
+}

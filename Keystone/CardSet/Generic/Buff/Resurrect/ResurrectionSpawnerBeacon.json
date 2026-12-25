@@ -1,0 +1,6 @@
+{
+    "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+    "PlayerSpawnType": "/Keystone/Game/KeystoneSpawn",
+    "SpawnSound": "/Keystone/Sounds/Powers/Carythian/CarythRaidBeaconPlayerSpawn",
+    "DestroyAfterSpawn": 1
+}

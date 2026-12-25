@@ -1,0 +1,8 @@
+{
+    "Label": "Reverse Link (Circular)",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndOnlyConnectiveTriggersSelected",
+        "/EE/Editor/ToolMenus/Conditions/CndGreaterSelectionCountTwo",
+        "/EE/Editor/ToolMenus/Conditions/CndAllSelectedSameType"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Decal Projector",
+    "BaseType": "/EE/Types/Engine/DecalProjector",
+    "Pick": "/EE/Types/GraphicsRes/Material",
+    "Parameter": "Material"
+}

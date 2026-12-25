@@ -1,0 +1,18 @@
+{
+    "GuaranteedItems": [
+        "/Keystone/Skus/ItemLists/RevenantCardList",
+        "/Keystone/Skus/ItemLists/RevenantCardList",
+        "/Keystone/CardSet/Revenant/Character/RevenantMeatBag",
+        "/Keystone/CardSet/Revenant/Character/RevenantSmogBag",
+        "/Keystone/CardSet/Revenant/Character/RevenantHavocBag",
+        "/Keystone/Game/Deck/RevenantBasicDeck"
+    ],
+    "MarketName": "Revenant Test pack",
+    "MarketDescription": "All Revenant Cards and Champions",
+    "MarketCategory": "/Keystone/Skus/Categories/Characters",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/CardPacks/PackSixtySmall.png",
+    "DisplayDeco": "/Keystone/Objects/CardPacks/KeystoneCardPackDeco",
+    "GameCredits": 100,
+    "ShouldDisplayItems": 0,
+    "DevClusterOnly": 1
+}

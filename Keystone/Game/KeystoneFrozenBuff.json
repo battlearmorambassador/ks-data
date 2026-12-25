@@ -1,0 +1,6 @@
+{
+    "Name": "/Keystone/Language/Abilities/Stasis",
+    "Duration": 3,
+    "HostileBuff": 1,
+    "DamageRemoves": 1
+}

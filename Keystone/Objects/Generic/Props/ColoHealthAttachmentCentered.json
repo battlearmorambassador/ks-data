@@ -1,0 +1,31 @@
+{
+    "UseLightMap": 0,
+    "BakeShadowsOnLightMaps": 0,
+    "CastsShadows": 1,
+    "UseAmbient": 0,
+    "Mesh": "ColoHealthAttachmentCentered.fbx",
+    "OverrideMaterial": [
+        ""
+    ],
+    "UseParentAnimState": 1,
+    "DeadParentInheritanceRule": "INHERIT",
+    "AttachmentDeformerType": "NONE",
+    "SetChildrenVisibility": 1,
+    "PhysicsBehavior": "",
+    "TestRotate": 1,
+    "TestRotateSpeed": [
+        30,
+        0,
+        0
+    ],
+    "EnableReplicaMoveNoise": 1,
+    "ReplicaPositionNoise": [
+        0,
+        0,
+        0,
+        0.1
+    ],
+    "AllowMantle": 0,
+    "AllowWallRun": 0,
+    "AcceptsHitEffects": 0
+}

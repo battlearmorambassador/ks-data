@@ -1,0 +1,12 @@
+{
+    "Label": "Edit Sim Childeren",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndStaticInstance",
+        "/EE/Editor/ToolMenus/Conditions/CndExactSelectionCountOne",
+        "/EE/Editor/ToolMenus/Conditions/CndHasSimChilderen"
+    ],
+    "Disqualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndSelectionViewLocked",
+        "/EE/Editor/ToolMenus/Conditions/CndPackageSelected"
+    ]
+}

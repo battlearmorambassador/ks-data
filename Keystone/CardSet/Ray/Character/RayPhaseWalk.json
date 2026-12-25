@@ -1,0 +1,27 @@
+{
+    "Name": "/Keystone/Language/Characters/RayPhaseWalk",
+    "Description": "/Keystone/Language/Characters/RayPhaseWalkCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/ControlClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RaySurvivalistCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/RayPhaseWalk.png",
+    "CharacterName": "/Keystone/Language/Characters/Ray",
+    "CharacterClassDesc": "/Keystone/Language/Characters/Ray_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/RayA_Desc",
+    "Avatar": "/Keystone/CardSet/Ray/Avatar/RayPhaseWalk",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Ray/Avatar/RayPhaseWalkCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayPhaseWalk.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayPhaseWalk.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Ray/RayPhaseWalk.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Ray/RayPhaseWalk.png",
+    "BoardPieceMesh": "",
+    "UsableCardSets": [
+        "/Keystone/CardSet/Ray/Ray",
+        "/Keystone/CardSet/GenericControl/GenericControl"
+    ],
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunSodaUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunPeppermintUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunAlphaSkinUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade"
+    ]
+}

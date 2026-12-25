@@ -1,0 +1,16 @@
+{
+    "Name": "/Keystone/Language/CardsGreatPlains/BUFF_VEXING_HAUNT",
+    "Description": "/Keystone/Language/CardsGreatPlains/BUFF_VEXING_HAUNT",
+    "BuffGraphic": "/Keystone/Menus/Graphics/Icons/CardIcons/Niia/NiiaBuffs.png",
+    "Duration": 30,
+    "BuffElements": [
+        "VexingHauntCooldownBuff"
+    ],
+    "PersistsAfterDeath": 0,
+    "FirstPersonActivatedEffect": "",
+    "ThirdPersonActivatedEffect": "",
+    "AdditionalBuffs": [
+        "VexingHauntDeBuff"
+    ],
+    "Ability": "/Keystone/Game/Abilities/NiiaHauntAbility"
+}

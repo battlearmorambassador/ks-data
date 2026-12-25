@@ -1,0 +1,10 @@
+{
+    "Mesh": "/Lotus/Objects/Grineer/Gadgets/NodulePlaceholder.x",
+    "OverrideMaterial": [
+        ""
+    ],
+    "DestroyWhenItemTaken": 0,
+    "PositionBehavior": "PB_SYNCHRONIZE_ON_SLEEP",
+    "AutonomousPickup": 1,
+    "PickUpActionType": "/Lotus/Types/PickUps/ModAutoPickUp"
+}

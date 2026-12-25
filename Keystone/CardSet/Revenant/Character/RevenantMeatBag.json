@@ -1,0 +1,22 @@
+{
+    "Name": "/Keystone/Language/Characters/RevenantMeatBag",
+    "Description": "/Keystone/Language/Characters/RevenantMeatBagCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/AssaultClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantMeatBagCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/RevenantMeatbag.png",
+    "CharacterName": "/Keystone/Language/Characters/Revenant",
+    "CharacterClassDesc": "/Keystone/Language/Characters/RevenantMeatBag_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/RevenantB_Desc",
+    "Avatar": "/Keystone/CardSet/Revenant/Avatar/RevenantMeatBag",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Revenant/Avatar/RevenantMeatBagCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Revenant/RevenantMeatbag.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Revenant/RevenantMeatbag.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Special/Placeholder.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Revenant/RevenantMeatbag.png",
+    "BoardPieceMesh": "",
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterCarnivalUpgrade",
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterGoldenUpgrade",
+        "/Keystone/CardSet/Revenant/Charms/DreadBulbCharmUpgrade"
+    ]
+}

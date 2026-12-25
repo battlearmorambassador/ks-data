@@ -1,0 +1,17 @@
+{
+    "UseLightProbes": 1,
+    "Material": "DynamicBloodProjectorMat",
+    "Width": 0.40000001,
+    "Height": 0.40000001,
+    "WidthScale": [
+        0.5,
+        1
+    ],
+    "HeightScale": [
+        0.5,
+        1
+    ],
+    "RandomSpin": 1,
+    "NearPlane": -0.050000001,
+    "FarPlane": 0.2
+}

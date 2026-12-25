@@ -1,0 +1,20 @@
+{
+    "MarketName": "/Keystone/Language/Market/GamePieceUpgrade",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/GamePieces",
+    "RewardImage": "/Keystone/Menus/Graphics/ProgressionPathItems/GamePieces/GamePieceNiiaBronze.png",
+    "MarketImage": "/Keystone/Menus/Graphics/StoreItems/GamePieces/NiiaBronzeSmall.png",
+    "Purchasable": 1,
+    "IsUnique": 1,
+    "DisplayDeco": "/Keystone/Objects/ProgressionPathItems/GamePieceNiiaBronze",
+    "GamePieceLevelsAwarded": 1,
+    "GamePieceLevelAwardCharacter": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+    "RequisiteGamePieceLevel": 0,
+    "GameCredits": 300,
+    "AutoConsume": 1,
+    "StorePrerequisite": [
+        "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+        "/Keystone/CardSet/Niia/Character/NiiaSpiritTrap",
+        "/Keystone/CardSet/Niia/Character/NiiaVisionWard"
+    ]
+}

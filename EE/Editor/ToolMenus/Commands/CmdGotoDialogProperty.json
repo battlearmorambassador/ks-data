@@ -1,0 +1,8 @@
+{
+    "Label": "Find In Dialog Tool",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndCanGotoDialogProperty"
+    ],
+    "Disqualifications": [],
+    "Arguments": "-corpus /ST/Language/Dialog.corpus"
+}

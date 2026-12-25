@@ -1,0 +1,11 @@
+{
+    "Name": "/Keystone/Language/CardsGeneric/BUFF_POWERUPFOCUS",
+    "Description": "/Keystone/Language/CardsGeneric/BUFF_POWERUPFOCUS_DESC",
+    "Blurb": "/Keystone/Language/CardsGeneric/BUFF_POWERUPFOCUS_BLURB",
+    "KeystoneCardSet": "/Keystone/CardSet/GenericControl/GenericControl",
+    "CardType": "Buff",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Class/ControlClassCardArt",
+    "DrawCostA": 30,
+    "Buff": "/Keystone/CardSet/GenericControl/Buff/PowerUpCardFocus/PowerUpCardFocusBaseBuff",
+    "CooldownEventsRequired": 0
+}

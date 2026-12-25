@@ -1,0 +1,58 @@
+{
+    "BankDefaults": {
+        "Positional": 0,
+        "Pathed": 0,
+        "MixingGroup": "/Keystone/Sounds/Mixers/MixingGroups/DialogBattleBarksLocal",
+        "OverrideGroup": "NiiaSpiritBarks",
+        "OverrideKeepsCurrent": 1,
+        "MixEffect": "SnapshotNiiaSpirit",
+        "DopplerScale": 0,
+        "Upmix": "/Keystone/Sounds/Mixers/Upmixes/Dialog2D"
+    },
+    "Samples": [
+        {
+            "Sample": "",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 0,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                0,
+                0
+            ],
+            "DecayTime": [
+                0,
+                0
+            ],
+            "DistanceIndex": -1
+        }
+    ]
+}

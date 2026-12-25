@@ -1,0 +1,63 @@
+{
+    "MaterialParams": [
+        {
+            "name": "UnlitAtten",
+            "type": "Float",
+            "slot": -1,
+            "value": 20
+        }
+    ],
+    "UseParentVisibility": 0,
+    "IgnoreParentRotation": 1,
+    "Active": 0,
+    "HasLifeSpan": 0,
+    "SleepOffscreen": 0,
+    "Life": [
+        3,
+        4
+    ],
+    "Aspect": [
+        1.6,
+        2
+    ],
+    "GrowthRate": [
+        0.1,
+        0.30000001
+    ],
+    "SpewCount": [
+        1,
+        1
+    ],
+    "Material": "/Keystone/Fx/Common/BasicGlowMat",
+    "ColorMin": [
+        88,
+        208,
+        200,
+        255
+    ],
+    "ColorMax": [
+        23,
+        172,
+        162,
+        255
+    ],
+    "ColorKeys": [
+        [
+            129,
+            115,
+            89,
+            255
+        ],
+        [
+            0,
+            0,
+            0,
+            255
+        ]
+    ],
+    "FadeInOut": [
+        0.40000001,
+        0.40000001
+    ],
+    "DrawRelative": 1
+}

@@ -1,0 +1,6 @@
+{
+    "Label": "Trip &Assert",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ]
+}

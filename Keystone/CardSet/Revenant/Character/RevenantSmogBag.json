@@ -1,0 +1,22 @@
+{
+    "Name": "/Keystone/Language/Characters/RevenantSmogBag",
+    "Description": "/Keystone/Language/Characters/RevenantSmogBagCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/AssaultClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Revenant/RevenantSmogBagCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/RevenantSmogBomb.png",
+    "CharacterName": "/Keystone/Language/Characters/Revenant",
+    "CharacterClassDesc": "/Keystone/Language/Characters/RevenantSmogBag_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/RevenantC_Desc",
+    "Avatar": "/Keystone/CardSet/Revenant/Avatar/RevenantSmogBag",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Revenant/Avatar/RevenantSmogBagCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Revenant/RevenantSmogBomb.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Revenant/RevenantSmogBomb.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Special/Placeholder.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Revenant/RevenantSmogBomb.png",
+    "BoardPieceMesh": "",
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterCarnivalUpgrade",
+        "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterGoldenUpgrade",
+        "/Keystone/CardSet/Revenant/Charms/DreadBulbCharmUpgrade"
+    ]
+}

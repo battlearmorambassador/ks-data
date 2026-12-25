@@ -1,0 +1,264 @@
+{
+    "BankDefaults": {
+        "Positional": 0,
+        "Pathed": 0,
+        "MixingGroup": "/EE/Sounds/Mixer/Weapons2D",
+        "OverrideGroup": "KunaiWhoosh",
+        "OverridePerEmitter": 1,
+        "Gain": [
+            6,
+            8
+        ],
+        "Pitch": [
+            0.89999998,
+            1.1
+        ],
+        "AttenuationRadii": [
+            2,
+            25
+        ],
+        "ShakeRadius": [
+            1.7,
+            1.8
+        ],
+        "ShakeStrength": [
+            0.5,
+            1
+        ],
+        "ForceFBLow": [
+            0.2,
+            0.20999999
+        ],
+        "ForceFBHigh": [
+            0.2,
+            0.20999999
+        ],
+        "ForceFBDuration": [
+            0.15000001,
+            0.17
+        ]
+    },
+    "Samples": [
+        {
+            "Sample": "KunaiWhooshE.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 1,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                600,
+                600
+            ],
+            "DecayTime": [
+                0.5,
+                0.5
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "KunaiWhooshA.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 1,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                600,
+                600
+            ],
+            "DecayTime": [
+                0.5,
+                0.5
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "KunaiWhooshB.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 1,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                600,
+                600
+            ],
+            "DecayTime": [
+                0.5,
+                0.5
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "KunaiWhooshC.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 1,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                600,
+                600
+            ],
+            "DecayTime": [
+                0.5,
+                0.5
+            ],
+            "DistanceIndex": -1
+        },
+        {
+            "Sample": "KunaiWhooshD.wav",
+            "Likelihood": 1,
+            "ParamRange": [
+                0,
+                1
+            ],
+            "Gain": [
+                0,
+                0
+            ],
+            "Occlusion": [
+                0,
+                0
+            ],
+            "RandomOcclusion": [
+                0,
+                0
+            ],
+            "Pitch": [
+                1,
+                1
+            ],
+            "PlayMode": "ONE_SHOT",
+            "LoopCount": 0,
+            "PlayOffsetRange": [
+                0,
+                0
+            ],
+            "ApplyGainEnvelope": 1,
+            "AttackTime": [
+                0,
+                0
+            ],
+            "SustainTime": [
+                600,
+                600
+            ],
+            "DecayTime": [
+                0.5,
+                0.5
+            ],
+            "DistanceIndex": -1
+        }
+    ],
+    "NoRepeatUntilLoop": 1
+}

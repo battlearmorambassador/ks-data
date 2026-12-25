@@ -1,0 +1,44 @@
+{
+    "ReticleParts": [
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/LineReticule.png",
+            "width": 32,
+            "height": 32,
+            "offset": 10,
+            "direction": 0,
+            "rotation": 0,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 1
+        },
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/LineReticule.png",
+            "width": 32,
+            "height": 32,
+            "offset": 10,
+            "direction": 90,
+            "rotation": 90,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 1
+        },
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/LineReticule.png",
+            "width": 32,
+            "height": 32,
+            "offset": 10,
+            "direction": 180,
+            "rotation": 180,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 1
+        },
+        {
+            "graphic": "/Keystone/Menus/Graphics/Reticles/LineReticule.png",
+            "width": 32,
+            "height": 32,
+            "offset": 10,
+            "direction": 270,
+            "rotation": 270,
+            "accuracyGraphicScale": 0,
+            "accuracyOffsetScale": 1
+        }
+    ]
+}

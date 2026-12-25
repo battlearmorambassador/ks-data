@@ -1,0 +1,20 @@
+{
+    "Mesh": "/EE/Objects/FogVolumeSphere.lwo",
+    "OverrideMaterial": [
+        "/EE/Materials/InvisMat"
+    ],
+    "Scenes": [
+        "QuickMatchLoop_cin.fbx"
+    ],
+    "PlayOnlyOnce": 0,
+    "Skipable": 0,
+    "SyncSkip": 0,
+    "StopAction": "SA_NONE",
+    "ForceGameFOV": 0,
+    "LoopCut": 1,
+    "InterpolateToGameCameraTime": 0.1,
+    "BlendOutAvatarsAnimation": 0,
+    "ClearBank": 0,
+    "AutoAdjustRootMotion": 0,
+    "AllowPlayingWithAvatarsDead": 1
+}

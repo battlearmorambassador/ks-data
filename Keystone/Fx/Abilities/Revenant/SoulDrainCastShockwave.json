@@ -1,0 +1,52 @@
+{
+    "DistortionEffect": 1,
+    "DrawInTransparentPass": 1,
+    "ReplicationOverride": "RO_ALWAYS",
+    "HasLifeSpan": 0,
+    "AutoKill": 1,
+    "LifeSpan": 0,
+    "Life": [
+        0.25,
+        0.28
+    ],
+    "Size": [
+        0.2,
+        0.30000001
+    ],
+    "SizeKeys": [
+        {
+            "Value": 0.2
+        },
+        {
+            "Value": 10
+        }
+    ],
+    "InitialCount": [
+        1,
+        1
+    ],
+    "Material": "/Keystone/Fx/Decks/Desolation/DesoShockwaveAFlowMapped",
+    "ColorMin": [
+        143,
+        144,
+        116,
+        255
+    ],
+    "ColorMax": [
+        175,
+        176,
+        143,
+        255
+    ],
+    "RandOrientation": 1,
+    "Spin": [
+        -0.0099999998,
+        0.0099999998
+    ],
+    "FadeInOut": [
+        0,
+        0.2
+    ],
+    "EyeFadeDist": 0.2,
+    "Nozzle": "DISC"
+}

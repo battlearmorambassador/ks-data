@@ -1,0 +1,27 @@
+{
+    "Name": "/Keystone/Language/Characters/HealStationRay",
+    "Description": "/Keystone/Language/Characters/HealStationRayCard_Desc",
+    "Blurb": "/Keystone/Language/Characters/ControlClass_Tag",
+    "InGameCardMaterial": "/Keystone/Menus/Graphics/CardArt/Ray/RayOfHopeCardArt",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/ChampionCards/RayOfHope.png",
+    "CharacterName": "/Keystone/Language/Characters/Ray",
+    "CharacterClassDesc": "/Keystone/Language/Characters/HealStationRay_Tag",
+    "CharacterRoleDesc": "/Keystone/Language/Characters/RayB_Desc",
+    "Avatar": "/Keystone/CardSet/Ray/Avatar/RayHealStation",
+    "CharacterSelectAvatar": "/Keystone/CardSet/Ray/Avatar/RayHealStationCharacterSelect",
+    "Portrait": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayOfHope.png",
+    "HudPortrait": "/Keystone/Menus/Graphics/ChampionPortraits/Ray/RayOfHope.png",
+    "Poster": "/Keystone/Menus/Graphics/ChampionPosters/Ray/RayOfHope.png",
+    "DeckSideImage": "/Keystone/Menus/Graphics/ChampionDecks/Ray/RayOfHope.png",
+    "BoardPieceMesh": "",
+    "UsableCardSets": [
+        "/Keystone/CardSet/Ray/Ray",
+        "/Keystone/CardSet/GenericControl/GenericControl"
+    ],
+    "WeaponUpgrades": [
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunSodaUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunPeppermintUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunAlphaSkinUpgrade",
+        "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade"
+    ]
+}

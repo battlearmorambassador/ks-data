@@ -1,0 +1,9 @@
+{
+    "MarketName": "/Keystone/Language/Progression/ProgressionMediumCredit_Desc",
+    "MarketDescription": "",
+    "MarketCategory": "/Keystone/Skus/Categories/Progression",
+    "NodeTypeIcon": "/Keystone/Menus/Graphics/Icons/NodeCategories/CurrencyMajor_d.png",
+    "MarketImage": "/Keystone/Menus/Graphics/ProgressionPathItems/Currency/CurrencySmall.png",
+    "IsUnique": 0,
+    "AwardedGameCredits": 500
+}

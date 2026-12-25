@@ -1,0 +1,15 @@
+{
+    "Frames": [
+        {
+            "Texture": "Xbox360A_d.png",
+            "Time": 0.25,
+            "NumFrames": 1
+        },
+        {
+            "Texture": "Xbox360APressed_d.png",
+            "Time": 0.25,
+            "NumFrames": 1
+        }
+    ],
+    "TimeScale": 5
+}

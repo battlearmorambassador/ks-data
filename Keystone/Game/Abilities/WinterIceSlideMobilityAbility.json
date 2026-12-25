@@ -1,0 +1,33 @@
+{
+    "LocTag": "/Keystone/Language/Abilities/WinterSlide",
+    "LocDesc": "/Keystone/Language/Abilities/WinterSlide",
+    "LocLongDesc": "/Keystone/Language/Abilities/WinterSlide_Desc",
+    "AbilityType": "ModifierAbility",
+    "IsMobility": 1,
+    "AbilityIcon": "/Keystone/Menus/Graphics/Icons/ChampionAbilities/Winter/Slide.png",
+    "Inputs": [
+        "POWER_TAPPED"
+    ],
+    "CooldownDuration": 5,
+    "CastSound": {
+        "SoundResource": "/Keystone/Sounds/Powers/Carythian/WinterSlideMobilityActivate",
+        "ReplicationMode": "SR_LOCAL_ONLY"
+    },
+    "DisableWeaponOnActivate": 0,
+    "RequiresUpdate": 1,
+    "StopWeaponOnActivate": 0,
+    "Script": {
+        "Script": "IceSlide.lua",
+        "Function": "ActivateAbility",
+        "_slideDragDelay": 0.75,
+        "_exitSlideSpeed": -1,
+        "_distance": 10,
+        "_speed": 14,
+        "_resetVelocity": 1,
+        "_clampHeading": 45,
+        "_RadialBlurStrength": 3,
+        "_slideTriggerType": "/Keystone/CardSet/Winter/Buff/IceSlide/IceSlideTriggerVolume"
+    },
+    "ActivateWhenOnGround": 1,
+    "Instant": 1
+}

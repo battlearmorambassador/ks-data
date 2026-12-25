@@ -1,0 +1,7 @@
+{
+    "Label": "&Bar",
+    "Qualifications": [
+        "/EE/Editor/ToolMenus/Conditions/CndDeveloperModeEnabled"
+    ],
+    "Mode": "DM_BAR"
+}

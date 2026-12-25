@@ -1,0 +1,12 @@
+{
+    "UseRadialAudioCheck": 0,
+    "AW_ALERT": {
+        "ImportanceDecay": 1
+    },
+    "AW_COMBAT": {
+        "ImportanceDecay": 1
+    },
+    "InvestigateImportanceThreshold": 0.15000001,
+    "UseQuickTestsVsNPCs": 0,
+    "FullCheckFaction": "TENNO"
+}

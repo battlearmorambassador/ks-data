@@ -1,0 +1,12 @@
+{
+    "Blend": "BLEND_ALPHA",
+    "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+    "Shader0": "Shaders/Selection.hlsl",
+    "DX11_TESSELLATION_TYPE": "SMOOTH_TESSELLATION_EXPENSIVE",
+    "DX11_TESSELLATION_DISPLACEMENT": 0,
+    "VS:TessellationSmoothingFactor": 1,
+    "CastShadow": 0,
+    "DepthWrite": 1,
+    "AlphaTest": 1,
+    "AlphaTestValue": 1
+}
